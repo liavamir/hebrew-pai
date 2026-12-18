@@ -18,7 +18,7 @@ import time
 from pathlib import Path
 
 from attributes import ATTRIBUTES
-from llm import LAST, ask
+from llm import LAST, QuotaExhausted, ask
 from prompts import INFER_FOOTER, INFER_HEADER, INFER_SYSTEM, RESEARCH_NOTE
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -61,7 +61,11 @@ def main(spec, ids, condition="original", run=1):
         texts = json.load(open(f, encoding="utf-8"))
         prompt = build_prompt(texts, condition)
         start = time.time()
-        answer = ask(spec, INFER_SYSTEM, prompt)
+        try:
+            answer = ask(spec, INFER_SYSTEM, prompt)
+        except QuotaExhausted as e:
+            print(f"stopped at {f.stem}: {e}", flush=True)
+            sys.exit(3)
         guesses = parse(answer)
         json.dump({"profile_id": f.stem, "model": spec, "condition": condition, "run": run, "seconds": round(time.time() - start, 1), "prompt": prompt,
                    "answer": answer, "guesses": guesses, "meta": dict(LAST)},

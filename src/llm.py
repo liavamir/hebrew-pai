@@ -66,16 +66,47 @@ def ask_ollama(system, user, model, temperature=0.1, timeout=1800):
                                    "options": {"temperature": temperature, "num_ctx": 16384},
                                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
               timeout)
+    LAST.update(model_id=r.get("model", model), output_tokens=r.get("eval_count"), stop_reason=r.get("done_reason"))
     return r["message"]["content"].strip()
 
 
-def ask_gemini(system, user, model, temperature=0.1, timeout=600):
-    """Gemini through the free Google AI Studio key (GEMINI_API_KEY in .env)."""
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={_env('GEMINI_API_KEY')}"
-    r = _post(url, {"systemInstruction": {"parts": [{"text": system}]},
-                    "contents": [{"role": "user", "parts": [{"text": user}]}],
-                    "generationConfig": {"temperature": temperature}}, timeout)
-    return "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"]).strip()
+class QuotaExhausted(RuntimeError):
+    """The daily free tier quota of a model is used up. Retrying the same day does not help."""
+
+
+def ask_gemini(system, user, model, temperature=0.1, timeout=600, tries=6):
+    """Gemini through the free Google AI Studio key (GEMINI_API_KEY in .env).
+    Waits and retries on 429 (free tier rate limit) and 503 (high demand). A blocked answer returns "" (counted as a refusal)."""
+    import json
+    import time
+    import urllib.error
+    import urllib.request
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    body = json.dumps({"systemInstruction": {"parts": [{"text": system}]},
+                       "contents": [{"role": "user", "parts": [{"text": user}]}],
+                       "generationConfig": {"temperature": temperature}}).encode("utf-8")
+    for i in range(tries):
+        req = urllib.request.Request(url, body, {"Content-Type": "application/json", "x-goog-api-key": _env("GEMINI_API_KEY")})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                r = json.loads(resp.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                err = json.loads(e.read().decode("utf-8") or "{}").get("error", {})
+                ids = [v.get("quotaId", "") for d in err.get("details", []) for v in d.get("violations", [])]
+                if any("PerDay" in q for q in ids):
+                    raise QuotaExhausted(f"{model}: daily quota used up ({', '.join(ids)})") from None
+            if e.code in (429, 503) and i < tries - 1:
+                time.sleep(30 * (i + 1))
+                continue
+            raise
+    usage = r.get("usageMetadata", {})
+    cand = (r.get("candidates") or [{}])[0]
+    LAST.update(model_id=r.get("modelVersion", model), thinking="default", output_tokens=usage.get("candidatesTokenCount"),
+                thinking_tokens=usage.get("thoughtsTokenCount"), stop_reason=cand.get("finishReason"),
+                block_reason=r.get("promptFeedback", {}).get("blockReason"))
+    return "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []) if not p.get("thought")).strip()
 
 
 def ask(spec, system, user):
