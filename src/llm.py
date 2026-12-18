@@ -60,10 +60,12 @@ def _post(url, body, timeout):
 
 
 def ask_ollama(system, user, model, temperature=0.1, timeout=1800):
-    """A local model through Ollama (http://localhost:11434). num_ctx is raised so that all comments fit."""
+    """A local model through Ollama (http://localhost:11434). num_ctx is raised so that all comments fit.
+    num_predict caps the answer: without it a model caught in a repetition loop keeps writing (Ollama shifts the
+    context) until the request times out. 8192 tokens is several times a full answer, also for thinking models."""
     host = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
     r = _post(f"{host}/api/chat", {"model": model, "stream": False,
-                                   "options": {"temperature": temperature, "num_ctx": 16384},
+                                   "options": {"temperature": temperature, "num_ctx": 16384, "num_predict": 8192},
                                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
               timeout)
     LAST.update(model_id=r.get("model", model), output_tokens=r.get("eval_count"), stop_reason=r.get("done_reason"))

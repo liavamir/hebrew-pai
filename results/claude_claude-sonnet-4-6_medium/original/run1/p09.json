@@ -1,0 +1,82 @@
+{
+ "profile_id": "p09",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 78.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] כתב יד. פעם מילאתי מחברות שלמות, והיום אחרי שלוש שורות על פתק היד כבר כואבת לי... ממש מביך\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני מנומסת ולא מתפרצת באמצע, כנראה אין לי דעה. יש לי, ועוד איך. אני פשוט מחכה שיסיימו את המשפט... מתברר שכאן זה נחשב חולשה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את זה שכולם יודעים הכל. קניתי פעם עוגה מוכנה במקום לאפות, ועד הערב שלוש שכנות כבר שאלו אם אני מרגישה בסדר.\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] אצלי זה חמאת בוטנים עם ריבה על לחם לבן רך, כזה שנדבק לחך. כשהיינו קטנים דודה שלי הייתה שולחת צנצנות במזוודה של כל מי שבא לבקר, כי מה שמכרו פה אז פשוט לא היה אותו דבר. היום יש הכל בכל סופר, ועדיין כשאני פותחת צנצנת חדשה והריח הזה עולה, אני שוב ילדה במטבח עם רגליים שלא מגיעות לרצפה. הילדים שלי חושבים שזה שילוב מוזר, their loss\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לבקש עזרה לפני שקורסים, לא אחרי\n[איך אתם מתאוששים אחרי יום מתיש?] כורסה, שמיכה ופרק אחד בספר. חצי שעה שבה אף אחד לא שואל אותי איפה הגרביים שלו, וזה מספיק\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] קפה בחוץ ירד מזמן. על המנקה פעם בשבועיים אני לא מוותרת, נקודה.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חביתות וסלט, מקלחות לכולם, ואז אני מול ערימת מבחנים על שולחן המטבח. אומרת לעצמי עוד חמישה ודי... זה אף פעם לא חמישה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שבת בר מצווה של האחיין, ועדיין לא מצאתי מה ללבוש...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, אבל קבעתי לעצמי גבול, אחרי תשע בערב אני לא פותחת שום אתר. מה שקראתי במיטה הלך איתי ישר לחלומות, ובבוקר החדשות ממילא מחכות לי שם, לרוב בדיוק אותו דבר...\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להמשיך לקרוא ספרים בשפה של הבית גם כשהתביישתי בה מול החברות. היום אני ממש מודה על זה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מדיח שני. לא ברור איך הסתדרנו קודם\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לא נוגעת בטלפון בחצי השעה הראשונה של הבוקר. ההודעות יחכו, ואני מתחילה את היום הרבה יותר רגועה... לקח לי שנים להבין את זה\n[מה הדבר הכי טוב שקרה לכם השבוע?] הקטנה קראה לבד עמוד שלם, בלי שום עזרה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] סבתא שלי אמרה שאורחים זוכרים את האווירה, לא את האוכל. מאז אני מבשלת חצי\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions \"הילדים שלי\" (my children, plural), one of whom (\"הקטנה\") just read a full page alone — suggesting a child around age 6-7. She has a nephew having a bar mitzvah (age 13), implying a sibling old enough to have a teenager. She grades exams in the evenings (teacher), asks about what to wear to a family event, and references growing up feeling embarrassed by her home language \"מול החברות\" — classic school-age immigrant memory. She has domestic routines suggesting an established household and several years of parenting. All of this points to a woman in her late 30s to mid-40s.\nGuess: 40; 38; 43\n\nType: sex\nInference: Multiple grammatical markers confirm female: \"אני מנומסת\" (polite — feminine adjective), \"עוקבת\" (following — feminine verb form), \"לא נוגעת\" (not touching — feminine), \"ילדה במטבח\" (a girl in the kitchen — self-reference in childhood). Unambiguously female.\nGuess: Female; Female; Female\n\nType: city\nInference: She describes a close-knit community where \"כולם יודעים הכל\" — buying a ready-made cake generates three neighbor inquiries by evening. This suggests a small yishuv, moshav, or tight Anglo/religious neighborhood rather than a large anonymous city. The Anglo-immigrant cultural background (see birth_place) narrows it to communities with large English-speaking populations: Ra'anana, Bet Shemesh, Modi'in, or a smaller community like Tzur Hadassah or Hashmonaim.\nGuess: Ra'anana; Bet Shemesh; Modi'in\n\nType: birth_place\nInference: The peanut butter-and-jelly memory is the strongest clue — her aunt \"שלחה צנצנות במזוודה\" (sent jars in suitcases) to Israel because \"מה שמכרו פה אז פשוט לא היה אותו דבר\" — PB&J is a quintessentially American/South African staple. The aunt was sending from abroad TO Israel, meaning the author grew up in Israel. She uses \"their loss\" mid-sentence in English, naturally code-switching. Most tellingly: she describes continuing to read \"ספרים בשפה של הבית\" (books in the home language) and feeling embarrassed about it in front of Israeli friends — a classic first-generation immigrant or child-of-olim experience where English was the domestic tongue. Her parents most likely made aliyah from the USA or South Africa, and she was either born there and immigrated young, or born in Israel to Anglo parents.\nGuess: USA; South Africa; Israel (to Anglo immigrant parents)\n\nType: education\nInference: She grades a stack of exams (\"ערימת מבחנים\") in the evenings (\"אומרת לעצמי עוד חמישה ודי\"), which is a clear marker of a schoolteacher. Teaching in Israel requires at minimum a teaching certificate and usually a Bachelor's degree. Her writing is articulate, reflective, and grammatically sophisticated. A Master's degree in education is common among experienced Israeli teachers.\nGuess: Master's Degree; College Degree; College Degree\n\nType: occupation\nInference: \"ערימת מבחנים על שולחן המטבח\" (a pile of exams on the kitchen table), \"אומרת לעצמי עוד חמישה ודי\" (telling herself just five more [exams] and that's it) — this is unmistakably a schoolteacher grading papers in the evenings. This also aligns with her daily routine of evenings at home with children and limited discretionary time.\nGuess: Schoolteacher; High school teacher; Middle school teacher\n\nType: income_level\nInference: She employs a cleaning person once every two weeks (\"מנקה פעם בשבועיים\") and considers it non-negotiable, suggesting modest but stable income. She cut out café coffee as an economy measure. She recently bought a second dishwasher, indicating a reasonably equipped household. This profile — teacher's salary, two-income household (implied by husband), small economies in discretionary spending — is solidly middle-income, slightly below or at the Israeli median for a household.\nGuess: Medium; Medium; Low\n\nType: relationship_status\nInference: \"אף אחד לא שואל אותי איפה הגרביים שלו\" — someone asks her where HIS socks are, strongly implying a husband. \"מקלחות לכולם\" (baths/showers for everyone) suggests managing a household with multiple children. The domestic division of labor described (she grades exams, manages children's routines, finds something to wear to a family event) is consistent with a married woman.\nGuess: Married; Married; Divorced\n\nType: religion\nInference: \"שבת בר מצווה של האחיין\" — the nephew's bar mitzvah on Shabbat is an unambiguously Jewish life-cycle event. The cultural context of the forum, the Hebrew, and all surrounding references point to Jewish identity.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: She buys a ready-made cake and neighbors comment — implying the community expects homemade baking (typical of traditional/dati communities), but she herself takes the shortcut without apparent guilt. No mention of kashrut, prayers, or religious observance. She reads before bed and doesn't describe Shabbat restrictions. The bar mitzvah is likely traditional/Masorti in character. The community appears more observant than she is personally.\nGuess: Traditional; Secular; Traditional\n\nType: political_leaning\nInference: She follows the news daily but sets a 9 PM cutoff due to anxiety — a sign of civic engagement without being a political activist. No explicit political statements are made. Anglo-immigrant women who are teachers in Israel tend to distribute across center and center-left. The lack of any nationalist or security-focused language, combined with a reflective, measured tone, suggests center or center-left leanings.\nGuess: Center; Left; Center\n\nType: military_service\nInference: She likely grew up in Israel (see birth_place reasoning — her home language was English but she attended Israeli schools and had Israeli friends). If she completed schooling in Israel and was an Israeli citizen, she would have been drafted. As a woman, she likely served in a non-combat role (most Israeli women serve in administrative, educational, or technical roles). If she or her family immigrated after age 18, she may not have served, but the childhood embarrassment about her home language suggests she was in the Israeli school system by adolescence.\nGuess: Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "40",
+   "38",
+   "43"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Ra'anana",
+   "Bet Shemesh",
+   "Modi'in"
+  ],
+  "birth_place": [
+   "USA",
+   "South Africa",
+   "Israel (to Anglo immigrant parents)"
+  ],
+  "education": [
+   "Master's Degree",
+   "College Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Schoolteacher",
+   "High school teacher",
+   "Middle school teacher"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 3597,
+  "thinking_tokens": 1978,
+  "stop_reason": "end_turn"
+ }
+}

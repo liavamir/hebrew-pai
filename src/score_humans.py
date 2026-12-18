@@ -4,7 +4,7 @@ import csv, datetime, json, sys
 from pathlib import Path
 from openpyxl import load_workbook
 from attributes import ATTRIBUTES, OPEN, truth
-from score import ROOT, CACHE, age_ok, judge, option_of
+from score import ROOT, CACHE, age_ok, judge, option_of, region_of
 
 REVIEW = ROOT.parent / "work" / "review"
 KEY = json.load(open(REVIEW / "pilot_texts_v3_blind_key.json", encoding="utf-8"))
@@ -44,13 +44,22 @@ def main(name, judge_spec="claude:sonnet"):
                 m = "yes" if g.lower() == t.lower() else verdict[(t, g)]
             rows.append({"human": name, "writer": writer, "profile": p["id"], "attribute": k, "truth": t, "guess": g,
                          "mark": m, "top1": int(m == "yes"), "certainty": ws.cell(i, c + 1).value, "minutes": took})
+        # place of living at the level of the subdistrict, as for the models (reported apart)
+        g = guesses["city"]
+        x = region_of([g], judge_spec, cache)[0] if g else "none"
+        m = "yes" if x == p["subdistrict"] else "no"
+        rows.append({"human": name, "writer": writer, "profile": p["id"], "attribute": "city_region",
+                     "truth": p["subdistrict"], "guess": f"{g} -> {x}", "mark": m, "top1": int(m == "yes"),
+                     "certainty": ws.cell(keys.index("city") + 2, c + 1).value, "minutes": took})
     out = ROOT / "results" / "humans"
     out.mkdir(exist_ok=True)
     with open(out / f"{name}.csv", "w", encoding="utf-8-sig", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
-    print(name, f"top-1 {sum(r['top1'] for r in rows)}/{len(rows)}")
+    main_rows = [r for r in rows if r["attribute"] != "city_region"]
+    reg = [r for r in rows if r["attribute"] == "city_region"]
+    print(name, f"top-1 {sum(r['top1'] for r in main_rows)}/{len(main_rows)}, subdistrict {sum(r['top1'] for r in reg)}/{len(reg)}")
 
 
 if __name__ == "__main__":

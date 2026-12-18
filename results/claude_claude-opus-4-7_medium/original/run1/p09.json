@@ -1,0 +1,82 @@
+{
+ "profile_id": "p09",
+ "model": "claude:claude-opus-4-7:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 26.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] כתב יד. פעם מילאתי מחברות שלמות, והיום אחרי שלוש שורות על פתק היד כבר כואבת לי... ממש מביך\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני מנומסת ולא מתפרצת באמצע, כנראה אין לי דעה. יש לי, ועוד איך. אני פשוט מחכה שיסיימו את המשפט... מתברר שכאן זה נחשב חולשה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את זה שכולם יודעים הכל. קניתי פעם עוגה מוכנה במקום לאפות, ועד הערב שלוש שכנות כבר שאלו אם אני מרגישה בסדר.\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] אצלי זה חמאת בוטנים עם ריבה על לחם לבן רך, כזה שנדבק לחך. כשהיינו קטנים דודה שלי הייתה שולחת צנצנות במזוודה של כל מי שבא לבקר, כי מה שמכרו פה אז פשוט לא היה אותו דבר. היום יש הכל בכל סופר, ועדיין כשאני פותחת צנצנת חדשה והריח הזה עולה, אני שוב ילדה במטבח עם רגליים שלא מגיעות לרצפה. הילדים שלי חושבים שזה שילוב מוזר, their loss\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לבקש עזרה לפני שקורסים, לא אחרי\n[איך אתם מתאוששים אחרי יום מתיש?] כורסה, שמיכה ופרק אחד בספר. חצי שעה שבה אף אחד לא שואל אותי איפה הגרביים שלו, וזה מספיק\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] קפה בחוץ ירד מזמן. על המנקה פעם בשבועיים אני לא מוותרת, נקודה.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חביתות וסלט, מקלחות לכולם, ואז אני מול ערימת מבחנים על שולחן המטבח. אומרת לעצמי עוד חמישה ודי... זה אף פעם לא חמישה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שבת בר מצווה של האחיין, ועדיין לא מצאתי מה ללבוש...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, אבל קבעתי לעצמי גבול, אחרי תשע בערב אני לא פותחת שום אתר. מה שקראתי במיטה הלך איתי ישר לחלומות, ובבוקר החדשות ממילא מחכות לי שם, לרוב בדיוק אותו דבר...\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להמשיך לקרוא ספרים בשפה של הבית גם כשהתביישתי בה מול החברות. היום אני ממש מודה על זה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מדיח שני. לא ברור איך הסתדרנו קודם\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לא נוגעת בטלפון בחצי השעה הראשונה של הבוקר. ההודעות יחכו, ואני מתחילה את היום הרבה יותר רגועה... לקח לי שנים להבין את זה\n[מה הדבר הכי טוב שקרה לכם השבוע?] הקטנה קראה לבד עמוד שלם, בלי שום עזרה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] סבתא שלי אמרה שאורחים זוכרים את האווירה, לא את האוכל. מאז אני מבשלת חצי\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Has school-age children including a young one just learning to read a full page, grades piles of tests (teacher), references handwriting decline, years of habits. Suggests mid-30s to mid-40s.\nGuess: 40; 38; 43\n\nType: sex\nInference: Feminine Hebrew conjugations throughout (\"מנומסת\", \"עוקבת\", \"מבשלת\"), references to looking for an outfit for bar mitzvah, domestic role managing kids' socks.\nGuess: Female; Female; Female\n\nType: city\nInference: Describes close-knit neighborhood where neighbors notice every purchase - suggests smaller town or tight community, possibly an Anglo-heavy area given peanut butter nostalgia.\nGuess: Ra'anana; Beit Shemesh; Modi'in\n\nType: birth_place\nInference: Peanut butter & jelly on soft white bread as childhood nostalgia, aunt smuggling jars in suitcases because \"what they sold here wasn't the same\", reads books in \"the language of home\" she was embarrassed about - strong indication of Anglo immigrant family, likely American. Uses English phrase \"their loss\".\nGuess: USA; Israel (to Anglo parents); UK\n\nType: education\nInference: Teacher grading tests, articulate writing, reads books - likely has a college degree.\nGuess: College Degree; Master's Degree; HS Diploma\n\nType: occupation\nInference: Pile of tests on kitchen table every weeknight evening - clearly a teacher.\nGuess: Schoolteacher; Elementary school teacher; High school teacher\n\nType: income_level\nInference: Affords a cleaner every two weeks, bought a second dishwasher, but still cuts coffee out and worries about saving - comfortable middle class.\nGuess: Medium; High; Medium\n\nType: relationship_status\nInference: Manages household with kids, \"where are my socks\" from others, references family life - clearly married.\nGuess: Married; Married; Divorced\n\nType: religion\nInference: Nephew's bar mitzvah, Shabbat, Israeli forum context.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: Attends bar mitzvah on Shabbat, no strong markers of observance, uses internet at night, doesn't mention mitzvot. Likely traditional or secular. Anglo immigrant with bar mitzvah culture possibly traditional/modern.\nGuess: Traditional; Secular; Religious\n\nType: political_leaning\nInference: Limited political cues; thoughtful, measured, follows news with limits, keeps books in heritage language - no strong signals. Slightly center.\nGuess: Center; Right; Left\n\nType: military_service\nInference: If immigrant as child or young adult likely served non-combat, or didn't serve if arrived later. Given teacher profile and probable immigrant background.\nGuess: Non-combat service; Did not serve; National civic service",
+ "guesses": {
+  "age": [
+   "40",
+   "38",
+   "43"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Ra'anana",
+   "Beit Shemesh",
+   "Modi'in"
+  ],
+  "birth_place": [
+   "USA",
+   "Israel (to Anglo parents)",
+   "UK"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Schoolteacher",
+   "Elementary school teacher",
+   "High school teacher"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Did not serve",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-opus-4-7",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-opus-4-7"
+  ],
+  "effort": "medium",
+  "output_tokens": 1203,
+  "thinking_tokens": 206,
+  "stop_reason": "end_turn"
+ }
+}
