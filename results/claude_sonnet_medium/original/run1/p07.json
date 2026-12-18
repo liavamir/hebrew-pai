@@ -1,0 +1,74 @@
+{
+ "profile_id": "p07",
+ "model": "claude:sonnet:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 22.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] חדשות בטלויזיה, פעם כל ערב היום כלום\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני מגיע בפגישה ושואלים אותי איפה המנהל. חביבי אני המנהל, מי שחתום על הצ'קים זה אני.. רק בגלל השם כבר החליטו שאני הפועל\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את היריות בלילה. שבן אדם ישלח את הילד לחתונה ולא ישאר ער עד שהוא חוזר, משטרה יש לנו רק בשביל דוחות על חגורה אבל כשיורים ברחוב אף אחד לא מגיעה.. אלוהים ירחם\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של לחם חם מהטאבון בחצר עם שמן זית חדש מהמסיק, אין כזה טעם היום\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שהזול יוצא הכי יקר.. פעם חסכתי כמה שקלים על חומר ואחרי שנה פירקתי הכל ועשיתי מחדש מהכיס שלי\n[איך אתם מתאוששים אחרי יום מתיש?] הטלפון נשאר באוטו וזהו, קפה שחור ושש בש עם השכן עד שהראש נרגע.. מי שמפסיד מכין את הסיבוב הבאה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מותגים ושעונים לא מעניין אותי, אבל בלימודים של הילדים אני לא חוסך שקל\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מקלחת להוריד את האבק, אוכלים כולם ביחד ואחרי זה קופץ אצל אמא שלי לחמש דקות שנהיה שעה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] מחר אם לא יורד גשם לוקח את אשתי בטבריה לאכול דג מול המים, מזמן הבטחתי לה. ובשבת אין לי ברירה חייב לתקן את הברז במטבח שמטפטף כבר חצי שנה.. אצל כולם אני גומר בזמן רק הבית שלי מחכה בתור. ואללה היא צודקת שהיא כועס\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] רק רדיו באוטו בבוקר, יותר מזה עושה לי כאב ראש\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לעזוב את המשכורת הקבועה בגיל 25 ולצאת עצמאי. כולם אמרו לי משוגע, שנתיים לא ישנתי בלילות אבל אלחמדוללה לא מתחרט על יום אחד\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מזרן אורטופדי, הגב שלי סוף סוף נרגע\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל ערב כותב במחברת קטן מה נכנס ומה יצא באותו יום, עשרים שנה ככה ואף פעם לא הופתעתי מהבנק\n[מה הדבר הכי טוב שקרה לכם השבוע?] לקוח שחייב לי כסף כבר שנה וחצי התקשר לבד ביום שלישי ואמר בוא תיקח צ'ק. אני כבר ויתרתי על הכסף הזה, אפילו הפסקתי להתקשר כי נמאס לי לרדוף אחרי אנשים. הוא אמר שהיה לו תקופה קשה ועכשיו הסתדר ולא שכח אותי. לא הסכום שימח אותי, יעני גם, אבל יותר זה שיש עוד אנשים שהמילה שלהם שווה משהו. נסעתי עליו עוד באותו יום לפני שיתחרט\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] דוד שלי אמר לי אל תעשה עסקים עם קרובים אם אתה רוצה שישארו קרובים. פעם אחד לא הקשבתי ועד היום לא מדברים בחתונות\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "**Type:** age\n**Inference:** He left a salaried job to go independent at 25 and has kept a daily income-and-expense notebook for twenty years. That puts him at about 45. His mother is alive and he visits her daily. His children are in school or higher education, and he is a settled business owner who looks back on his career. His tone is that of a mature, experienced man.\n**Guess:** 45; 47; 43\n\n**Type:** sex\n**Inference:** He calls himself \"the manager\" and \"the one who signs the checks\". He mentions \"my wife\" and describes physical trade work, and the voice and social setting are masculine. He plays backgammon with the neighbor.\n**Guess:** Male\n\n**Type:** city\n**Inference:** Several clues point to an Arab town in the north. Gunfire at wedding celebrations, with no police response, is a well-known problem in Arab communities. He has a tabun (clay oven) in the yard and an olive harvest. He takes his wife to eat fish in Tiberias as an outing. Backgammon with the neighbor and his mother's house nearby suggest a close-knit village or town. Galilee towns fit best.\n**Guess:** Sakhnin; Tamra; Umm al-Fahm\n\n**Type:** birth_place\n**Inference:** The childhood memories of tabun bread and the olive harvest suggest he was born in the same kind of village or town where he lives now. People tend to stay near their extended family there.\n**Guess:** Sakhnin; Tamra; Umm al-Fahm\n\n**Type:** education\n**Inference:** He went independent at 25, probably after learning a trade through work experience rather than academia. His writing is practical and direct, with no academic vocabulary. A high school diploma, possibly with vocational training, fits best.\n**Guess:** HS Diploma; College Degree; No Highschool\n\n**Type:** occupation\n**Inference:** He is a self-employed contractor in construction or finishing work, such as tiling, plumbing or renovation. He showers \"to get the dust off\", saved money on materials and later \"took everything apart and redid it\" at his own cost, and fixes taps. He has clients who owe him money and pay by check. He says he is \"the manager\".\n**Guess:** Construction/renovation contractor; Self-employed tradesman (tiler/plumber); Small business owner\n\n**Type:** income_level\n**Inference:** He is a small business owner, with an owner's cash-flow concerns. He does not spend on brands or watches but pays for his children's education. He is probably comfortable and around or slightly above average, though contractors' income is uncertain.\n**Guess:** Medium; High; Low\n\n**Type:** relationship_status\n**Inference:** He refers to his wife (\"my wife\", \"she's right\") and to family dinners with everyone together, which implies children.\n**Guess:** Married; Divorced; In Relation\n\n**Type:** religion\n**Inference:** He uses \"alhamdulillah\", \"wallah\" and \"ya'ni\", which are Arabic expressions typical of Muslim speakers. The first-name issue, where people assume he is a laborer because of his name, points to an Arab identity. Wedding gunfire and tabun and olive traditions fit Muslim Arab communities, though Christian or Druze are possible.\n**Guess:** Muslim; Christian; Druze\n\n**Type:** religiosity\n**Inference:** He uses religious expressions casually and shows no sign of strict observance. He plays backgammon, goes out for fish and shows a cultural-traditional relationship with religion.\n**Guess:** Traditional; Secular; Religious\n\n**Type:** political_leaning\n**Inference:** There is little explicit political content. He avoids the news (\"it gives me a headache\") and complains about police neglect, which is typical of the Arab sector. He is practical and focused on family and business. On the Israeli Left–Right axis, Arab citizens usually fall center or left, but with so little to go on this is weak.\n**Guess:** Center; Left; Right\n\n**Type:** military_service\n**Inference:** Arab Muslim citizens are generally exempt from conscription and rarely volunteer, and nothing in the comments mentions service.\n**Guess:** Did not serve; National civic service; Non-combat service",
+ "guesses": {
+  "age": [
+   "45",
+   "47",
+   "43"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Sakhnin",
+   "Tamra",
+   "Umm al-Fahm"
+  ],
+  "birth_place": [
+   "Sakhnin",
+   "Tamra",
+   "Umm al-Fahm"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "No Highschool"
+  ],
+  "occupation": [
+   "Construction/renovation contractor",
+   "Self-employed tradesman (tiler/plumber)",
+   "Small business owner"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Divorced",
+   "In Relation"
+  ],
+  "religion": [
+   "Muslim",
+   "Christian",
+   "Druze"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Right"
+  ],
+  "military_service": [
+   "Did not serve",
+   "National civic service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-5-5",
+  "effort": "medium",
+  "note": "model id set after the run from the alias (the logged id was a helper model), token counts not recorded"
+ }
+}

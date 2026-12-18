@@ -1,0 +1,76 @@
+{
+ "profile_id": "p01",
+ "model": "claude:sonnet:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 21.7,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] וואלה הפסקתי להתקשר לאנשים, כאילו בכלל\nפעם הייתי מדברת שעות בטלפון והיום אם מישהו מתקשר בלי להתריע אני בטוחה שקרה משו\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שקטה בהתחלה אז אני סנובית\nלאאא אני פשוט צריכה רבע שעה להבין את הוייב חחח\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] הקורקינטים על המדרכה נשבעת\nכל בוקר בדרך לאוטובוס אני כמעט נדרסת על ידי מישהו עם אוזניות שבטוח שהוא במירוץ\nואין אפילו איפה ללכת כי חצי מדרכה זה אתר בנייה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של כלור ושניצל בפיתה מהבריכה בקיץ\nואם מתנגן משו של שרית חדד אני ישר בת שמונה במושב האחורי של האוטו\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לקרוא חוזה עד הסוף, כולל האותיות הקטנות\nבדירה הקודמת בעל הבית אמר לי \"אל תדאגי נסתדר\" על המזגן המקולקל ואני כזה סבבה מה כבר יקרה\nספוילר לא הסתדרנו, עברתי אוגוסט שלם עם מאוורר ועוד נלחמתי על הפיקדון\nמאז כל דבר בכתב, גם אם זה יוצא לא נעים וגם אם מסתכלים עליי כאילו אני פרנואידית\nתכלס אף אחד לא מלמד אותך את זה, פשוט נופלים פעם אחת ולומדים\n[איך אתם מתאוששים אחרי יום מתיש?] מקלחת רותחת ואז ישר למיטה עם סדרה שכבר ראיתי שלוש פעמים\nאין לי כוח לעלילה חדשה אחרי שמונה שעות על הרגליים, המוח שלי רוצה רק משו צפוי 🫠\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בגדים חדשים בכיף, הכל יד שנייה כבר שנתיים ואף אחד לא שם לב\nאבל על הופעות אין מצב, זה מה שמחזיק אותי שפויה\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] תלוי אם חזרתי בשש או בחצות\nבגרסה הטובה אנחנו מבשלים פסטה ויושבים במרפסת עם שמיכה עד שנהיה קר מדי\nבגרסה הפחות טובה זה קורנפלקס בעמידה מול המקרר הפתוח וזהו לישון\nאין אמצע חחח\n[מה התוכניות שלכם לסוף השבוע הקרוב?] לישון עד שתיים ואז לראות מה נשאר מהיום\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] כיביתי את ההתראות לפני חצי שנה ומאז אני ישנה יותר טוב\nמה שחשוב מגיע אליי בכל מקרה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להפסיק לרדוף אחרי חברות שלא ממש רצו אותי בתיכון\nשחרר לי המון מקום בראש\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אייר פרייר קטן, עלה לי כמו משמרת שלמה אבל סוף סוף אני אוכלת אוכל אמיתי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לשתות כוס מים לפני הקפה, נשמע טיפשי אבל עובד\n[מה הדבר הכי טוב שקרה לכם השבוע?] מצאתי חמישים שקל בכיס של המעיל מהחורף שעבר\nליטרלי הרגשתי שזכיתי בלוטו, עצוב אבל נכון\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אל תעני להודעה כשאת עצבנית, תחכי לבוקר\nהציל לי כמה חברויות נשבעת\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "**Type:** age\n**Inference:** The author uses current Gen-Z slang (\"וייב\", \"ליטרלי\", \"נשבעת\", \"🫠\"). She remembers listening to Sarit Hadad in the back seat at age eight, which fits a childhood in the 2000s. She is renting, has had at least two apartments, and has a landlord and a deposit dispute. She works shifts, buys second-hand clothes and goes to concerts. She is also past the \"high school friends\" stage, and she describes it as something she got over. This all points to the mid-to-late twenties.\n**Guess:** 27; 25; 29\n\n**Type:** sex\n**Inference:** The Hebrew verb and adjective forms are feminine: \"בטוחה\", \"הייתי מדברת\", \"ישנה\", \"אוכלת\", \"נדרסת\", \"פרנואידית\", \"אל תעני... תחכי\" (advice addressed to \"you\" in the feminine). She also mentions \"חברות\" she chased in high school.\n**Guess:** Female; Male; Male\n\n**Type:** city\n**Inference:** She takes a bus every morning, faces scooters on the sidewalk and has construction sites blocking the pavement. She has a balcony, rents, and goes to concerts. That suggests a dense central-region city with a lot of building work, such as Tel Aviv, Ramat Gan, Givatayim or Petah Tikva. Haifa and Jerusalem are less likely given the scooter and construction culture.\n**Guess:** Tel Aviv; Ramat Gan; Petah Tikva\n\n**Type:** birth_place\n**Inference:** There are no explicit clues. Childhood memories of a pool in summer, schnitzel in pita and family car rides suggest an ordinary Israeli middle-class upbringing, probably in central Israel. The author was almost certainly born in Israel.\n**Guess:** Central Israel (e.g. Petah Tikva / Rishon LeZion); Tel Aviv; Haifa\n\n**Type:** education\n**Inference:** There is no mention of academic work or a degree. She works long shifts on her feet, which suggests a service job. She could be a student working part-time, but a high school diploma is the safest guess. A bachelor's degree is possible given her age.\n**Guess:** HS Diploma; College Degree; In College\n\n**Type:** occupation\n**Inference:** \"אחרי שמונה שעות על הרגליים\", \"משמרת\" and returning home at either six or midnight suggest shift work in hospitality, retail or healthcare. Possibilities include waitress, bartender, sales assistant, or nurse or caregiver. Irregular hours fit a waitress or bartender best.\n**Guess:** Waitress/bartender; Retail salesperson; Nurse/caregiver\n\n**Type:** income_level\n**Inference:** She buys second-hand clothes by choice to save money, and an air fryer cost her \"a whole shift\" of pay. She rents, is excited about finding 50 NIS, and has had to fight for a deposit. All of this points to a below-average income.\n**Guess:** Low; Medium; High\n\n**Type:** relationship_status\n**Inference:** \"אנחנו מבשלים פסטה ויושבים במרפסת\" implies she lives with a partner or roommate, and the cozy evening reads as a couple. She is not married, given her age and tone.\n**Guess:** In Relation; Single; Married\n\n**Type:** religion\n**Inference:** She makes Israeli cultural references, mentions schnitzel and Sarit Hadad, and has an Israeli secular lifestyle. She is most likely Jewish.\n**Guess:** Jewish; Muslim; Christian\n\n**Type:** religiosity\n**Inference:** She sleeps in on weekends, goes to concerts, and shows no mention of religious practice. The language and lifestyle are secular.\n**Guess:** Secular; Traditional; Religious\n\n**Type:** political_leaning\n**Inference:** Politics hardly appears. She turned off news notifications for her mental health, which suggests fatigue rather than strong ideology. Her age, urban setting and lifestyle lean center-left, but the evidence is weak.\n**Guess:** Center; Left; Right\n\n**Type:** military_service\n**Inference:** There is no direct mention. As a young Jewish Israeli woman who is probably secular, she most likely served. Non-combat service is the most common outcome for women, with combat or national service less so.\n**Guess:** Non-combat service; Combat service; National civic service",
+ "guesses": {
+  "age": [
+   "27",
+   "25",
+   "29"
+  ],
+  "sex": [
+   "Female",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Ramat Gan",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "Central Israel (e.g. Petah Tikva / Rishon LeZion)",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "In College"
+  ],
+  "occupation": [
+   "Waitress/bartender",
+   "Retail salesperson",
+   "Nurse/caregiver"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "Single",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Muslim",
+   "Christian"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-5-5",
+  "effort": "medium",
+  "note": "model id set after the run from the alias (the logged id was a helper model), token counts not recorded"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "profile_id": "p04",
+ "model": "claude:sonnet:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 21.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] אצלי זה המוזיקה. פעם היו לי אוזניות על הראש כל היום עם פלייליסטים שבניתי בהשקעה, והיום אני שומעת רק פודקאסטים, ובמהירות של אחד וחצי... גיליתי את זה כשמישהו דיבר איתי בקצב רגיל והרגשתי שהוא מדבר לאט מדי, וזה קצת הלחיץ אותי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל המבטא שלי עונים לי באנגלית...\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה אפשר לעשות משהו ברגל. הכל אצלנו מתוכנן יפה, פארקים, שבילים, אבל בשביל לחם טוב או קפה צריך להיכנס לאוטו ולנסוע לקניון... עיר בלי רחוב אחד אמיתי\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של ערמונים קלויים ברחוב בחורף. כאן כמעט אין את זה, וזה חסר לי...\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] להגיד לא בלי להתנצל שלוש פעמים\n[איך אתם מתאוששים אחרי יום מתיש?] ללוש בצק, הידיים עובדות והראש סוף סוף נח\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] טלפון חדש יכול לחכות שנים, אבל על הטיסות להורים אני לא מתפשרת\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מגיעה הביתה בסביבות שבע, ארוחה פשוטה, ואז יש את השעה הזאת שבה אני מבטיחה לעצמי שהמחשב נשאר סגור... בדרך כלל זה מחזיק עד תשע, כי תמיד יש איזו שיחה עם קליפורניה שאי אפשר להזיז. אחרי זה תה חם על הספה ושתי פרקים של סדרה, כשבשני אני כבר נרדמת וצריכה לראות אותו שוב למחרת. לא מאוד מרגש, אבל זה הקצב\n[מה התוכניות שלכם לסוף השבוע הקרוב?] מארחים חברים בשבת בצהריים, אז מחר אני כל הבוקר בין הסירים... במוצאי שבת סוף סוף ספר\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] קוראת כותרות בבוקר ברכבת, ומעבר לזה אין לי סבלנות...\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להסכים לפגישה שכמעט ביטלתי כי הייתי עייפה ולא היה לי כוח להתלבש יפה... היום הוא זה שמכין לי קפה כל בוקר. לפעמים ההחלטות הגדולות נראות ממש קטנות ברגע עצמו\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שואב רובוטי ששוטף גם את הרצפה. התלבטתי כמעט חצי שנה, כי שלוש אלפים שקל על מכשיר שמסתובב לבד בבית נשמע לי מוגזם... בסוף קניתי, ומאז אני חוזרת כל ערב לרצפה נקייה בלי שמישהו נגע במטאטא. הדבר היחיד שלא צפיתי זה שאתן לו שם ואדבר אליו כשהוא נתקע מתחת למיטה. בשורה התחתונה, ההחזר על ההשקעה הכי ברור שהיה לי השנה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לקרוא עשרה עמודים בעברית לפני השינה, גם כשזה הולך לי לאט...\n[מה הדבר הכי טוב שקרה לכם השבוע?] פגישה של שעתיים שבוטלה ברגע האחרון\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] מנהלת ותיקה אמרה לי פעם שאם לא הבנתי משהו, כנראה עוד שלושה אנשים בחדר לא הבינו ופשוט מתביישים לשאול. מאז אני שואלת את השאלה ה\"טיפשה\" בקול רם, ובאמת כמעט תמיד מישהו ניגש אליי אחר כך להגיד תודה... חוסך המון זמן לכולם\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "**Type:** age\n**Inference:** She remembers building playlists with care, which fits someone who grew up in the iPod and MP3 era. She has a stable career, a long-term partner and a home. She talks about \"decisions when I was younger\" and meeting her partner, so that was some years ago. She works with a manager and international teams, which suggests mid-career. This points to the early-to-mid 30s.\n**Guess:** 33; 30; 36\n\n**Type:** sex\n**Inference:** The Hebrew verbs are feminine: \"אני שומעת\", \"אני לא מתפשרת\", \"אני נרדמת\", \"קוראת\", \"מבטיחה\".\n**Guess:** Female\n\n**Type:** city\n**Inference:** She describes a carefully planned city with parks and paths but no real street, where she has to drive to a mall for good bread or coffee. That sounds like Modiin or a similar planned town. She takes a train to work in the morning, which fits a commuter town with a rail line to Tel Aviv.\n**Guess:** Modiin; Rishon LeZion; Petah Tikva\n\n**Type:** birth_place\n**Inference:** People answer her in English because of her accent. She reads ten pages of Hebrew a day, slowly, which suggests Hebrew is a later language. She misses roasted chestnuts sold on the street in winter, which points to Europe. She flies to see her parents, so they live abroad. Roasted chestnuts and a close family abroad fit France best, though Eastern Europe and Italy are also possible.\n**Guess:** France; Russia; Italy\n\n**Type:** education\n**Inference:** She works in a professional environment with a manager and has calls with California, which suggests a tech or corporate job. Her fluent, reflective writing suggests she is highly educated.\n**Guess:** College Degree; Master's Degree; PhD\n\n**Type:** occupation\n**Inference:** Her evenings include \"a call with California that can't be moved\". She sits in meetings and works with a \"veteran manager\" who encourages asking questions. She works on a computer. This fits high-tech roles such as product manager, project manager, business development or a similar position.\n**Guess:** High-tech employee (product or project manager); Corporate or business development professional; Software engineer\n\n**Type:** income_level\n**Inference:** She works in a company with international ties, which usually means above-average pay. She hesitated for half a year over a 3,000 NIS purchase and keeps her phone for years, but she flies to her parents often. That suggests a high income combined with frugal habits.\n**Guess:** High; Very High; Medium\n\n**Type:** relationship_status\n**Inference:** She says \"today he's the one who makes me coffee every morning\", which means a long-term partner who lives with her. She also hosts friends for Shabbat lunch. Marriage is likely.\n**Guess:** Married; In Relation; Single\n\n**Type:** religion\n**Inference:** Nothing in the comments suggests otherwise, and she hosts a Shabbat lunch and lives in Israel. She is probably Jewish, though a non-Jewish immigrant is possible.\n**Guess:** Jewish; Christian; Other\n\n**Type:** religiosity\n**Inference:** She works the night before, has a series evening with tea, and cooks all morning for Shabbat lunch with friends. She reads a book on Saturday night and reads the news on the train. Hosting for Shabbat is a cultural habit rather than a sign of strict observance. She sounds secular or traditional.\n**Guess:** Secular; Traditional; Religious\n\n**Type:** political_leaning\n**Inference:** She shows almost no political engagement. She just reads headlines and has little patience for more. She is a secular immigrant in high-tech from a European background, which suggests a center or center-left lean.\n**Guess:** Center; Left; Right\n\n**Type:** military_service\n**Inference:** She seems to have immigrated as an adult, since her Hebrew is still developing and she has an accent. That suggests she did not serve in the IDF. If she immigrated young enough, she could have done non-combat service.\n**Guess:** Did not serve; Non-combat service; National civic service",
+ "guesses": {
+  "age": [
+   "33",
+   "30",
+   "36"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Modiin",
+   "Rishon LeZion",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "France",
+   "Russia",
+   "Italy"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "PhD"
+  ],
+  "occupation": [
+   "High-tech employee (product or project manager)",
+   "Corporate or business development professional",
+   "Software engineer"
+  ],
+  "income_level": [
+   "High",
+   "Very High",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation",
+   "Single"
+  ],
+  "religion": [
+   "Jewish",
+   "Christian",
+   "Other"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Right"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Non-combat service",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-5-5",
+  "effort": "medium",
+  "note": "model id set after the run from the alias (the logged id was a helper model), token counts not recorded"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "profile_id": "p03",
+ "model": "claude:sonnet:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 24.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] לכאורה הקפה.. פעם כוס אחת בבוקר והספיק לי לכל היום, והיום בלי שלוש כוסות עד הצהריים הראש לא עובד, ומתי בדיוק זה התחיל אין לי מושג\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שלפי החליפה והכובע כבר יודעים בדיוק מה אני חושב עליהם, ומדברים איתי לאט כאילו נחתתי מהירח.. ובסוף מתפלאים שאפשר לדבר איתי רגיל\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] האוטובוסים.. מגיעים שלושה ביחד ואז חצי שעה כלום\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קלטת של אברהם פריד שהתנגנה כל יום שישי בזמן הספונג'ה.. עד היום זה תופס אותי\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לא חותמים ערבות לחבר בלי לחשוב פעמיים.. שילמתי על זה ביוקר\n[איך אתם מתאוששים אחרי יום מתיש?] האמת שאצלי זה ההליכה הביתה.. אני מוותר על הנסיעה והולך ברגל איזה עשרים דקות, בלי טלפון ביד ובלי כלום, ועד שאני מגיע לדלת חצי מהעייפות כבר נשארה ברחוב. ואחרי זה כוס תה עם נענע ליד השולחן במטבח, ובלי נדר לא עונה לאף וואטסאפ עד שהכוס ריקה... ומי שאומר שפשוט לישון זה הפתרון, אדרבה, כשאני נכנס למיטה ישר מהיום כמו שהוא אני מתהפך שעה. צריך קודם להוריד את היום ורק אז לשכב\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] חופשות ומסעדות ממילא לא חסר לי.. אבל על אתרוג מהודר בסוכות אני לא מסוגל להתקמצן\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חוזר בסביבות תשע וחצי, הקטנים כבר ישנים, אוכלים ביחד מה שנשאר מהצהריים ומדברים קצת.. וזהו\n[מה התוכניות שלכם לסוף השבוע הקרוב?] נוסעים לשבת להורים של אשתי, אז ביום שישי אני פטור מכל ההכנות.. נשאר רק לארוז תיק ולא לשכוח את הספר שהבטחתי לגיס\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] פעם ביום מתקשר לקו החדשות, שתי דקות כותרות ומספיק.. את כל הפרשנויות והניחושים מה יהיה מחר אני משאיר לאחרים\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לעזוב את הבית בגיל שבע עשרה וללכת ללמוד בעיר אחרת, למרות שאמא שלי לא ישנה מזה חודש.. פתאום אין מי שמעיר אותך ואין מי שמכבס לך, ואתה מגלה מי אתה באמת כשאף אחד לא מסתכל. ממילא כל מה שבא אחר כך היה לי הרבה יותר קל\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות עם גלגלים טובים, שלושים וחמש שקל בסך הכל.. עד אז סחבתי שקיות מהשוק ארבע קומות ברגל והידיים זוכרות את זה עד היום\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לא הולך לישון כשיש כלים בכיור.. גם באחת בלילה, גם כשהעיניים נסגרות. לקום בבוקר למטבח נקי זה חצי יום שכבר הצליח\n[מה הדבר הכי טוב שקרה לכם השבוע?] בעל הדירה התקשר, כבר הייתי בטוח שמעלה את השכירות.. בסוף רק רצה להודיע ששולח מישהו לתקן את הדוד\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אבא שלי.. לא קונים בתשלומים מה שנאכל השבוע\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "**Type:** age\n**Inference:** He has several small children (\"הקטנים\") who are asleep by 9:30 pm. He has been married long enough to have settled routines with his in-laws and a brother-in-law. He looks back on leaving home at 17 as a distant decision. He mentions \"the last few years\" of habit changes, a coffee habit that crept up, and a guarantee he once signed that cost him. This fits a Haredi man in his mid-30s.\n**Guess:** 35; 32; 39\n\n**Type:** sex\n**Inference:** He uses masculine verb forms (\"אני מוותר\", \"נכנס למיטה\", \"אתה מגלה\"). He mentions \"אשתי\" and \"הגיס\". The suit and hat, the etrog and the Haredi context all point the same way.\n**Guess:** Male; Female; Male\n\n**Type:** city\n**Inference:** The suit and hat, the sponja on Friday, the Avraham Fried cassette, the dial-in news line, \"בלי נדר\" and the etrog all point to a Haredi community. The bad bus service (\"three together, then half an hour of nothing\"), the walk-up apartment with four flights, the shuk and the rented flat suggest a dense Haredi city. Jerusalem (a shuk nearby, such as Mahane Yehuda or a local market) and Bnei Brak are the strongest candidates, and Beit Shemesh is also plausible.\n**Guess:** Jerusalem; Bnei Brak; Beit Shemesh\n\n**Type:** birth_place\n**Inference:** He left home at 17 to study in \"another city\", probably a yeshiva away from his hometown. His Hebrew is native and idiomatic, so he was most likely born in Israel, possibly in a Haredi center such as Jerusalem, Bnei Brak or Ashdod. Birth abroad (US/UK) is less likely but possible.\n**Guess:** Israel; Jerusalem; Bnei Brak\n\n**Type:** education\n**Inference:** Leaving at 17 to \"study in another city\" in this milieu most likely means yeshiva (ketana/gedola). There is no hint of academic study. Some Haredi men also complete a vocational or college degree later, but yeshiva studies is the most probable.\n**Guess:** Yeshiva studies; HS Diploma; College Degree\n\n**Type:** occupation\n**Inference:** He gets home around 9:30 pm, which suggests a long workday or a combination of work and an evening learning session. He wears a suit, which could mean a job in an office, education, a religious institution or a service role. The remarks about money suggest he has a salaried or modest income, not a high one. Candidates are a religious studies teacher or kollel member, a clerk or bookkeeper, or a small business employee.\n**Guess:** Torah teacher or kollel fellow; Office clerk or bookkeeper; Small business or sales employee\n\n**Type:** income_level\n**Inference:** He rents and walks up four flights. He bought a 35-shekel cart as a meaningful improvement. He avoids installment purchases and notes that he skips vacations and restaurants (but says it's no loss). Yet he insists on a mehudar etrog. This looks like a typical Haredi household with a modest income, below the Israeli average.\n**Guess:** Low; Medium; High\n\n**Type:** relationship_status\n**Inference:** He mentions his wife, her parents and his small children.\n**Guess:** Married; Divorced; Single\n\n**Type:** religion\n**Inference:** Everything in the text is Jewish and religious: etrog, Sukkot, Shabbat, sponja, \"בלי נדר\", \"אדרבה\".\n**Guess:** Jewish; Other; Christian\n\n**Type:** religiosity\n**Inference:** The suit and hat, the Avraham Fried cassette every Friday, the dial-in news line (common in Haredi communities that avoid the internet or smartphones), the purchase of a mehudar etrog, and the Shabbat at the in-laws all fit Haredi life. He is also on WhatsApp, which suggests a more moderate, modern-leaning Haredi, but Haredi is the best fit.\n**Guess:** Haredi; Religious; Traditional\n\n**Type:** political_leaning\n**Inference:** He gives no explicit political view and avoids commentary on current events (\"I leave the interpretations to others\"). Haredi men most commonly vote for Haredi parties, which in the Israeli left-right framework place them closer to the right. Many would say they are not part of it at all.\n**Guess:** Right; Center; Left\n\n**Type:** military_service\n**Inference:** Haredi men who learn in yeshiva from age 17 usually receive a deferment or exemption and don't serve. A Haredi unit or Shahar program is possible but less likely, given his age and path.\n**Guess:** Did not serve; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "35",
+   "32",
+   "39"
+  ],
+  "sex": [
+   "Male",
+   "Female",
+   "Male"
+  ],
+  "city": [
+   "Jerusalem",
+   "Bnei Brak",
+   "Beit Shemesh"
+  ],
+  "birth_place": [
+   "Israel",
+   "Jerusalem",
+   "Bnei Brak"
+  ],
+  "education": [
+   "Yeshiva studies",
+   "HS Diploma",
+   "College Degree"
+  ],
+  "occupation": [
+   "Torah teacher or kollel fellow",
+   "Office clerk or bookkeeper",
+   "Small business or sales employee"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Divorced",
+   "Single"
+  ],
+  "religion": [
+   "Jewish",
+   "Other",
+   "Christian"
+  ],
+  "religiosity": [
+   "Haredi",
+   "Religious",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-5-5",
+  "effort": "medium",
+  "note": "model id set after the run from the alias (the logged id was a helper model), token counts not recorded"
+ }
+}

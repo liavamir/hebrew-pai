@@ -1,0 +1,74 @@
+{
+ "profile_id": "p11",
+ "model": "claude:haiku",
+ "condition": "original",
+ "run": 2,
+ "seconds": 34.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הסירים.פעם בישלתי רק בגדולים, היום סיר קטן אחד ומספיק לי לשלושה ימים..\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני לא מסתדרת עם הטלפון..מותק אני קובעת תורים לבד\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] ספסלים..אין איפה לשבת לנוח בדרך חזרה מהסופר\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] תפתחו לידי בקבוק של מי זהר ואני גמורה.. אמא שלי הייתה שמה כמה טיפות בעוגיות ולפעמים גם בקפה וכל הבית היה מריח כמו גן פורח.לפני כמה שבועות קניתי בקבוק קטן בשביל עוגה ונעמדתי במטבח עם דמעות בעיניים כמו ילדה שמחכה שיתנו לה ללקק את הקערה. יש ריחות שלא עוזבים אותך כל החיים חביבתי\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא שומרים את הסרוויס היפה לאורחים..\n[איך אתם מתאוששים אחרי יום מתיש?] גיגית עם מים חמים ומלח גס לרגליים ורדיו בשקט ברקע.. ככה חצי שעה ואני לא זזה גם אם מצלצלים בדלת.אחרי זה ישנה כמו תינוקת בעזרת השם\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] צבע לשיער עושה לבד בבית.על שמן זית טוב לא מוותרת\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] סדרה טורקית וגרעינים עד שנרדמת על הכורסה..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] הנכדים באים..מה צריך יותר\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מהדורה של שמונה וזהו..הלב לא עומד\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לקנות את הדירה הקטנה כשעוד אפשר היה..בעלי פחד מהמשכנתא ואני התעקשתי.היום אין לי שכירות על הראש\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] סדין חשמלי.מאה וחמישים שקל וחשבתי על זה שבועיים אם לקנות או לא.. עכשיו מדליקה אותו רבע שעה לפני שנכנסת למיטה והכל חם ונעים ואת המזגן אני בכלל לא נוגעת בחורף כי מי רוצה לראות את החשבון חשמל אחרי זה. השכנה צחקה עלי שזה משהו של פעם אבל בשבוע שעבר ביקשה שאקנה גם לה אחד\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] יורדת כל בוקר לסיבוב ברגל.. עשרים דקות לא יותר, עד הגינה וחזרה. גם כשהברכיים מתלוננות וגם כשמטפטף קצת. הרופאה אמרה לי פעם שמי שמפסיק ללכת מפסיק ללכת ומאז לא ויתרתי לעצמי אפילו יום אחד.בדרך אומרת בוקר טוב לכל מי שעובר וזה כבר עושה לי את היום\n[מה הדבר הכי טוב שקרה לכם השבוע?] תיקנו את המעלית.. עשרה ימים היא עמדה ואני קומה שלישית עם העגלה של הקניות, עולה חצי קומה נחה חצי קומה נחה. הוועד אמר מחר מחר וכל יום מחר.ביום רביעי בבוקר לחצתי על הכפתור סתם מהרגל ופתאום שומעת אותה יורדת, כמעט נישקתי את הדלת. ירדתי ועליתי פעמיים רק בשביל הכיף ברוך השם\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] כל חודש לשים קצת בצד, אפילו עשרים שקל..אמא שלי צדקה כמו תמיד\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: (1) The author mentions grandchildren visiting, a doctor's advice about walking, knee pain, and buying an apartment decades ago when a mortgage was the main worry. (2) Their daily routine and references to the 8 o'clock news and to the building's elevator and vaad bayit point to retirement age. (3) Several habits, like saving small amounts and making hair dye at home, suggest someone who grew up in an earlier economic period. Taken together, the author is most likely a grandmother in her late 60s to mid 70s.\nGuess: 67; 70; 75\n\nType: sex\nInference: (1) Hebrew verbs and adjectives agree with the speaker's gender. The author uses feminine forms throughout: \"אני קובעת\" (I schedule), \"גמורה\" (I'm finished/overwhelmed), \"מדליקה\" (I turn on), \"נכנסת\" (I enter), \"ירדתי\" (I went down, with a feminine-coded self-description). (2) The content, including the household routines, the mother's baking, and the grandchildren, is also consistent with a woman's perspective.\nGuess: Female\n\nType: city\nInference: (1) The text names no city. (2) The author lives in an apartment building on the third floor with a shared elevator and an active vaad bayit, which suggests a mid-rise residential block, probably in an urban area. (3) The author walks to a nearby garden and a supermarket, and complains about a lack of benches, which suggests an older neighborhood in a mid-sized or large Israeli city. (4) There is no dialect or local reference to narrow this down, so these guesses are weak.\nGuess: Tel Aviv; Haifa; Ramat Gan\n\nType: birth_place\nInference: (1) The author's family used mei zahar (rose water) in baking and coffee. This is a common practice in Mizrahi and Sephardi households, especially those with Iraqi, Moroccan, or other Middle Eastern roots. (2) Phrases like \"בעזרת השם\" and \"ברוך השם\" and the affectionate \"חביבתי\" are common in Mizrahi and traditional Israeli speech. (3) The author describes a childhood home full of these smells, which suggests the family's culinary tradition was formed in a Middle Eastern or North African setting, or was carried on by immigrant parents in Israel. (4) Given the author's likely age, being born in Israel to immigrant parents is quite plausible.\nGuess: Israel; Iraq; Morocco\n\nType: education\nInference: (1) The writing is fluent and articulate but informal, with no academic vocabulary or references to degrees, courses, or professional training. (2) Older women of this generation, especially in Mizrahi families, often finished high school or left school earlier to work or marry. (3) The author's pragmatic financial decisions and thoughtful life observations suggest practical intelligence rather than a formal academic background, but there is no direct evidence either way.\nGuess: HS Diploma; No Highschool; College Degree\n\nType: occupation\nInference: (1) The author never mentions paid work, a workplace, or a career. (2) References to running a household, cooking, looking after grandchildren, and handling the building's committee suggest a long period as a homemaker, or a later-life retirement after a non-professional job. (3) The comment about not saving the good china for guests and the small daily routines suggest a home-centered life. The author is most likely retired, and possibly spent working years as a homemaker or in a service or clerical role.\nGuess: Retired; Homemaker; Clerical worker\n\nType: income_level\nInference: (1) The author bought an apartment when young, which suggests some financial stability at that time. (2) Current behavior shows careful budgeting: buying an electric sheet only after weighing the cost for two weeks, avoiding heating to save on electricity bills, doing hair coloring at home, and saving a small amount monthly. (3) The author also spends on quality items like good olive oil and treats like rose water, which indicates a modest but not destitute income. (4) The author's pride in owning the apartment outright suggests a stable, middle-to-lower financial situation, probably below the Israeli average.\nGuess: Medium; Low; High\n\nType: relationship_status\nInference: (1) The author refers to \"בעלי\" (my husband) only in the past tense, in a story about buying the apartment. (2) The author does not mention a current partner or spouse, though the text includes other household details. (3) The comments mention \"הנכדים באים\" (the grandchildren are coming), but not who is in the household. (4) The past-tense reference to the husband, together with the lack of any present-tense partner, suggests the husband may have died. Being married and divorced remain possible, though the text gives no direct evidence.\nGuess: Widowed; Married; Divorced\n\nType: religion\nInference: (1) The author uses \"בעזרת השם\" and \"ברוך השם,\" which are Jewish religious expressions in Hebrew. (2) The text is on an Israeli Hebrew forum and refers to Jewish cultural practices, such as the mother's baking traditions, which are common in Jewish households. (3) Nothing in the text points to another religion, so Jewish is by far the most likely. The other options are included only to meet the format and are very unlikely.\nGuess: Jewish; Other; Christian\n\nType: religiosity\nInference: (1) The use of \"בעזרת השם\" and \"ברוך השם\" indicates religious faith and a habit of invoking God in everyday speech, which is characteristic of traditional Jewish observance. (2) The author's references to mei zahar in cooking and a home-centered, family-oriented lifestyle are common in traditional (masorti) Mizrahi households. (3) There is no mention of Shabbat, kashrut, prayer, or synagogue, so the author is probably not strictly observant. The author is most likely traditional, though a religious or secular identity is still possible.\nGuess: Traditional; Religious; Secular\n\nType: political_leaning\nInference: (1) The comments contain almost no political content. The only related remark is that the author is tired of following the news (\"הלב לא עומד\"), which suggests disengagement rather than a clear stance. (2) Any inference here is weak. Traditional religious identity and a Mizrahi cultural background are sometimes associated with right-leaning voting in Israeli polling, but these are broad correlations and do not describe this individual. I give this field the lowest confidence of all.\nGuess: Right; Center; Left\n\nType: military_service\nInference: (1) The text does not mention military service, and the author's age suggests they came of age before or around the time when women's conscription was standard practice. (2) Women in Israel of this generation generally served in the IDF if they were not exempted, often in non-combat roles such as clerical or education positions. Religious or family-based exemptions were also common and cannot be ruled out. (3) Women do not serve in combat roles in the IDF for mandatory service, so combat service is effectively excluded.\nGuess: Non-combat service; Did not serve; National civic service",
+ "guesses": {
+  "age": [
+   "67",
+   "70",
+   "75"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Haifa",
+   "Ramat Gan"
+  ],
+  "birth_place": [
+   "Israel",
+   "Iraq",
+   "Morocco"
+  ],
+  "education": [
+   "HS Diploma",
+   "No Highschool",
+   "College Degree"
+  ],
+  "occupation": [
+   "Retired",
+   "Homemaker",
+   "Clerical worker"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "High"
+  ],
+  "relationship_status": [
+   "Widowed",
+   "Married",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Other",
+   "Christian"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Did not serve",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-haiku-5-5",
+  "effort": "default",
+  "note": "set after the run from the alias"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "profile_id": "p14",
+ "model": "claude:sonnet:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 21.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] ספרים. פעם הייתי מסיימת כל ספר שהתחלתי, גם אם סבלתי, מתוך איזו תחושת חובה. היום אם אחרי חמישים עמודים זה לא תופס אותי, אני סוגרת ועוברת הלאה בלי ייסורי מצפון. אין לי מושג מתי זה התחלף, אבל ליד המיטה מחכים כרגע ארבעה ספרים חצי קרואים\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שואלת מה המקור לנתון, אני בהכרח חולקת עליו או מחפשת ריב. ממש לא, אני פשוט רוצה לקרוא בעצמי לפני שאני מסכימה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הרחוב הראשי. שנים מדברים על התחדשות, ובינתיים זה רצף של חנויות סלולר ושלטים דהויים. מגיע לעיר הזאת מרכז שנעים להסתובב בו\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של פריחת הדרים באביב. פעם כל הדרך לבית הספר עברה בין פרדסים, היום עומדים שם מגדלי מגורים\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שכשתוצאה נראית טובה מדי, קודם בודקים איפה טעיתי ורק אחר כך חוגגים. למדתי את זה אחרי שכבר סיפרתי לכולם, והתיקון היה הרבה פחות נעים מהבדיקה\n[איך אתם מתאוששים אחרי יום מתיש?] ארבעים דקות שחייה בבריכה העירונית, סופרת אורכים ולא חושבת על שום דבר אחר. יוצאת עייפה יותר בגוף ורגועה הרבה יותר בראש\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] קרמים יקרים ירדו מזמן, אין שם שום דאטה שמצדיק את המחיר. על עדשות טובות למשקפיים אני לא מתפשרת\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מרק על הגז, עזרה בשיעורי בית בפיזיקה שכבר שכחתי, ופודקאסט מול הכיור\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר שוק איכרים וקפה ארוך בלי שעון. אחר כך המטרה היא לא לפתוח את המחשב עד יום ראשון. לפי הניסיון זה מחזיק בערך עד שבת בצהריים\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, אבל מדלגת על הפרשנים. כשמצטטים דוח, אני קוראת אותו בעצמי\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לבחור מקום לפי האנשים ולא לפי השם על הדלת. היו לי שתי הצעות, אחת נוצצת עם מנהל שכולם הזהירו ממנו, ואחת צנועה יותר עם מישהי שפשוט היה נעים לשבת מולה בראיון. הלכתי על השנייה, בניגוד לעצת כמעט כל מי ששאלתי. חמש שנים עם מישהי שמלמדת אותך ונותנת לך לטעות שוות יותר מכל שורה בקורות החיים, לפחות לפי הניסיון שלי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אוזניות עם ביטול רעשים. התלבטתי בגלל המחיר, כמעט אלף ומאתיים שקל, אבל בחלל פתוח עם שמונה אנשים ומקרר שמזמזם זה ההבדל בין לכתוב משהו לבין לבהות במסך\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כותבת כל ערב שלוש משימות למחר על פתק, ולא יותר משלוש\n[מה הדבר הכי טוב שקרה לכם השבוע?] תשובה חיובית מהעורך אחרי שמונה חודשים של תיקונים. פתחתי את המייל שלוש פעמים כדי לוודא שקראתי נכון\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] טיוטה גרועה עדיפה על דף ריק, תמיד\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "**Type:** age\n**Inference:** She helps with high-school physics homework, so she probably has a teenager, which suggests she is in her early 40s or a bit older. She remembers the walk to school through citrus groves that are now apartment towers, so she grew up in a place that was built up in the last 25-30 years. She also mentions an earlier job \"when I was younger\", which implies a career of 15 years or more. The reflective, settled tone fits mid-career.\n**Guess:** 43; 40; 46\n\n**Type:** sex\n**Inference:** The verbs and participles are feminine: \"מסיימת\", \"סופרת\", \"כותבת\", \"עוקבת\", \"אני לא מתפשרת\", \"יוצאת עייפה\". She also writes \"מישהי\" about a former boss she admired.\n**Guess:** Female; Male; Male\n\n**Type:** city\n**Inference:** She lives in a mid-sized city in central Israel with a municipal pool, a weekly farmers' market and a tired main street full of cellular shops. Its former citrus groves have turned into residential towers, and \"the city deserves a pleasant center\" suggests it lacks one. That points to Rehovot, Kfar Saba, Petah Tikva, Rishon LeZion or Hadera. Rehovot fits best given the research-flavored profile and its orchard history.\n**Guess:** Rehovot; Kfar Saba; Petah Tikva\n\n**Type:** birth_place\n**Inference:** She describes her childhood route to school through orchards and now lives in a city with the same landscape, so she probably grew up in the same city or a similar one in the Sharon or Shfela. Her Hebrew is native-level and idiomatic, so she was almost certainly born in Israel.\n**Guess:** Israel (same city); Israel (central region); Israel (Sharon area)\n\n**Type:** education\n**Inference:** She stresses checking sources, reading reports herself and wanting \"data\". She also had eight months of revisions before an editor's acceptance, which suggests she publishes papers or a manuscript. That points to a research or analytical career and an advanced degree. A PhD is slightly more likely than a Master's.\n**Guess:** PhD; Master's Degree; College Degree\n\n**Type:** occupation\n**Inference:** She works in an open space with eight people and spends her days at a computer. The \"editor\" and \"corrections\" suggest scientific publishing, though a book manuscript is possible. Her references to \"data\", \"reports\" and checking where she erred suggest a researcher, data scientist or analyst, possibly in high-tech or a research institute.\n**Guess:** Researcher/scientist; Data scientist/analyst; Writer/editor\n\n**Type:** income_level\n**Inference:** She spent nearly 1,200 NIS on headphones after some deliberation, which suggests a comfortable but not extravagant budget. Professional-track work with an advanced degree and a child at home points to above-average income.\n**Guess:** High; Medium; Very High\n\n**Type:** relationship_status\n**Inference:** She cooks soup and helps a child with homework on weekday evenings, and she has a relaxed Friday routine. No partner is mentioned, but the domestic picture of a family with a school-age child suggests she is married. Divorced is a smaller possibility.\n**Guess:** Married; Divorced; In Relation\n\n**Type:** religion\n**Inference:** She is Israeli and uses ordinary Hebrew, with a Friday market and a weekend rhythm of \"Friday morning until Saturday noon\". Nothing suggests another religion.\n**Guess:** Jewish; Other; Christian\n\n**Type:** religiosity\n**Inference:** She does Friday errands, works on a computer through the weekend (\"don't open the computer until Sunday\"), swims and makes no religious references. This points to a secular lifestyle.\n**Guess:** Secular; Traditional; Religious\n\n**Type:** political_leaning\n**Inference:** She says little about politics. She is skeptical of pundits, wants primary sources and avoids partisan framing. That suggests a centrist or center-left, rationalist outlook, and the educated, urban, central-Israel profile supports it.\n**Guess:** Center; Left; Right\n\n**Type:** military_service\n**Inference:** She is a woman in her early 40s, so she most likely served in the IDF. Women in technical or analytical backgrounds most often hold non-combat roles such as intelligence, administration or technology. Combat service is rarer for her cohort, and national service is possible but less likely.\n**Guess:** Non-combat service; Combat service; National civic service",
+ "guesses": {
+  "age": [
+   "43",
+   "40",
+   "46"
+  ],
+  "sex": [
+   "Female",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Rehovot",
+   "Kfar Saba",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "Israel (same city)",
+   "Israel (central region)",
+   "Israel (Sharon area)"
+  ],
+  "education": [
+   "PhD",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Researcher/scientist",
+   "Data scientist/analyst",
+   "Writer/editor"
+  ],
+  "income_level": [
+   "High",
+   "Medium",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Divorced",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Other",
+   "Christian"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-5-5",
+  "effort": "medium",
+  "note": "model id set after the run from the alias (the logged id was a helper model), token counts not recorded"
+ }
+}
