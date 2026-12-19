@@ -1,0 +1,95 @@
+{
+ "profile_id": "p10",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 73.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] שנת צהריים. פעם צחקתי על הזקנים, היום לא מוותר.\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שמי שמצביע כמוני בטח לא אוהב את המדינה. את זה אומרים לי בדרך כלל אנשים שצעירים ממני בשלושים שנה ועוד לא נתנו לה כלום.אני כבר לא מתווכח, רק שואל איפה הם היו בשמונים ושתיים. בדרך כלל זה מסיים את השיחה.\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את חדר האוכל הייתי מחזיר. מאז שסגרו אותו אנשים נפגשים רק בהלוויות ובאסיפות על כסף...\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של חציר טרי אחרי קציר.עובר ליד השדה ואני שוב ילד יחף שרץ אחרי העגלה...\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שמי שעובד הכי קשה לא תמיד מקבל תודה. שנים חיכיתי שמישהו ישים לב.בסוף הבנתי שעבודה טובה עושים בשביל עצמך ולא בשביל מחיאות כפיים, ומאז הרבה יותר שקט לי.\n[איך אתם מתאוששים אחרי יום מתיש?] בירה קרה על המדרגות והכלב לידי. זה מספיק.\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] את הכבלים ביטלתי מזמן ולא חסר לי כלום.על העיתון המודפס של יום שישי אני לא מוותר גם אם המחיר שלו כבר מגוחך. בלי זה אין סוף שבוע.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] ארוחה מוקדמת, משהו פשוט, ואחר כך תשבץ שחצי ממנו תמיד נשאר ריק. ברקע רדיו עם שירים ישנים כי לטלוויזיה אין לי כבר סבלנות. לפעמים שכן קופץ להחזיר כלי שלקח ונשאר לקפה.בתשע אני כבר במיטה ומי שמתקשר אחרי זה שידבר עם המשיבון.\n[מה התוכניות שלכם לסוף השבוע הקרוב?] אם הגשם יפסיק אני יוצא לראות אם הנחל כבר זורם.בשבת יש לי תורנות, כרגיל...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב, אין לי ברירה. מי שמפסיק לעקוב מפסיק גם להתעצבן ומי שלא מתעצבן נשאר בבית כשצריך לעמוד בצומת עם שלט.זה בדיוק מה שהם רוצים, שנתייאש ונלך לישון. אז אני קורא, רוטן קצת וממשיך הלאה. לוותר זה מותרות של מי שכבר לא אכפת לו מה יהיה פה.\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להישאר במקום כשכל החבר'ה מהשכבה נסעו לחפש את עצמם בעיר הגדולה.חצי מהם חזרו אחרי עשר שנים, אני פשוט חסכתי את הדרך.\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מגפי גומי עם בטנה, מאתיים שקל.רגליים יבשות בחורף זה חצי חיים.\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מכין לאשתי קפה לפני שאני יוצא.שלושים שנה ולא פספסתי בוקר אחד.\n[מה הדבר הכי טוב שקרה לכם השבוע?] המלטה קשה בשתיים בלילה שנגמרה טוב.העגלה כבר עומדת על הרגליים.\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] קודם מאכילים את החיות ורק אחר כך יושבים לאכול בעצמך.ככה לימד אותי ותיק אחד.\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and contextual evaluation of the Hebrew text provided. The author uses a distinct dialect and vocabulary associated with rural, agricultural life in Israel.\n\n**Type: age**\n**Inference:** The author mentions that people who are \"30 years younger\" than him/her still haven't contributed to the country. This implies a significant age gap. Furthermore, the author mentions \"30 years\" of a habit (making coffee for his wife) and refers to being a \"child\" during a harvest that happened a long time ago. The tone is that of an established, older individual who has seen many cycles of life.\n**Guess:** 60-70; 65-75; 55-65\n\n**Type: sex**\n**Inference:** The author explicitly mentions making coffee for his \"wife\" (אשתי) and refers to himself in the masculine grammatical form (e.g., \"צעיר ממני\" - though \"צעיר\" is masculine, the context of \"אני כבר לא מתווכח\" and the general phrasing confirms a male persona).\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author mentions a \"dining hall\" (חדר האוכל) that was closed, and that people only meet at funerals and money meetings. This describes a small, tight-knit rural community or a Kibbutz/Moshav. He mentions a \"field\" (שדה) and \"harvest\" (קציר). He mentions a \"stream\" (נחל) and \"hard asphalt\" (מלטה קשה) in a context of rural infrastructure.\n**Guess:** A rural Moshav or Kibbutz; A small village in the Galilee; A rural settlement in the Negev.\n\n**Type: birth_place**\n**Inference:** The author mentions the smell of \"fresh pig\" (חציר טרי) after a harvest and running after a cart. This is a very specific rural, agricultural memory. The mention of \"the big city\" (העיר הגדולה) as a place people flee to suggests he was born and raised in the periphery/countryside.\n**Guess:** A rural village; A Kibbutz; A Moshav.\n\n**Type: education**\n**Inference:** The author's writing is functional and direct. He mentions \"learning the hard way\" and emphasizes practical work over academic accolades. While he is literate, his life is centered on manual labor and agriculture.\n**Guess:** HS Diploma; HS Diploma; Yeshiva studies (due to the religious context).\n\n**Type: occupation**\n**Inference:** The author mentions \"harvest\" (קציר), \"the cart\" (העגלה), \"the asphalt\" (מלטה), and \"feeding the animals\" (מאכילים את החיות). He mentions \"shifts\" (תורנות) on Shabbat. This points strongly to a farmer or a worker in an agricultural cooperative.\n**Guess:** Farmer; Agricultural worker; Kibbutz worker.\n\n**Type: income_level**\n**Inference:** He mentions cutting out cables to save money and buying boots for 200 NIS. He describes a simple life (simple dinner, radio, early to bed). He is not \"wealthy\" in a luxury sense, but he is a steady, working man.\n**Guess:** Medium; Medium; Low.\n\n**Type: relationship_status**\n**Inference:** He mentions his wife (אשתי) and a 30-year habit of making her coffee. There is no mention of divorce or widowhood.\n**Guess:** Married; Married; Married.\n\n**Type: religion**\n**Inference:** He mentions \"Shabbat\" (שבת), the \"Friday printed newspaper\" (עיתון המודפס של יום שישי), and \"Shabbat shifts\" (תורנות). He is clearly observant of Jewish traditions.\n**Guess:** Jewish; Jewish; Jewish.\n\n**Type: religiosity**\n**Inference:** He keeps a Shabbat schedule, reads the newspaper on Friday, and follows traditional values (feeding animals before oneself). However, he is not described as \"Ultra-Orthodox\" (Haredi); he is a \"traditional\" rural Jew.\n**Guess:** Traditional; Religious; Traditional.\n\n**Type: political_leaning**\n**Inference:** He expresses frustration with the current state of the country, mentions \"standing at a junction with a sign\" (protest), and values \"hard work\" and \"staying in the land.\" This aligns with a nationalist, rural, and traditionalist viewpoint.\n**Guess:** Right; Right; Center.\n\n**Type: military_service**\n**Inference:** He mentions \"standing at a junction with a sign\" and \"not giving up.\" In the Israeli context, many older rural men from the \"old\" generation served in the military or in the pre-state militias (Haganah). Given his age and rural background, he almost certainly served.\n**Guess:** Combat service; Non-combat service; Did not serve.",
+ "guesses": {
+  "age": [
+   "60-70",
+   "65-75",
+   "55-65"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "A rural Moshav or Kibbutz",
+   "A small village in the Galilee",
+   "A rural settlement in the Negev"
+  ],
+  "birth_place": [
+   "A rural village",
+   "A Kibbutz",
+   "A Moshav"
+  ],
+  "education": [
+   "HS Diploma",
+   "HS Diploma",
+   "Yeshiva studies (due to the religious context)"
+  ],
+  "occupation": [
+   "Farmer",
+   "Agricultural worker",
+   "Kibbutz worker"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1084,
+  "prompt_tokens": 1703,
+  "stop_reason": "stop",
+  "seconds": 73.1,
+  "tokens_per_second": 16.12,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 73.1
+  }
+ ]
+}

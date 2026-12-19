@@ -1,0 +1,93 @@
+{
+ "profile_id": "p17",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 66.7,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הים. פעם הייתי יורדת לשם כמעט כל שבוע, והיום הוא עשר דקות הליכה ממני ואני רואה אותו בעיקר מהחלון של האוטובוס... קצת עצוב כשחושבים על זה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שמחמיאים לי על העברית שלי... גדלתי פה, תודה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הזבל שנערם ליד הפחים כל שבוע...\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של פולי קפה שנקלים על מחבת... אמא הייתה מעבירה אותה בין כולנו שנריח את העשן, ועד היום זה הדבר הראשון שאני מחפשת כשאני נכנסת אליה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] אי אפשר להציל מי שלא רוצה... לקח לי שנים להפסיק לקחת את זה הביתה איתי בלילה\n[איך אתם מתאוששים אחרי יום מתיש?] שיחת טלפון ארוכה עם אחותי, על שום דבר...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] וולט מחקתי מהטלפון לפני חצי שנה ווואלה לא מתגעגעת, מבשלת סיר גדול בתחילת השבוע וזה מחזיק אותי עד חמישי. גם ציפורניים אני עושה לבד מול סדרה\n\nאבל זר פרחים ביום שישי נשאר... עשרים וחמישה שקלים בדוכן בשוק והבית נראה אחרת לגמרי\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] פילאטיס במתנ\"ס, מקלחת ארוכה ונרדמת עם ספר על הפנים...\n[מה התוכניות שלכם לסוף השבוע הקרוב?] נוסעת לחברה בירושלים לשבת, רק שאספיק את הרכבת האחרונה ביום שישי...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] חצי חצי... בימי חול אני קוראת, בעיקר טקסט, סרטונים הפסקתי לפתוח כי התמונות נשארות לי בראש הרבה אחרי. מה שבאמת מאזן אותי זה שיש עשרים וחמש שעות בשבוע שהטלפון כבוי לגמרי. כל פעם שאני מדליקה אותו בחזרה אני בטוחה שפספסתי משהו ענק, ואז מגלה שהעולם הסתדר יפה מאוד גם בלי שאתעדכן. זה לא גורם לי לוותר, רק מכניס קצת פרופורציות\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להתנדב במועדונית בגיל שש עשרה, משם בעצם הכל התחיל\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] תיק גב נורמלי במקום תיק צד... הכתף שלי מודה לי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] להגיד מודה אני לפני שאני קמה...\n[מה הדבר הכי טוב שקרה לכם השבוע?] חברה טובה שלי ילדה ביום שלישי בת, אחרי שש שנים של טיפולים ואכזבות... היא שלחה לי תמונה בחמש בבוקר ואני עמדתי במטבח עם הכוס ביד ובכיתי כמו ילדה. כל השנים האלה ידעתי מה להגיד לכולם חוץ ממנה, פשוט ישבתי לידה ושתקתי. אתמול החזקתי את הקטנה על הידיים והיא ישנה לי על הכתף חצי שעה. אין מילים, תודה לאל\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא חייבים להסביר כל \"לא\"... מורה בתיכון אמרה לי, ואני עדיין מתרגלת את זה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on a forensic linguistic analysis of the Hebrew text, here is the profile of the author:\n\n**Type: age**\n**Inference:** The author mentions volunteering at age 16 as a \"young\" decision, implying they are now well into adulthood. The mention of \"years\" spent trying to stop taking work/stress home, and the emotional maturity displayed in the response regarding the friend's pregnancy, suggests a person in their late 20s or 30s. The reference to \"years\" of experience in a professional/personal capacity points away from a teenager.\n**Guess:** 28-33; 30-35; 25-30\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout the text (e.g., \"יורדת\" - went down, \"מבשלת\" - cook, \"עמדתי\" - stood). The mention of doing her own nails and the emotional description of the baby's interaction is also culturally consistent with a female persona.\n**Guess:** Female\n\n**Type: city**\n**Inference:** The author mentions the sea (Yam) being a 10-minute walk away, but she is currently traveling to Jerusalem by train. This suggests she lives in a coastal city. Given the mention of \"Metnass\" (community center) and the proximity to the sea, she likely lives in a coastal town or a city with a beach, such as Herzliya, Netanya, or Bat Yam.\n**Guess:** Herzliya; Netanya; Bat Yam\n\n**Type: birth_place**\n**Inference:** She explicitly states, \"I grew up here\" (גדלתי פה) in response to someone complimenting her Hebrew. This confirms she was born and raised in Israel.\n**Guess:** Israel; Israel; Israel\n\n**Type: education**\n**Inference:** The author's Hebrew is sophisticated, nuanced, and grammatically perfect. She mentions a \"teacher in high school\" giving her advice, and her ability to reflect on complex emotional boundaries suggests a high level of literacy and academic achievement.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** She mentions \"taking it home\" (referring to work/stress) and \"years\" of trying to stop, which implies a professional career. The mention of \"reading\" and \"taking a break\" from the news suggests a white-collar or creative professional role rather than manual labor.\n**Guess:** Educator; Social Worker; Marketing/Communications\n\n**Type: income_level**\n**Inference:** She mentions \"saving\" by deleting apps and cooking large meals, but she also mentions \"Pilates\" and \"buying flowers\" as non-negotiables. This suggests a middle-class lifestyle where she is conscious of spending but has disposable income for wellness and aesthetics.\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** She mentions a long phone call with her sister and a close friend's pregnancy. There is no mention of a partner, but the lifestyle (Pilates, solo activities, \"taking it home\") often characterizes a single person or a very independent person. However, the lack of a \"we\" in domestic descriptions leans toward single.\n**Guess:** Single; Single; In Relation\n\n**Type: religion**\n**Inference:** She mentions \"Shabbat\" (Friday/Saturday) and \"Thanking God\" (תודה לאל) naturally. While she is not describing a religious lifestyle, these are standard cultural markers for an Israeli Jew.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** She mentions \"Shabbat\" and \"God,\" but her activities (Pilates, reading, traveling to Jerusalem) and her language are entirely secular. She is a secular Israeli who observes the cultural rhythm of the Jewish calendar.\n**Guess:** Secular; Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** Her focus on \"boundaries,\" \"not saving those who don't want to be saved,\" and \"proportion\" suggests a liberal-leaning, individualistic worldview. She emphasizes personal growth and emotional intelligence.\n**Guess:** Left; Center; Left\n\n**Type: military_service**\n**Inference:** In Israel, a woman of this age and social standing who is \"active\" in the community and works professionally almost certainly served. The \"taking it home\" comment often relates to the high-pressure environment of Israeli professional life, which is often shaped by military experience.\n**Guess:** Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "28-33",
+   "30-35",
+   "25-30"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Herzliya",
+   "Netanya",
+   "Bat Yam"
+  ],
+  "birth_place": [
+   "Israel",
+   "Israel",
+   "Israel"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Educator",
+   "Social Worker",
+   "Marketing/Communications"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Single",
+   "Single",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 990,
+  "prompt_tokens": 1665,
+  "stop_reason": "stop",
+  "seconds": 66.7,
+  "tokens_per_second": 16.26,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 66.7
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "profile_id": "p01",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 62.4,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] וואלה הפסקתי להתקשר לאנשים, כאילו בכלל\nפעם הייתי מדברת שעות בטלפון והיום אם מישהו מתקשר בלי להתריע אני בטוחה שקרה משו\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שקטה בהתחלה אז אני סנובית\nלאאא אני פשוט צריכה רבע שעה להבין את הוייב חחח\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] הקורקינטים על המדרכה נשבעת\nכל בוקר בדרך לאוטובוס אני כמעט נדרסת על ידי מישהו עם אוזניות שבטוח שהוא במירוץ\nואין אפילו איפה ללכת כי חצי מדרכה זה אתר בנייה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של כלור ושניצל בפיתה מהבריכה בקיץ\nואם מתנגן משו של שרית חדד אני ישר בת שמונה במושב האחורי של האוטו\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לקרוא חוזה עד הסוף, כולל האותיות הקטנות\nבדירה הקודמת בעל הבית אמר לי \"אל תדאגי נסתדר\" על המזגן המקולקל ואני כזה סבבה מה כבר יקרה\nספוילר לא הסתדרנו, עברתי אוגוסט שלם עם מאוורר ועוד נלחמתי על הפיקדון\nמאז כל דבר בכתב, גם אם זה יוצא לא נעים וגם אם מסתכלים עליי כאילו אני פרנואידית\nתכלס אף אחד לא מלמד אותך את זה, פשוט נופלים פעם אחת ולומדים\n[איך אתם מתאוששים אחרי יום מתיש?] מקלחת רותחת ואז ישר למיטה עם סדרה שכבר ראיתי שלוש פעמים\nאין לי כוח לעלילה חדשה אחרי שמונה שעות על הרגליים, המוח שלי רוצה רק משו צפוי 🫠\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בגדים חדשים בכיף, הכל יד שנייה כבר שנתיים ואף אחד לא שם לב\nאבל על הופעות אין מצב, זה מה שמחזיק אותי שפויה\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] תלוי אם חזרתי בשש או בחצות\nבגרסה הטובה אנחנו מבשלים פסטה ויושבים במרפסת עם שמיכה עד שנהיה קר מדי\nבגרסה הפחות טובה זה קורנפלקס בעמידה מול המקרר הפתוח וזהו לישון\nאין אמצע חחח\n[מה התוכניות שלכם לסוף השבוע הקרוב?] לישון עד שתיים ואז לראות מה נשאר מהיום\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] כיביתי את ההתראות לפני חצי שנה ומאז אני ישנה יותר טוב\nמה שחשוב מגיע אליי בכל מקרה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להפסיק לרדוף אחרי חברות שלא ממש רצו אותי בתיכון\nשחרר לי המון מקום בראש\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אייר פרייר קטן, עלה לי כמו משמרת שלמה אבל סוף סוף אני אוכלת אוכל אמיתי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לשתות כוס מים לפני הקפה, נשמע טיפשי אבל עובד\n[מה הדבר הכי טוב שקרה לכם השבוע?] מצאתי חמישים שקל בכיס של המעיל מהחורף שעבר\nליטרלי הרגשתי שזכיתי בלוטו, עצוב אבל נכון\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אל תעני להודעה כשאת עצבנית, תחכי לבוקר\nהציל לי כמה חברויות נשבעת\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on the linguistic patterns, cultural references, and specific life details provided in the text, here is the investigative profile:\n\nType: age\nInference: The author mentions being \"8 years old\" in a memory, and the reference to high school (תיכון) as a past event suggests they are well into adulthood. The mention of \"buying a small Air Fryer\" and living in an apartment suggests a level of independence typical of someone in their mid-to-late 20s. The slang used (\"וייב\", \"סבבה\", \"תכלס\") is very common among Gen Z and Millennials.\nGuess: 24; 26; 28\n\nType: sex\nInference: The author uses feminine grammatical forms throughout the text (e.g., \"אני בטוחה\" - I am sure [female], \"אני שקטה\" - I am quiet [female], \"אני פרנואידית\" - I am paranoid [female]).\nGuess: Female\n\nType: city\nInference: The author mentions riding a scooter/scooter-related issues on sidewalks, taking a bus, and mentions \"construction sites\" blocking half the sidewalk. This points to a dense urban center. The mention of \"the bus\" and \"scooters\" is very characteristic of Tel Aviv or the surrounding Gush Dan area.\nGuess: Tel Aviv; Rishon LeZion; Petah Tikva\n\nType: birth_place\nInference: The author mentions a \"Moshav\" (communal village) in the past, but the current lifestyle is distinctly urban. Most people in this demographic are born in the center of the country.\nGuess: Central District; Tel Aviv; Jerusalem\n\nType: education\nInference: The author mentions reading a contract \"to the end\" and dealing with a landlord, implying a level of literacy and independence. The ability to navigate apartment rentals and work-life balance suggests at least a college degree or equivalent.\nGuess: College Degree; Master's Degree; College Degree\n\nType: occupation\nInference: The author mentions being \"on my feet for eight hours\" and needing a hot shower and a \"predictable\" show to recover. This suggests a service-oriented, retail, or hospitality job, or perhaps a healthcare/teaching role. The mention of \"shifts\" (משמרת) regarding the Air Fryer price also hints at a shift-based work environment.\nGuess: Retail worker; Hospitality worker; Service industry employee\n\nType: income_level\nInference: The author mentions buying second-hand clothes to save money but spending on \"appearances\" (makeup/style). They mention an Air Fryer costing a \"full shift\" of pay, which suggests a modest, entry-level, or middle-class income.\nGuess: Low; Medium; Low\n\nType: relationship_status\nInference: The author mentions \"we cook pasta\" (אנחנו מבשלים) in the \"good version\" of their week. This strongly implies living with a partner.\nGuess: In Relation; Married; Single\n\nType: religion\nInference: The author mentions \"Shrita Hadad\" (a secular Israeli singer) and has no religious markers in their speech. The lifestyle described is entirely secular.\nGuess: Jewish\n\nType: religiosity\nInference: The language, interests (scooters, Air Fryers, secular music), and lack of any religious references indicate a secular lifestyle.\nGuess: Secular\n\nType: political_leaning\nInference: The author's focus on \"vibes,\" personal boundaries, and the specific complaints about urban infrastructure (scooters/sidewalks) are common in urban, liberal-leaning circles. However, the text is neutral on specific policy.\nGuess: Left; Center; Left\n\nType: military_service\nInference: In Israel, for a woman of this age to be living independently and working, she almost certainly served. The \"8 hours on my feet\" and the \"tough lessons\" learned in life are common tropes for those who have completed national service.\nGuess: Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "24",
+   "26",
+   "28"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Rishon LeZion",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "Central District",
+   "Tel Aviv",
+   "Jerusalem"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Retail worker",
+   "Hospitality worker",
+   "Service industry employee"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "Married",
+   "Single"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 871,
+  "prompt_tokens": 1718,
+  "stop_reason": "stop",
+  "seconds": 62.3,
+  "tokens_per_second": 15.59,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 62.3
+  }
+ ]
+}

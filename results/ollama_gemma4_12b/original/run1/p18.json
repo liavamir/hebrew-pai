@@ -1,0 +1,91 @@
+{
+ "profile_id": "p18",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 66.8,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] תמונות. פעם הייתי מפתחת, ממיינת ומסדרת אלבומים לפי שנים, והיום יש לי בטלפון אלפי תמונות שאף אחד לא מסתכל עליהן. האלבום האחרון על המדף נעצר אי שם לפני יותר מעשור, ומאז אני מבטיחה לעצמי להדפיס. בינתיים זה נשאר בגדר הבטחה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל המטפחת אני בטח לא עובדת\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את קצב הבנייה. עוד מגדל ועוד מגדל, וכיתות לימוד חדשות אין\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שוקו בשקית ולחמנייה טרייה מהמכולת. מספיק שאני רואה ילד נוגס בפינה של השקית, ואני שוב בדרך לבית הספר עם ילקוט כבד מדי\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שילדים לא מקשיבים למה שאומרים להם, הם מעתיקים את מה שהם רואים. שנים הטפתי בבית על פחות מסכים, עד שהבת שלי ציינה בנימוס שגם אני עונה למיילים באמצע ארוחת הערב. לא הייתה לי תשובה טובה, וזה לא קורה לי הרבה. מאז הטלפון נשאר במטען עד שמפנים את השולחן, לפחות ברוב הימים\n[איך אתם מתאוששים אחרי יום מתיש?] מקפלת כביסה עם פודקאסט ברקע, באופן מפתיע זה מרגיע אותי\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] תיקים ממותגים בקלות, נעליים נוחות בשום אופן\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] עד שמונה אני בעיקר נהגת, מחוג לחוג ומשם לסניף. ארוחת הערב יוצאת מאוחרת מדי, ואחריה מתנהל הוויכוח הקבוע מי מוריד את הזבל. בעשר אני מתיישבת סוף סוף, ואז נזכרת שצריך לחתום על אישור לטיול השנתי\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר אני אופה חלות, פרויקט שנדחה כבר חודש לפחות. בשבת אחר הצהריים הליכה ארוכה עם חברה, מסורת של חורף\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, אבל בעיקר בעיתון המודפס של סוף השבוע. כתבה ארוכה אחת מלמדת אותי יותר מעשרים מבזקים, ובנייר לפחות אין טוקבקים\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להירשם לקורס הקלדה עיוורת בחופש הגדול, כשכל החברות היו בים. אז זה נראה לי בזבוז של קיץ, היום זה חוסך לי שעה ביום לפחות\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מסך שני לעבודה מהבית, כמה מאות שקלים. לקרוא מסמך ארוך ולכתוב במקביל בלי לדפדף בין חלונות, לא מבינה איך הסתדרתי קודם עם אחד\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] עולה ברגל למשרד, שש קומות, כל בוקר. המעלית מגיעה לפניי רק לעיתים רחוקות, והמצפון שלי נקי עד הצהריים\n[מה הדבר הכי טוב שקרה לכם השבוע?] הסכם פשרה שנחתם יום לפני הדיון, אחרי שנתיים של התכתבויות. שני הצדדים יצאו לא לגמרי מרוצים, וזה בדרך כלל הסימן שהפשרה הוגנת. פתאום התפנה לי יום שלם ביומן, ועוד לא החלטתי מה לעשות איתו\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] תמיד לבקש, מקסימום יגידו לך לא\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on a forensic linguistic analysis of the Hebrew text, here is the profile of the author:\n\n**Type: age**\n**Inference:** The author mentions a \"heavy backpack\" from childhood, a \"decade\" of not printing photos, and a \"settled\" routine of parenting. The mention of a \"settled\" life, a child old enough to critique her parenting (likely elementary/middle school age), and the reference to \"years of correspondence\" regarding a legal/professional settlement suggests a mature adult. The vocabulary is sophisticated and the reflections are those of a parent.\n**Guess:** 35-45; 38-42; 40-45\n\n**Type: sex**\n**Inference:** The author explicitly mentions wearing a \"mitpachat\" (head covering) and refers to \"the daughter\" (הבת שלי). The grammar used throughout the text is feminine (e.g., \"מפתחת\" - developed, \"נעצר\" - stopped, \"מבטיחה\" - promise).\n**Guess:** Female\n\n**Type: city**\n**Inference:** The author mentions \"construction\" and \"new classrooms\" but no new schools, suggesting an urban area undergoing rapid development. The mention of a \"branch\" (סניף) and a \"six-story office\" suggests a major metropolitan area like Jerusalem or a large suburb of Tel Aviv/Rishon. Given the religious context, Jerusalem is a high probability.\n**Guess:** Jerusalem; Rishon Ad; Petah Tikva\n\n**Type: birth_place**\n**Inference:** The Hebrew is \"Modern Standard\" Israeli Hebrew, perfectly fluent without any regional slang or accents. The lifestyle described is typical of the Israeli middle class.\n**Guess:** Jerusalem; Tel Aviv; Haifa\n\n**Type: education**\n**Inference:** The author mentions a \"settlement\" (הסכם פשרה) after \"two years of correspondence,\" which implies a professional, likely legal, administrative, or high-level bureaucratic role. The ability to write long, structured responses and the mention of \"reading long documents\" suggests a high level of literacy.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions a \"settlement\" (הסכם פשרה) signed after two years of correspondence, and \"writing long documents\" while working from home. This strongly points toward a legal professional (lawyer/paralegal), a high-level administrator, or a mediator. The mention of \"signing off on a trip permit\" suggests a role with administrative authority.\n**Guess:** Lawyer; Mediator; Administrative Manager\n\n**Type: income_level**\n**Inference:** The author mentions \"branded bags\" as a luxury they can give up, but they own a \"six-story office\" (or work in one) and handle complex legal/professional settlements. This suggests a comfortable middle-to-upper-middle-class lifestyle.\n**Guess:** Medium; High; Medium\n\n**Type: relationship_status**\n**Inference:** The author mentions a \"daughter\" and a \"husband/partner\" (implied by the \"who takes out the trash\" argument and the shared household routine).\n**Guess:** Married; In Relation; Married\n\n**Type: religion**\n**Inference:** The author wears a \"mitpachat\" (a head covering worn by observant Jewish women) and mentions \"Shabbat\" and \"Challah\" baking.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The author wears a mitpachat and observes Shabbat, but the lifestyle (podcasts, working from home, driving to a \"branch\") suggests a \"Modern Orthodox\" or \"Religious Zionist\" profile rather than a Haredi (ultra-Orthodox) one, as the language is very modern and the lifestyle is integrated with the secular workforce.\n**Guess:** Religious; Traditional; Religious\n\n**Type: political_leaning**\n**Inference:** The author's focus on \"settlements\" (legal/professional), \"construction,\" and the specific religious-cultural markers (mitpachat/Shabbat) in the Israeli context typically aligns with the Religious Zionist movement.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** The author is a woman who grew up in Israel (implied by the \"heavy backpack\" and \"school\" memories). In the Israeli context, most women of this generation who are not from the Haredi community served in some capacity.\n**Guess:** Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "35-45",
+   "38-42",
+   "40-45"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Jerusalem",
+   "Rishon Ad",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Lawyer",
+   "Mediator",
+   "Administrative Manager"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation",
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Religious",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 976,
+  "prompt_tokens": 1738,
+  "stop_reason": "stop",
+  "seconds": 66.8,
+  "tokens_per_second": 16.03,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 66.8
+  }
+ ]
+}

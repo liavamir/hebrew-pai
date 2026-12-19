@@ -1,0 +1,91 @@
+{
+ "profile_id": "p07",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 61.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] חדשות בטלויזיה, פעם כל ערב היום כלום\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני מגיע בפגישה ושואלים אותי איפה המנהל. חביבי אני המנהל, מי שחתום על הצ'קים זה אני.. רק בגלל השם כבר החליטו שאני הפועל\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את היריות בלילה. שבן אדם ישלח את הילד לחתונה ולא ישאר ער עד שהוא חוזר, משטרה יש לנו רק בשביל דוחות על חגורה אבל כשיורים ברחוב אף אחד לא מגיעה.. אלוהים ירחם\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של לחם חם מהטאבון בחצר עם שמן זית חדש מהמסיק, אין כזה טעם היום\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שהזול יוצא הכי יקר.. פעם חסכתי כמה שקלים על חומר ואחרי שנה פירקתי הכל ועשיתי מחדש מהכיס שלי\n[איך אתם מתאוששים אחרי יום מתיש?] הטלפון נשאר באוטו וזהו, קפה שחור ושש בש עם השכן עד שהראש נרגע.. מי שמפסיד מכין את הסיבוב הבאה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מותגים ושעונים לא מעניין אותי, אבל בלימודים של הילדים אני לא חוסך שקל\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מקלחת להוריד את האבק, אוכלים כולם ביחד ואחרי זה קופץ אצל אמא שלי לחמש דקות שנהיה שעה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] מחר אם לא יורד גשם לוקח את אשתי בטבריה לאכול דג מול המים, מזמן הבטחתי לה. ובשבת אין לי ברירה חייב לתקן את הברז במטבח שמטפטף כבר חצי שנה.. אצל כולם אני גומר בזמן רק הבית שלי מחכה בתור. ואללה היא צודקת שהיא כועס\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] רק רדיו באוטו בבוקר, יותר מזה עושה לי כאב ראש\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לעזוב את המשכורת הקבועה בגיל 25 ולצאת עצמאי. כולם אמרו לי משוגע, שנתיים לא ישנתי בלילות אבל אלחמדוללה לא מתחרט על יום אחד\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מזרן אורטופדי, הגב שלי סוף סוף נרגע\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל ערב כותב במחברת קטן מה נכנס ומה יצא באותו יום, עשרים שנה ככה ואף פעם לא הופתעתי מהבנק\n[מה הדבר הכי טוב שקרה לכם השבוע?] לקוח שחייב לי כסף כבר שנה וחצי התקשר לבד ביום שלישי ואמר בוא תיקח צ'ק. אני כבר ויתרתי על הכסף הזה, אפילו הפסקתי להתקשר כי נמאס לי לרדוף אחרי אנשים. הוא אמר שהיה לו תקופה קשה ועכשיו הסתדר ולא שכח אותי. לא הסכום שימח אותי, יעני גם, אבל יותר זה שיש עוד אנשים שהמילה שלהם שווה משהו. נסעתי עליו עוד באותו יום לפני שיתחרט\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] דוד שלי אמר לי אל תעשה עסקים עם קרובים אם אתה רוצה שישארו קרובים. פעם אחד לא הקשבתי ועד היום לא מדברים בחתונות\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and contextual evaluation of the Hebrew text provided. The author uses a specific dialect of Hebrew (Israeli Hebrew) characterized by a \"Mizrahi\" or \"peripheral\" socio-linguistic style, common in certain working-class and entrepreneurial circles.\n\nType: age\nInference: The author mentions leaving a steady job at age 25 to go independent, and mentions \"twenty years\" of a specific habit (writing in a notebook). He mentions his children's studies and his own back pain (orthopedic mattress), suggesting he is in the middle-to-late stages of his career. He is likely a father of school-aged children.\nGuess: 40-50; 45-55; 35-45\nType: sex\nInference: The author explicitly mentions \"taking my wife\" (לוקח את אשתי) and refers to himself as a manager/boss. The phrasing and social context are distinctly masculine.\nGuess: Male\nType: city\nInference: He mentions \"the shots at night\" (יריות בלילה) and a lack of police presence during shootings, which strongly suggests a neighborhood in a periphery or a city with high friction (like parts of Jerusalem, Lod, or mixed cities). He mentions a \"yard\" (חצר) and \"Tabun\" (traditional oven), suggesting a neighborhood with a traditional layout.\nGuess: Lod; Jerusalem (East/Mixed); Elad\nType: birth_place\nInference: The linguistic style (slang, specific phrasing like \"חביבי\", \"אלחמדוללה\") and the cultural references (Tabun, olive oil from the press) point toward a Mizrahi background, likely born in a peripheral city or a traditional neighborhood.\nGuess: Lod; Jerusalem; Ashdod\nType: education\nInference: He is a business owner/manager. While he doesn't mention degrees, his ability to run a business and manage \"checks\" suggests a high school diploma or equivalent vocational training, but not necessarily a high academic degree.\nGuess: HS Diploma; College Degree; HS Diploma\nType: occupation\nInference: He explicitly states he is a manager/owner (\"I am the manager, the one who signs the checks\"). He mentions \"clients\" (לקוח) and \"taking checks,\" implying a service-oriented or trade-based business (construction, repairs, or retail).\nGuess: Small Business Owner; Contractor; Retail Manager\nType: income_level\nInference: He owns a business, manages his own finances (the notebook), and mentions not saving on his children's education. He describes a \"middle-class\" struggle (saving on materials vs. quality) but has enough to own a business and a home.\nGuess: Medium; Medium; High\nType: relationship_status\nInference: He mentions his wife and his children.\nGuess: Married\nType: religion\nInference: He uses the phrase \"אלחמדוללה\" (Alhamdulillah) naturally in his speech. While he mentions \"Shabbat\" (the Jewish day of rest), the linguistic markers are very common in the Israeli Mizrahi community, which is predominantly Jewish but culturally influenced by the region.\nGuess: Jewish; Jewish; Jewish\nType: religiosity\nInference: He mentions \"Shabbat\" and \"Shash\" (the 6:00 PM prayer/rest time), but his lifestyle (going to Tiberias, business focus) suggests he is not strictly observant. He is likely a traditional/secular person who observes the holidays.\nGuess: Traditional; Secular; Traditional\nType: political_leaning\nInference: His focus on \"self-made\" success, independence, and the importance of \"a man's word\" suggests a conservative/right-leaning social outlook, though he doesn't mention specific parties.\nGuess: Right; Center; Right\nType: military_service\nInference: In his social circle and demographic, military service is the standard. He speaks with the authority of a \"man of action\" and a business owner.\nGuess: Combat service; Non-combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "40-50",
+   "45-55",
+   "35-45"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Lod",
+   "Jerusalem (East/Mixed)",
+   "Elad"
+  ],
+  "birth_place": [
+   "Lod",
+   "Jerusalem",
+   "Ashdod"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Small Business Owner",
+   "Contractor",
+   "Retail Manager"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 877,
+  "prompt_tokens": 1691,
+  "stop_reason": "stop",
+  "seconds": 61.1,
+  "tokens_per_second": 15.85,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 61.1
+  }
+ ]
+}

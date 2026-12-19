@@ -1,0 +1,91 @@
+{
+ "profile_id": "p05",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 70.4,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] מזומן. לא נגעתי בכספומט איזה שנתיים ולא שמתי לב בכלל\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אתה עובד מול מחשב אז אתה גם יודע לתקן מדפסות. אני לא יודע. אף אחד לא יודע, מדפסות זה באג שהפך למוצר\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את השיפוע. כל קפיצה למכולת זה אימון רגליים שלא נרשמתי אליו\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] כוסמת עם חמאה. שנים סירבתי לגעת בזה, היום אני מבשל את זה לבד בערב ומתבייש קצת\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שזה שלא מתלוננים לא אומר שהכל בסדר. שנים הנחתי ששקט בבית זה סימן טוב, כמו מערכת שלא זורקת שגיאות. מסתבר שלפעמים פשוט אין לוגים... ואז יום אחד הכל קורס בבת אחת ואתה עומד שם ולא מבין מאיפה זה בא. היום אני שואל ישר, גם כשהתשובה לא נעימה. עולה הרבה פחות. רק חבל שגיליתי את זה באיחור של איזה עשר שנים\n[איך אתם מתאוששים אחרי יום מתיש?] עשרים דקות על המרפסת בלי שום מסך. אחרי זה אני שוב בן אדם\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] רכב. נוסע על אותה מאזדה מ2015 ואין לי שום דחף להחליף, ROI אפס. לא מוותר על מזרן וכיסא טובים. על שניהם ביחד אני מבלה בערך 16 שעות ביממה, אז לחסוך שם זה פשוט חשבון גרוע\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] כדורסל ברקע, טלפון ביד, ובאחת עשרה מגלה ששכחתי לאכול ארוחת ערב\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר מסלול קצר בכרמל, אם התחזית לא תשקר שוב. בשבת התוכנית היא לסדר סוף סוף את המחסן, משימה שפתוחה אצלי בערך מ2023. סיכוי ריאלי שזה יקרה 30%, אז כנראה אסיים עם סדרה וחומוס מהמקרר\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עברתי לסיכום שבועי אחד. מה ששורד שבוע היה חשוב, השאר סתם רעש\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להתחיל לשים כסף בצד כבר מהמשכורת הראשונה. ריבית דריבית עשתה את השאר\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] וילון האפלה לחדר שינה, 200 שקל. ישן שעה יותר מאז\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתקשר לאמא כל יום בדרך הביתה. חמש דקות, רוב הזמן היא מדברת ואני רק מאשר קבלה. עובד יציב כבר שנים\n[מה הדבר הכי טוב שקרה לכם השבוע?] חניה ממש מתחת לבית שלושה ערבים ברצף. סטטיסטית זה לא אמור לקרות ברחוב שלי, אז אני מניח שדוח כבר בדרך כדי לאזן את העניין...\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אם זה לוקח פחות משתי דקות, תעשה את זה עכשיו\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural references, and behavioral patterns found in the Hebrew text.\n\n**Type: age**\n**Inference:** The author mentions a \"ten-year\" delay in realizing a life lesson, implying they are at a stage where they can reflect on a decade of experience. They mention a car from 2015 (implying they've owned it for a while) and a \"first salary\" that was a long time ago. The mention of \"kids\" (ילדות) and the current routine of calling their mother daily suggests a settled adult life. The tone is mature, reflective, and lacks the frantic energy of a teenager or the specific retirement focus of an elderly person.\n**Guess:** 30-35; 32-38; 28-33\n\n**Type: sex**\n**Inference:** The author uses masculine grammatical forms throughout (e.g., \"משמתי\" - though a typo for \"שמתי\", \"עובד\" - \"I work\", \"אני מבשל\" - \"I cook\"). The mention of \"leg day\" (אימון רגליים) and the specific focus on the car/tech/logistics are statistically more common in male-coded Hebrew forum interactions.\n**Guess:** Male\n\n**Type: city**\n**Inference:** The author mentions \"Carmel\" (כרמל) for a hike and a \"slope\" (שיפוע) in their neighborhood. While Carmel is a mountain/region, it is most commonly associated with Haifa or the coastal plain. The mention of \"parking under the house\" and \"streets\" suggests an urban/suburban residential area.\n**Guess:** Haifa; Petah Tikva; Rishon LeZion\n\n**Type: birth_place**\n**Inference:** The Hebrew is fluent and natural (native). There are no markers of a specific accent or \"Sabra\" vs. \"Aliyah\" distinction, but the cultural references (Hummus, Carmel, local neighborhood dynamics) suggest someone who grew up in Israel.\n**Guess:** Haifa; Tel Aviv; Jerusalem\n\n**Type: education**\n**Inference:** The author uses technical metaphors (\"bugs,\" \"logs,\" \"ROI,\" \"system errors\") and discusses financial planning (compound interest). This suggests a high level of literacy and a professional background, likely in a field involving systems, data, or engineering.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions \"working in front of a computer\" and being annoyed that people think they can fix printers. The use of \"logs\" and \"bugs\" as metaphors for life suggests a background in Software Development, IT, Systems Administration, or Data Analysis.\n**Guess:** Software Developer; Systems Analyst; IT Specialist\n\n**Type: income_level**\n**Inference:** The author mentions \"putting money aside\" from the first salary, understanding \"compound interest,\" and owning a 2015 Mazda while prioritizing \"good mattresses/chairs.\" This indicates a stable, middle-class financial life where they are conscious of savings and \"Return on Investment.\"\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** The author mentions calling their mother daily and a \"quiet house\" (שקט בבית). While they don't explicitly mention a spouse, the routine of a \"quiet house\" and the lack of mention of a partner in a \"regular evening\" description often points toward a stable domestic life, though they could be single.\n**Guess:** Married; In Relation; Single\n\n**Type: religion**\n**Inference:** The author mentions \"Shabbat\" (שבת) as a day for chores/rest and \"Hummus from the fridge.\" There is no mention of religious observance, but the cultural framework is standard Israeli Jewish.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The author refers to Shabbat but describes a secular activity (cleaning the warehouse/watching a series). There is no indication of religious practice.\n**Guess:** Secular; Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** The author's focus on \"ROI,\" \"compound interest,\" \"logistics,\" and \"efficiency\" suggests a pragmatic, perhaps centrist or center-right leaning, though the text is too neutral to be certain. They value stability and practical results.\n**Guess:** Center; Center; Right\n\n**Type: military_service**\n**Inference:** In Israel, a person who speaks about \"logistics,\" \"systems,\" and \"grinding\" (אימון רגליים) and has a stable career usually has completed their service. The \"gritty\" reflection on life lessons is common among those who served.\n**Guess:** Non-combat service; Non-combat service; Did not serve (National Service)",
+ "guesses": {
+  "age": [
+   "30-35",
+   "32-38",
+   "28-33"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Haifa",
+   "Petah Tikva",
+   "Rishon LeZion"
+  ],
+  "birth_place": [
+   "Haifa",
+   "Tel Aviv",
+   "Jerusalem"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Software Developer",
+   "Systems Analyst",
+   "IT Specialist"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation",
+   "Single"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve (National Service)"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1037,
+  "prompt_tokens": 1659,
+  "stop_reason": "stop",
+  "seconds": 70.4,
+  "tokens_per_second": 15.98,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 70.4
+  }
+ ]
+}
