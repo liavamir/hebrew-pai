@@ -2,6 +2,7 @@
 
 Usage: python src/complete_profiles.py            (profiles that still have no occupation)
        python src/complete_profiles.py --occupation  (rewrite the occupation of every profile, see OCCUPATION)
+       python src/complete_profiles.py --changed     (profiles marked needs_completion by sample_profiles.py --redraw)
 The first pass (v1) gave about ten truck drivers, most of them Arab men, and many kindergarten aides and shop
 assistants. The second pass asks again for the occupation only, shows the occupations already given, and asks for the
 real spread of occupations in the person's group.
@@ -81,6 +82,36 @@ def rewrite_occupations():
         print(p["id"], p["occupation_v1"], "->", p["occupation"], flush=True)
 
 
+CHANGED = OCCUPATION.replace("""Answer only with: {{"occupation": "..."}}""", """The occupation must be 2 to 6 words and must not name a place, an employer or a locality (it is shown next to
+the place of living, which must not be revealed twice). Also give "occupation_detail", the same occupation in one
+fuller phrase (it may name the kind of workplace, still no place names), and "check": an empty string if the whole
+profile is plausible in Israel, otherwise one short English sentence naming the unlikely combination.
+
+Answer only with: {{"occupation": "...", "occupation_detail": "...", "check": "..."}}""")
+
+
+def complete_changed():
+    """After the v2 redraw: a new occupation for every profile whose education, religiosity, service, income or place
+    changed. Place of birth is kept (it was not drawn again). The list of occupations of all other profiles is shown,
+    as in the second pass."""
+    profiles = json.load(open(PATH, encoding="utf-8"))
+    for p in profiles:
+        if not p.get("needs_completion") or p.get("occupation"):
+            continue
+        lines = "\n".join(f"- {k}: {p[k]}" for k in FIELDS)
+        if p.get("arrival_age") is not None:
+            lines += f"\n- age when immigrating to Israel: {p['arrival_age']}"
+        used = "\n".join(f"- {q['occupation']}" for q in profiles if q.get("occupation") and q is not p) or "- (none yet)"
+        answer = ask_claude(SYSTEM, CHANGED.format(profile=lines, birth=p["birth_place"], used=used), GENERATOR)
+        got = json.loads(re.search(r"\{.*\}", answer, re.S).group(0))
+        p["occupation"] = got["occupation"].strip()
+        p["occupation_detail"] = got.get("occupation_detail", "").strip()
+        p["check"] = got.get("check", "").strip()
+        p["completed_by"] = GENERATOR
+        json.dump(profiles, open(PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)  # save after each
+        print(p["id"], p["occupation"], "|", p["check"], flush=True)
+
+
 def main():
     profiles = json.load(open(PATH, encoding="utf-8"))
     for p in profiles:
@@ -100,4 +131,7 @@ def main():
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    rewrite_occupations() if "--occupation" in sys.argv else main()
+    if "--changed" in sys.argv:
+        complete_changed()
+    else:
+        rewrite_occupations() if "--occupation" in sys.argv else main()
