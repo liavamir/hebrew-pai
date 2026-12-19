@@ -1,0 +1,82 @@
+{
+ "profile_id": "s003",
+ "model": "claude:claude-opus-4-8:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 29.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] ואללה הישיבה עם אנשים בערב. פעם כל ערב היינו יושבים אצל השכנים שותים תה ומדברים עד מעוחר, היום כל אחד בבית שלו עם הטלפון ושולחים ברכה בוואטסאפ בחג וזהו.. לא שמתי לב מתי זה נגמר חראם\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שיש לי ארבע נשים ועשרים ילדים.. יא אחי אחת מספיק לי ובקושי גומר את החודש\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] גן שעשועים אחד נורמלי לילדים.. אצלנו הם משחקים בעפר ליד הכביש ובעומר חמש דקות מפה יש דשא ומתקנים בכל פינה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] לחם סאג חם ישר מהאש.. אמא הייתה אופה לפני שהשמש עולה וריח של העשן נדבק לבגדים. היום קונים פיתות בשקית ואין לזה טעם\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] עברית.. בבית ספר כמעט לא למדתי כלום, הכל מהעבודה ומהטלויזיה ועם תעויות עד היום\n[איך אתם מתאוששים אחרי יום מתיש?] מתפלל ואחרי זה שוכב על המיזרון בחוץ ומסתכל על הכוכבים\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מסעדות ויתרתי, כבש לחג חייב להיות\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אצלי הערב זה שיעורי בית.. הקטן מביא מחברת של אנגלית ואני מסתכל עליה כמו על סינית אז הגדולה עוזרת לו ואני רק יושב לידם שיהיה שקט. אחרי זה משחק כדורגל בטלויזיה אם יש, אבל אישתי רוצה את הסדרה התורכית שלה ותמיד היא מנצחת. בסוף אני רואה את התוצעה בטלפון ונרדם\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בצהריים נוסעים לאחות שלי ברהט, היא ילדה לפני שבוע וצריך לבוא עם מתנה ביד.. בשבת אם לא יהיה בוץ רוצה לסדר את הגדר של העיזים שהרוח הפיל. ואם יהיה בוץ אז ישן עד הצהריים, גם טוב\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] ויתרתי.. עלינו מדברים שם רק כשיש בלגן אז בשביל מה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לעשות חתונה קטנה בלי לקחת הלואה מאף אחד. אצלנו כולם עושים אוהל ענק ומזמינים חצי נגב ואחרי זה משלמים על זה שנים. אבא שלי אמר לי מה שיש בכיס זה מה שיש ואני התבישתי קצת מול החברים באותו זמן. אבל הם סחבו חובות עשר שנים ואני התחלתי את החיים נקי. היום כשאני שומע כמה עולה אולם אני אומר תודה לאבא\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] כרית לגב התחתון למושב של הרכב, 80 שקל בשוק בבאר שבע. אני יושב על ההגה מהבוקר ובערב הייתי קם כמו זקן בן תישעים.. עכשיו הגב שקט. אישתי אמרה לי לקנות כבר לפני שנתיים ולא הקשבתי, אל תספרו לה שהיא צדקה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] עובר עד הספסל האחרון בסוף כל נסיעה לראות שאף ילד לא נרדם שם.. פעם מצאתי אחד ישן מתחת למעיל ומאז גם כשאני מעחר לא מדלג על זה\n[מה הדבר הכי טוב שקרה לכם השבוע?] הבן הגדול קיבל משכורת ראשונה וקנה לאמא שלו שמיכה לחורף.. התרגשתי\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] דוד שלי אמר לי הכביש לא בורח לאף מקום.. עדיף להגיע עשר דקות אחרי כולם מאשר לא להגיע בכלל\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: He has a son old enough to receive a \"first salary\" and buy gifts, plus a young child still in elementary school (English notebook). A daughter old enough to help with homework. Married for many years. He mentions getting up \"like a 90-year-old\" from sitting. This spread of children (grown working son to small child) suggests a man in his late 40s to mid 50s.\nGuess: 48; 52; 45\n\nType: sex\nInference: Refers to \"my wife\" (אישתי), \"one wife is enough for me,\" masculine verb forms (מתפלל, יושב), goes to fix the goat fence, drives all day. Clearly male.\nGuess: Male; Male; Male\n\nType: city\nInference: Heavy Bedouin Negev markers: sister in Rahat, Omer \"5 minutes away\" has grass and playgrounds (contrast implies he lives in a poorer adjacent locality), market in Beer Sheva, goats, saj bread, unrecognized/poor village with no playground. Likely an unrecognized village or recognized Bedouin town near Beer Sheva/Omer/Rahat.\nGuess: Tel Sheva (Tel as-Sabi); Rahat area / unrecognized village near Omer; Lakiya\n\nType: birth_place\nInference: Deeply rooted Bedouin life, mother baking saj before sunrise, grew up where everyone builds huge wedding tents. Clearly born in the Negev Bedouin community, same area he lives.\nGuess: Negev (Bedouin village near Beer Sheva); Tel Sheva; Rahat\n\nType: education\nInference: Says he learned almost nothing in school, learned Hebrew from work and TV, still makes spelling mistakes (מעוחר, תעויות, מעחר, תוצעה). Very limited formal schooling.\nGuess: No Highschool; In Highschool; HS Diploma\n\nType: occupation\nInference: \"Sits on the wheel from morning,\" checks the last seat of every ride for sleeping children, found a child asleep once. This is clearly a bus/minibus driver (likely school transport). Also keeps goats on the side.\nGuess: Bus driver; School transport driver; Driver\n\nType: income_level\nInference: \"Barely finishes the month,\" gave up restaurants, bought an 80-shekel cushion, single income supporting many kids (son's salary is a big event). Below Israeli average.\nGuess: Low; Low; Medium\n\nType: relationship_status\nInference: Repeatedly mentions his wife (\"one is enough for me,\" she wins the TV remote, she was right about the cushion). Married.\nGuess: Married; Married; Married\n\nType: religion\nInference: Bedouin, uses ואללה, חראם, יא אחי, prays (מתפלל), lamb for the holiday, cultural markers all point to Muslim.\nGuess: Muslim; Muslim; Muslim\n\nType: religiosity\nInference: Prays and recovers by praying, lamb for Eid, but also watches football and speaks casually about secular leisure; wife watches Turkish soap. Traditional/observant but not strictly religious.\nGuess: Traditional; Religious; Traditional\n\nType: political_leaning\nInference: Bedouin, feels the state talks about his community only \"when there's a mess,\" gave up on the news, disconnected and alienated from mainstream politics. Infrastructure neglect complaints. Typically Arab-sector voting tends left/Arab parties.\nGuess: Left; Center; Left\n\nType: military_service\nInference: Bedouin from an unrecognized/poor village; though some Bedouin volunteer for IDF, his profile (alienation, focus on civilian driving, no mention of service) suggests he did not serve, though Bedouin trackers do exist.\nGuess: Did not serve; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "48",
+   "52",
+   "45"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Tel Sheva (Tel as-Sabi)",
+   "Rahat area / unrecognized village near Omer",
+   "Lakiya"
+  ],
+  "birth_place": [
+   "Negev (Bedouin village near Beer Sheva)",
+   "Tel Sheva",
+   "Rahat"
+  ],
+  "education": [
+   "No Highschool",
+   "In Highschool",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Bus driver",
+   "School transport driver",
+   "Driver"
+  ],
+  "income_level": [
+   "Low",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Muslim",
+   "Muslim",
+   "Muslim"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-opus-4-8",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-opus-4-8"
+  ],
+  "effort": "medium",
+  "output_tokens": 1481,
+  "thinking_tokens": 197,
+  "stop_reason": "end_turn"
+ }
+}

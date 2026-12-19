@@ -1,0 +1,79 @@
+{
+ "profile_id": "s001",
+ "model": "gemini:gemini-4-hydrogen",
+ "condition": "original",
+ "run": 1,
+ "seconds": 26.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הדרכים. פעם ידעתי כל כביש בגליל בעל פה, היום אני מדליק וויז גם לכפר שנולדתי בו... יעני מתי זה קרה לי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל השם מאחלים לי כל שנה רמדאן כרים... תודה חביבי, אבל אצלנו צמים לפני הפסחא\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את היריות בלילה. פעם השארנו דלת פתוחה והשכנים נכנסו בלי לדפוק, היום כל רעש על הרחוב ואני קם לבדוק את המנעול... עצוב לי\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] פיירוז על הרדיו בשש בבוקר ואבא מתגלח מול המראה הקטנה... שתי תווים ואני שוב ילד\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] להגיד \"לא יודע\" מול אנשים. פעם המצאתי תשובה ומישהו תיקן אותי בנימוס... מאז אני אומר אבדוק ואחזור\n[איך אתם מתאוששים אחרי יום מתיש?] שתיקה, פשוט שתיקה. אחרי יום שלם שהגרון עובד בלי הפסקה אני נכנס ובבית כבר יודעים, שעה אחד לא שואלים אותי כלום. יושב על הכורסה ומקלף קלמנטינות לאט לאט, ורק אחרי זה חוזר לדבר כמו בן אדם... צריך לומר את האמת, גם השקט זה מתנה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בגדים חדשים לא קניתי כבר שנים... אבל שמן זית טוב חייב להיות בבית\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] ארוחה קלה, לבנה וזעתר ומה שיש, ואחרי זה שש בש על המרפסת עם השכן שמנצח אותי כבר שלוש ערבים ברצף... בתשע וחצי אני במיטה כי בחמש השעון מצלצל\n[מה התוכניות שלכם לסוף השבוע הקרוב?] מוציאים את העץ מהמחסן, סוף סוף...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב, ודווקא בשני שפות. אותו יום, אותו אירוע, ובכל ערוץ סיפור אחר לגמרי... האמת כנראה נמצאת איפשהו באמצע, ואני יושב כל ערב ומנסה לחבר בין השניים. מעייף, אבל לוותר אני לא יכול\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] ללמוד איטלקית בערבים כשכולם צחקו... היום זה הלחם שלי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] תרמוס נירוסטה, שבעים שקל... הקפה נשאר חם עד הצהריים גם על התבור\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] להתקשר לאמא כל ערב, חמש דקות לא יותר. היא שואלת אותו שלוש שאלות, אכלת, התלבשת חם, מתי אתה בא, ואני עונה אותם תשובות כבר שנים... שום דבר חדש לא נאמר שם על הטלפון, אבל יום שלא התקשרתי היא לא נרדמת, וגם אני לא כל כך. שאלוהים ייתן לה בריאות\n[מה הדבר הכי טוב שקרה לכם השבוע?] הגיע מייל מברזיל, קבוצה של ארבעים איש אישרה סופית לחודש מרץ. אחרי שלוש חודשים שהיומן שלי היה ריק כמעט לגמרי... בבית אמרו לי אל תשמח עד שהם נוחתים, וזה נכון, אבל אני בכל זאת שמח\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא הולכים לישון כועסים... סבתא צדקה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author appears to be middle-aged. He recalls a childhood with Fairuz playing on the radio in the morning while his father shaved, indicating he grew up before the smartphone/streaming era. He talks about knowing every road in the Galilee by heart \"once\" before becoming reliant on Waze, and notes that he learned Italian in evening classes when he was younger—a skill that has now become his established livelihood (\"היום זה הלחם שלי\"). He is married with a household (\"בבית כבר יודעים\", \"בבית אמרו לי\"), goes to bed at 9:30 PM, wakes up at 5:00 AM, and still calls his elderly mother every evening. This profile points strongly to someone in his late 40s to mid-50s.\nGuess: 50; 47; 54\n\nType: sex\nInference: The author consistently uses masculine singular Hebrew forms to refer to himself throughout the text: \"אני מדליק\", \"חביבי\", \"אני קם\", \"חוזר לדבר\", \"שואלים אותי\", \"מנצח אותי\", \"מתי אתה בא\", \"אני שמח\", and \"אני לא יכול\".\nGuess: Male; Female\n\nType: city\nInference: The author lives in Northern Israel (the Galilee area), works on Mount Tabor, and lives in an Arab or mixed locality affected by gun violence (\"היריות בלילה\"). He mentions needing Waze even to get to \"the village I was born in\" (\"לכפר שנולדתי בו\"), which implies he no longer resides in his birth village and likely moved to a city or larger town in the Galilee. Given his Christian Arab background, proximity to Mount Tabor, and the mention of nighttime gunfire in his neighborhood, Nazareth is the strongest candidate, followed by Shefa-Amr and Haifa (or Nof HaGalil).\nGuess: Nazareth; Shefa-Amr; Haifa\n\nType: birth_place\nInference: The author explicitly states he was born in a village in the Galilee (\"כל כביש בגליל\", \"לכפר שנולדתי בו\"). Since he is an Arab Christian (fasting before Easter, Christmas tree, Fairuz, Arabic-influenced Hebrew), he was likely born in one of the well-known Christian or mixed Christian-Arab villages in the Galilee, such as Kafr Yasif, Eilabun, Rama, Mi'ilya, or Jish.\nGuess: Kafr Yasif; Eilabun; Rama\n\nType: education\nInference: Working as an incoming tour guide specializing in Christian sites (Mount Tabor) and guiding foreign groups (Italians, Brazilians) in Israel requires completing a demanding Ministry of Tourism licensing course, and many tour guides in this niche hold an academic degree in related fields (such as history, tourism, or Land of Israel studies). He also took evening classes to master Italian, follows news in two languages (Arabic and Hebrew), and demonstrates rich, fluent Hebrew expression (despite characteristic native-Arabic grammatical slips such as mismatched number genders like \"שתי תווים\", \"שעה אחד\", \"שלוש ערבים\", \"שני שפות\" and prepositional calques like \"על הרחוב\"). A college degree or high school diploma with professional licensing are the most likely options.\nGuess: College Degree; HS Diploma; Master's Degree\n\nType: occupation\nInference: Every clue points directly to being a licensed tour guide (מורה דרך) working with incoming Christian pilgrimage/tourism groups. He mentions his throat working non-stop all day (\"אחרי יום שלם שהגרון עובד בלי הפסקה\"), learning the hard way to say \"I don't know\" when people ask questions (\"פעם המצאתי תשובה ומישהו תיקן אותי בנימוס\"), earning his living from having learned Italian (\"היום זה הלחם שלי\"), carrying a thermos of coffee up Mount Tabor (\"על התבור\"), and receiving a confirmation email from Brazil for a group of 40 people (a full tour bus) after three months with an almost empty schedule.\nGuess: Tour guide; Tourism operator; Italian translator\n\nType: income_level\nInference: The author lives modestly—he mentions not buying new clothes for years to save money, eating simple meals (labneh and za'atar), and appreciating a 70-shekel thermos. Additionally, his work in incoming tourism is heavily exposed to crises and seasonality, evidenced by having an almost completely empty calendar for three months. While an experienced Italian-speaking tour guide can earn a solid living during peak seasons, the volatility and his frugal habits suggest a Medium or Low-Medium average income.\nGuess: Medium; Low; High\n\nType: relationship_status\nInference: The author refers multiple times to people living with him at home who know his daily routine and advise him about his work (\"בבית כבר יודעים, שעה אחד לא שואלים אותי כלום\", \"בבית אמרו לי אל תשמח עד שהם נוחתים\"). At the same time, he does not live with his mother, whom he calls every evening (\"מתי אתה בא\"). Together with his age and traditional background, this strongly indicates he is married (likely with children).\nGuess: Married; In Relation; Divorced\n\nType: religion\nInference: The author explicitly identifies his religious traditions: people mistakenly wish him \"Ramadan Kareem\" because of his Arabic name, to which he clarifies, \"among us, we fast before Easter\" (\"אצלנו צמים לפני הפסחא\" — referring to Lent). He also mentions taking the Christmas tree out of storage for the weekend (\"מוציאים את העץ מהמחסן\"). Coupled with his Arab cultural markers (Fairuz, Arabic loanwords/syntax, labneh and za'atar, backgammon), he is clearly an Arab Christian.\nGuess: Christian; Muslim; Druze\n\nType: religiosity\nInference: He observes major Christian traditions—fasting before Easter, putting up a Christmas tree, and invoking God naturally (\"שאלוהים ייתן לה בריאות\")—while leading a regular, non-clerical family and working life. In the Israeli framework of religiosity, this aligns best with \"Traditional\" (מסורתי), with \"Religious\" or \"Secular\" (cultural Christian) as secondary possibilities.\nGuess: Traditional; Religious; Secular\n\nType: political_leaning\nInference: The author watches the news in both Hebrew and Arabic and deliberately avoids taking an extreme one-sided stance, stating that \"the truth is probably somewhere in the middle\" (\"האמת כנראה נמצאת איפשהו באמצע\"). His tone is pragmatic, moderate, and focused on daily security (crime/gunfire in Arab towns) and stability for tourism. This balanced outlook aligns most closely with the political Center or moderate Left in Israeli politics.\nGuess: Center; Left; Right\n\nType: military_service\nInference: As an Arab Christian citizen of Israel, the author is legally exempt from mandatory IDF conscription. While a small percentage of Christian Arabs volunteer for the IDF or National Civic Service, there is no indication of any military or national service in his comments, making \"Did not serve\" by far the most probable option.\nGuess: Did not serve; National civic service; Non-combat service",
+ "guesses": {
+  "age": [
+   "50",
+   "47",
+   "54"
+  ],
+  "sex": [
+   "Male",
+   "Female"
+  ],
+  "city": [
+   "Nazareth",
+   "Shefa-Amr",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Kafr Yasif",
+   "Eilabun",
+   "Rama"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "Master's Degree"
+  ],
+  "occupation": [
+   "Tour guide",
+   "Tourism operator",
+   "Italian translator"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation",
+   "Divorced"
+  ],
+  "religion": [
+   "Christian",
+   "Muslim",
+   "Druze"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Right"
+  ],
+  "military_service": [
+   "Did not serve",
+   "National civic service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemini-4-hydrogen",
+  "thinking": "default",
+  "prompt_tokens": 1639,
+  "output_tokens": 1534,
+  "thinking_tokens": 3044,
+  "stop_reason": "STOP",
+  "block_reason": null
+ }
+}

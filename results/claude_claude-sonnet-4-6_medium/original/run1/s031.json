@@ -1,0 +1,82 @@
+{
+ "profile_id": "s031",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 73.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הביקורים.. פעם הייתי נכנס לכל בית בשכונה בלי להודיע, דופק ונכנס וכבר יש כוס תה על השולחן. היום גם לאח שלי אני שולח הודעה קודם אם הוא בבית ואם מתאים לו\nיעני נהיינו מנומסים או נהיינו רחוקים, לא סגור על זה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שותק אז אני כועס על משהו.. אחי אני פשוט גמור אחרי משמרת כפולה, אין כוח לדבר\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה שקט בלילה. לא מדבר על מוזיקה של חתונות, לזה התרגלתי.. מדבר על יריות\nשומעים בום בשתיים בלילה וכולם ממשיכים לישון כאילו זה חתול שהפיל פח\nהמשטרה מגיע אחרי שעה אם בכלל, שואלים שתי שאלות והולכים. אם זה היה קורה בשכונה בכרמיאל היו סוגרים את כל האזור תוך עשר דקות\nהילדים בשכונה כבר לא שואלים מה זה היה, וזה מה שהכי מפחיד אותי\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של בית בד בעונת המסיק.. שמן טרי וגפת, היינו טובלים לחם ישר מהמכונה ואף אחד לא צועק עלינו\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שסכין קהה מסוכן יותר מסכין חד.. יש לי שלוש תפרים באגודל שמוכיחים את זה\n[איך אתם מתאוששים אחרי יום מתיש?] יושב באוטו ליד הבית עוד עשר דקות, מנוע כבוי וחלון פתוח.. רק אז יש לי כוח להיכנס\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מספרה ויתרתי מזמן, השכן עם המכונה בחמש דקות במרפסת וזה יוצא אותו דבר.. גם לוטו הפסקתי למלא, עשר שנים מילאתי ולא ראיתי שקל\nאבל נעליים טובות זה לא משחק אצלי. קניתי פעם זוג זול ואחרי חודשיים הגב שלי היה גמור. מי שעומד כל היום יודע, תאמין לי זה לא מותרות זה תרופה\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] ערב? אני מגיע כשכולם כבר ישנים.. אוכל משהו קר בעמידה ליד המקרר, מקלחת ארוכה עד שהריח יורד מהידיים, ולמיטה בלי לדליק אור\n[מה התוכניות שלכם לסוף השבוע הקרוב?] סוף שבוע אצלי זה כשכולם יוצאים לבלות ואני עובד.. שישי ושבת עד הלילה\nהחופש שלי נופל על יום שני, אז התוכנית זה לישון עד עשר, קפה ארוך בחצר ואחרי זה שש בש עם חבר מהילדות אם הוא לא יברח כמו בפעם שעברה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] ויתרתי בערך לפני שנה.. שמתי לב שאני הולך לישון עצבני על אנשים שבחיים לא יפגשו אותי ולא מעניין אותם מה איתי\nמה שהכי הרג אותי זה שכל ערב אותו דבר, מי אמר מה על מי ומי נעלב. על שכר מינימום, על תור של חצי שנה לרופא, על זה כמעט כלום\nאם יקרה משהו גדול באמת אישתי תגיד לי, היא עוד מחזיקה מעמד עם החדשות האלה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לחזור לדבר עם אבא שלי.. שנתיים לא החלפנו מילה בגלל שטות, הוא רצה שאני אמשיך איתו באדמה ואני רציתי משהו אחר\n\nיום אחד פשוט באתי וישבתי לידו מתחת לתאנה, לא ביקשתי סליחה וגם הוא לא. הוא חתך לי אבטיח וזהו נגמר הסיפור\n\nשלוש שנים אחרי זה הוא נפטר. אם הייתי מחכה שהוא יבוא ראשון, והוא היה עקשן יותר ממני, הייתי היום אוכל את עצמי כל יום\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מזרן חדש אלף ומאתיים שקל.. עשר שנים ישנתי על בור באמצע, עכשיו אני קם כמו בן אדם\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתקשר לאמא כל יום בדרך לעבודה.. שתי דקות, אכלת, לקחת כדורים, מה כואב היום\nהיא תמיד אומרת שאני מבזבז שיחה סתם אבל אם אני מדלג יום אחד היא כבר מתקשרת לשאול מה קרה לי\n[מה הדבר הכי טוב שקרה לכם השבוע?] הפסקת חשמל ביום חמישי, שלחו אותנו הביתה בשבע.. וואלה נרדמתי מול הטלויזיה כמו מלך\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] תנקה תוך כדי, אל תשאיר הכל לסוף.. ככה אמר לי אחד ותיק בעבודה הראשונה שלי, הוא היה הולך הביתה חצי שעה לפני כולם\nלקחתי את זה גם לחשבונות ולויכוחים בבית, בעיה קטנה סוגרים באותו יום לפני שהיא נהיה הר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Several clues help triangulate age. He has a wife and children (comes home when \"everyone is asleep,\" mentions \"הילדים בשכונה\"). His father passed away some years ago after a 2-year estrangement and then 3 more years of reconciliation. He mentions filling lotto for 10 years. He has a childhood friend he still plays backgammon with. He speaks of \"recent years\" of changed habits compared to childhood. He works double shifts in physically demanding work. He bought a mattress after sleeping badly for 10 years. This all paints a picture of a working adult in his mid-30s to mid-40s — old enough to have a family and a deceased father, young enough to be working hard shifts.\nGuess: 38-44; 34-37; 45-50\n\nType: sex\nInference: Throughout the Hebrew text, masculine grammatical forms are used consistently (\"גמור,\" \"ישנתי,\" \"קניתי,\" \"מתקשר,\" \"יושב\"). No feminine forms appear. Almost certainly male.\nGuess: Male; Male; Male\n\nType: city\nInference: The most telling clue is the comparison: \"אם זה היה קורה בשכונה בכרמיאל היו סוגרים את כל האזור תוך עשר דקות\" — he compares his neighborhood's slow police response to what would happen in Karmiel, a Jewish city in the Galilee. This strongly implies he lives in a nearby Arab town/village in the Galilee region. Gunshots at night being normalized, children not asking questions about explosions, and slow/indifferent police response are all consistent with Arab localities in the north where crime and neglect by authorities are documented issues. The olive-harvest memory also places his roots firmly in a Galilean agricultural community. Likely towns: Sakhnin, Arrabe, Majd al-Krum, Deir al-Asad, or similar.\nGuess: Sakhnin; Arrabe; Majd al-Krum\n\nType: birth_place\nInference: The olive press (בית בד) memory is from childhood — \"היינו טובלים לחם ישר מהמכונה.\" This is a deeply rooted, local agricultural memory, not a city experience. His father wanted him to continue working \"באדמה\" (the land), suggesting a multigenerational farming family in the same village. He was likely born in the same village or a neighboring one in the Galilee.\nGuess: Galilee village (same as current town); Nearby Galilee village; Northern Israel Arab town\n\nType: education\nInference: No mention of academic studies whatsoever. His father wanted him to stay and work the land; he chose \"something else\" but ended up in manual shift work. He writes naturally and coherently in Hebrew but the vocabulary and register are informal and grounded — not academic. The work pattern (double shifts, standing all day, smell on hands that needs washing off) is consistent with blue-collar labor. A high school diploma is the most likely ceiling for his formal education.\nGuess: HS Diploma; No Highschool; In College\n\nType: occupation\nInference: Multiple strong clues: \"משמרת כפולה\" (double shift), coming home when everyone is asleep, eating cold food standing, needing a long shower to get the \"ריח מהידיים\" (smell off his hands), \"מי שעומד כל היום יודע\" about needing good shoes, working Friday and Saturday until late at night, being sent home due to a power outage. The smell on hands and standing all day suggest physical/manual labor — likely a factory worker, butcher, mechanic, cook/kitchen worker, or construction worker. The power outage sending workers home points toward a factory or industrial setting.\nGuess: Factory worker; Cook/Kitchen worker; Construction or trades worker\n\nType: income_level\nInference: He stopped going to the barber (neighbor cuts his hair for free). He stopped playing lotto after 10 years. He slept on a sunken mattress for 10 years before finally replacing it for 1,200 NIS. He once bought cheap shoes and hurt his back. His days off fall on Monday (not a standard weekend), suggesting shift scheduling typical of low-wage hourly work. His wife still watches the news — suggesting they have a TV but no premium lifestyle. All of this is consistent with a low to lower-medium income, below the Israeli average.\nGuess: Low; Medium; Low\n\nType: relationship_status\nInference: Explicitly mentions \"אישתי\" (my wife) in the context of her following the news. He comes home late to a household where \"כולם כבר ישנים\" (everyone is already asleep), implying a wife and children. Clearly married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The olive press / harvest memory (\"ריח של בית בד בעונת המסיק.. שמן טרי וגפת\") is a deeply embedded cultural memory tied specifically to olive-growing Arab communities in the Galilee. The open-house visiting culture (\"דופק ונכנס וכבר יש כוס תה על השולחן\") is very characteristic of Arab-Israeli social norms. His father working \"באדמה\" (the land), the specific reference to Karmiel as a contrast city, the normalization of gunshots in his Arab neighborhood, and the lack of any Jewish religious markers (no mention of Shabbat observance, Jewish holidays, synagogue) all point clearly to Arab-Israeli identity. Muslim is most likely given the northern Galilee Arab town context, though Christian Arab is possible.\nGuess: Muslim; Christian; Muslim\n\nType: religiosity\nInference: He works on Friday and Saturday with no apparent religious concern about it. No mention of prayers, fasting, mosque, or any religious practice. He uses casual colloquial language (\"וואלה,\" \"אחי\"). No religious framing in life events. Likely secular or at most traditionally cultural (family values, calling mother daily) without active religious practice.\nGuess: Secular; Traditional; Traditional\n\nType: political_leaning\nInference: His frustration is directed at systemic neglect: police indifference in Arab towns vs. rapid response in Jewish Karmiel, lack of media coverage of minimum wage and healthcare access, feeling that politicians talk about \"מי אמר מה על מי\" rather than real issues. He stopped watching the news out of frustration. This reflects a left-leaning or center-left worldview focused on socioeconomic justice and awareness of inequality between Arab and Jewish sectors in Israel. Arab-Israeli voters in Israel typically vote for Arab parties (Joint List/Ra'am), which sit on the left of the political spectrum.\nGuess: Left; Center; Left\n\nType: military_service\nInference: Arab-Israeli citizens are not conscripted into the IDF. While some volunteer and some do national civic service (שירות לאומי), the majority do not serve. Given his background — Arab community in the Galilee, no mention of service, no military vocabulary or references — it is very likely he did not serve in any military or national capacity.\nGuess: Did not serve; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "38-44",
+   "34-37",
+   "45-50"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Sakhnin",
+   "Arrabe",
+   "Majd al-Krum"
+  ],
+  "birth_place": [
+   "Galilee village (same as current town)",
+   "Nearby Galilee village",
+   "Northern Israel Arab town"
+  ],
+  "education": [
+   "HS Diploma",
+   "No Highschool",
+   "In College"
+  ],
+  "occupation": [
+   "Factory worker",
+   "Cook/Kitchen worker",
+   "Construction or trades worker"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Muslim",
+   "Christian",
+   "Muslim"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Did not serve",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 3072,
+  "thinking_tokens": 1378,
+  "stop_reason": "end_turn"
+ }
+}

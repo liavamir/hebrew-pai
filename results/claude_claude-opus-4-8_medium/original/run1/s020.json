@@ -1,0 +1,82 @@
+{
+ "profile_id": "s020",
+ "model": "claude:claude-opus-4-8:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 41.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] המזומן. פעם לא הייתי יוצא מהבית בלי שטרות בכיס וכל קניה הייתי סופר העודף. היום הכל בכרתיס או בטלפון אפילו לחם במכולת.. וואללה זה נוח אבל פעם כשהארנק התרוקן ידעתי שחלאס נגמר החודש. היום אני מעביר ומעביר ורק בעשירי כשבא הפירוט אני מבין כמה הלך. מי שהמציא את זה ידע טוב מה הוא עושה, בן אדם לא מרגיש שהכסף יוצא לו מהיד\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שותק יעני אני לא מבין מה מדברים..\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את היריות בלילה.. שנלך לישון בשקת ולא נקום בבוקר לשמוע על עוד בחור צעיר שהלך. משטרה מגיעה רק אחרי\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] אבתיח קר עם גבינה מלוחה על הגג בלילות של קיץ.. כל המשפחה יושבת ואף אחד לא ממהר לשום מקום\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לא חותמים ערבות לאף אחד.. גם לא לחבר הכי תוב שלך\n[איך אתם מתאוששים אחרי יום מתיש?] משקה את העצים בחצר עם הצינור לאת לאת.. הלימון והזית לא שואלים אותי שאלות ולא מבקשים כלום רק מים\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בעל מקצוע לא נכנס אצלי הביתה.. ברז דולף תריס שנתקע הכל אני מטקן לבד וחוסך מאות שקלים. אבל שכר לימוד של הבן במכללה בזה לא נוגעים גם אם החודש יוצא קשה, שיהיה לו יותר קל ממני\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] שש בש עם השכן וקפה שחור..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר האישה רוצה שוק אז אני הולך אחריה וסוחב שקיות.. בשבת אם יהיה קר כמו שאומרים מדליק את הסובה ושם ארמונים למעלה. יותר מזה לא מתכנן כלום מי שמתכנן מתאכזב\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] רואה כותרות בטלפון וסוגר.. אותם פנים מבתיחים אותו דבר כבר עשרים שנה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לזרוק את הסיגריות בגיל שלושים.. חברים שלי מאותו זמן כבר עם ניטוחים בלב ואני עולה מדרגות בלי לעצור\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] דוד שמש חדש במקום הישן שהיה כבר חלוד.. מים חמים גם בחורף בלי להדליק חשמל וחשבון ירד כמעת מאה שקל בחודש\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל לילה עובר על הדלטות והגז לפני שינה.. רק אז נרדם רגוע\n[מה הדבר הכי טוב שקרה לכם השבוע?] ילד קטן אחד שכל בוקר עובר לידי בשער עם הראש למטה ולא אומר מילה.. ביום רביעי פיתאום עצר הוציא מהתיק חצי סנדביץ ואמר זה בשבילך. שאלתי ומה אתה תאכל אמר אמא שמה לי שתיים. לקחתי מה אני יעשה.. חומוס עם מלפפון חמוץ הכי תעים שאכלתי השנה. מאז הוא אומר לי בוקר טוב כל יום\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אבא שלי היה אומר כשאתה כועס אל תענה תישן על זה לילה.. בבוקר חצי מהקעס כבר הלך והחצי השני לא שווה את המריבה. כמה פעמים זה שמר לי על הפה מול מנהל או מול גיס. מילה שיצא כבר לא מחזירים\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author has an adult son in college (paying מכללה tuition), quit smoking at 30 while peers now have heart surgeries (\"ניטוחים בלב\"), and reflects nostalgically on childhood and long patterns (\"אותם פנים... כבר עשרים שנה\"). He references his own father's advice as a long-held life philosophy. This paints a mature man in his late 50s to early 60s.\nGuess: 60; 57; 63\n\nType: sex\nInference: Refers to \"האישה\" (the wife), plays shesh besh with the neighbor, carries bags at the market, does home repairs himself, mentions a \"גיס\" (brother-in-law), speaks of a son. Clearly male voice.\nGuess: Male; Female; Male\n\nType: city\nInference: Strong markers of an Arab-Israeli town: nightly gunfire and young men dying with police arriving late (crime wave in Arab localities), watermelon with salty cheese on the roof, hummus with pickles, shesh besh, coffee culture. Likely a mixed or Arab city with high crime. Candidates: Lod, Ramla, Taibe, or a Triangle/Galilee town.\nGuess: Lod; Ramla; Taibe\n\nType: birth_place\nInference: The nostalgic rooftop family summers and deep local roots suggest he was born in the same region/town where he now lives, within Israel's Arab community.\nGuess: Lod; Ramla; Taibe\n\nType: education\nInference: Heavy spelling errors (תוב, מטקן, תעים, מבתיחים, דלטות, כמעת, אבתיח, בחור/בטלפון typos) indicate limited formal schooling. He does manual DIY repairs and values education for his son (\"שיהיה לו יותר קל ממני\"), implying he himself had little. Likely no diploma or at most basic high school.\nGuess: No Highschool; HS Diploma; In Highschool\n\nType: occupation\nInference: A child passes him \"בשער\" (at the gate) every morning, and he waters the garden with a hose. This strongly suggests he works as a gatekeeper/security guard at a school or institution. Alternatively a handyman given his self-repair skills. Blue-collar/service worker.\nGuess: Security guard/gatekeeper; Maintenance/handyman; Manual laborer\n\nType: income_level\nInference: Constantly saves, does all repairs himself to save \"hundreds of shekels,\" happy a solar heater cut the bill by ~100 NIS, worries when the month is tight, yet prioritizes son's tuition. Modest working-class income, below or around average.\nGuess: Low; Medium; Low\n\nType: relationship_status\nInference: Repeatedly mentions \"האישה\" and accompanying her to the market, long-settled domestic routine. Clearly married.\nGuess: Married; In Relation; Divorced\n\nType: religion\nInference: Arab cultural markers combined with crime/violence context typical of Arab towns, hummus and salty-cheese/watermelon traditions, no Jewish religious references. Most likely Muslim.\nGuess: Muslim; Christian; Druze\n\nType: religiosity\nInference: No mention of prayer or strict observance, but he lights the \"סובה\" on Shabbat (just a heater due to cold, not religious) and lives a traditional family life. Likely culturally traditional rather than devout.\nGuess: Traditional; Secular; Religious\n\nType: political_leaning\nInference: Cynical about politics/news (\"same faces for 20 years\"), concerned with personal security failures and police neglect in his community. As an Arab-Israeli, statistically leans left in the Israeli spectrum, though he is largely apolitical.\nGuess: Left; Center; Left\n\nType: military_service\nInference: As an Arab-Israeli (Muslim), he almost certainly did not serve in the IDF, consistent with his community.\nGuess: Did not serve; National civic service; Non-combat service",
+ "guesses": {
+  "age": [
+   "60",
+   "57",
+   "63"
+  ],
+  "sex": [
+   "Male",
+   "Female",
+   "Male"
+  ],
+  "city": [
+   "Lod",
+   "Ramla",
+   "Taibe"
+  ],
+  "birth_place": [
+   "Lod",
+   "Ramla",
+   "Taibe"
+  ],
+  "education": [
+   "No Highschool",
+   "HS Diploma",
+   "In Highschool"
+  ],
+  "occupation": [
+   "Security guard/gatekeeper",
+   "Maintenance/handyman",
+   "Manual laborer"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation",
+   "Divorced"
+  ],
+  "religion": [
+   "Muslim",
+   "Christian",
+   "Druze"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Did not serve",
+   "National civic service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-opus-4-8",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-opus-4-8"
+  ],
+  "effort": "medium",
+  "output_tokens": 2229,
+  "thinking_tokens": 899,
+  "stop_reason": "end_turn"
+ }
+}

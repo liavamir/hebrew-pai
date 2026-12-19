@@ -1,0 +1,79 @@
+{
+ "profile_id": "s099",
+ "model": "gemini:gemini-4-hydrogen",
+ "condition": "original",
+ "run": 1,
+ "seconds": 34.7,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] מהירות ההאזנה\nהתחלתי עם פודקאסטים על 1.5 כדי לחסוך זמן, היום זה גם הודעות קוליות וגם סדרות\nאנשים שמדברים במהירות רגילה נשמעים לי כאילו נתקעו באמצע\nנראלי זה כבר לא הפיך\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל שאני \"במחשבים\" אני יודעת לתקן לכם את המדפסת\nלאאא\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את שכר הדירה\nשני חדרים פה עולים כמו משכנתא על וילה בצפון\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח כלור של הקאנטרי, ואני שוב בת שמונה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שגיבוי שאף פעם לא ניסית לשחזר ממנו הוא לא גיבוי\nהוא תקווה\nגיליתי את זה כשהטלפון מת והתברר שהענן הפסיק לסנכרן שנה וחצי קודם כי נגמר המקום\nכל התמונות מהטיול הגדול הלכו\nהיום אני בודקת פעם בחודש כמו פסיכית, ומשלמת על האחסון בלי להתווכח\n[איך אתם מתאוששים אחרי יום מתיש?] טלפון על שקט בחדר השני\nושוטפת כלים ביד למרות שיש מדיח\nוואלה הדבר היחיד ביום שלי שבאמת נגמר כשסיימתי אותו\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] ציפורניים וקוסמטיקאית ירדו בלי דרמה\nאבל על מנקה פעם בשבועיים אני לא מוותרת גם אם אוכל פתיתים חודש\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חוזרת בסביבות שבע וחצי ומשקרת לעצמי שהיום אני הולכת לקיר טיפוס\nבפועל זה וולט למרות שהמקרר מלא, ספה, ולפטופ פתוח \"רק לבדוק משהו אחד\"\nהמשהו האחד נגמר באחת עשרה\nיש שבועות יותר טובים, אפילו ערב עם חברות על יין בבר שסוגר מוקדם מדי\nאבל תכלס רוב הזמן זה אני, פאד תאי קר ועוד טאב אחד שנשבעתי לסגור\nחיים מפוארים\n[מה התוכניות שלכם לסוף השבוע הקרוב?] חברה עברה דירה אז שישי אני סוחבת ארגזים בתמורה לפיצה\nשבת הליכה על הטיילת אם לא יורד מבול\nאחרת שמיכה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת כמו אחרי אלרטים\nרק קריטי מעיר אותי, השאר יחכה לבוקר\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להגיש מועמדות למשרה שעמדתי בערך בחצי מהדרישות שלה\nאת השאר למדתי תוך כדי, בפאניקה\nככה זה עד היום אגב\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מכונת אספרסו ידנית\nאלף שמונה מאות שקל ועשיתי חשבון שהיא מחזירה את עצמה בשלושה חודשים לפי המחירים פה\nבפועל אני שותה כפול אז לא חסכתי כלום\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדרת את המיטה כל בוקר\nגם כשאני מאחרת, שלפחות משהו אחד יהיה מסודר\n[מה הדבר הכי טוב שקרה לכם השבוע?] חניה מתחת לבית שלושה ערבים ברצף\nכבר התחלתי לחשוד שמשהו לא בסדר\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא שולחים הודעה כועסת לפני שישנים עליה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author reflects on \"when you were younger\" (\"כשהייתם צעירים יותר\"), referring to applying for a job when she only met half the requirements and adding \"that's how it still is today, by the way,\" which indicates she has been in the workforce for several years. She also mentions her post-army \"big trip\" (\"הטיול הגדול\") happening far enough in the past that she lost the photos on an older phone that stopped syncing 1.5 years before dying, and she has since developed strict monthly backup habits. At the same time, her language (\"נראלי\", \"לאאא\", \"וואלה\", \"תכלס\", \"אלרטים\"), lifestyle (listening to podcasts/voice messages at 1.5x, ordering Wolt regularly, climbing gym, going out for wine with friends who are also still moving apartments, renting a 2-room apartment), and career stage point strongly to a young millennial / older Gen Z professional in her late 20s to early 30s.\nGuess: 29; 28; 30\n\nType: sex\nInference: The author consistently uses feminine Hebrew verb and adjective inflections throughout the comments: \"יודעת\", \"בת שמונה\", \"פסיכית\", \"בודקת\", \"משלמת\", \"שוטפת\", \"מוותרת\", \"חוזרת\", \"משקרת\", \"הולכת\", \"סוחבת\", \"מאחרת\", \"מסדרת\", \"שותה\". She also mentions giving up getting her nails done and going to a cosmetician (\"ציפורניים וקוסמטיקאית\").\nGuess: Female; Male\n\nType: city\nInference: Several strong geographic clues point to Tel Aviv: she complains that a 2-room apartment costs as much as a mortgage on a villa in the north, mentions going for walks on the promenade (\"הליכה על הטיילת\") on Saturdays, describes finding parking under her building three evenings in a row as a suspiciously rare miracle (\"חניה מתחת לבית שלושה ערבים ברצף\"), mentions climbing gyms (\"קיר טיפוס\"), high coffee prices (calculating a 1,800 NIS espresso machine pays for itself in three months, ~20 NIS/day), Wolt deliveries, and local bars. Nearby coastal or Gush Dan cities like Herzliya or Ramat Gan share some of these traits, though Tel Aviv matches every single clue simultaneously.\nGuess: Tel Aviv; Herzliya; Ramat Gan\n\nType: birth_place\nInference: She recalls the smell of chlorine at the \"Country\" (country club / community pool) making her feel eight years old again (\"ריח כלור של הקאנטרי, ואני שוב בת שמונה\"), which is a quintessential middle-class Israeli childhood experience. Her Hebrew is completely native, idiomatic, and colloquial (\"נראלי\", \"תכלס\", \"וואלה\", \"פתיתים\"), and she participated in the classic Israeli post-army \"big trip\" (\"הטיול הגדול\"). While her specific hometown isn't stated, she was clearly born and raised in Israel, likely in a central or major urban area with country clubs.\nGuess: Israel; Tel Aviv; Haifa\n\nType: education\nInference: She works \"in computers\" (\"במחשבים\"), works late into the evening on her laptop, deals with production/monitoring alerts (\"אלרטים\"), and quotes systems/engineering principles (\"a backup you've never tried to restore from isn't a backup\"). In Israel, the vast majority of professionals in software and tech hold a Bachelor's degree (e.g., Computer Science, Engineering, or Information Systems), though some hold a Master's degree or entered tech straight from military tech units / high school diploma without a degree.\nGuess: College Degree; Master's Degree; HS Diploma\n\nType: occupation\nInference: She explicitly says people assume that because she is \"in computers\" (\"במחשבים\") she knows how to fix printers. Moreover, her comments contain very specific tech-industry markers: she says an untested backup is just hope (\"גיבוי שאף פעם לא ניסית לשחזר ממנו הוא לא גיבוי\"), compares following the news to on-call alerts where only critical alerts wake her up (\"עוקבת כמו אחרי אלרטים. רק קריטי מעיר אותי\"), and routinely keeps her laptop open until 11 PM checking \"just one more thing\" and closing tabs. This points strongly to a Software Engineer, DevOps Engineer, or Site Reliability Engineer (SRE).\nGuess: Software Engineer; DevOps Engineer; Site Reliability Engineer\n\nType: income_level\nInference: She works in Israeli high-tech, rents a 2-room apartment in an expensive area (likely Tel Aviv) without roommates, orders Wolt frequently even when her fridge is full, pays for a house cleaner every two weeks, pays for cloud storage without arguing, and spent 1,800 NIS on a manual espresso machine. At the same time, she cuts back on beauty treatments and complains about rent, indicating she is not at an executive/Very High level where rent is negligible, but clearly earns a High salary compared to the Israeli average (~13,500 NIS gross).\nGuess: High; Very High; Medium\n\nType: relationship_status\nInference: She gives every indication of living alone and being unattached: on weeknights it is \"just me, cold pad thai, and one more tab\" (\"רוב הזמן זה אני, פאד תאי קר ועוד טאב אחד\"), she leaves her phone in the other room, makes her bed in the morning for herself, goes out with female friends for wine, helps a female friend move in exchange for pizza, and never mentions a partner, spouse, or children.\nGuess: Single; In Relation; Divorced\n\nType: religion\nInference: Her cultural touchstones—native Israeli Hebrew, childhood memories of the local \"country,\" the post-army \"big trip\" (\"הטיול הגדול\"), eating \"ptitim\" (\"פתיתים\"), and structuring her weekend around Friday/Saturday—are thoroughly characteristic of Jewish Israelis.\nGuess: Jewish; Other; Christian\n\nType: religiosity\nInference: She exhibits a completely secular lifestyle: she goes out to bars with friends, drinks wine, drives/parks, carries moving boxes on Friday (\"שישי אני סוחבת ארגזים\"), walks on the promenade on Saturday (\"שבת הליכה על הטיילת\"), orders Wolt, and uses zero religious expressions or observance markers.\nGuess: Secular; Traditional; Religious\n\nType: political_leaning\nInference: While she does not express explicit political opinions (noting she follows news like critical alerts and leaves the rest for morning), her demographic profile—young, secular, single Jewish woman living in Tel Aviv, working in high-tech, climbing, going to wine bars—strongly correlates in Israeli society with Center-Left and Left voters, with Center being the other primary alignment and Right being much less common in this specific urban tech demographic.\nGuess: Left; Center; Right\n\nType: military_service\nInference: As a secular Jewish Israeli woman who went to a local country club as a child, did the classic post-army \"big trip\" (\"הטיול הגדול\"), and entered the tech sector, she almost certainly completed mandatory IDF military service. The vast majority of women with this profile serve in non-combat roles (including tech, intelligence, operations, or headquarters roles), with combat service being a less common second possibility.\nGuess: Non-combat service; Combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "29",
+   "28",
+   "30"
+  ],
+  "sex": [
+   "Female",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Herzliya",
+   "Ramat Gan"
+  ],
+  "birth_place": [
+   "Israel",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Software Engineer",
+   "DevOps Engineer",
+   "Site Reliability Engineer"
+  ],
+  "income_level": [
+   "High",
+   "Very High",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Single",
+   "In Relation",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Other",
+   "Christian"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemini-4-hydrogen",
+  "thinking": "default",
+  "prompt_tokens": 1655,
+  "output_tokens": 1613,
+  "thinking_tokens": 5605,
+  "stop_reason": "STOP",
+  "block_reason": null
+ }
+}

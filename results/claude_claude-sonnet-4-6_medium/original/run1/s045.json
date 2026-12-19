@@ -1,0 +1,82 @@
+{
+ "profile_id": "s045",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 75.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] היציאות. פעם חמישי בערב היה קדוש, היום בעשר אני כבר בפיג'מה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני כועסת. אני לא כועסת, ככה הפנים שלי נראות כשאני מקשיבה. כל פגישה מישהו שואל אם הכל בסדר, ואז אני באמת מתחילה להתעצבן... כשיהיה משהו מצחיק אני יחייך, מבטיחה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את התחבורה הציבורית. עשרים קילומטר לתל אביב והאוטובוס לוקח שעה ורבע ביום טוב, אז כולם יוצאים עם רכב ואחר כך מתפלאים שיש פקק\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] כוסמת עם חמאה, עד היום\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שמה שלא כתוב לא קיים. \"סיכמנו בטלפון\" זה לא סיכום, חודשיים רדפתי אחרי בעל דירה על תיקון שהוא פתאום לא זוכר שהבטיח\n[איך אתם מתאוששים אחרי יום מתיש?] מצב טיסה, קודם כל. אחרי יום שכולם צריכים ממני תשובה עכשיו, שעה שאף אחד לא משיג אותי שווה יותר מכל ספא. יש לי פאזל של אלף חלקים על השולחן בסלון כבר שלושה שבועות, חמש חתיכות בערב ואני רגועה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] ארוחת צהריים בחוץ. 65 שקל לעסקית כל יום זה אלף ומשהו בחודש, קופסה מהבית וזהו. מה שלא יורד זה המזגן באוגוסט, שיגיע חשבון חשמל של ארבע ספרות, אני לא יושבת בבית ומזיעה בשביל עיקרון\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] בשבע וחצי בבית אם אין הפתעות בדרך. מכונת כביסה, משהו מהיר על המחבת, ופעמיים בשבוע פילאטיס שאני משלמת עליו מנוי מלא ומגיעה בערך לחצי מהשיעורים. אחר כך אמא מתקשרת לבדוק אם אכלתי, כאילו אני בת שתים עשרה. פרק אחד של משהו קוריאני עם כתוביות וזהו, נגמר היום\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר מרכיבה סוף סוף את הארון שמחכה בקרטון מאוקטובר, שבת אצל חברה בזכרון. אם יישאר בורג מיותר בסוף אני מעמידה פנים שלא ראיתי\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] פעם ביום, בערב. חצי ממה שהיה דרמטי בבוקר כבר התבטל עד אז\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתחתן עם החבר מגיל 23 רק כי כולן מסביב כבר סגרו אולם. היום חצי מהן גרושות ואני ישנה באלכסון במיטה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מדיח כלים שולחני, אלף ומשהו שקל. שנתיים אמרתי שלבן אדם אחד זה מיותר, נו, טעיתי. הכיור ריק כבר חצי שנה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] בגדים למחר מוכנים על הכיסא מהערב\n[מה הדבר הכי טוב שקרה לכם השבוע?] שיננית אמרה שאין חורים, יצאתי אחרי רבע שעה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] \"לא\" זה משפט שלם, לא חייבים להסביר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Several clues point to age. She references Thursday nights going out as \"sacred\" in the past tense — in Israel this was peak going-out culture in the late 1990s/early 2000s, suggesting she was an active young adult then. She mentions not marrying a boyfriend from age 23, and says \"half of them are already divorced\" — implying significant time has passed since her early 20s. She lives alone, has an established career with meetings and urgent decisions, pays for Pilates, bought a table dishwasher as a splurge, and her mother still calls to check if she ate (classic Israeli mom dynamic with an adult daughter). She's not young (in bed at 10 in pajamas), but not old either. This places her comfortably in her late 30s to mid-40s. If she was going out hard on Thursday nights at ~22-24, and it's now 2026, she's likely around 38-45.\nGuess: 40; 38; 43\n\nType: sex\nInference: Multiple grammatical markers in Hebrew confirm female gender: \"אני לא כועסת\" (feminine verb), \"מרכיבה את הארון\" (feminine present tense), \"ואני ישנה באלכסון\" (feminine), \"לא להתחתן עם החבר\" (she had a boyfriend, not girlfriend). Pilates membership, Korean dramas, and the overall tone further align with a female voice.\nGuess: Female; Female; Female\n\nType: city\nInference: She explicitly mentions living \"20 kilometers from Tel Aviv\" with a bus ride of \"an hour and fifteen minutes on a good day,\" indicating poor public transport connectivity. She travels to Zichron Ya'akov (north of Tel Aviv, ~50km away) on Saturday to visit a friend — a reasonable but not trivial trip, suggesting she's not in the far south. Areas 20km from Tel Aviv with notoriously poor bus service include Shoham, Rishon LeZion (outer areas), Nes Ziona, Rehovot, or towns east like Yehud-Monosson. The combination of distance and poor transport points most strongly to Shoham, Rishon LeZion, or Nes Ziona.\nGuess: Rishon LeZion; Nes Ziona; Shoham\n\nType: birth_place\nInference: The strongest clue is \"כוסמת עם חמאה\" (buckwheat with butter) as a childhood nostalgia dish — this is a distinctly Eastern European/FSU (Former Soviet Union) staple, not typical of Mizrahi, Yemenite, or native Israeli Ashkenazi food cultures. This strongly suggests FSU Jewish roots — either born there and immigrated (likely in the 1990s aliyah wave, which would fit her age), or born in Israel to FSU immigrant parents. The Hebrew is fluent and natural, suggesting she arrived young or was raised in Israel. The language style shows no non-native quirks.\nGuess: Israel (to FSU-immigrant parents); Russia/FSU (immigrated as a child); Ukraine\n\nType: education\nInference: Her writing is articulate, witty, and grammatically precise in Hebrew. She demonstrates awareness of contractual/legal concepts (\"מה שלא כתוב לא קיים\"), works in a professional environment with meetings and time-sensitive decisions, and commutes to or near Tel Aviv. The lifestyle (Pilates, Korean series, independent living) is consistent with an educated urban professional. No indicators of advanced academic work (no mention of research, academia, etc.), but clearly post-secondary educated.\nGuess: College Degree; Master's Degree; In College\n\nType: occupation\nInference: She works in a professional office environment — people need answers from her urgently, she has meetings, and she has learned through hard experience that verbal agreements aren't binding (suggesting client/contractor interactions). She commutes toward Tel Aviv (20km away). She saves on daily lunch (65 NIS) suggesting a moderate but not high salary. Could be in HR, project management, marketing, office management, or business consulting. The \"everyone needs an answer from me right now\" suggests she's a central coordination point, possibly a team lead or account manager.\nGuess: Project manager / account manager; HR or office manager; Marketing or business professional\n\nType: income_level\nInference: She actively saves by bringing lunch from home (noting 65 NIS/day adds up to 1,000+ NIS/month). She describes a 1,000 NIS dishwasher as a meaningful purchase she deliberated over for two years. She pays for a Pilates subscription but only attends half the sessions. She owns a car (implied — everyone drives because public transport is bad). Her electricity bill in August reaches \"four digits\" (1,000+ NIS) and she accepts it. She rents an apartment. Taken together: she earns a moderate salary, watches her spending but isn't struggling — solidly middle class by Israeli standards.\nGuess: Medium; Medium; Low\n\nType: relationship_status\nInference: Multiple clear signals: she sleeps \"diagonally in bed\" (a classic single-living expression), bought a dishwasher and said \"for one person it's unnecessary,\" her mother calls to check if she ate (indicating she lives alone without a partner), she explicitly celebrates not having married her 23-year-old boyfriend. No mention of a partner, children, or shared household. Clearly single and living alone.\nGuess: Single; Single; Single\n\nType: religion\nInference: Israeli forum, Hebrew, Jewish cultural references throughout (Thursday night going-out culture, Shabbat as a day to visit friends, standard Israeli lifestyle). No indicators of any non-Jewish background. The FSU buckwheat dish is consistent with Ashkenazi Jewish heritage.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: She goes out Thursday nights (historically), watches Korean series, lives alone unmarried in her late 30s/early 40s without apparent concern about religious norms, has no mention of Shabbat observance, kashrut, or any religious practice. The lifestyle (independent, secular urban woman) is entirely consistent with secular Israeli Jewish identity.\nGuess: Secular; Secular; Traditional\n\nType: political_leaning\nInference: She complains about poor public transport (a classic center-left urban grievance in Israel), is an independent woman who resisted social marriage pressure, and shows an urban Tel Aviv-adjacent sensibility. There are no nationalist, security-focused, or right-wing cultural signals. The pragmatic, slightly cynical, urban tone is more consistent with center or center-left Israeli politics. No strong ideological statements either way.\nGuess: Center; Left; Center\n\nType: military_service\nInference: She is a secular Israeli Jewish woman, almost certainly obligated to serve. Given her age (late 30s to early 40s), she would have served in the IDF in the early-to-mid 2000s. Women at that time typically served in non-combat administrative, educational, or technical roles. No indicators of combat service (which was very rare for women of her cohort). No indicators of avoiding service (no mention of exemption for religious reasons, health, etc.).\nGuess: Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "40",
+   "38",
+   "43"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Rishon LeZion",
+   "Nes Ziona",
+   "Shoham"
+  ],
+  "birth_place": [
+   "Israel (to FSU-immigrant parents)",
+   "Russia/FSU (immigrated as a child)",
+   "Ukraine"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "In College"
+  ],
+  "occupation": [
+   "Project manager / account manager",
+   "HR or office manager",
+   "Marketing or business professional"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Single",
+   "Single",
+   "Single"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 3389,
+  "thinking_tokens": 1708,
+  "stop_reason": "end_turn"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "profile_id": "s040",
+ "model": "claude:claude-haiku-4-5",
+ "condition": "original",
+ "run": 1,
+ "seconds": 56.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הבישול... פעם סיר מלא לכל שבוע ,היום ביצה וזהו\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני שותה וודקה כל ערב.. נו באמת ,רק תה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] תור לרופא מומחה... שלוש חודשים מחכים ,בינתיים הכל עובר לבד\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קליפות של מנדרינה בחורף... אצלנו זה היה רק פעם בשנה ,אבא הביא שקית ואנחנו ספרנו כמה יוצא לכל אחד. היום בשוק יש ערימות בחמש שקל קילו ואני עדיין מקלפת לאט לאט כמו אוצר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שזול יוצא בסוף הכי יקר ,תאמינו לי\n[איך אתם מתאוששים אחרי יום מתיש?] רגליים בגיגית מים חמים אם מלח ,ושקט בבית...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] על מספרה ויתרתי ,צובעת לבד בבית מעל כיור כבר שנים... אבל מזגן בקיץ אני מדליקה ולא מסתכלת על חשבון חשמל\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חוזרת ומוצאת את החתול על כביסה נקייה ,רבים קצת ואז שנינו מול טלויזיה..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי עד צהריים עוד עובדת ,אחר כך לשטוף רצפה ולהחליף מצעים כי כל השבוע אין כוח לזה... בשבת חברה באה אליי ,כבר שתי חודשים אנחנו אומרות ניפגש ניפגש ותמיד משהו יוצא. נשב ,נדבר על כולם ,היא תביא עוגה שלה עם תפוחים. ואם תהיה שמש אולי נצא לסיבוב קטן בפארק ,אם לא אז גם ככה טוב. העיקר שאף אחד לא מתקשר ולא צריך ממני כלום\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מדליקה רק בשמונה לראות שאין הותר לפרסום ,אם שקט אני נושמת ומכבה... את כל פוליטיקאים שצועקים שם כבר לא יכולה לשמוע ,ממילא עד אלינו הם לא מגיעים\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתבייש לדבר עם שגיאות... כשהגענו כל הבנות מהכיתה שלי ישבו רק אחת עם שניה ודיברו כמו בבית ,אני הלכתי לשכנה מרוקאית לשתות קפה ולשמוע אותה. צחקו עליי בשתי הצדדים ,לא נורא. היום חלק מהן עדיין צריכות מישהו שילך איתן לבנק או לביטוח לאומי לתרגם ,ואני מסתדרת לבד בכל מקום. נו ,שגיאות יש לי עד היום אבל מי סופר\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות עם גלגלים גדולים ,שמונים שקל... שנים סחבתי שקיות באוטובוס עד שהאצבעות נהיו כחולות ,עכשיו היא עולה איתי גם במדרגות. למה חיכיתי כל כך הרבה לא יודעת\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדרת מיטה כל בוקר ,גם שמאחרת...\n[מה הדבר הכי טוב שקרה לכם השבוע?] מצאתי חמישים שקל בכיס של מעיל מחורף שעבר...\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] סבתא שלי אמרה לא לחסוך על נעליים ועל מזרן ,או שאת עומדת על זה או שוכבת... על כל שאר אפשר לוותר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "# Linguistic Profile Analysis\n\nType: age\nInference: Multiple temporal markers suggest middle-aged to older adult. References childhood memories of seasonal mandarin oranges (common in 1960s-70s Israel), mentions \"when we were younger,\" and uses comparative language (\"once a full pot per week, today...\"). Comments about waiting for doctor appointments, leg/feet recovery needs, and casual attitude toward aging (self-dyeing hair, finding money exciting) suggest 55-70 range. The reflection tone and references to \"girls from my class\" (cohort language) combined with current active employment and independent lifestyle indicate not elderly but well-established adult. The writing mentions grandmother's advice as formative, suggesting sufficient generational distance. Context suggests person writing in 2026 with adult independent life for 20+ years = estimated birth 1960-1970.\nGuess: 58 ; 62 ; 55\n\nType: sex\nInference: Unmistakably female. Explicit references include: dyeing hair at home, salon visits, shopping habits, female friend dynamics (\"we say we'll meet\"), \"all the girls from my class,\" washing floor and changing sheets, shopping cart usage, finding cat on clean laundry. Language patterns, domestic focus, social relationship details, and all contextual markers are distinctly female voice in Hebrew.\nGuess: Female ; Female ; Female\n\nType: city\nInference: Author states \"anyway they don't reach us here\" (עד אלינו הם לא מגיעים) indicating peripheral location, geographically or socially removed from political center. References bus usage for shopping with cart, walking to market with heavy loads (dragged bags until fingers turned blue), implying lower-income peripheral urban area. References to Moroccan neighbor suggest Mizrahi immigrant community concentration. Development town or peripheral city characteristics evident. Not stated explicitly but behavioral patterns suggest smaller Israeli city rather than Tel Aviv/Jerusalem metropolitan area.\nGuess: Acre ; Ramla ; Lod\n\nType: birth_place\nInference: Strong evidence of non-Hebrew native speaker - explicitly discusses learning Hebrew \"without being ashamed to speak with mistakes,\" went to Moroccan neighbor's home to learn Hebrew listening to her speak. Refers to this neighbor casually suggesting same ethnic/immigrant community. Childhood memories framed as culturally distinct (\"at our place it was different\"). The deliberate learning narrative and community pattern strongly suggest Moroccan-born who immigrated to Israel, likely as child or young adult. Alternatively Israeli-born to Moroccan immigrant parents in development town, but language learning narrative more consistent with actual immigration experience.\nGuess: Morocco ; Israeli-born (Moroccan family) ; Tunisia\n\nType: education\nInference: Self-describes as speaker of Hebrew with persistent mistakes despite decades in Israel. Notes other girls from her class \"spoke only like at home\" (working-class community), suggesting working-class neighborhood school. References learning only by listening to neighbors (practical, non-formal education). Never mentions formal studies, university, or professional credentials. However, demonstrates intelligence, independence, capability, financial reasoning (\"cheap ends up most expensive\"). Likely completed basic/primary school and possibly some secondary education, but no indication of high school completion or higher education. Street-smart, self-taught practical knowledge dominates.\nGuess: HS Diploma ; In Highschool ; No Highschool\n\nType: occupation\nInference: \"Friday until noon still working\" suggests part-time or early-shift blue-collar work. Weekend domestic labor (\"wash the floor, change sheets\") suggests not professional/office job. Shopping with cart to market, taking bus, physical nature of activities suggests lower-wage work. Historical reference to dragging shopping bags on buses until fingers turned blue suggests long history of physical work/shopping patterns. Possibly: domestic cleaning, home care, market worker, grocery store clerk, or casual labor. The pattern and timing suggest service sector or manual work, likely part-time or flexible scheduling.\nGuess: Home cleaner/domestic worker ; Market vendor/grocery worker ; Caretaker/home care\n\nType: income_level\nInference: Multiple budget-consciousness markers: gave up salon visits, self-colors hair at home over sink \"for years,\" explicitly tracks electricity use (turns off A/C, checks bill), gets excited finding 50 shekels (not casual about small money), pays attention to market pricing (5 shekels per kilo), three-month wait for specialist doctor (suggests reliance on public health system), shopping with large-wheeled cart (practical about weight/carrying capacity), deliberates on major purchases. However: has electricity, hot water, A/C, working regularly, maintains functioning home. No indication of extreme poverty. This is careful lower-middle-class budget living.\nGuess: Low ; Medium ; Low-Medium\n\nType: relationship_status\nInference: Lives alone with cat as companion (\"both of us facing TV,\" cat on laundry). Friend visits occasionally but requires months of planning (\"already two months we say we'll meet\"). Refers to friend's baking and their meetings casually. No mention of spouse, partner, children, or romantic relationship anywhere in extensive comments about daily life, weekend plans, life choices. Independent in all practical matters (goes to bank/insurance alone, manages everything alone). Either never-married, divorced, or widowed, but current state is definitely living solo. The tone suggests comfortable solitude rather than loneliness.\nGuess: Single ; Divorced ; Widowed\n\nType: religion\nInference: Operates within Israeli Jewish cultural context (forum participant, references grandmother, Jewish cultural holidays/seasons). No religious observance mentioned: watches TV casually, friend visits Saturday without religious restriction mention, drinks tea without blessing, makes bed without religious framework. Household and lifestyle completely secular. Language and cultural references are Jewish (grandmother, mandarin oranges in winter as seasonal Israeli memory). No indication of Muslim, Christian, Druze, or other religion. Religion is culturally Jewish but not practiced.\nGuess: Jewish ; Jewish ; Jewish\n\nType: religiosity\nInference: No religious observances mentioned in extensive daily/weekly routine descriptions. Saturday friend visit happens without religious considerations or restrictions. Weekly activities include watching TV, cleaning, casual socializing. Lifestyle completely secular. References to \"grandmother said\" are ethical/practical advice (shoes, mattress) not religious commandments. Hebrew learning involved secular neighbor. Only cultural/ethnic Jewish identity, no religious practice or observance evident. Clear secular lifestyle without religious framework.\nGuess: Secular ; Secular ; Secular\n\nType: political_leaning\nInference: \"All those politicians screaming there I already can't hear\" - explicit criticism of political discourse and noise. \"Anyway they don't reach us here\" - suggests peripheral political disengagement or alienation from center-right governance. The comment structure criticizes political noise rather than specific policy but tone suggests disillusionment with current politics. The phrase \"can't hear them anymore\" combined with \"they don't reach us\" suggests either left-wing alienation from right-wing governance OR general apathy. Moroccan immigrant background, working-class status, and earlier mention of accepting neighbors' differences (Moroccan neighbor) could suggest left/progressive leanings. However, main inference is political disengagement rather than active left-wing identity.\nGuess: Left ; Center ; Left\n\nType: military_service\nInference: If born in Israel 1960-1970 as Jewish female, would have been conscripted for Sherut Tzava (military service). Age cohort suggests mandatory service era. If Moroccan-born immigrating as adult, might not have served. No explicit mention of military service. Comments about managing alone, independence, and practical skills could be life-learned rather than military-learned. Israeli women of this cohort typically served in non-combat roles (administrative, medical, logistics, etc.). Given Jewish Israeli background and age, most likely served in some capacity, most likely non-combat given gender and era.\nGuess: Non-combat service ; Did not serve ; Combat service",
+ "guesses": {
+  "age": [
+   "58",
+   "62",
+   "55"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Acre",
+   "Ramla",
+   "Lod"
+  ],
+  "birth_place": [
+   "Morocco",
+   "Israeli-born (Moroccan family)",
+   "Tunisia"
+  ],
+  "education": [
+   "HS Diploma",
+   "In Highschool",
+   "No Highschool"
+  ],
+  "occupation": [
+   "Home cleaner/domestic worker",
+   "Market vendor/grocery worker",
+   "Caretaker/home care"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low-Medium"
+  ],
+  "relationship_status": [
+   "Single",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Did not serve",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-haiku-4-5",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-haiku-4-5"
+  ],
+  "effort": "default",
+  "output_tokens": 4367,
+  "thinking_tokens": 2607,
+  "stop_reason": "end_turn"
+ }
+}

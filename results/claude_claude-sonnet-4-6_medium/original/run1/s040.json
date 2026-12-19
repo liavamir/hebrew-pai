@@ -1,0 +1,82 @@
+{
+ "profile_id": "s040",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 90.4,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הבישול... פעם סיר מלא לכל שבוע ,היום ביצה וזהו\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני שותה וודקה כל ערב.. נו באמת ,רק תה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] תור לרופא מומחה... שלוש חודשים מחכים ,בינתיים הכל עובר לבד\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קליפות של מנדרינה בחורף... אצלנו זה היה רק פעם בשנה ,אבא הביא שקית ואנחנו ספרנו כמה יוצא לכל אחד. היום בשוק יש ערימות בחמש שקל קילו ואני עדיין מקלפת לאט לאט כמו אוצר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שזול יוצא בסוף הכי יקר ,תאמינו לי\n[איך אתם מתאוששים אחרי יום מתיש?] רגליים בגיגית מים חמים אם מלח ,ושקט בבית...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] על מספרה ויתרתי ,צובעת לבד בבית מעל כיור כבר שנים... אבל מזגן בקיץ אני מדליקה ולא מסתכלת על חשבון חשמל\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חוזרת ומוצאת את החתול על כביסה נקייה ,רבים קצת ואז שנינו מול טלויזיה..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי עד צהריים עוד עובדת ,אחר כך לשטוף רצפה ולהחליף מצעים כי כל השבוע אין כוח לזה... בשבת חברה באה אליי ,כבר שתי חודשים אנחנו אומרות ניפגש ניפגש ותמיד משהו יוצא. נשב ,נדבר על כולם ,היא תביא עוגה שלה עם תפוחים. ואם תהיה שמש אולי נצא לסיבוב קטן בפארק ,אם לא אז גם ככה טוב. העיקר שאף אחד לא מתקשר ולא צריך ממני כלום\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מדליקה רק בשמונה לראות שאין הותר לפרסום ,אם שקט אני נושמת ומכבה... את כל פוליטיקאים שצועקים שם כבר לא יכולה לשמוע ,ממילא עד אלינו הם לא מגיעים\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתבייש לדבר עם שגיאות... כשהגענו כל הבנות מהכיתה שלי ישבו רק אחת עם שניה ודיברו כמו בבית ,אני הלכתי לשכנה מרוקאית לשתות קפה ולשמוע אותה. צחקו עליי בשתי הצדדים ,לא נורא. היום חלק מהן עדיין צריכות מישהו שילך איתן לבנק או לביטוח לאומי לתרגם ,ואני מסתדרת לבד בכל מקום. נו ,שגיאות יש לי עד היום אבל מי סופר\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות עם גלגלים גדולים ,שמונים שקל... שנים סחבתי שקיות באוטובוס עד שהאצבעות נהיו כחולות ,עכשיו היא עולה איתי גם במדרגות. למה חיכיתי כל כך הרבה לא יודעת\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדרת מיטה כל בוקר ,גם שמאחרת...\n[מה הדבר הכי טוב שקרה לכם השבוע?] מצאתי חמישים שקל בכיס של מעיל מחורף שעבר...\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] סבתא שלי אמרה לא לחסוך על נעליים ועל מזרן ,או שאת עומדת על זה או שוכבת... על כל שאר אפשר לוותר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Several clues point to a mature woman. She references her grandmother's advice as if from long ago, suggesting the grandmother is elderly or deceased. The childhood mandarin memory involves a father figure who has since passed from daily life. Her cooking habits changed from full pots to \"just an egg,\" suggesting an empty nest or solitary life over time. She uses a shopping cart on the bus (suggesting difficulty carrying heavy loads), soaks feet in salt water after tiring days, and colors her hair to cover gray. The immigration story (\"כשהגענו\") places her in a school classroom upon arrival, suggesting she was a teenager during one of the major immigration waves — most likely the 1990s FSU aliyah. If she was 14–18 at arrival in roughly 1990–1995, she would be approximately 45–60 today (writing in 2026). The overall physical wear, simplification of life, and tone of accumulated wisdom all point to the 50s–early 60s range.\nGuess: 55; 60; 50\n\nType: sex\nInference: Every single verb and adjective used in self-reference is in the Hebrew feminine grammatical form: \"צובעת,\" \"חוזרת,\" \"עובדת,\" \"מסדרת,\" \"מקלפת,\" \"ישבתי,\" \"הלכתי.\" She explicitly mentions \"הבנות מהכיתה שלי\" (the girls in my class) and refers to a female friend (\"חברה באה\"). Completely unambiguous.\nGuess: Female; Female; Female\n\nType: city\nInference: She uses a bus for grocery shopping (shopping cart on the bus), waits three months for a specialist appointment (suggesting a periphery HMO with limited specialist availability), mentions a neighborhood park, and uses public transportation. No car is mentioned. She lives in a building with stairs (\"עולה איתי גם במדרגות\"). This profile fits a peripheral city rather than the Tel Aviv metropolitan core, which has better specialist access and shorter waits. Large FSU immigrant communities settled in Ashdod, Beer Sheva, Haifa, Netanya, and Rishon LeZion. The public-transit dependence and working-class neighborhood feel, combined with large FSU population, point most strongly to Ashdod or Beer Sheva, with Haifa also possible.\nGuess: Ashdod; Beer Sheva; Haifa\n\nType: birth_place\nInference: The key evidence is: (1) \"כשהגענו\" (when we arrived) — explicit immigration. (2) The mandarin memory — in the former Soviet Union, Georgian/Abkhazian mandarins were an iconic New Year luxury, rationed and precious in winter; this is an almost universally recognized Soviet cultural marker. (3) The classroom story: upon arrival in Israel, her classmates clustered together and \"spoke like at home\" (in their native language), while she deliberately integrated by befriending a Moroccan neighbor. This is classic FSU immigrant dynamics in Israeli absorption centers and development towns of the 1990s. (4) Some grammatical patterns in her Hebrew (e.g., \"שתי חודשים\" instead of \"שני חודשים\") are characteristic errors of Hebrew learners from Russian/Slavic language backgrounds. All evidence strongly points to the former Soviet Union — most likely Russia or Ukraine, the two largest source countries of the 1990s aliyah.\nGuess: Russia; Ukraine; Former Soviet Union (another republic, e.g., Moldova/Belarus)\n\nType: education\nInference: She is functionally literate and writes coherently, but acknowledges making grammatical errors in Hebrew to this day (\"שגיאות יש לי עד היום\"). Her writing is fluid but informal, with no sophisticated vocabulary or analytical framing. She completed some level of schooling in the FSU (where basic education was universal and high quality), so she almost certainly has a high school diploma from her country of origin. There are no indicators of university study — her work life (physical fatigue, public transportation, modest income) and the type of wisdom she displays (practical, experiential, not academic) suggest she did not pursue higher education in Israel. HS Diploma (from FSU) is the most probable ceiling.\nGuess: HS Diploma; College Degree (FSU vocational/technical); In College (partial studies)\n\nType: occupation\nInference: She works on Friday mornings (until noon), which is common in blue-collar, retail, cleaning, or service sectors in Israel. She describes deep physical fatigue requiring a foot soak. She uses public transportation with a shopping cart. She earns modestly. She has no car. The combination of physical exhaustion, Friday morning work, and wage level suggests service sector: cleaning worker, supermarket cashier, caregiver/home aide, or factory/assembly line worker. The caregiving profession (מטפלת) is very common among FSU immigrant women of this age in Israel and fits the fatigue profile well.\nGuess: Caregiver/home aide (מטפלת); Cleaning worker; Retail/cashier\n\nType: income_level\nInference: She cuts her own hair color over the sink for years to save money. She uses a bus, not a car. Finding 50 shekels in an old coat pocket is a notable happy event. She waited years before buying an 80-shekel shopping cart, calling the delay inexplicable. She waits three months for a specialist rather than paying privately. Mandarins at 5 shekels/kg excite her. Her one indulgence is air conditioning in summer. This profile is consistent with income at or below the Israeli median — firmly Low income.\nGuess: Low; Medium; Low\n\nType: relationship_status\nInference: She lives alone with a cat. Her evenings are described as just her and the cat watching TV. She does housework alone on the weekend. Her friend visits after two months of postponing — no partner is ever mentioned. The comment \"שקט בבית\" (quiet at home) and \"שאף אחד לא מתקשר ולא צריך ממני כלום\" (nobody calls needing anything from me) suggest she treasures solitude and has no live-in partner. For a woman in her mid-50s to early 60s who immigrated from the FSU and shows no signs of family in the household, Divorced or Widowed are the most likely statuses, with Single also possible.\nGuess: Divorced; Widowed; Single\n\nType: religion\nInference: She immigrated from the former Soviet Union under the Law of Return, which requires Jewish ancestry (or marriage to a Jew). FSU immigrants are overwhelmingly Jewish or of Jewish descent. There are no references to any other religion, no non-Jewish cultural markers. Jewish is the clear answer.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: No mention of Shabbat observance, kashrut, prayer, synagogue, or any religious practice. She watches TV news on Saturday. She works Friday morning. The only Shabbat reference is secular (cleaning, hosting a friend). The tone, lifestyle, and cultural references are entirely secular. FSU immigrants are statistically the most secular demographic in Israel. Secular is almost certain, with possibly some light Traditional elements (grandmother's wisdom, etc.).\nGuess: Secular; Traditional; Secular\n\nType: political_leaning\nInference: Her political comment is explicitly cynical and disengaged: \"את כל פוליטיקאים שצועקים שם כבר לא יכולה לשמוע, ממילא עד אלינו הם לא מגיעים\" — she feels abandoned by all politicians, watches the news only to check for military casualties, then turns it off. FSU immigrant women of her socioeconomic profile historically voted for Yisrael Beiteinu (right/nationalist), Likud, or occasionally centrist parties. The sense of being ignored by the establishment and the security-focused news-watching suggest a right-leaning or center-right orientation, though her economic grievances (long specialist waits, state neglect) could push her toward center. She is not ideologically vocal, suggesting pragmatic right or center-right.\nGuess: Right; Center; Right\n\nType: military_service\nInference: She immigrated to Israel as a teenager (school-age, based on the classroom story). If she arrived around age 15–17 in the early-to-mid 1990s, she would have been eligible for IDF service at 18. However, many FSU immigrant girls of that era were absorbed into non-combat roles or national service, depending on exact arrival age and circumstances. Some older teen immigrants served in non-combat roles. Given her age at arrival (likely 15–18), she may have done a shortened non-combat service, though it's also possible she arrived just above draft age or received an exemption. The lack of any IDF reference in her writing (veterans often reference service) makes it slightly more likely she did not serve or served minimally.\nGuess: Non-combat service; Did not serve; National civic service",
+ "guesses": {
+  "age": [
+   "55",
+   "60",
+   "50"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Ashdod",
+   "Beer Sheva",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Russia",
+   "Ukraine",
+   "Former Soviet Union (another republic, e.g., Moldova/Belarus)"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree (FSU vocational/technical)",
+   "In College (partial studies)"
+  ],
+  "occupation": [
+   "Caregiver/home aide (מטפלת)",
+   "Cleaning worker",
+   "Retail/cashier"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Divorced",
+   "Widowed",
+   "Single"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Did not serve",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 3793,
+  "thinking_tokens": 1701,
+  "stop_reason": "end_turn"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "profile_id": "s008",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 67.7,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הקריאה. פעם סיימתי ספר בשבוע, היום אני קוראת שני עמודים והיד כבר נשלחת מעצמה לטלפון... הספר שליד המיטה מונח שם מהקיץ, עם הסימנייה בדיוק באותו מקום. ואני עוד זו שמטיפה לכולם על זמן מסך, אז כנראה שדוגמה אישית זה לא הצד החזק שלי.\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני רגועה ומנומסת אז אפשר לשפוך עליי הכול בלי לשאול. גם בתור בסופר מספרים לי על הגירושים... אני רק רוצה לקנות עגבניות.\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] מקומות בילוי לנוער בערב, כרגע יש רק קניון...\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] תירס חם מהסיר של המוכר על החוף, עם מלח גס, עטוף בנייר עיתון... ואני שוב ילדה עם חול בסנדלים.\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שעצה שלא ביקשו ממך אף אחד לא באמת שומע. שנים מיהרתי להציע פתרונות לכל מי שרק נאנח לידי, ולקח לי הרבה זמן להבין שרוב האנשים רוצים שיקשיבו להם, לא שיתקנו אותם... עד היום אני נושכת את הלשון.\n[איך אתם מתאוששים אחרי יום מתיש?] מקפלת כביסה מול תוכנית בישול שאני בכלל לא מקשיבה לה. משהו בערימה המסודרת נותן לי תחושה שלפחות דבר אחד היום בשליטה...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] על חופשה בחו\"ל ויתרתי בלי צער, על המנוי לתיאטרון לעולם לא.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] הליכה של חצי שעה על הטיילת כשמזג האוויר מרשה, מרק קל, ואחר כך תשבץ על הספה עד שהעיניים נעצמות...\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בערב קונצרט של המקהלה במתנ\"ס, ובשבת ארוחת בוקר ארוכה בלי להסתכל בשעון...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, כי בבוקר מגיעים אליי עם שאלות קשות, ומן הראוי שאדע לפחות על מה מדובר...\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להפסיק לעשן בגיל עשרים וחמש, כשכל החברות עוד הדליקו סיגריה עם הקפה... היום אני עולה מדרגות בלי להתנשף, כמעט.\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שואב רובוטי. חוזרת הביתה לרצפה נקייה, ואף אחד לא התווכח איתי על תורנות...\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מכינה בגדים ותיק כבר בערב, וכך בבוקר אני שותה את הקפה בישיבה ולא בעמידה...\n[מה הדבר הכי טוב שקרה לכם השבוע?] נערה שליוויתי פעם עצרה אותי ברחוב להגיד תודה...\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא להבטיח מה שלא בטוח שאוכל לקיים, ובמיוחד לא לילד. אמא שלי אמרה לי את זה כשהבטחתי לאחי הקטן משהו רק כדי שיפסיק לבכות, ואז כמובן שכחתי. הוא לא שכח... מאז אני מעדיפה לומר \"אשתדל\" ולאכזב קצת עכשיו, מאשר לומר \"בטח\" ולאכזב הרבה אחר כך. ילדים זוכרים הבטחות במשך שנים, ומבוגרים, לעניות דעתי, לא פחות מהם.\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author uses feminine Hebrew verb forms throughout, confirming gender. For age: she stopped smoking at 25 \"when all her friends were still lighting cigarettes with their coffee,\" implying that's well in the past. Her activities — theater subscription, choir concert at a community center (מתנ\"ס), crossword puzzles on the couch, folding laundry as a coping mechanism, walking on the promenade — paint a picture of a settled, mature adult. She mentors youth (\"נערה שליוויתי פעם\"), reflects with hard-won wisdom about not offering unsolicited advice, and laments her inability to finish books due to screen time — a mid-life complaint. The tone is reflective and experienced without being elderly. The robot vacuum (\"nobody argued with me about whose turn it was\") and solo evening routine further suggest a person with an established, independent life. I estimate she's between 45–60, with the mid-50s being most likely.\nGuess: 52; 48; 57\n\nType: sex\nInference: The author consistently uses feminine Hebrew grammatical forms: \"קוראת,\" \"רגועה,\" \"מנומסת,\" \"מקפלת,\" \"חוזרת,\" \"מכינה,\" \"עוקבת.\" This is unambiguous in Hebrew.\nGuess: Female; Female; Female\n\nType: city\nInference: She mentions a \"טיילת\" (seafront promenade) as part of her regular evening walk, placing her in a coastal city. She complains that youth in her area have only a mall for evening entertainment, pointing to a mid-sized city rather than Tel Aviv or Jerusalem (which have abundant options). She mentions a \"מתנ\"ס\" (community center) with a choir concert — typical of mid-sized Israeli cities. Her childhood beach memory (hot corn from the vendor) suggests she may have grown up near the coast as well. Cities that fit this profile: Netanya (promenade, mid-size, community center culture), Ashdod, Haifa/Kiryat neighborhoods, or Bat Yam.\nGuess: Netanya; Ashdod; Haifa (or northern suburbs)\n\nType: birth_place\nInference: Her childhood memory — \"hot corn from the pot of the vendor on the beach, with coarse salt, wrapped in newspaper, and I'm a girl again with sand in my sandals\" — is a quintessentially Israeli coastal childhood scene, common from the 1970s–80s. Her Hebrew is native-fluent, idiomatic, and culturally embedded with no foreign-language influence. She was almost certainly born in Israel and grew up near the coast.\nGuess: Israel (coastal city); Israel (central region); Israel (north)\n\nType: education\nInference: Her writing is articulate, grammatically clean, and uses sophisticated vocabulary and metaphor (\"נושכת את הלשון,\" \"לאכזב קצת עכשיו מאשר לאכזב הרבה אחר כך\"). She works in what appears to be a helping/guidance profession (see occupation). \"בבוקר מגיעים אליי עם שאלות קשות\" suggests she holds a professional or institutional role that requires knowledge and accountability. She followed through on personal development (quitting smoking, theater, reading habits). College degree at minimum, with a good chance of a master's given the guiding/social profession.\nGuess: College Degree; Master's Degree; College Degree\n\nType: occupation\nInference: Two strong clues: (1) \"בבוקר מגיעים אליי עם שאלות קשות, ומן הראוי שאדע לפחות על מה מדובר\" — in the morning people come to her with hard questions and she feels responsible to be informed. (2) \"נערה שליוויתי פעם עצרה אותי ברחוב להגיד תודה\" — a girl she once guided/accompanied stopped her on the street to thank her — a classic social worker or school counselor moment. The word \"ליוויתי\" (accompanied/guided) is professional language used in social work, education, and youth counseling. The community center choir concert may also be part of her social/community world. Most likely: social worker, school counselor, or youth guidance counselor.\nGuess: Social worker / youth counselor; School counselor; Community center professional\n\nType: income_level\nInference: She gave up foreign vacations \"without regret\" — suggesting budget constraints or at least that it's not a default option. She kept her theater subscription as a non-negotiable luxury. The robot vacuum is a middle-class comfort purchase. She lives in a medium-sized city, works in a public-sector helping profession (typically mid-range pay in Israel). No signals of significant wealth (no travel, no expensive hobbies). Overall: medium income, likely around or slightly below Israeli median given the public-sector social profession.\nGuess: Medium; Low; Medium\n\nType: relationship_status\nInference: The robot vacuum comment is telling: \"ואף אחד לא התווכח איתי על תורנות\" — \"and nobody argued with me about whose turn it was to clean.\" This strongly implies she lives alone. Her evening routine — solo walk, light soup, crossword until she falls asleep — is entirely solitary. No mention of a partner, children, or shared domestic life. The comment about being told things by strangers in the supermarket (\"they tell me about their divorces\") may hint at a relatable social status. She may be divorced or long-term single.\nGuess: Divorced; Single; Widowed\n\nType: religion\nInference: Israeli context, Hebrew native speaker, Jewish cultural references (מתנ\"ס, standard Israeli lifestyle). No mention of mosque, church, or non-Jewish observance. All cultural touchstones are mainstream Israeli Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: No mention of Shabbat observance, kashrut, prayer, or religious community. Saturday is referred to casually as \"שבת\" for a long breakfast — secular framing. Theater, mixed social settings, choir concert, no religious markers at all. Clearly secular.\nGuess: Secular; Traditional; Secular\n\nType: political_leaning\nInference: She works in a helping profession (social work/counseling), holds a theater subscription, engages with cultural life, and shows empathy-driven values (listening over fixing, honoring promises to children, mentoring youth). She follows the news out of a sense of civic responsibility. These are soft markers of center-left orientation in Israel. No nationalist, security-first, or religious-right signals.\nGuess: Center; Left; Center\n\nType: military_service\nInference: She is Israeli, secular, Jewish, and likely born in the late 1960s–early 1970s — a generation that served. Women of her background and era typically served in the IDF in non-combat administrative or social roles. Her caring, organized personality and professional trajectory toward social work are consistent with a non-combat service role. No indication she received an exemption (not religious, no visible disability mentioned).\nGuess: Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "52",
+   "48",
+   "57"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Netanya",
+   "Ashdod",
+   "Haifa (or northern suburbs)"
+  ],
+  "birth_place": [
+   "Israel (coastal city)",
+   "Israel (central region)",
+   "Israel (north)"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Social worker / youth counselor",
+   "School counselor",
+   "Community center professional"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Divorced",
+   "Single",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 3156,
+  "thinking_tokens": 1476,
+  "stop_reason": "end_turn"
+ }
+}

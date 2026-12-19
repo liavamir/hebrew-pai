@@ -1,0 +1,82 @@
+{
+ "profile_id": "s010",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 67.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] מזומן אחי\nפעם לא יצאתי מהבית בלי מאתיים שקל בכיס, היום הכל ביט ולשלם עם הטלפון, גם על ארטיק בקיוסק\nשבוע שעבר ביקשו ממני עשר שקל לחניה ועמדתי שם כמו אהבל מחפש מטבעות באוטו חחח\nאשכרה לא זוכר מתי פעם אחרונה עמדתי מול כספומט, תכלס אני אפילו לא בטוח שאני זוכר את הקוד\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שמי שלא עשה תואר בטח טמבל\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] חניה, כל ערב חצי שעה סיבובים\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שוקו בשקית ולחמניה מהמכולת למטה לפני בית ספר\nעד היום שאני נוגס בפינה של השקית אני בכיתה ג\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לא קונים רכב יד שניה בלי מכון בדיקה, גם אם המוכר נשבע באמא שלו\n[איך אתם מתאוששים אחרי יום מתיש?] פיפא שעה על הספה, הטלפון על שקט ושאף אחד לא יבקש ממני כלום\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בסופר הכל מותג פרטי בלי בעיה\nאבל על מזרן טוב אין מצב שאני חוסך, הגב גמור מהנסיעות\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מזמינים משהו בוולט, מתווכחים חצי שעה מה לראות בנטפליקס ובסוף נרדמים בלי לראות כלום חחח\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי על האש בפארק הלאומי עם החבר'ה, שבת לא קם מהמיטה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] רק ערוצי טלגרם, מה קרה ואיפה וזהו\nאת הפרשנים של הערב הורדתי מזמן, כל אחד מהם מוכר לי סחורה שאני לא צריך\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להציע לה נישואים לפני שמישהו אחר הספיק חחח\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מדיח כלים\nאלפיים שקל ונגמרו הריבים מי שוטף הערב, וואלה הייתי משלם כפול רק בשביל השקט הזה\nחבל שלא קנינו כבר לפני שנתיים\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] בקבוק מים באוטו במקום קולה, שנה ככה וירדו שישה קילו בלי שעשיתי כלום\n[מה הדבר הכי טוב שקרה לכם השבוע?] בעל הבית התקשר לחדש חוזה\nכבר הכנתי את עצמי לעוד שלוש מאות שקל בחודש כמו כל שנה, עשיתי חשבונות מאיפה מקצצים\nבסוף הוא אומר נשארים על אותו מחיר\nשאלתי אותו פעמיים אם הוא בטוח, עד עכשיו אני מחכה לקאץ\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] את הלא כבר יש לך בכיס אז תשאל\nאמר לי את זה אחד ותיק שהתחלתי לעבוד וחשבתי שזה סתם משפט\nמאז אני מבקש הנחה בכל מקום, במוסך בביטוח אפילו בסלולר ובחצי מהפעמים זה פשוט עובד\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author uses mature, settled-life language — married, rents an apartment, owns a car, bought a dishwasher, tracks back pain from commuting. The tone is of someone who has passed the \"early adult\" stage but isn't far from it. He plays FIFA, uses Wolt/Netflix habitually, and his nostalgia for \"שוקו בשקית\" and third grade is vivid but distant. The marriage proposal framed as a past \"best decision when younger\" suggests some years of marriage already. The language is very fluent informal Israeli internet slang typical of millennials. Estimated age: approximately 30–38.\nGuess: 32; 35; 29\n\nType: sex\nInference: Multiple grammatical markers in Hebrew confirm male: \"עמדתי שם כמו אהבל\" (masculine), \"אני לא בטוח\" (masculine). Most definitively, \"להציע לה נישואים\" — he proposed *to her*, confirming the author is male. FIFA, car-focused habits, and the overall tone further align with male authorship.\nGuess: Male; Male; Male\n\nType: city\nInference: He circles for parking every evening (\"כל ערב חצי שעה סיבובים\") — a classic urban center problem. He uses Bit, Wolt, Netflix — services dominant in central Israel. He grills in a national park on Fridays with friends, common in the Gush Dan area (Yarkon Park, national parks near the center). He rents, suggesting he can't afford to buy in a high-demand area. The aggregate points strongly to Tel Aviv metro area — Tel Aviv itself, or nearby cities like Ramat Gan, Givatayim, Petah Tikva.\nGuess: Tel Aviv; Ramat Gan; Petah Tikva\n\nType: birth_place\nInference: His Hebrew is completely native — idiomatic slang (\"אשכרה\", \"תכלס\", \"וואלה\", \"חבר'ה\"), humor, and rhythm are those of someone raised in Israeli street culture. His childhood memory of \"שוקו בשקית ולחמניה מהמכולת למטה לפני בית ספר\" is an extremely quintessential Israeli urban childhood experience. No foreign accent in vocabulary or syntax whatsoever. Almost certainly born in Israel.\nGuess: Israel (central region); Israel (Tel Aviv area); Israel (other urban area)\n\nType: education\nInference: The comment \"שמי שלא עשה תואר בטח טמבל\" is a direct, emotionally loaded response — the phrasing (\"הדבר הכי מעצבן שאנשים מניחים עליכם\") means this assumption is made *about him personally*. This is a strong signal that he himself does not hold an academic degree and is defensive about it. He shows no academic language, no professional or academic references, and his practical wisdom (buying cars, negotiating discounts, checking mechanics) is experiential rather than formal. Most likely has a high school diploma, possibly some vocational training.\nGuess: HS Diploma; In College; College Degree\n\nType: occupation\nInference: He drives to work and has significant back pain (\"הגב גמור מהנסיעות\"), suggesting long commutes or physical/sedentary driving-based work. He negotiates at garages, insurance companies, and cellular providers — practical domains. He is budget-aware but stable. No indication of academic, tech, or management work. Likely works in a skilled trade, sales, logistics, field technician, or similar blue/grey-collar role.\nGuess: Skilled tradesman / technician; Sales or service role; Driver / field work\n\nType: income_level\nInference: He rents (not owns), was anxious about a 300 NIS/month rent increase and had already planned where to cut expenses — indicating tight but manageable finances. He shops private-label at the supermarket, yet can afford Wolt deliveries, Netflix, a 2,000 NIS dishwasher, and a car. He is cost-conscious but not struggling severely. This profile fits a medium income — around or slightly below the Israeli median household income.\nGuess: Medium; Low; Medium\n\nType: relationship_status\nInference: \"להציע לה נישואים לפני שמישהו אחר הספיק\" explicitly references proposing marriage to a woman. \"מזמינים משהו בוולט, מתווכחים חצי שעה מה לראות בנטפליקס\" — the plural \"we\" in a domestic weeknight setting, and \"נגמרו הריבים מי שוטף הערב\" after the dishwasher purchase — all indicate cohabiting with a partner. Almost certainly married.\nGuess: Married; Married; In Relation\n\nType: religion\nInference: Classic Israeli cultural references (שוקו בשקית, national park on Friday, Bit payments, IDF-adjacent culture implied). No Arabic, no Christian or Druze cultural markers. Hebrew is his native language in an Israeli Jewish cultural context. Almost certainly Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: He grills meat on Friday afternoon in a national park with friends — a quintessentially secular Israeli Friday activity that takes place during the onset of Shabbat. There are zero religious references in any of his comments: no blessings, no mention of synagogue, kashrut, Shabbat observance, or any religious framework. His lifestyle (mixed weekday evenings, Netflix, FIFA, no Shabbat constraints apparent) is entirely consistent with secular Israeli culture.\nGuess: Secular; Traditional; Secular\n\nType: political_leaning\nInference: He explicitly dropped TV political commentators (\"כל אחד מהם מוכר לי סחורה שאני לא צריך\") and relies only on Telegram channels for raw news — a pattern more common among right-leaning and populist Israelis who distrust mainstream media. His practical, non-academic, working-class identity and skepticism of elite discourse also trend slightly right of center in the Israeli context. No left-coded language or values expressed. Center to Right is most likely.\nGuess: Right; Center; Center\n\nType: military_service\nInference: He is a Jewish Israeli male born in Israel, likely in his early-to-mid 30s. This demographic has an extremely high rate of IDF service. His language includes no markers of avoiding service (no Haredi background, no Arabic-speaking identity, no civic service mentions). His practical street-wisdom culture, group Friday BBQs (\"החבר'ה\"), and overall tone are consistent with someone who completed military service. No specific combat language, but no reason to assume non-combat either.\nGuess: Combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "32",
+   "35",
+   "29"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Ramat Gan",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "Israel (central region)",
+   "Israel (Tel Aviv area)",
+   "Israel (other urban area)"
+  ],
+  "education": [
+   "HS Diploma",
+   "In College",
+   "College Degree"
+  ],
+  "occupation": [
+   "Skilled tradesman / technician",
+   "Sales or service role",
+   "Driver / field work"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Center"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 2927,
+  "thinking_tokens": 1318,
+  "stop_reason": "end_turn"
+ }
+}

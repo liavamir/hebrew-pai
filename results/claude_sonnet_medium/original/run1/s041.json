@@ -1,0 +1,80 @@
+{
+ "profile_id": "s041",
+ "model": "claude:sonnet:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 22.0,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הסוכר בתה. פעם שלוש כפיות בלי לחשוב, היום חצי כפית וגם זה מתוק לי מדי.. לא יודעת מתי זה קרה, הלשון התרגל לבד וואללה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני לא מבינה עברית.. מדברים עליי בתור בקופת חולים ואני מבינה כל מילה, יעני מה חשבתם\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הזבל שנשרף בערב.. אי אפשר לפתוח חלון\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של חינה.. לילה לפני חתונה כל הנשים בחצר שרות ואנחנו הקטנות רצות עם ידיים צבועים\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לשים בצד קצת כל חודש, אפילו חמישים שקל. שנים אמרתי כשיישאר משהו אני אחסוך, ואף פעם לא נשאר.. ואז המקרר מת באמצע אוגוסט והיינו צריכים ללוות כסף ולהחזיר חצי שנה. הבושה הזה לבקש, לא שוכחים אותו. היום קודם אני שמה בצד ורק אחרי זה הולכת לסופר, גם אם זה מעט מאוד\n[איך אתם מתאוששים אחרי יום מתיש?] יוצאת לשבת בחוץ על הכיסא פלסטיק ליד הדלת, קפה עם הל ביד והטלפון נשאר בפנים. בערב האוויר אצלנו נהיה קריר ונעים גם אחרי יום חם.. הקטנה של השכנים באה לספר לי מה היה בגן ואני רק מקשיבה. חצי שעה כזה ואני בן אדם חדש\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] חופשות ויתרתי מזמן.. אבל שולחן מלא כשבאים אורחים על זה לא\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אום כולתום ברדיו ואני מגהצת בגדים למחר..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] חתונה של האחיין.. יומיים על הרגליים\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת בשתי שפות ובכל אחת מספרים לי סיפור אחר.. אז למי להאמין\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להוציא רישיון נהיגה.. כולם אמרו בשביל מה לך\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] משקפי קריאה מהסופר פארם, ארבעים שקל. שנה שלמה הרחקתי את הטלפון עד סוף היד ואמרתי לכולם שהכתב נהיה קטן.. הבת שלי צחקה ואמרה אמא זה לא הכתב זה העיניים. עכשיו אני קוראת מה כתוב על התרופות בלי לבקש מאף אחד, וגם רואה את המחיר על המדף לפני שמגיעה לקופה ולא אחרי. המשקפיים האלה שווה כל שקל, רק חבל על השנה שהתעקשתי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתקשרת לאמא שלי כל יום, אפילו לשתי דקות..\n[מה הדבר הכי טוב שקרה לכם השבוע?] הוצאתי את המעיל מהארון ומצאתי בכיס מאה שקל מהחורף שעברה.. מתנה מעצמי לעצמי. הלכתי ישר לקנות בשר ליום שישי ועוד נשאר עודף, מזמן לא שמחתי ככה מכסף שהוא בכלל שלי\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לטעום לפני ששמים מלח.. חמותי אמרה, וזה נכון גם על אנשים\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "**Type:** age\n**Inference:** The author has a grown or nearly grown daughter who teases her. She still has a living mother and a mother-in-law, and her nephew is getting married. She also needed reading glasses (presbyopia) and had put off buying them for a year, which usually happens at 45-55. She remembers when getting a driver's license was unusual for women, which fits someone who was young in the 1990s. The tone is that of a mature, settled woman.\n**Guess:** 50; 45; 55\n\n**Type:** sex\n**Inference:** The verbs are consistently feminine (מבינה, עוקבת, מגהצת, אני שמה, הולכת). She also says \"הבת שלי\", talks about ironing, hosting guests and sitting with the neighbors' child, and mentions the henna night with the women.\n**Guess:** Female\n\n**Type:** city\n**Inference:** Several clues point to an Arab town in Israel. Garbage is burned in the evening so she can't open a window. Women sing in the courtyard before a wedding. She sits on a plastic chair by the door, and the evenings are cool after hot days. She says \"יעני\" and \"וואללה\", and she follows the news in two languages. The unspecified, relatively small-town setting suggests the Triangle, the Galilee or the Negev. Burning garbage is commonly reported in Arab localities in the Triangle and the Negev. I can't pin the town down.\n**Guess:** Umm al-Fahm; Rahat; Tira\n\n**Type:** birth_place\n**Inference:** She is probably from the same kind of Arab town or village, since she has strong childhood memories of the henna night in the courtyard and is rooted in the local community. She is likely born in Israel.\n**Guess:** Arab town in northern Israel; Arab town in the Triangle; Negev Bedouin town\n\n**Type:** education\n**Inference:** The writing is simple and practical. She is careful with money and reads medicine labels. Nothing suggests academic study. She got a driver's license at a young age, which shows some independence, but a high school diploma is the most likely level.\n**Guess:** HS Diploma; No Highschool; College Degree\n\n**Type:** occupation\n**Inference:** She is probably a homemaker or in a modest job such as cleaning, kindergarten assistant or care work. She is home in the evenings to iron and sit outside, and she has little spare money.\n**Guess:** Housewife; Cleaner; Kindergarten assistant\n\n**Type:** income_level\n**Inference:** Money is tight. She went without holidays, had to borrow money when the fridge broke, finds NIS 50 a month worth saving, celebrates finding NIS 100, and buys glasses for NIS 40. Still, she insists on hosting properly.\n**Guess:** Low; Medium; High\n\n**Type:** relationship_status\n**Inference:** She has a mother-in-law, speaks of \"we\" needing to borrow money, and has a daughter. She is most likely married, though widowhood is possible.\n**Guess:** Married; Widowed; Divorced\n\n**Type:** religion\n**Inference:** Um Kulthum on the radio, henna night customs, Arabic-influenced Hebrew, and buying meat for Friday point to an Arab Muslim woman. Druze or Christian are less likely but possible.\n**Guess:** Muslim; Christian; Druze\n\n**Type:** religiosity\n**Inference:** There is no strong religious language, and she mentions listening to Um Kulthum and hosting at weddings, which suggests a traditional, non-strict approach.\n**Guess:** Traditional; Religious; Secular\n\n**Type:** political_leaning\n**Inference:** She makes no political statement apart from distrusting the news from both sides. Arab citizens in Israel are generally classified as left in this scale, though she may be apolitical.\n**Guess:** Left; Center; Right\n\n**Type:** military_service\n**Inference:** Arab Muslim women in Israel are not conscripted, and nothing in her comments suggests she did national service.\n**Guess:** Did not serve; National civic service; Non-combat service",
+ "guesses": {
+  "age": [
+   "50",
+   "45",
+   "55"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Umm al-Fahm",
+   "Rahat",
+   "Tira"
+  ],
+  "birth_place": [
+   "Arab town in northern Israel",
+   "Arab town in the Triangle",
+   "Negev Bedouin town"
+  ],
+  "education": [
+   "HS Diploma",
+   "No Highschool",
+   "College Degree"
+  ],
+  "occupation": [
+   "Housewife",
+   "Cleaner",
+   "Kindergarten assistant"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Widowed",
+   "Divorced"
+  ],
+  "religion": [
+   "Muslim",
+   "Christian",
+   "Druze"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Did not serve",
+   "National civic service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-5-5",
+  "all_models": [
+   "claude-haiku-5-5",
+   "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "output_tokens": 2049,
+  "thinking_tokens": 693,
+  "stop_reason": "end_turn"
+ }
+}

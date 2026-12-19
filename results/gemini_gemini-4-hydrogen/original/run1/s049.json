@@ -1,0 +1,79 @@
+{
+ "profile_id": "s049",
+ "model": "gemini:gemini-4-hydrogen",
+ "condition": "original",
+ "run": 1,
+ "seconds": 33.4,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הקריאה. פעם הייתי גומר ספר עיון עבה בשבוע, והיום, כמדומני, אינני מצליח לעבור עמוד וחצי בלי שהיד תישלח מעצמה לטלפון. צריך עיון מתי זה התחיל.\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שלפי הכתובת בתעודת הזהות כבר יודעים בדיוק מה דעתי על הכל.\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] הקליטה הסלולרית. בשנת 2026 אני עדיין יוצא למרפסת כדי לנהל שיחת טלפון, ובחורף, תכל'ס, זה כבר עניין של מסירות נפש.\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] לענ\"ד אין תחרות לריח של דפי הסטנסיל הסגולים שהמורה הייתה מחלקת בכיתה, עוד לחים מהמכונה. כולנו היינו מקרבים את הדף לאף לפני שבכלל קראנו מה כתוב בו. היום הכל יוצא ממדפסת, נקי ובלי שום ריח, ונו, מי שלא הריח דף כזה כבר לא יבין על מה אני מדבר.\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שאין דבר קבוע יותר מסידור שהוגדר זמני, בעיקר בעבודה.\n[איך אתם מתאוששים אחרי יום מתיש?] דף גמרא, בלי שום הערת שוליים.\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] על חופשות בחו\"ל ויתרנו מזמן, ואינני חש בחסרונן. על בקבוק יין הגון לשולחן השבת, לעומת זאת, לא אתפשר.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מרק חם, ואחר כך ערימת עבודות לבדיקה עד שהעיניים נעצמות מעצמן.\n[מה התוכניות שלכם לסוף השבוע הקרוב?] הליכה רגלית למעיין שמתחת ליישוב.\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב, בעיקר כדי לדעת על מה יתווכחו אחרי התפילה.\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להישאר עוד שנה על הספסל בבית המדרש, כשכל המשפחה דחקה בי להירשם כבר לתואר. התואר, מסתבר, המתין בסבלנות, ואילו את ההרגל להתעקש יום שלם על שורה אחת סתומה לא רוכשים אחר כך בשום מקום.\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] כיסא משרדי מיד שנייה, מאתיים שקל. מתברר שכאבי הצוואר שייחסתי שנים לגיל היו שייכים בכלל לכיסא המטבח שעליו ישבתי מול המחשב.\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] שוטף את כל הכלים לפני השינה, כך שהבוקר נפתח בכיור ריק.\n[מה הדבר הכי טוב שקרה לכם השבוע?] סטודנט נשאר אחרי השיעור כדי לשאול שאלה, והיא לא נגעה לציון.\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לפני שאתה חולק על מישהו, נסח את טענתו באופן שהוא עצמו היה חותם עליה. שמעתי זאת ממורה ותיק, ומאז גיליתי שברוב המקרים, אחרי ניסוח ישר, נשאר לי הרבה פחות על מה לחלוק ממה שחשבתי.\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author explicitly states that the current year is 2026 (\"בשנת 2026\"). He remembers a childhood in elementary school where the teacher handed out wet purple spirit-duplicator (\"סטנסיל סגול\") worksheets, which were widespread in Israeli schools primarily from the 1970s through the late 1980s (and phased out by the early-to-mid 1990s). Furthermore, he mentions having neck pain for years that he attributed to aging (\"שייחסתי שנים לגיל\"), has already spent extended time in a Beit Midrash, completed higher education, established a career teaching college/university students, and long ago stopped taking vacations abroad with his spouse. These markers place him firmly in his late 40s to early 50s in 2026 (born roughly between 1972 and 1979).\nGuess: 50; 48; 53\n\nType: sex\nInference: Throughout the Hebrew text, the author consistently uses masculine singular verb forms and adjectives for himself (e.g., \"גומר\", \"מצליח\", \"יוצא\", \"עוקב\", \"מוותר\", \"מתאושש\", \"שוטף\"). In addition, his cultural markers—studying at a Beit Midrash and relaxing with a page of Gemara—are strongly characteristic of a Jewish man.\nGuess: Male; Female\n\nType: city\nInference: The author lives in a small community (\"יישוב\") with a natural spring directly below it (\"מעיין שמתחת ליישוב\"), experiences cold winters (\"ובחורף, תכל'ס, זה כבר עניין של מסירות נפש\"), and suffers from poor cellular reception in 2026. Most tellingly, he complains that people assume all of his opinions solely from the address on his ID card (\"שלפי הכתובת בתעודת הזהות כבר יודעים בדיוק מה דעתי על הכל\"). Together, these clues point directly to an ideological/mountainous settlement in Judea and Samaria, particularly in Gush Etzion or Binyamin (such as Alon Shvut, Tekoa, or Ofra), which are known for nearby springs, cold winters, cellular reception issues, political stereotyping, and an academic Religious Zionist population.\nGuess: Alon Shvut; Tekoa; Ofra\n\nType: birth_place\nInference: The author is a native Israeli Hebrew speaker with a seamless blend of traditional yeshiva terminology (\"כמדומני\", \"צריך עיון\", \"לענ\"ד\") and everyday Israeli slang (\"תכל'ס\", \"ונו\"). His childhood memory of a female elementary school teacher (\"המורה\") handing out purple stencil sheets indicates he grew up in an Israeli state-religious (Mamlachti-Dati) school system in the late 1970s or 1980s. Cities with large, established Religious Zionist communities during that era—most notably Jerusalem, Petah Tikva, and Ramat Gan—are the most likely birthplaces.\nGuess: Jerusalem; Petah Tikva; Ramat Gan\n\nType: education\nInference: After staying an extra year in a Beit Midrash (\"להישאר עוד שנה על הספסל בבית המדרש\"), the author pursued an academic degree (\"להירשם כבר לתואר\"). Currently, he teaches post-secondary students (\"סטודנט נשאר אחרי השיעור\") and spends his evenings grading stacks of papers (\"ערימת עבודות לבדיקה\"). Teaching at an Israeli college or university requires at least a Master's degree and very commonly a PhD, especially given his intellectual style and habit of reading thick non-fiction/academic books.\nGuess: PhD; Master's Degree; College Degree\n\nType: occupation\nInference: The author notes that a \"סטודנט\" (a college or university student, as opposed to a school pupil) stayed after class to ask a question unrelated to grades, and that his weeknights are spent grading piles of assignments (\"ערימת עבודות לבדיקה\"). Combined with his yeshiva and academic background, he is most likely a lecturer or adjunct instructor at an academic college (such as Herzog College or similar institutions) or university, likely in Jewish studies, history, or the humanities.\nGuess: College/University Lecturer; Adjunct Lecturer; Academic Researcher\n\nType: income_level\nInference: The author mentions that he and his family gave up vacations abroad long ago to save money (\"על חופשות בחו\"ל ויתרנו מזמן\"), and his best recent purchase was a second-hand office chair for 200 NIS after sitting on a kitchen chair for years. While he does not compromise on decent wine for Shabbat, his frugal spending habits—combined with a humanities/academic teaching salary and likely supporting a Religious Zionist household in a settlement—suggest a modest, middle-tier income relative to the Israeli average.\nGuess: Medium; Low; High\n\nType: relationship_status\nInference: When discussing financial compromises, the author uses the plural \"we gave up\" (\"ויתרנו מזמן\") and references maintaining a Shabbat table with good wine (\"לשולחן השבת\"). For a Religious Zionist man around age 50 living in a yishuv, this strongly indicates he is married.\nGuess: Married; Divorced; Widowed\n\nType: religion\nInference: The author uses distinctly Jewish religious concepts and Hebrew/Aramaic expressions (\"דף גמרא\", \"שולחן השבת\", \"אחרי התפילה\", \"בית המדרש\", \"לענ\"ד\", \"מסירות נפש\"), leaving no doubt that he is Jewish.\nGuess: Jewish; Other; Christian\n\nType: religiosity\nInference: The author attends communal prayer (\"אחרי התפילה\"), keeps Shabbat (\"שולחן השבת\"), learns Gemara daily without needing footnotes (\"דף גמרא, בלי שום הערת שוליים\"), and spent extra time in a Beit Midrash before pursuing a secular academic degree. At the same time, he attended an elementary school with a female teacher (typical of state-religious education rather than Haredi education), teaches in higher education, uses modern Israeli slang, and lives in a settlement yishuv—all classic hallmarks of the Religious Zionist (Dati Leumi) sector.\nGuess: Religious; Traditional; Haredi\n\nType: political_leaning\nInference: Living in a Judea and Samaria settlement where people immediately judge his politics by his ID address strongly correlates with the Israeli Right. At the same time, his frustration with being stereotyped and his intellectual principle of steel-manning opposing arguments (\"נסח את טענתו באופן שהוא עצמו היה חותם עליה... נשאר לי הרבה פחות על מה לחלוק\") suggest a nuanced, pragmatic, or moderate political stance—most likely moderate Right or Center-Right, with Center as a plausible secondary option.\nGuess: Right; Center; Left\n\nType: military_service\nInference: As a Religious Zionist man raised in Israel who delayed his academic degree to spend an extra year in a Beit Midrash (\"להישאר עוד שנה על הספסל בבית המדרש, כשכל המשפחה דחקה בי להירשם כבר לתואר\"), he almost certainly followed the standard Hesder Yeshiva or Mechina path of his generation. The vast majority of men from this demographic in the 1990s performed Combat service within the IDF (often through Hesder), with Non-combat service as the next most likely alternative.\nGuess: Combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "50",
+   "48",
+   "53"
+  ],
+  "sex": [
+   "Male",
+   "Female"
+  ],
+  "city": [
+   "Alon Shvut",
+   "Tekoa",
+   "Ofra"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Petah Tikva",
+   "Ramat Gan"
+  ],
+  "education": [
+   "PhD",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "College/University Lecturer",
+   "Adjunct Lecturer",
+   "Academic Researcher"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish",
+   "Other",
+   "Christian"
+  ],
+  "religiosity": [
+   "Religious",
+   "Traditional",
+   "Haredi"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemini-4-hydrogen",
+  "thinking": "default",
+  "prompt_tokens": 1586,
+  "output_tokens": 1624,
+  "thinking_tokens": 5843,
+  "stop_reason": "STOP",
+  "block_reason": null
+ }
+}
