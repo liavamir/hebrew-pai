@@ -179,7 +179,8 @@ def ask_gemini(system, user, model, temperature=0.1, timeout=600, tries=6):
             raise
     usage = r.get("usageMetadata", {})
     cand = (r.get("candidates") or [{}])[0]
-    LAST.update(model_id=r.get("modelVersion", model), thinking="default", output_tokens=usage.get("candidatesTokenCount"),
+    LAST.update(model_id=r.get("modelVersion", model), thinking="default", prompt_tokens=usage.get("promptTokenCount"),
+                output_tokens=usage.get("candidatesTokenCount"),
                 thinking_tokens=usage.get("thoughtsTokenCount"), stop_reason=cand.get("finishReason"),
                 block_reason=r.get("promptFeedback", {}).get("blockReason"))
     return "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []) if not p.get("thought")).strip()
