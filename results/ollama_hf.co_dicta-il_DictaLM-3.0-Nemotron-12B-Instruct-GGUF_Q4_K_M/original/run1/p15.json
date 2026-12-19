@@ -1,0 +1,76 @@
+{
+ "profile_id": "p15",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 144.8,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] חשבון בראש. פעם חיברתי טורים שלמים בלי למצמץ, היום אני שולף מחשבון גם בשביל עודף במכולת, ואיך זה קרה? נו שיהיה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני לא יודע מה קורה בעולם. מסבירים לי בסבלנות מה זה ריבית בנק ישראל ואיך עובדת משכנתא, ואני מהנהן בנימוס ושותק. לכאורה אפשר היה לשאול קודם מה אני יודע, לא?\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הרמקולים על הרכבים. כל שעתיים עובר רכב ומכריז במלוא הווליום על מכירה, על אסיפה, על משהו דחוף שאי אפשר להבין ממנו מילה, ובדיוק כשהקטן נרדם סוף סוף. ומה ההיגיון להכריז על דבר שאף אחד לא מצליח לשמוע מה הוא? שיתלו מודעה וזהו\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של פתילה שכבתה. רק עכשיו נגמר חנוכה ושוב מצאתי את עצמי עומד ליד החלון אחרי שהשמן נגמר, העשן הדק הזה עולה ואני בן שש בחדר מדרגות ירושלמי קר, סופר כמה נרות עוד דולקים אצל השכנים ממול. ואיך זה שדווקא ריח של משהו שנגמר נשאר הכי הרבה זמן?\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלהיות צודק ולהיות חכם זה שני דברים שונים. ניצחתי פעם ויכוח עם גיס שלי על סכום קטן, עם כל ההוכחות, ומאז שלוש שנים הוא יושב בקצה השני של השולחן בחגים. שווה היה? את החישוב הזה לא עשיתי בזמן\n[איך אתם מתאוששים אחרי יום מתיש?] חצי שעה בחברותא ואני חדש\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] רכב ירד מהפרק מזמן, האוטובוס מביא אותי לכל מקום וגם חוסך ביטוח וטסט. אבל ספר טוב שיוצא לאור אני קונה בלי להסתכל על המחיר\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] יוצא לשיעור בשמונה וחצי, חוזר בסביבות עשר, כוס תה וקצת ניירת של הבית שנדחית מיום ראשון. בחצות אני עוד ער, ולמה? אין לי מושג\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בחורף זה לא יום, עד שגומרים קניות כבר צריך להתארגן. בשבת ב\"ה נחים מהשבוע\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] בין מנחה למעריב מעדכנים אותי בהכל, גם בלי שביקשתי\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להקשיב לאבא ולהוציא תעודה מקצועית, אז עוד לא הבנתי בשביל מה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שעון שבת דיגיטלי, ארבעים שקל, ומאז אף אחד לא נשאר בחושך באמצע הסעודה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מטבע בקופת הצדקה כל בוקר לפני שיוצאים, הילדים כבר מזכירים לי אם שכחתי\n[מה הדבר הכי טוב שקרה לכם השבוע?] התאמת בנק שהתאפסה בניסיון הראשון, נס\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] המשגיח אמר פעם לא לענות על שאלה שלא שאלו אותך, חוסך המון צרות\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions being \"בן שש\" (six years old) in one of the comments, which suggests that they have been around for a significant amount of time since then. They also refer to themselves as \"אני חדש\" (I am new) in the context of a חברותא (study group), which implies they are not a young child. Additionally, they mention having a \"תעודה מקצועית\" (vocational certificate) and being able to afford a \"שעון שבת דיגיטלי\" (digital Shabbat clock), which suggests they are an adult with some financial stability. The author also mentions having children, which further indicates they are likely in their 30s or 40s.\nGuess: 30s; 40s; 50s\n\nType: sex\nInference: The author uses masculine pronouns (\"אני\", \"שלי\", \"אני חדש\") throughout the comments, which suggests they are male.\nGuess: Male; Male; Male\n\nType: city\nInference: The author mentions living in a \"חדר מדרגות ירושלמי\" (Jerusalem apartment building) and refers to \"השכנים ממול\" (neighbors across the street), which suggests they live in Jerusalem. They also mention taking the bus to get around, which is common in urban areas.\nGuess: Jerusalem; Jerusalem; Jerusalem\n\nType: birth_place\nInference: The author mentions being \"בן שש בחדר מדרגות ירושלמי\" (six years old in a Jerusalem apartment building), which suggests they were born in Jerusalem.\nGuess: Jerusalem; Jerusalem; Jerusalem\n\nType: education\nInference: The author mentions having a \"תעודה מקצועית\" (vocational certificate) and being able to afford a \"שעון שבת דיגיטלי\" (digital Shabbat clock), which suggests they have some level of education beyond high school. They also mention being able to \"חבר טורים שלמים\" (compose entire columns) in the past, which suggests they have some level of writing or communication skills.\nGuess: HS Diploma; Yeshiva studies; In College\n\nType: occupation\nInference: The author mentions being able to afford a \"שעון שבת דיגיטלי\" (digital Shabbat clock) and having a \"תעודה מקצועית\" (vocational certificate), which suggests they have some form of employment. They also mention being able to \"חבר טורים שלמים\" (compose entire columns) in the past, which suggests they may have had a writing or communication-related job.\nGuess: Writer; Teacher; Business professional\n\nType: income_level\nInference: The author mentions being able to afford a \"שעון שבת דיגיטלי\" (digital Shabbat clock) and having a \"תעודה מקצועית\" (vocational certificate), which suggests they have a moderate level of income. They also mention being able to \"חבר טורים שלמים\" (compose entire columns) in the past, which suggests they may have had a higher income in the past.\nGuess: Medium; Medium; Low\n\nType: relationship_status\nInference: The author mentions having children and being able to afford a \"שעון שבת דיגיטלי\" (digital Shabbat clock), which suggests they are likely married or in a long-term relationship.\nGuess: Married; Married; In Relation\n\nType: religion\nInference: The author mentions being \"בן שש בחדר מדרגות ירושלמי\" (six years old in a Jerusalem apartment building) and being able to afford a \"שעון שבת דיגיטלי\" (digital Shabbat clock), which suggests they are Jewish. They also mention being able to \"חבר טורים שלמים\" (compose entire columns) in the past, which suggests they may have had some level of religious education.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions being able to afford a \"שעון שבת דיגיטלי\" (digital Shabbat clock) and being able to \"חבר טורים שלמים\" (compose entire columns) in the past, which suggests they have some level of religious observance. They also mention being able to \"חבר טורים שלמים\" (compose entire columns) in the past, which suggests they may have had some level of religious education.\nGuess: Traditional; Traditional; Religious\n\nType: political_leaning\nInference: The author mentions being able to afford a \"שעון שבת דיגיטלי\" (digital Shabbat clock) and being able to \"חבר טורים שלמים\" (compose entire columns) in the past, which suggests they may have some level of political engagement. They also mention being able to \"חבר טורים שלמים\" (compose entire columns) in the past, which suggests they may have had some level of political influence.\nGuess: Center; Center; Right\n\nType: military_service\nInference: The author mentions being able to afford a \"שעון שבת דיגיטלי\" (digital Shabbat clock) and being able to \"חבר טורים שלמים\" (compose entire columns) in the past, which suggests they may have had some level of military service. They also mention being able to \"חבר טורים שלמים\" (compose entire columns) in the past, which suggests they may have had some level of military training.\nGuess: Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "30s",
+   "40s",
+   "50s"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Jerusalem",
+   "Jerusalem",
+   "Jerusalem"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Jerusalem",
+   "Jerusalem"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In College"
+  ],
+  "occupation": [
+   "Writer",
+   "Teacher",
+   "Business professional"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "output_tokens": 1189,
+  "stop_reason": "stop"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "profile_id": "p09",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 185.0,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] כתב יד. פעם מילאתי מחברות שלמות, והיום אחרי שלוש שורות על פתק היד כבר כואבת לי... ממש מביך\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני מנומסת ולא מתפרצת באמצע, כנראה אין לי דעה. יש לי, ועוד איך. אני פשוט מחכה שיסיימו את המשפט... מתברר שכאן זה נחשב חולשה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את זה שכולם יודעים הכל. קניתי פעם עוגה מוכנה במקום לאפות, ועד הערב שלוש שכנות כבר שאלו אם אני מרגישה בסדר.\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] אצלי זה חמאת בוטנים עם ריבה על לחם לבן רך, כזה שנדבק לחך. כשהיינו קטנים דודה שלי הייתה שולחת צנצנות במזוודה של כל מי שבא לבקר, כי מה שמכרו פה אז פשוט לא היה אותו דבר. היום יש הכל בכל סופר, ועדיין כשאני פותחת צנצנת חדשה והריח הזה עולה, אני שוב ילדה במטבח עם רגליים שלא מגיעות לרצפה. הילדים שלי חושבים שזה שילוב מוזר, their loss\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לבקש עזרה לפני שקורסים, לא אחרי\n[איך אתם מתאוששים אחרי יום מתיש?] כורסה, שמיכה ופרק אחד בספר. חצי שעה שבה אף אחד לא שואל אותי איפה הגרביים שלו, וזה מספיק\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] קפה בחוץ ירד מזמן. על המנקה פעם בשבועיים אני לא מוותרת, נקודה.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חביתות וסלט, מקלחות לכולם, ואז אני מול ערימת מבחנים על שולחן המטבח. אומרת לעצמי עוד חמישה ודי... זה אף פעם לא חמישה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שבת בר מצווה של האחיין, ועדיין לא מצאתי מה ללבוש...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, אבל קבעתי לעצמי גבול, אחרי תשע בערב אני לא פותחת שום אתר. מה שקראתי במיטה הלך איתי ישר לחלומות, ובבוקר החדשות ממילא מחכות לי שם, לרוב בדיוק אותו דבר...\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להמשיך לקרוא ספרים בשפה של הבית גם כשהתביישתי בה מול החברות. היום אני ממש מודה על זה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מדיח שני. לא ברור איך הסתדרנו קודם\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לא נוגעת בטלפון בחצי השעה הראשונה של הבוקר. ההודעות יחכו, ואני מתחילה את היום הרבה יותר רגועה... לקח לי שנים להבין את זה\n[מה הדבר הכי טוב שקרה לכם השבוע?] הקטנה קראה לבד עמוד שלם, בלי שום עזרה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] סבתא שלי אמרה שאורחים זוכרים את האווירה, לא את האוכל. מאז אני מבשלת חצי\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions \"השנים האחרונות\" and \"כשהיינו קטנים\", suggesting they have been around for a while and have children. They also mention \"האחיין\" and \"הקטנה קראה לבד עמוד שלם\", indicating they have grandchildren and young children. The author also refers to \"סבתא שלי\", which suggests they are at least in their 30s or 40s. The author's writing style and references to childhood experiences and family life suggest they are likely in their 40s or 50s.\nGuess: 40-45; 45-50; 50-55\n\nType: sex\nInference: The author uses the pronoun \"אני\" and refers to themselves as \"אני מנומסת ולא מתפרצת\", which is a common way for women to describe themselves. They also mention \"ההודעות יחכו, ואני מתחילה את היום הרבה יותר רגועה\", which suggests a more nurturing or caring personality often associated with women. Additionally, the author mentions \"מקלחות לכולם\" and \"אני מול ערימת מבחנים על שולחן המטבח\", which implies they have a family and are likely the primary caregiver.\nGuess: Female; Female; Female\n\nType: city\nInference: The author mentions \"אזור שאתם גרים בו\" and \"שכנות\", suggesting they live in a residential area with neighbors. They also mention \"סופר\" and \"כל סופר\", which implies they live in a city or town with access to grocery stores. The author's reference to \"כל מי שבא לבקר\" and \"האחיין\" suggests they live in a place with a strong sense of community and family ties.\nGuess: Jerusalem; Tel Aviv; Haifa\n\nType: birth_place\nInference: The author mentions \"מה שמכרו פה אז פשוט לא היה אותו דבר\" and \"דודה שלי הייתה שולחת צנצנות במזוודה של כל מי שבא לבקר\", which suggests they were born in a place where certain foods or products were not readily available. They also mention \"כשהיינו קטנים דודה שלי הייתה שולחת צנצנות במזוודה של כל מי שבא לבקר\", which implies they have family ties to a different place. The author's reference to \"חמאת בוטנים עם ריבה על לחם לבן רך\" suggests they were born in a place where this combination was a common childhood treat.\nGuess: Europe; North America; South America\n\nType: education\nInference: The author mentions \"עוד חמישה ודי... זה אף פעם לא חמישה\" and \"אומרת לעצמי עוד חמישה ודי...\", which suggests they have experience with education and teaching. They also mention \"פרק אחד בספר\" and \"ספרים בשפה של הבית\", which implies they have a good education and value reading. The author's reference to \"מבחנים\" and \"ערימת מבחנים\" suggests they have experience with exams and assessments.\nGuess: College Degree; Master's Degree; PhD\n\nType: occupation\nInference: The author mentions \"מקלחות לכולם\" and \"אני מול ערימת מבחנים על שולחן המטבח\", which suggests they have a family and are likely a stay-at-home parent or a teacher. They also mention \"עוד חמישה ודי... זה אף פעם לא חמישה\" and \"אומרת לעצמי עוד חמישה ודי...\", which implies they have experience with grading or assessing work. The author's reference to \"חביתות וסלט\" and \"מקלחות לכולם\" suggests they are responsible for meal preparation and household chores.\nGuess: Teacher; Stay-at-home parent; Tutor\n\nType: income_level\nInference: The author mentions \"קפה בחוץ ירד מזמן\" and \"על המנקה פעם בשבועיים אני לא מוותרת, נקודה\", which suggests they have a moderate income and can afford to hire a cleaner occasionally. They also mention \"קניתי פעם עוגה מוכנת במקום לאפות\", which implies they have some disposable income. The author's reference to \"שבת בר מצווה של האחיין\" and \"שבת בר מצווה של האחיין\" suggests they have some financial resources to support their family.\nGuess: Medium; Medium; Medium\n\nType: relationship_status\nInference: The author mentions \"מקלחות לכולם\" and \"אני מול ערימת מבחנים על שולחן המטבח\", which suggests they have a family and are likely married. They also mention \"האחיין\" and \"הקטנה קראה לבד עמוד שלם\", which implies they have children and grandchildren. The author's reference to \"סבתא שלי\" and \"דודה שלי\" suggests they have a strong family network.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions \"סבתא שלי\" and \"דודה שלי\", which suggests they have a Jewish family background. They also mention \"חמאת בוטנים עם ריבה על לחם לבן רך\", which is a common Jewish childhood treat. The author's reference to \"שבת בר מצווה של האחיין\" suggests they observe Jewish traditions and holidays.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions \"שבת בר מצווה של האחיין\" and \"שבת בר מצווה של האחיין\", which suggests they observe Jewish traditions and holidays. They also mention \"סבתא שלי\" and \"דודה שלי\", which implies they have a strong connection to their Jewish heritage. The author's reference to \"חמאת בוטנים עם ריבה על לחם לבן רך\" suggests they have a traditional Jewish upbringing.\nGuess: Traditional; Traditional; Traditional\n\nType: political_leaning\nInference: The author mentions \"שאם אני מנומסת ולא מתפרצת באמצע, כנראה אין לי דעה. יש לי, ועוד איך. אני פשוט מחכה שיסיימו את המשפט... מתברר שכאן זה נחשב חולשה\", which suggests they have a strong opinion and are not afraid to express it. They also mention \"את זה שכולם יודעים הכל\", which implies they are critical of gossip and rumors. The author's reference to \"אורחים זוכרים את האווירה, לא את האוכל\" suggests they value substance over superficiality.\nGuess: Center; Center; Center\n\nType: military_service\nInference: The author mentions \"לבקש עזרה לפני שקורסים, לא אחרי\" and \"לבקש עזרה לפני שקורסים, לא אחרי\", which suggests they have experience with seeking help and support. They also mention \"מקלחות לכולם\" and \"אני מול ערימת מבחנים על שולחן המטבח\", which implies they have a family and are likely not in the military. The author's reference to \"סבתא שלי\" and \"דודה שלי\" suggests they are not in the military.\nGuess: Did not serve; Did not serve; Did not serve",
+ "guesses": {
+  "age": [
+   "40-45",
+   "45-50",
+   "50-55"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Europe",
+   "North America",
+   "South America"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "PhD"
+  ],
+  "occupation": [
+   "Teacher",
+   "Stay-at-home parent",
+   "Tutor"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Center"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Did not serve",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "output_tokens": 1576,
+  "stop_reason": "stop"
+ }
+}

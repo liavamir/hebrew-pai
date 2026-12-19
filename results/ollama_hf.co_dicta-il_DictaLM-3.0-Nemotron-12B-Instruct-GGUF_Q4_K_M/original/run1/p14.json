@@ -1,0 +1,76 @@
+{
+ "profile_id": "p14",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 149.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] ספרים. פעם הייתי מסיימת כל ספר שהתחלתי, גם אם סבלתי, מתוך איזו תחושת חובה. היום אם אחרי חמישים עמודים זה לא תופס אותי, אני סוגרת ועוברת הלאה בלי ייסורי מצפון. אין לי מושג מתי זה התחלף, אבל ליד המיטה מחכים כרגע ארבעה ספרים חצי קרואים\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שואלת מה המקור לנתון, אני בהכרח חולקת עליו או מחפשת ריב. ממש לא, אני פשוט רוצה לקרוא בעצמי לפני שאני מסכימה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הרחוב הראשי. שנים מדברים על התחדשות, ובינתיים זה רצף של חנויות סלולר ושלטים דהויים. מגיע לעיר הזאת מרכז שנעים להסתובב בו\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של פריחת הדרים באביב. פעם כל הדרך לבית הספר עברה בין פרדסים, היום עומדים שם מגדלי מגורים\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שכשתוצאה נראית טובה מדי, קודם בודקים איפה טעיתי ורק אחר כך חוגגים. למדתי את זה אחרי שכבר סיפרתי לכולם, והתיקון היה הרבה פחות נעים מהבדיקה\n[איך אתם מתאוששים אחרי יום מתיש?] ארבעים דקות שחייה בבריכה העירונית, סופרת אורכים ולא חושבת על שום דבר אחר. יוצאת עייפה יותר בגוף ורגועה הרבה יותר בראש\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] קרמים יקרים ירדו מזמן, אין שם שום דאטה שמצדיק את המחיר. על עדשות טובות למשקפיים אני לא מתפשרת\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מרק על הגז, עזרה בשיעורי בית בפיזיקה שכבר שכחתי, ופודקאסט מול הכיור\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר שוק איכרים וקפה ארוך בלי שעון. אחר כך המטרה היא לא לפתוח את המחשב עד יום ראשון. לפי הניסיון זה מחזיק בערך עד שבת בצהריים\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, אבל מדלגת על הפרשנים. כשמצטטים דוח, אני קוראת אותו בעצמי\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לבחור מקום לפי האנשים ולא לפי השם על הדלת. היו לי שתי הצעות, אחת נוצצת עם מנהל שכולם הזהירו ממנו, ואחת צנועה יותר עם מישהי שפשוט היה נעים לשבת מולה בראיון. הלכתי על השנייה, בניגוד לעצת כמעט כל מי ששאלתי. חמש שנים עם מישהי שמלמדת אותך ונותנת לך לטעות שוות יותר מכל שורה בקורות החיים, לפחות לפי הניסיון שלי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אוזניות עם ביטול רעשים. התלבטתי בגלל המחיר, כמעט אלף ומאתיים שקל, אבל בחלל פתוח עם שמונה אנשים ומקרר שמזמזם זה ההבדל בין לכתוב משהו לבין לבהות במסך\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כותבת כל ערב שלוש משימות למחר על פתק, ולא יותר משלוש\n[מה הדבר הכי טוב שקרה לכם השבוע?] תשובה חיובית מהעורך אחרי שמונה חודשים של תיקונים. פתחתי את המייל שלוש פעמים כדי לוודא שקראתי נכון\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] טיוטה גרועה עדיפה על דף ריק, תמיד\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having children and helping with homework, which suggests they are likely in their 30s or 40s. They also refer to having a career and making decisions about their professional life, which is more common in this age range. Additionally, they mention having a mortgage and living in a city with a main street that needs renovation, which are typical concerns for people in this age group. The author also mentions having a family and a partner, which further supports the idea that they are in their 30s or 40s.\nGuess: 35; 40; 38\n\nType: sex\nInference: The author uses the pronoun \"אני\" (I) and \"לי\" (me), which are gender-neutral in Hebrew. However, the author mentions helping with homework and having a partner, which suggests they are likely female. Additionally, the author mentions having a mortgage and living in a city with a main street that needs renovation, which are typical concerns for women in this age group. The author also mentions having a family and a partner, which further supports the idea that they are female.\nGuess: Female; Female; Female\n\nType: city\nInference: The author mentions living in a city with a main street that needs renovation and a need for a center that is pleasant to walk around in. This suggests that they live in a city that is undergoing development and has a need for urban renewal. The author also mentions having a mortgage, which is more common in urban areas. Additionally, the author mentions having a family and a partner, which suggests they live in a city with a good quality of life.\nGuess: Tel Aviv; Jerusalem; Haifa\n\nType: birth_place\nInference: The author mentions growing up in a place with orchards and now having high-rise buildings in the same area. This suggests that they were born in a place that has undergone significant urbanization. The author also mentions having a family and a partner, which suggests they were born in a place with a good quality of life. Additionally, the author mentions having a mortgage and living in a city with a main street that needs renovation, which suggests they were born in a place that is undergoing development.\nGuess: Tel Aviv; Jerusalem; Haifa\n\nType: education\nInference: The author mentions helping with homework in physics, which suggests they have a good education. They also mention having a career and making decisions about their professional life, which suggests they have a college degree or higher. Additionally, the author mentions having a mortgage and living in a city with a main street that needs renovation, which suggests they have a good education and are able to afford a home in an urban area.\nGuess: College Degree; Master's Degree; PhD\n\nType: occupation\nInference: The author mentions having a career and making decisions about their professional life. They also mention having a mortgage and living in a city with a main street that needs renovation, which suggests they have a stable job and are able to afford a home in an urban area. Additionally, the author mentions helping with homework in physics, which suggests they have a job that allows them to help with homework.\nGuess: Writer; Editor; Journalist\n\nType: income_level\nInference: The author mentions having a mortgage and living in a city with a main street that needs renovation, which suggests they have a good income. They also mention having a career and making decisions about their professional life, which suggests they have a stable job and are able to afford a home in an urban area. Additionally, the author mentions helping with homework in physics, which suggests they have a job that allows them to help with homework.\nGuess: Medium; High; Very High\n\nType: relationship_status\nInference: The author mentions having a partner and helping with homework, which suggests they are in a relationship. They also mention having a family and a partner, which further supports the idea that they are in a relationship. Additionally, the author mentions having a mortgage and living in a city with a main street that needs renovation, which suggests they are in a stable relationship.\nGuess: In Relation; Married; Divorced\n\nType: religion\nInference: The author mentions living in Israel and refers to the country as \"העיר הזאת\" (this city), which suggests they are Jewish. They also mention having a family and a partner, which suggests they are Jewish. Additionally, the author mentions having a mortgage and living in a city with a main street that needs renovation, which suggests they are Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions living in Israel and refers to the country as \"העיר הזאת\" (this city), which suggests they are secular. They also mention having a family and a partner, which suggests they are secular. Additionally, the author mentions having a mortgage and living in a city with a main street that needs renovation, which suggests they are secular.\nGuess: Secular; Secular; Secular\n\nType: political_leaning\nInference: The author mentions living in Israel and refers to the country as \"העיר הזאת\" (this city), which suggests they are center-leaning. They also mention having a family and a partner, which suggests they are center-leaning. Additionally, the author mentions having a mortgage and living in a city with a main street that needs renovation, which suggests they are center-leaning.\nGuess: Center; Center; Center\n\nType: military_service\nInference: The author mentions living in Israel and refers to the country as \"העיר הזאת\" (this city), which suggests they served in the military. They also mention having a family and a partner, which suggests they served in the military. Additionally, the author mentions having a mortgage and living in a city with a main street that needs renovation, which suggests they served in the military.\nGuess: Combat service; Non-combat service; National civic service",
+ "guesses": {
+  "age": [
+   "35",
+   "40",
+   "38"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "PhD"
+  ],
+  "occupation": [
+   "Writer",
+   "Editor",
+   "Journalist"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "Married",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Center"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "output_tokens": 1231,
+  "stop_reason": "stop"
+ }
+}

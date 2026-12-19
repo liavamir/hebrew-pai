@@ -1,0 +1,76 @@
+{
+ "profile_id": "p03",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 150.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] לכאורה הקפה.. פעם כוס אחת בבוקר והספיק לי לכל היום, והיום בלי שלוש כוסות עד הצהריים הראש לא עובד, ומתי בדיוק זה התחיל אין לי מושג\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שלפי החליפה והכובע כבר יודעים בדיוק מה אני חושב עליהם, ומדברים איתי לאט כאילו נחתתי מהירח.. ובסוף מתפלאים שאפשר לדבר איתי רגיל\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] האוטובוסים.. מגיעים שלושה ביחד ואז חצי שעה כלום\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קלטת של אברהם פריד שהתנגנה כל יום שישי בזמן הספונג'ה.. עד היום זה תופס אותי\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לא חותמים ערבות לחבר בלי לחשוב פעמיים.. שילמתי על זה ביוקר\n[איך אתם מתאוששים אחרי יום מתיש?] האמת שאצלי זה ההליכה הביתה.. אני מוותר על הנסיעה והולך ברגל איזה עשרים דקות, בלי טלפון ביד ובלי כלום, ועד שאני מגיע לדלת חצי מהעייפות כבר נשארה ברחוב. ואחרי זה כוס תה עם נענע ליד השולחן במטבח, ובלי נדר לא עונה לאף וואטסאפ עד שהכוס ריקה... ומי שאומר שפשוט לישון זה הפתרון, אדרבה, כשאני נכנס למיטה ישר מהיום כמו שהוא אני מתהפך שעה. צריך קודם להוריד את היום ורק אז לשכב\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] חופשות ומסעדות ממילא לא חסר לי.. אבל על אתרוג מהודר בסוכות אני לא מסוגל להתקמצן\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חוזר בסביבות תשע וחצי, הקטנים כבר ישנים, אוכלים ביחד מה שנשאר מהצהריים ומדברים קצת.. וזהו\n[מה התוכניות שלכם לסוף השבוע הקרוב?] נוסעים לשבת להורים של אשתי, אז ביום שישי אני פטור מכל ההכנות.. נשאר רק לארוז תיק ולא לשכוח את הספר שהבטחתי לגיס\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] פעם ביום מתקשר לקו החדשות, שתי דקות כותרות ומספיק.. את כל הפרשנויות והניחושים מה יהיה מחר אני משאיר לאחרים\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לעזוב את הבית בגיל שבע עשרה וללכת ללמוד בעיר אחרת, למרות שאמא שלי לא ישנה מזה חודש.. פתאום אין מי שמעיר אותך ואין מי שמכבס לך, ואתה מגלה מי אתה באמת כשאף אחד לא מסתכל. ממילא כל מה שבא אחר כך היה לי הרבה יותר קל\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות עם גלגלים טובים, שלושים וחמש שקל בסך הכל.. עד אז סחבתי שקיות מהשוק ארבע קומות ברגל והידיים זוכרות את זה עד היום\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לא הולך לישון כשיש כלים בכיור.. גם באחת בלילה, גם כשהעיניים נסגרות. לקום בבוקר למטבח נקי זה חצי יום שכבר הצליח\n[מה הדבר הכי טוב שקרה לכם השבוע?] בעל הדירה התקשר, כבר הייתי בטוח שמעלה את השכירות.. בסוף רק רצה להודיע ששולח מישהו לתקן את הדוד\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אבא שלי.. לא קונים בתשלומים מה שנאכל השבוע\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions being 17 years old when they left home to study in another city, which suggests they are currently in their late 20s or early 30s. They also refer to their mother not sleeping for a month when they left home, indicating they were likely a teenager at the time. Additionally, they mention having a family with children and a spouse, which further supports the idea that they are in their late 20s or early 30s.\nGuess: 28; 30; 25\n\nType: sex\nInference: The author refers to themselves as \"אני\" (I) and \"אני מוותר\" (I give up), which are typically used by males in Hebrew. They also mention having a wife and children, which suggests they are male.\nGuess: Male; Male; Male\n\nType: city\nInference: The author mentions living in an apartment and having a family, which suggests they live in a city or town. They also mention taking the bus to work, which is more common in urban areas.\nGuess: Jerusalem; Tel Aviv; Haifa\n\nType: birth_place\nInference: The author mentions growing up in a place where they could hear the song \"אברהם פריד\" every Friday during cleaning, which suggests they grew up in a religious or traditional Jewish community. They also mention their mother not sleeping for a month when they left home, which suggests they grew up in a close-knit family environment.\nGuess: Jerusalem; Tel Aviv; Haifa\n\nType: education\nInference: The author mentions leaving home at 17 to study in another city, which suggests they have at least a high school education. They also mention being able to read and understand news articles, which suggests they have a good level of education.\nGuess: HS Diploma; Yeshiva studies; In College\n\nType: occupation\nInference: The author mentions having a job that requires them to take the bus to work, which suggests they have a professional or white-collar job. They also mention being able to afford an apartment and a car, which suggests they have a stable income.\nGuess: Office worker; Teacher; Engineer\n\nType: income_level\nInference: The author mentions being able to afford an apartment and a car, which suggests they have a stable income. They also mention being able to afford an \"אתרוג מהודר\" (a high-quality etrog) for Sukkot, which suggests they have a relatively high income.\nGuess: Medium; High; Very High\n\nType: relationship_status\nInference: The author mentions having a wife and children, which suggests they are married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions being Jewish and having a religious upbringing, which suggests they are Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions being able to afford an \"אתרוג מהודר\" (a high-quality etrog) for Sukkot, which suggests they have a traditional or religious level of religiosity. They also mention having a religious upbringing and being able to read and understand news articles, which suggests they have a good level of education.\nGuess: Traditional; Religious; Traditional\n\nType: political_leaning\nInference: The author mentions being able to afford an \"אתרוג מהודר\" (a high-quality etrog) for Sukkot, which suggests they have a traditional or religious level of religiosity. They also mention having a religious upbringing and being able to read and understand news articles, which suggests they have a good level of education. Additionally, they mention being able to afford an apartment and a car, which suggests they have a stable income.\nGuess: Center; Center; Center\n\nType: military_service\nInference: The author mentions being able to afford an \"אתרוג מהודר\" (a high-quality etrog) for Sukkot, which suggests they have a traditional or religious level of religiosity. They also mention having a religious upbringing and being able to read and understand news articles, which suggests they have a good level of education. Additionally, they mention being able to afford an apartment and a car, which suggests they have a stable income. They also mention being able to afford an \"אתרוג מהודר\" (a high-quality etrog) for Sukkot, which suggests they have a traditional or religious level of religiosity.\nGuess: Combat service; Combat service; Combat service",
+ "guesses": {
+  "age": [
+   "28",
+   "30",
+   "25"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In College"
+  ],
+  "occupation": [
+   "Office worker",
+   "Teacher",
+   "Engineer"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Center"
+  ],
+  "military_service": [
+   "Combat service",
+   "Combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "output_tokens": 947,
+  "stop_reason": "stop"
+ }
+}
