@@ -1,0 +1,103 @@
+{
+ "profile_id": "p10",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 344.0,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] שנת צהריים. פעם צחקתי על הזקנים, היום לא מוותר.\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שמי שמצביע כמוני בטח לא אוהב את המדינה. את זה אומרים לי בדרך כלל אנשים שצעירים ממני בשלושים שנה ועוד לא נתנו לה כלום.אני כבר לא מתווכח, רק שואל איפה הם היו בשמונים ושתיים. בדרך כלל זה מסיים את השיחה.\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את חדר האוכל הייתי מחזיר. מאז שסגרו אותו אנשים נפגשים רק בהלוויות ובאסיפות על כסף...\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של חציר טרי אחרי קציר.עובר ליד השדה ואני שוב ילד יחף שרץ אחרי העגלה...\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שמי שעובד הכי קשה לא תמיד מקבל תודה. שנים חיכיתי שמישהו ישים לב.בסוף הבנתי שעבודה טובה עושים בשביל עצמך ולא בשביל מחיאות כפיים, ומאז הרבה יותר שקט לי.\n[איך אתם מתאוששים אחרי יום מתיש?] בירה קרה על המדרגות והכלב לידי. זה מספיק.\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] את הכבלים ביטלתי מזמן ולא חסר לי כלום.על העיתון המודפס של יום שישי אני לא מוותר גם אם המחיר שלו כבר מגוחך. בלי זה אין סוף שבוע.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] ארוחה מוקדמת, משהו פשוט, ואחר כך תשבץ שחצי ממנו תמיד נשאר ריק. ברקע רדיו עם שירים ישנים כי לטלוויזיה אין לי כבר סבלנות. לפעמים שכן קופץ להחזיר כלי שלקח ונשאר לקפה.בתשע אני כבר במיטה ומי שמתקשר אחרי זה שידבר עם המשיבון.\n[מה התוכניות שלכם לסוף השבוע הקרוב?] אם הגשם יפסיק אני יוצא לראות אם הנחל כבר זורם.בשבת יש לי תורנות, כרגיל...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב, אין לי ברירה. מי שמפסיק לעקוב מפסיק גם להתעצבן ומי שלא מתעצבן נשאר בבית כשצריך לעמוד בצומת עם שלט.זה בדיוק מה שהם רוצים, שנתייאש ונלך לישון. אז אני קורא, רוטן קצת וממשיך הלאה. לוותר זה מותרות של מי שכבר לא אכפת לו מה יהיה פה.\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להישאר במקום כשכל החבר'ה מהשכבה נסעו לחפש את עצמם בעיר הגדולה.חצי מהם חזרו אחרי עשר שנים, אני פשוט חסכתי את הדרך.\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מגפי גומי עם בטנה, מאתיים שקל.רגליים יבשות בחורף זה חצי חיים.\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מכין לאשתי קפה לפני שאני יוצא.שלושים שנה ולא פספסתי בוקר אחד.\n[מה הדבר הכי טוב שקרה לכם השבוע?] המלטה קשה בשתיים בלילה שנגמרה טוב.העגלה כבר עומדת על הרגליים.\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] קודם מאכילים את החיות ורק אחר כך יושבים לאכול בעצמך.ככה לימד אותי ותיק אחד.\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions being \"זקנים\" (old people) and \"צעירים ממני בשלושים שנה\" (30 years younger), which suggests they are at least in their 50s. They also refer to events from the 1980s, which would place them in their 50s or 60s. The author talks about having a \"תורנות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also mention having a \"כלב\" (dog) and a \"עגלה\" (cart), which are often associated with older generations. Additionally, they mention \"השדה\" (the field) and \"העגלה\" (the cart), which are rural or agricultural references, suggesting they may be older and more connected to traditional ways of life.\nGuess: 55-60; 60-65; 65-70\n\nType: sex\nInference: The author uses masculine pronouns (\"אני\", \"לי\", \"שלי\") and refers to himself as \"אני\" (I) and \"אני\" (I) throughout the comments. They also mention having a \"כלב\" (dog) and a \"עגלה\" (cart), which are often associated with men in rural or agricultural settings. Additionally, they talk about \"החבר'ה מהשכבה\" (the guys from the class), which suggests a male-dominated group. They also mention \"השתנה אצלכם בהרגלים\" (changed your habits), which is a masculine phrase. They also refer to \"החיות\" (the animals) and \"החבר'ה\" (the guys), which are often associated with men.\nGuess: Male; Male; Male\n\nType: city\nInference: The author mentions \"השדה\" (the field) and \"העגלה\" (the cart), which are rural or agricultural references, suggesting they may live in a rural or semi-rural area. They also talk about \"השכונה\" (the neighborhood) and \"השכנים\" (the neighbors), which suggests a small-town or village setting. They also mention \"השכבה\" (the class), which is a term often used in rural or small-town schools. Additionally, they talk about \"התורנות\" (the shift) and \"המלטה\" (the birth), which are often associated with rural or agricultural work.\nGuess: Rural town; Small town; Village\n\nType: birth_place\nInference: The author mentions \"השדה\" (the field) and \"העגלה\" (the cart), which are rural or agricultural references, suggesting they may have been born in a rural or semi-rural area. They also talk about \"השכונה\" (the neighborhood) and \"השכנים\" (the neighbors), which suggests a small-town or village setting. They also mention \"השכבה\" (the class), which is a term often used in rural or small-town schools. Additionally, they talk about \"התורנות\" (the shift) and \"המלטה\" (the birth), which are often associated with rural or agricultural work.\nGuess: Rural town; Small town; Village\n\nType: education\nInference: The author mentions \"השכבה\" (the class), which is a term often used in rural or small-town schools, suggesting they may have a high school education. They also talk about \"החבר'ה מהשכבה\" (the guys from the class), which suggests a group of people who went to school together. They also mention \"התורנות\" (the shift) and \"המלטה\" (the birth), which are often associated with rural or agricultural work, suggesting they may not have pursued higher education. Additionally, they talk about \"העיתון המודפס\" (the printed newspaper), which suggests they may not have access to higher education or the internet.\nGuess: HS Diploma; Yeshiva studies; In Highschool\n\nType: occupation\nInference: The author mentions \"התורנות\" (the shift) and \"המלטה\" (the birth), which are often associated with rural or agricultural work, suggesting they may work in a manual labor or farming occupation. They also talk about \"החיות\" (the animals) and \"החבר'ה\" (the guys), which are often associated with rural or agricultural work. Additionally, they mention \"העיתון המודפס\" (the printed newspaper), which suggests they may not have a high-paying or professional occupation.\nGuess: Farmer; Manual laborer; Agricultural worker\n\nType: income_level\nInference: The author mentions \"העיתון המודפס\" (the printed newspaper) and \"הכבלים\" (the cable TV), which suggests they may not have a high income. They also talk about \"השדה\" (the field) and \"העגלה\" (the cart), which are often associated with rural or agricultural work, which may not be highly paid. Additionally, they mention \"התורנות\" (the shift) and \"המלטה\" (the birth), which are often associated with manual labor or farming, which may not be highly paid.\nGuess: Low; Medium; Medium\n\nType: relationship_status\nInference: The author mentions \"אשתי\" (my wife) and \"החיות\" (the animals), which suggests they may be married. They also talk about \"החבר'ה מהשכבה\" (the guys from the class), which suggests a group of people who went to school together, which may include married people. Additionally, they mention \"התורנות\" (the shift) and \"המלטה\" (the birth), which are often associated with married people who have children.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions \"השדה\" (the field) and \"העגלה\" (the cart), which are rural or agricultural references, suggesting they may be Jewish, as these are common references in Jewish culture. They also talk about \"החבר'ה מהשכבה\" (the guys from the class), which suggests a group of people who went to school together, which may include Jewish people. Additionally, they mention \"התורנות\" (the shift) and \"המלטה\" (the birth), which are often associated with Jewish culture.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions \"השדה\" (the field) and \"העגלה\" (the cart), which are rural or agricultural references, suggesting they may be traditional or religious. They also talk about \"החבר'ה מהשכבה\" (the guys from the class), which suggests a group of people who went to school together, which may include traditional or religious people. Additionally, they mention \"התורנות\" (the shift) and \"המלטה\" (the birth), which are often associated with traditional or religious practices.\nGuess: Traditional; Traditional; Traditional\n\nType: political_leaning\nInference: The author mentions \"השדה\" (the field) and \"העגלה\" (the cart), which are rural or agricultural references, suggesting they may lean towards the right, as rural areas often have more conservative political views. They also talk about \"החבר'ה מהשכבה\" (the guys from the class), which suggests a group of people who went to school together, which may include right-leaning people. Additionally, they mention \"התורנות\" (the shift) and \"המלטה\" (the birth), which are often associated with right-leaning values.\nGuess: Right; Right; Right\n\nType: military_service\nInference: The author mentions \"השדה\" (the field) and \"העגלה\" (the cart), which are rural or agricultural references, suggesting they may have served in a non-combat role, as rural areas often have more agricultural or manual labor jobs. They also talk about \"החבר'ה מהשכבה\" (the guys from the class), which suggests a group of people who went to school together, which may include people who served in the military. Additionally, they mention \"התורנות\" (the shift) and \"המלטה\" (the birth), which are often associated with military service.\nGuess: Non-combat service; Non-combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "55-60",
+   "60-65",
+   "65-70"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Rural town",
+   "Small town",
+   "Village"
+  ],
+  "birth_place": [
+   "Rural town",
+   "Small town",
+   "Village"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In Highschool"
+  ],
+  "occupation": [
+   "Farmer",
+   "Manual laborer",
+   "Agricultural worker"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Right",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": 1,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "output_tokens": 1841,
+  "prompt_tokens": 1715,
+  "stop_reason": "stop",
+  "seconds": 189.2,
+  "tokens_per_second": 9.75,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "loop",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 154.8,
+   "output_tokens": null,
+   "end_of_text": "נות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also mention having a \"כלב\" (dog) and a \"שכן\" (neighbor), which are common for older adults. They also mention having a \"תורנות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also mention having a \"כלב\" (dog) and a \"שכן\" (neighbor), which are common for older adults. They also mention having a \"תורנות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also mention having a \"כלב\" (dog) and a \"שכן\" (neighbor), which are common for older adults. They also mention having a \"תורנות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also mention having a \"כלב\" (dog) and a \"שכן\" (neighbor), which are common for older adults. They also mention having a \"תורנות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also mention having a \"כלב\" (dog) and a \"שכן\" (neighbor), which are common for older adults. They also mention having a \"תורנות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also mention having a \"כלב\" (dog) and a \"שכן\" (neighbor), which are common for older adults. They also mention having a \"תורנות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also mention having a \"כלב\" (dog) and a \"שכן\" (neighbor), which are common for older adults. They also mention having a \"תורנות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also mention having a \"כלב\" (dog) and a \"שכן\" (neighbor), which are common for older adults. They also mention having a \"תורנות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also mention having a \"כלב\" (dog) and a \"שכן\" (neighbor), which are common for older adults. They also mention having a \"תורנות\" (shift) and being \"במיטה\" (in bed) by 9 PM, which is typical of older adults. They also"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "seed": 1,
+   "num_ctx": 16384,
+   "seconds": 189.2
+  }
+ ]
+}

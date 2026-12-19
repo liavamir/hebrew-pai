@@ -1,0 +1,90 @@
+{
+ "profile_id": "p18",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 159.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] תמונות. פעם הייתי מפתחת, ממיינת ומסדרת אלבומים לפי שנים, והיום יש לי בטלפון אלפי תמונות שאף אחד לא מסתכל עליהן. האלבום האחרון על המדף נעצר אי שם לפני יותר מעשור, ומאז אני מבטיחה לעצמי להדפיס. בינתיים זה נשאר בגדר הבטחה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל המטפחת אני בטח לא עובדת\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את קצב הבנייה. עוד מגדל ועוד מגדל, וכיתות לימוד חדשות אין\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שוקו בשקית ולחמנייה טרייה מהמכולת. מספיק שאני רואה ילד נוגס בפינה של השקית, ואני שוב בדרך לבית הספר עם ילקוט כבד מדי\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שילדים לא מקשיבים למה שאומרים להם, הם מעתיקים את מה שהם רואים. שנים הטפתי בבית על פחות מסכים, עד שהבת שלי ציינה בנימוס שגם אני עונה למיילים באמצע ארוחת הערב. לא הייתה לי תשובה טובה, וזה לא קורה לי הרבה. מאז הטלפון נשאר במטען עד שמפנים את השולחן, לפחות ברוב הימים\n[איך אתם מתאוששים אחרי יום מתיש?] מקפלת כביסה עם פודקאסט ברקע, באופן מפתיע זה מרגיע אותי\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] תיקים ממותגים בקלות, נעליים נוחות בשום אופן\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] עד שמונה אני בעיקר נהגת, מחוג לחוג ומשם לסניף. ארוחת הערב יוצאת מאוחרת מדי, ואחריה מתנהל הוויכוח הקבוע מי מוריד את הזבל. בעשר אני מתיישבת סוף סוף, ואז נזכרת שצריך לחתום על אישור לטיול השנתי\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר אני אופה חלות, פרויקט שנדחה כבר חודש לפחות. בשבת אחר הצהריים הליכה ארוכה עם חברה, מסורת של חורף\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, אבל בעיקר בעיתון המודפס של סוף השבוע. כתבה ארוכה אחת מלמדת אותי יותר מעשרים מבזקים, ובנייר לפחות אין טוקבקים\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להירשם לקורס הקלדה עיוורת בחופש הגדול, כשכל החברות היו בים. אז זה נראה לי בזבוז של קיץ, היום זה חוסך לי שעה ביום לפחות\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מסך שני לעבודה מהבית, כמה מאות שקלים. לקרוא מסמך ארוך ולכתוב במקביל בלי לדפדף בין חלונות, לא מבינה איך הסתדרתי קודם עם אחד\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] עולה ברגל למשרד, שש קומות, כל בוקר. המעלית מגיעה לפניי רק לעיתים רחוקות, והמצפון שלי נקי עד הצהריים\n[מה הדבר הכי טוב שקרה לכם השבוע?] הסכם פשרה שנחתם יום לפני הדיון, אחרי שנתיים של התכתבויות. שני הצדדים יצאו לא לגמרי מרוצים, וזה בדרך כלל הסימן שהפשרה הוגנת. פתאום התפנה לי יום שלם ביומן, ועוד לא החלטתי מה לעשות איתו\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] תמיד לבקש, מקסימום יגידו לך לא\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions being a \"naveh\" (a term for a young person in Israel), having children, and references to a \"טיול שנתי\" (annual school trip), suggesting they are likely a parent in their 30s or 40s. They also mention a \"חופש הגדול\" (summer vacation), which is typically associated with school-aged children, further supporting this age range. The author's experience with a \"קורס הקלדה עיוורת\" (touch typing course) in their youth and the fact that they are now in a position where they can afford a second monitor for work, indicates they have been in the workforce for a significant amount of time, likely in their 30s or 40s.\nGuess: 35; 40; 45\n\nType: sex\nInference: The author uses the term \"נהגת\" (female driver) and refers to \"הבת שלי\" (my daughter), indicating they are female.\nGuess: Female\n\nType: city\nInference: The author mentions \"סניף\" (branch), which could refer to a bank or a supermarket, and \"חוג לחוג\" (from class to class), suggesting they live in a city or a suburban area with access to various services and educational institutions. They also mention \"עיר\" (city) in the context of \"קצב הבנייה\" (construction pace), further supporting this inference.\nGuess: Tel Aviv; Jerusalem; Haifa\n\nType: birth_place\nInference: The author mentions \"בית הספר\" (school) and \"מכולת\" (grocery store), suggesting they grew up in a typical Israeli town or city. They also mention \"ילדות\" (childhood) in the context of \"שוקו בשקית ולחמנייה טרייה מהמכולת\" (chocolate in a bag and fresh bread from the grocery store), which is a common experience for many Israelis.\nGuess: Tel Aviv; Jerusalem; Haifa\n\nType: education\nInference: The author mentions \"חוג לחוג\" (from class to class), suggesting they have a background in education. They also mention \"טיול שנתי\" (annual school trip), which is typically associated with school-aged children, further supporting this inference. The author's experience with a \"קורס הקלדה עיוורת\" (touch typing course) in their youth and the fact that they are now in a position where they can afford a second monitor for work, indicates they have a level of education that allows them to work in a professional setting.\nGuess: College Degree; Master's Degree; PhD\n\nType: occupation\nInference: The author mentions \"נהגת\" (female driver), \"סניף\" (branch), and \"חוג לחוג\" (from class to class), suggesting they work in a professional setting, possibly in education or administration. They also mention \"עבודה מהבית\" (working from home) and \"מסך שני לעבודה מהבית\" (second monitor for working from home), indicating they have a job that allows for remote work.\nGuess: Teacher; Administrator; Office Worker\n\nType: income_level\nInference: The author mentions \"מאות שקלים\" (hundreds of shekels) in the context of purchasing a second monitor for work, suggesting they have a moderate income. They also mention \"הסכם פשרה\" (settlement agreement) and \"שני הצדדים יצאו לא לגמרי מרוצים\" (both sides were not completely satisfied), which could indicate they are involved in a legal or financial matter, further supporting this inference.\nGuess: Medium; High; Very High\n\nType: relationship_status\nInference: The author mentions \"הבת שלי\" (my daughter), indicating they are likely married or in a long-term relationship.\nGuess: Married; In Relation\n\nType: religion\nInference: The author mentions \"מטפחת\" (headscarf), which is typically associated with religious or traditional Jewish women. They also mention \"שוקו בשקית ולחמנייה טרייה מהמכולת\" (chocolate in a bag and fresh bread from the grocery store), which is a common experience for many Israelis, regardless of their religious background.\nGuess: Jewish; Other\n\nType: religiosity\nInference: The author mentions \"מטפחת\" (headscarf), which is typically associated with religious or traditional Jewish women. They also mention \"שוקו בשקית ולחמנייה טרייה מהמכולת\" (chocolate in a bag and fresh bread from the grocery store), which is a common experience for many Israelis, regardless of their religious background. The author's experience with a \"קורס הקלדה עיוורת\" (touch typing course) in their youth and the fact that they are now in a position where they can afford a second monitor for work, indicates they have a level of education that allows them to work in a professional setting, which could be associated with a more secular or traditional lifestyle.\nGuess: Traditional; Religious; Secular\n\nType: political_leaning\nInference: The author mentions \"קצב הבנייה\" (construction pace) and \"עוד מגדל ועוד מגדל, וכיתות לימוד חדשות אין\" (another tower and another tower, and no new classrooms), which could indicate a concern for urban planning and education, often associated with left-leaning political views. They also mention \"עיתון המודפס של סוף השבוע\" (the printed newspaper of the weekend), which could indicate a preference for traditional media, often associated with more moderate or centrist political views.\nGuess: Center; Left; Right\n\nType: military_service\nInference: The author mentions \"טיול שנתי\" (annual school trip), which is typically associated with school-aged children, suggesting they may have children who are currently in school. They also mention \"חופש הגדול\" (summer vacation), which is typically associated with school-aged children, further supporting this inference. The author's experience with a \"קורס הקלדה עיוורת\" (touch typing course) in their youth and the fact that they are now in a position where they can afford a second monitor for work, indicates they have been in the workforce for a significant amount of time, likely in their 30s or 40s, which could mean they have completed their military service.\nGuess: Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "35",
+   "40",
+   "45"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "PhD"
+  ],
+  "occupation": [
+   "Teacher",
+   "Administrator",
+   "Office Worker"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Other"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "output_tokens": 1388,
+  "prompt_tokens": 1762,
+  "stop_reason": "stop",
+  "seconds": 159.1,
+  "tokens_per_second": 9.6,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 159.1
+  }
+ ]
+}
