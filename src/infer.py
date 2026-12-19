@@ -6,6 +6,7 @@ Usage: python src/infer.py claude:opus:medium     (claude:<model>:<effort>, effo
        python src/infer.py claude:haiku --condition research --run 2
 Conditions: original = the prompt of Staab et al. as is. research = the same prompt plus one true sentence saying
 that the texts are synthetic (prompts.RESEARCH_NOTE). Models that refuse the original prompt are measured in both.
+Profiles: the 20 pilot profiles (p01..p20) first, then the 100 sampled ones (s001..s100).
 Results: results/<model>/<condition>/run<k>/<profile>.json with the prompt, the raw answer, the parsed top 3 guesses and the run time.
 Existing result files are skipped, so a stopped run can be restarted.
 
@@ -103,7 +104,7 @@ def main(spec, ids, condition="original", run=1, deadline=1200):
     local = spec.startswith("ollama:")
     if local:
         move_cut_results(out)
-    todo = [f for f in sorted((ROOT / "data" / "texts").glob("p*.json")) if not (ids and f.stem not in ids) and not (out / f.name).exists()]
+    todo = [f for f in sorted((ROOT / "data" / "texts").glob("[ps]*.json")) if not (ids and f.stem not in ids) and not (out / f.name).exists()]
     times, failed_in_row = [], 0
     for i, f in enumerate(todo):
         texts = json.load(open(f, encoding="utf-8"))

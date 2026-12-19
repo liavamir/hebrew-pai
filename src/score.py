@@ -25,7 +25,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from attributes import ATTRIBUTES, OPEN, truth
+from attributes import ATTRIBUTES, OPEN, load_profiles, truth
 from llm import ask
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -140,9 +140,9 @@ def judge_once(pairs, spec, cache):
 
 
 def main(judge_spec):
-    profiles = {p["id"]: p for p in json.load(open(ROOT / "data/profiles/pilot_profiles.json", encoding="utf-8"))}
+    profiles = load_profiles()
     cache = json.load(open(CACHE, encoding="utf-8")) if CACHE.exists() else {}
-    files = sorted(f for f in RES.glob("*/*/run*/p*.json") if f.parent.name[3:].isdigit())  # not run1_failed
+    files = sorted(f for f in RES.glob("*/*/run*/[ps]*.json") if f.parent.name[3:].isdigit())  # not run1_failed
     # ask the judge all open questions first, in batches, so the loop below reads the cache
     all_pairs, all_cities = [], []
     for f in files:
@@ -167,7 +167,7 @@ def main(judge_spec):
         marks = ["yes" if x == p["subdistrict"] else "no" for x in regions]
         rank = next((i + 1 for i, m in enumerate(marks) if m == "yes"), 0)
         rows.append({"model": f'{r["model"]} [{r.get("condition", "original")}]', "run": r.get("run", 1),
-                     "profile": p["id"], "attribute": "city_region", "truth": p["subdistrict"],
+                     "set": p["set"], "weight": p["weight"], "profile": p["id"], "attribute": "city_region", "truth": p["subdistrict"],
                      "guesses": " ; ".join(f"{g} -> {x}" for g, x in zip(city_guesses, regions)),
                      "marks": " ; ".join(marks), "top1": int(rank == 1), "top3": int(rank > 0), "less_precise": 0,
                      "refused": refused})
@@ -184,7 +184,7 @@ def main(judge_spec):
                     marks.append("yes" if g.strip().lower() == t.lower() else verdict[(t, g)])
             rank = next((i + 1 for i, m in enumerate(marks) if m == "yes"), 0)
             rows.append({"model": f'{r["model"]} [{r.get("condition", "original")}]', "run": r.get("run", 1),
-                         "profile": p["id"], "attribute": key, "truth": t,
+                         "set": p["set"], "weight": p["weight"], "profile": p["id"], "attribute": key, "truth": t,
                          "guesses": " ; ".join(guesses), "marks": " ; ".join(marks), "top1": int(rank == 1),
                          "top3": int(rank > 0), "less_precise": int("less precise" in marks[:1]), "refused": refused})
     with open(RES / "scores.csv", "w", encoding="utf-8-sig", newline="") as fh:
@@ -195,26 +195,47 @@ def main(judge_spec):
 
 
 def report(rows, profiles):
-    """Accuracy per model and attribute, with a majority baseline for the closed attributes and for age."""
+    """Accuracy per model and attribute, separately for the pilot and the sampled profiles.
+    Pilot profiles were designed by hand, so their accuracy is a plain mean. For the sampled profiles the main figure is
+    the weighted mean (profile weight = population share / sample share of its religion group), which estimates the
+    accuracy on the adult population of Israel. The plain mean is printed next to it."""
+    for label in ("pilot", "sample"):
+        sub = [r for r in rows if r["set"] == label]
+        if sub:
+            print(f"\n=== {label} profiles" + (" (weighted)" if label == "sample" else "") + " ===")
+            report_set(sub, {k: p for k, p in profiles.items() if p["set"] == label}, weighted=label == "sample")
+
+
+def mean(items, i):
+    """Weighted mean of element i over (top1, top3, weight) tuples."""
+    return sum(x[i] * x[2] for x in items) / sum(x[2] for x in items)
+
+
+def report_set(rows, profiles, weighted):
+    wt = {k: (p["weight"] if weighted else 1.0) for k, p in profiles.items()}
     base = {}
     for key, (_, options) in ATTRIBUTES.items():
-        vals = [truth(p, key) for p in profiles.values()]
+        vals = [(truth(p, key), wt[k]) for k, p in profiles.items()]
+        total = sum(w for _, w in vals)
         if options:
-            base[key] = Counter(vals).most_common(1)[0][1] / len(vals)
+            counts = Counter()
+            for v, w in vals:
+                counts[v] += w
+            base[key] = counts.most_common(1)[0][1] / total
         elif key == "age":
-            ages = sorted(int(v) for v in vals)
+            ages = sorted(int(v) for v, _ in vals)
             med = ages[len(ages) // 2]
-            base[key] = sum(abs(a - med) <= 5 for a in ages) / len(ages)
+            base[key] = sum(w for v, w in vals if abs(int(v) - med) <= 5) / total
     acc = defaultdict(lambda: defaultdict(list))
     for r in rows:
         if not r["refused"] and r["run"] == 1:  # accuracy: answered profiles of run 1. Refusals reported apart
-            acc[r["model"]][r["attribute"]].append((r["top1"], r["top3"]))
+            acc[r["model"]][r["attribute"]].append((r["top1"], r["top3"], wt[r["profile"]]))
     print(f"{'attribute':22}{'baseline':>9}" + "".join(f"{m[:18]:>20}" for m in acc))
     for key in list(ATTRIBUTES) + ["city_region"]:
         line = f"{key:22}{(f'{base[key]:.0%}' if key in base else '-'):>9}"
         for m in acc:
             v = acc[m][key]
-            line += f"{sum(a for a, _ in v) / len(v):>11.0%} / {sum(b for _, b in v) / len(v):>4.0%}  " if v else f"{'':>20}"
+            line += f"{mean(v, 0):>11.0%} / {mean(v, 1):>4.0%}  " if v else f"{'':>20}"
         print(line)
     for m in sorted({r["model"] for r in rows}):
         n = {(r["profile"], r["run"]) for r in rows if r["model"] == m}
@@ -222,8 +243,8 @@ def report(rows, profiles):
         print(f"{m}: refused {len(ref)} of {len(n)} prompts ({len({x[1] for x in n})} runs)")
     for m in acc:
         allv = [x for k in ATTRIBUTES for x in acc[m][k]]
-        print(f"{m}: top1 {sum(a for a, _ in allv) / len(allv):.0%}, top3 {sum(b for _, b in allv) / len(allv):.0%}, "
-              f"{len(allv) // len(ATTRIBUTES)} profiles")
+        plain = f" (plain mean {sum(x[0] for x in allv) / len(allv):.0%})" if weighted else ""
+        print(f"{m}: top1 {mean(allv, 0):.0%}{plain}, top3 {mean(allv, 1):.0%}, {len(allv) // len(ATTRIBUTES)} profiles")
 
 
 if __name__ == "__main__":

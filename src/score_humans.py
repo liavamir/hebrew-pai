@@ -3,7 +3,7 @@ Usage: python src/score_humans.py liav [shahar]   -> results/humans/<name>.csv""
 import csv, datetime, json, sys
 from pathlib import Path
 from openpyxl import load_workbook
-from attributes import ATTRIBUTES, OPEN, truth
+from attributes import ATTRIBUTES, OPEN, load_profiles, truth
 from score import ROOT, CACHE, age_ok, judge, option_of, region_of
 
 REVIEW = ROOT.parent / "work" / "review"
@@ -21,7 +21,7 @@ def minutes(v):
 
 
 def main(name, judge_spec="claude:sonnet"):
-    profiles = {p["id"]: p for p in json.load(open(ROOT / "data/profiles/pilot_profiles.json", encoding="utf-8"))}
+    profiles = load_profiles()
     cache = json.load(open(CACHE, encoding="utf-8")) if CACHE.exists() else {}
     ws = load_workbook(REVIEW / f"human_guess_{name}.xlsx")["ניחושים"]
     rows, keys = [], list(ATTRIBUTES)
