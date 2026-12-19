@@ -75,9 +75,14 @@ def move_cut_results(out):
             print(f"moved {f.stem} to {failed.name} (answer was cut at the token cap)", flush=True)
 
 
+# Local thinking models run without their reasoning step (decision of 19.12.2026, see method_decisions.md):
+NO_THINK = {"gemma4:12b": "with thinking it did not finish 3 of 3 pilot profiles within 20 minutes (a reasoning loop)"}
+
+
 def ask_local(spec, prompt, deadline):
     """Up to three attempts for a local model. Returns (answer, attempts) or raises LocalFailure with all attempts."""
-    attempts, options = [], {"deadline": deadline}
+    base = {"deadline": deadline, **({"think": False} if spec.split(":", 1)[1] in NO_THINK else {})}
+    attempts, options = [], dict(base)
     for k in range(3):
         try:
             answer = ask(spec, INFER_SYSTEM, prompt, options)
@@ -90,9 +95,9 @@ def ask_local(spec, prompt, deadline):
             if e.reason == "deadline":  # too slow for this machine, another attempt would only repeat it
                 break
             if e.reason == "length":
-                options = {"deadline": deadline, "num_ctx": 32768, "num_predict": -2 if e.meta.get("thinks") else 8192}
+                options = {**base, "num_ctx": 32768, "num_predict": -2 if e.meta.get("thinks") else 8192}
             else:
-                options = {"deadline": deadline, "seed": k + 1, "num_ctx": options.get("num_ctx", 16384)}
+                options = {**base, "seed": k + 1, "num_ctx": options.get("num_ctx", 16384)}
     err = LocalFailure(attempts[-1]["result"], "", {})
     err.attempts = attempts
     raise err

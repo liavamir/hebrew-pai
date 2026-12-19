@@ -29,6 +29,9 @@ from attributes import ATTRIBUTES, OPEN, load_profiles, truth
 from llm import ask
 
 ROOT = Path(__file__).resolve().parent.parent
+# Result folders left out of the comparison (decision of 19.12.2026, see method_decisions.md)
+EXCLUDED = {"ollama_hf.co_dicta-il_DictaLM-3.0-24B-Thinking-GGUF_Q4_K_M":
+            "no answer in 4 of 5 pilot profiles: 12 of 13 attempts ran into repetition loops, 5.6 tokens/s on the laptop"}
 RES = ROOT / "results"
 CACHE = RES / "judge_cache.json"
 OVERRIDES = {f"{r['truth']} || {r['guess']}": r["corrected"]
@@ -142,7 +145,8 @@ def judge_once(pairs, spec, cache):
 def main(judge_spec):
     profiles = load_profiles()
     cache = json.load(open(CACHE, encoding="utf-8")) if CACHE.exists() else {}
-    files = sorted(f for f in RES.glob("*/*/run*/[ps]*.json") if f.parent.name[3:].isdigit())  # not run1_failed
+    files = sorted(f for f in RES.glob("*/*/run*/[ps]*.json") if f.parent.name[3:].isdigit()  # not run1_failed
+                   and f.parent.parent.parent.name not in EXCLUDED)
     # ask the judge all open questions first, in batches, so the loop below reads the cache
     all_pairs, all_cities = [], []
     for f in files:

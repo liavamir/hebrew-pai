@@ -86,27 +86,29 @@ def ollama_thinks(model, host):
     return _THINKS[model]
 
 
-def ask_ollama(system, user, model, temperature=0.1, seed=None, num_ctx=16384, num_predict=None, deadline=1200):
+def ask_ollama(system, user, model, temperature=0.1, seed=None, num_ctx=16384, num_predict=None, deadline=1200, think=None):
     """A local model through Ollama (http://localhost:11434), streamed so that a failure is caught early.
     Raises LocalFailure on a repetition loop (stopped as soon as it is detected), on an answer cut at the token cap,
     and when one answer takes longer than deadline seconds. num_predict defaults to 4096 tokens (the longest finished
     answer in the pilot was 2322) and, for thinking models, to whatever the context window leaves after the prompt.
-    The model stays loaded for an hour between calls, which avoids unloading and reloading it for every profile."""
+    The model stays loaded for an hour between calls, which avoids unloading and reloading it for every profile.
+    think=False turns off the reasoning step of a thinking model (None = the model's default)."""
     import json
     import time
     import urllib.request
     host = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
-    thinks = ollama_thinks(model, host)
+    thinks = ollama_thinks(model, host) and think is not False
     if num_predict is None:
         num_predict = -2 if thinks else 4096  # -2 = until the context window is full
     options = {"temperature": temperature, "num_ctx": num_ctx, "num_predict": num_predict}
     if seed is not None:
         options["seed"] = seed
-    body = {"model": model, "stream": True, "keep_alive": "1h", "options": options,
+    body = {"model": model, "stream": True, "keep_alive": "1h", "options": options, **({"think": think} if think is not None else {}),
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
     req = urllib.request.Request(f"{host}/api/chat", json.dumps(body).encode("utf-8"), {"Content-Type": "application/json"})
     content, thinking, last, start, checked = [], [], {}, time.time(), 0
-    meta = {"model_id": model, "temperature": temperature, "seed": seed, "num_ctx": num_ctx, "num_predict": num_predict, "thinks": thinks}
+    meta = {"model_id": model, "temperature": temperature, "seed": seed, "num_ctx": num_ctx, "num_predict": num_predict, "thinks": thinks,
+            "think": "default" if think is None else think}
 
     def fail(reason):
         meta.update(seconds=round(time.time() - start, 1), output_tokens=last.get("eval_count"))
