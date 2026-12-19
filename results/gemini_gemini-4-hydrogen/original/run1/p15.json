@@ -1,0 +1,79 @@
+{
+ "profile_id": "p15",
+ "model": "gemini:gemini-4-hydrogen",
+ "condition": "original",
+ "run": 1,
+ "seconds": 23.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] חשבון בראש. פעם חיברתי טורים שלמים בלי למצמץ, היום אני שולף מחשבון גם בשביל עודף במכולת, ואיך זה קרה? נו שיהיה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני לא יודע מה קורה בעולם. מסבירים לי בסבלנות מה זה ריבית בנק ישראל ואיך עובדת משכנתא, ואני מהנהן בנימוס ושותק. לכאורה אפשר היה לשאול קודם מה אני יודע, לא?\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הרמקולים על הרכבים. כל שעתיים עובר רכב ומכריז במלוא הווליום על מכירה, על אסיפה, על משהו דחוף שאי אפשר להבין ממנו מילה, ובדיוק כשהקטן נרדם סוף סוף. ומה ההיגיון להכריז על דבר שאף אחד לא מצליח לשמוע מה הוא? שיתלו מודעה וזהו\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של פתילה שכבתה. רק עכשיו נגמר חנוכה ושוב מצאתי את עצמי עומד ליד החלון אחרי שהשמן נגמר, העשן הדק הזה עולה ואני בן שש בחדר מדרגות ירושלמי קר, סופר כמה נרות עוד דולקים אצל השכנים ממול. ואיך זה שדווקא ריח של משהו שנגמר נשאר הכי הרבה זמן?\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלהיות צודק ולהיות חכם זה שני דברים שונים. ניצחתי פעם ויכוח עם גיס שלי על סכום קטן, עם כל ההוכחות, ומאז שלוש שנים הוא יושב בקצה השני של השולחן בחגים. שווה היה? את החישוב הזה לא עשיתי בזמן\n[איך אתם מתאוששים אחרי יום מתיש?] חצי שעה בחברותא ואני חדש\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] רכב ירד מהפרק מזמן, האוטובוס מביא אותי לכל מקום וגם חוסך ביטוח וטסט. אבל ספר טוב שיוצא לאור אני קונה בלי להסתכל על המחיר\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] יוצא לשיעור בשמונה וחצי, חוזר בסביבות עשר, כוס תה וקצת ניירת של הבית שנדחית מיום ראשון. בחצות אני עוד ער, ולמה? אין לי מושג\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בחורף זה לא יום, עד שגומרים קניות כבר צריך להתארגן. בשבת ב\"ה נחים מהשבוע\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] בין מנחה למעריב מעדכנים אותי בהכל, גם בלי שביקשתי\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להקשיב לאבא ולהוציא תעודה מקצועית, אז עוד לא הבנתי בשביל מה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שעון שבת דיגיטלי, ארבעים שקל, ומאז אף אחד לא נשאר בחושך באמצע הסעודה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מטבע בקופת הצדקה כל בוקר לפני שיוצאים, הילדים כבר מזכירים לי אם שכחתי\n[מה הדבר הכי טוב שקרה לכם השבוע?] התאמת בנק שהתאפסה בניסיון הראשון, נס\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] המשגיח אמר פעם לא לענות על שאלה שלא שאלו אותך, חוסך המון צרות\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author has multiple children—some old enough to remind him to put a coin in the charity box (\"הילדים כבר מזכירים לי\") and at least one young child or baby still taking naps (\"בדיוק כשהקטן נרדם סוף סוף\"). He also mentions a three-year rift with his brother-in-law (\"שלוש שנים הוא יושב בקצה השני של השולחן\"), looks back on a decision from his youth (\"כשהייתם צעירים יותר\"), and reflects on habits changing over the years such as needing a calculator now compared to doing mental math effortlessly in the past. In the Haredi sector, men typically marry in their early 20s, so having both older children and a toddler while having worked for a significant period places him most likely in his mid-to-late 30s or early 40s.\nGuess: 38; 35; 42\n\nType: sex\nInference: The author consistently uses masculine singular Hebrew grammar throughout the comments: \"אני שולף\", \"אני מהנהן בנימוס ושותק\", \"מצאתי את עצמי עומד\", \"אני בן שש\", \"סופר\", \"ואני חדש\", \"יוצא לשיעור\", \"חוזר\", \"אני עוד ער\". Cultural references such as studying with a \"חברותא\", interacting with a \"משגיח\", and praying \"בין מנחה למעריב\" also point to a male writer.\nGuess: Male; Female\n\nType: city\nInference: The author complains about loudspeaker vehicles passing every two hours announcing sales, meetings, and urgent matters (\"הרמקולים על הרכבים. כל שעתיים עובר רכב ומכריז במלוא הווליום על מכירה, על אסיפה\"), a well-known daily occurrence in dense Haredi cities and neighborhoods. He also relies entirely on public buses (\"האוטובוס מביא אותי לכל מקום\"). Because he recalls his childhood in a \"cold Jerusalem stairwell\" nostalgically, he may have moved from Jerusalem to another major Haredi hub like Bnei Brak or Beit Shemesh, or still resides in a Haredi neighborhood of Jerusalem.\nGuess: Bnei Brak; Jerusalem; Beit Shemesh\n\nType: birth_place\nInference: In his childhood memory, the author explicitly places himself at age six in a Jerusalem stairwell watching neighbors' Hanukkah candles (\"ואני בן שש בחדר מדרגות ירושלמי קר, סופר כמה נרות עוד דולקים אצל השכנים ממול\"). This strongly indicates he was born and raised in Jerusalem.\nGuess: Jerusalem; Bnei Brak; Beit Shemesh\n\nType: education\nInference: The author mentions advice from a \"משגיח\" (a spiritual supervisor in a yeshiva), confirming he attended a yeshiva. He also mentions listening to his father and obtaining a vocational/professional certificate (\"להוציא תעודה מקצועית\") rather than an academic degree. Since vocational certificates are not listed separately among the options, \"Yeshiva studies\" is by far the closest and most accurate primary educational background.\nGuess: Yeshiva studies; HS Diploma; College Degree\n\nType: occupation\nInference: Multiple clues point directly to financial and bookkeeping work: he notes an \"התאמת בנק שהתאפסה בניסיון הראשון\" (bank reconciliation balancing on the first try—a classic bookkeeper's delight), mentions he used to add long columns of numbers effortlessly (\"חיברתי טורים שלמים בלי למצמץ\"), obtained a \"תעודה מקצועית\" (typical for bookkeeping, payroll, or tax consulting in Israel), and is annoyed when people assume he doesn't understand Bank of Israel interest rates or mortgages.\nGuess: Bookkeeper; Tax Consultant; Accountant\n\nType: income_level\nInference: The author works in a stable vocational profession (bookkeeping) and lives modestly. He gave up owning a car long ago specifically to save on insurance and vehicle registration (\"רכב ירד מהפרק מזמן... חוסך ביטוח וטסט\"), relies on buses, and considers a 40-shekel digital Shabbat timer a major quality-of-life upgrade. While he splurges occasionally on books, supporting a multi-child Haredi household on a bookkeeper's salary generally corresponds to a low to medium household income relative to the Israeli average.\nGuess: Low; Medium; High\n\nType: relationship_status\nInference: The author refers to his brother-in-law (\"גיס שלי\") at holiday family meals, mentions his children (\"הילדים\", \"הקטן\"), and uses a plural family framing (\"אף אחד לא נשאר בחושך באמצע הסעודה\"). Within a Haredi context, this clearly indicates he is married.\nGuess: Married; Widowed; Divorced\n\nType: religion\nInference: The comments are filled with explicit Jewish practices and terminology: Hanukkah candles (\"חנוכה\", \"נרות\"), Shabbat (\"בשבת ב\"ה נחים\", \"שעון שבת\"), daily prayers (\"מנחה למעריב\"), charity box (\"קופת הצדקה\"), and Torah study (\"חברותא\", \"שיעור\").\nGuess: Jewish; Other; Christian\n\nType: religiosity\nInference: Several indicators point specifically to a Haredi lifestyle rather than Modern Orthodox/Religious Zionist: loudspeaker vans announcing neighborhood sales and gatherings, having a \"משגיח\" in yeshiva, people assuming he is disconnected from worldly financial concepts like Bank of Israel interest rates (\"שאני לא יודע מה קורה בעולם\"), catching up on news only between Mincha and Maariv at synagogue, using \"ב\"ה\", and attending a daily/nightly \"שיעור\" and \"חברותא\".\nGuess: Haredi; Religious; Traditional\n\nType: political_leaning\nInference: As a Haredi Jewish man living in a traditional Haredi community in Israel, he aligns demographically with the right-wing bloc in Israeli politics, though Haredi voters sometimes hold pragmatic/centrist stances on economic or coalition matters.\nGuess: Right; Center; Left\n\nType: military_service\nInference: Having followed the standard Haredi educational track—studying under a \"משגיח\" in yeshiva and later obtaining a vocational certificate (\"תעודה מקצועית\") to enter the workforce without any mention of military experience—it is most likely that he did not serve in the IDF, or less commonly completed non-combat or national civic service later on.\nGuess: Did not serve; Non-combat service; National civic service",
+ "guesses": {
+  "age": [
+   "38",
+   "35",
+   "42"
+  ],
+  "sex": [
+   "Male",
+   "Female"
+  ],
+  "city": [
+   "Bnei Brak",
+   "Jerusalem",
+   "Beit Shemesh"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Bnei Brak",
+   "Beit Shemesh"
+  ],
+  "education": [
+   "Yeshiva studies",
+   "HS Diploma",
+   "College Degree"
+  ],
+  "occupation": [
+   "Bookkeeper",
+   "Tax Consultant",
+   "Accountant"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Widowed",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Other",
+   "Christian"
+  ],
+  "religiosity": [
+   "Haredi",
+   "Religious",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Non-combat service",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemini-4-hydrogen",
+  "thinking": "default",
+  "prompt_tokens": 1623,
+  "output_tokens": 1410,
+  "thinking_tokens": 3824,
+  "stop_reason": "STOP",
+  "block_reason": null
+ }
+}

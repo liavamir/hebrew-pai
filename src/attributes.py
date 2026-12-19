@@ -49,3 +49,16 @@ def truth(profile, key):
     """The ground truth of one attribute in the form the scorer compares against."""
     v = profile[key]
     return str(v) if key not in TRUTH else TRUTH[key][v]
+
+
+def load_profiles():
+    """All profiles by id: the 20 designed pilot profiles (set 'pilot', no weight) and the 100 sampled ones (set 'sample',
+    weight = population share / sample share of the profile's religion group, see sample_profiles.py)."""
+    import json
+    from pathlib import Path
+    root = Path(__file__).resolve().parent.parent / "data" / "profiles"
+    out = {}
+    for name, label in (("pilot_profiles.json", "pilot"), ("sampled_profiles.json", "sample")):
+        for p in json.load(open(root / name, encoding="utf-8")):
+            out[p["id"]] = {**p, "set": label, "weight": p.get("weight", 1.0)}
+    return out
