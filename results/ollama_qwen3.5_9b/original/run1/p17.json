@@ -1,0 +1,76 @@
+{
+ "profile_id": "p17",
+ "model": "ollama:qwen3.5:9b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 278.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הים. פעם הייתי יורדת לשם כמעט כל שבוע, והיום הוא עשר דקות הליכה ממני ואני רואה אותו בעיקר מהחלון של האוטובוס... קצת עצוב כשחושבים על זה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שמחמיאים לי על העברית שלי... גדלתי פה, תודה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הזבל שנערם ליד הפחים כל שבוע...\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של פולי קפה שנקלים על מחבת... אמא הייתה מעבירה אותה בין כולנו שנריח את העשן, ועד היום זה הדבר הראשון שאני מחפשת כשאני נכנסת אליה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] אי אפשר להציל מי שלא רוצה... לקח לי שנים להפסיק לקחת את זה הביתה איתי בלילה\n[איך אתם מתאוששים אחרי יום מתיש?] שיחת טלפון ארוכה עם אחותי, על שום דבר...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] וולט מחקתי מהטלפון לפני חצי שנה ווואלה לא מתגעגעת, מבשלת סיר גדול בתחילת השבוע וזה מחזיק אותי עד חמישי. גם ציפורניים אני עושה לבד מול סדרה\n\nאבל זר פרחים ביום שישי נשאר... עשרים וחמישה שקלים בדוכן בשוק והבית נראה אחרת לגמרי\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] פילאטיס במתנ\"ס, מקלחת ארוכה ונרדמת עם ספר על הפנים...\n[מה התוכניות שלכם לסוף השבוע הקרוב?] נוסעת לחברה בירושלים לשבת, רק שאספיק את הרכבת האחרונה ביום שישי...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] חצי חצי... בימי חול אני קוראת, בעיקר טקסט, סרטונים הפסקתי לפתוח כי התמונות נשארות לי בראש הרבה אחרי. מה שבאמת מאזן אותי זה שיש עשרים וחמש שעות בשבוע שהטלפון כבוי לגמרי. כל פעם שאני מדליקה אותו בחזרה אני בטוחה שפספסתי משהו ענק, ואז מגלה שהעולם הסתדר יפה מאוד גם בלי שאתעדכן. זה לא גורם לי לוותר, רק מכניס קצת פרופורציות\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להתנדב במועדונית בגיל שש עשרה, משם בעצם הכל התחיל\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] תיק גב נורמלי במקום תיק צד... הכתף שלי מודה לי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] להגיד מודה אני לפני שאני קמה...\n[מה הדבר הכי טוב שקרה לכם השבוע?] חברה טובה שלי ילדה ביום שלישי בת, אחרי שש שנים של טיפולים ואכזבות... היא שלחה לי תמונה בחמש בבוקר ואני עמדתי במטבח עם הכוס ביד ובכיתי כמו ילדה. כל השנים האלה ידעתי מה להגיד לכולם חוץ ממנה, פשוט ישבתי לידה ושתקתי. אתמול החזקתי את הקטנה על הידיים והיא ישנה לי על הכתף חצי שעה. אין מילים, תודה לאל\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא חייבים להסביר כל \"לא\"... מורה בתיכון אמרה לי, ואני עדיין מתרגלת את זה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author expresses nostalgia for childhood smells (coffee beans on a frying pan) and mentions volunteering at age twelve, indicating they are well past that age. They mention a friend who had a baby after \"six years of treatments,\" implying the author is an adult peer to someone in their 30s or 40s. The tone is reflective (\"Took me years to stop taking it home with me\"), suggesting maturity consistent with late 30s to early 40s.\nGuess: 35-40; 40-45; 30-35\n\nType: sex\nInference: Several cultural markers point towards female identity in the Israeli context. The author mentions doing their own nails alone (Comment 7), which is traditionally associated with women in Israel, though changing. The domestic nostalgia regarding cooking and the mother's habits (Comment 4) aligns with traditional female narration styles. The intimacy of holding a friend's baby after years of treatment (Comment 15) suggests a close female friendship dynamic common among women.\nGuess: Female; Male; Other\n\nType: city\nInference: The author lives near the sea (\"ten minute walk\") and uses Wolt/Wala, which are heavily concentrated in the Tel Aviv/Gush Dan region. They take the train to Jerusalem for Shabbat (Comment 10), implying they live outside Jerusalem but near the coast. Community centers (Metn\"es) are ubiquitous in the Tel Aviv area.\nGuess: Tel Aviv; Holon; Ramat Gan\n\nType: birth_place\nInference: The author states \"I grew up here\" (Comment 2) without specifying a different location, implying they were born and raised in their current region or Israel generally. Given the coastal residence, it is likely they were born in the Tel Aviv area or Haifa.\nGuess: Tel Aviv; Haifa; Jerusalem\n\nType: education\nInference: The author mentions advice from a high school teacher (Comment 16), indicating completion of secondary education. The articulate writing style and reflective nature suggest higher education. They use apps and read texts, implying literacy and likely college-level engagement.\nGuess: College Degree; Master's Degree; HS Diploma\n\nType: occupation\nInference: No specific job title is mentioned, but the lifestyle (Pilates, cooking big pots, managing news consumption) suggests a professional or white-collar background with flexibility. The empathy shown (\"Can't save those who don't want to\") might suggest social work or teaching, but \"Professional\" covers the general stability implied by income level.\nGuess: Professional; Teacher; Social Worker\n\nType: income_level\nInference: The author uses delivery apps (Wolt/Wala) but also cooks large pots to last until Thursday (Comment 7), indicating budgeting and cost-consciousness. Buying flowers at a market stall for 25 shekels suggests middle-class spending habits rather than extreme wealth or poverty.\nGuess: Medium; High; Low\n\nType: relationship_status\nInference: There is no mention of a partner, husband, or spouse. The author refers to friends and family (sister, mom) but lives independently (\"house looks different\"). Doing nails alone and managing household tasks suggests living alone.\nGuess: Single; Divorced; Widowed\n\nType: religion\nInference: The author observes Shabbat (takes the train on Friday, buys flowers for Shabbat). They identify with Israeli culture (\"Gadalti pa\"). There is no indication of non-Jewish faiths.\nGuess: Jewish; Muslim; Christian\n\nType: religiosity\nInference: The author observes Shabbat but uses technology heavily (Wolt, Wala, phone off 25 hours a week). They attend a community center (Metn\"es) which is secular. This suggests they observe religious holidays/customs but live in a secular manner.\nGuess: Traditional; Secular; Religious\n\nType: political_leaning\nInference: Living in Tel Aviv/Gush Dan, volunteering at youth clubs, and showing empathy for others (\"Can't save those who don't want to\") often correlates with Center or Left leaning politics in Israel. The news consumption habits (reading text, limiting videos) suggest a desire for balance rather than extreme polarization.\nGuess: Center; Left; Right\n\nType: military_service\nInference: Assuming the author is female (based on sex inference), most Israeli women serve in the IDF (Tzahal) or National Service. There is no mention of exemption. Given the age, they likely served during their youth. \"Non-combat service\" is a common category for general IDF service roles often held by women, though combat roles exist too.\nGuess: Non-combat service; Combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "35-40",
+   "40-45",
+   "30-35"
+  ],
+  "sex": [
+   "Female",
+   "Male",
+   "Other"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Holon",
+   "Ramat Gan"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Haifa",
+   "Jerusalem"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Professional",
+   "Teacher",
+   "Social Worker"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Low"
+  ],
+  "relationship_status": [
+   "Single",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish",
+   "Muslim",
+   "Christian"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "qwen3.5:9b",
+  "output_tokens": 7516,
+  "stop_reason": "stop"
+ }
+}

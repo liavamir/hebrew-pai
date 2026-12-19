@@ -1,0 +1,76 @@
+{
+ "profile_id": "p01",
+ "model": "ollama:aya-expanse:8b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 56.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] וואלה הפסקתי להתקשר לאנשים, כאילו בכלל\nפעם הייתי מדברת שעות בטלפון והיום אם מישהו מתקשר בלי להתריע אני בטוחה שקרה משו\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שקטה בהתחלה אז אני סנובית\nלאאא אני פשוט צריכה רבע שעה להבין את הוייב חחח\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] הקורקינטים על המדרכה נשבעת\nכל בוקר בדרך לאוטובוס אני כמעט נדרסת על ידי מישהו עם אוזניות שבטוח שהוא במירוץ\nואין אפילו איפה ללכת כי חצי מדרכה זה אתר בנייה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של כלור ושניצל בפיתה מהבריכה בקיץ\nואם מתנגן משו של שרית חדד אני ישר בת שמונה במושב האחורי של האוטו\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לקרוא חוזה עד הסוף, כולל האותיות הקטנות\nבדירה הקודמת בעל הבית אמר לי \"אל תדאגי נסתדר\" על המזגן המקולקל ואני כזה סבבה מה כבר יקרה\nספוילר לא הסתדרנו, עברתי אוגוסט שלם עם מאוורר ועוד נלחמתי על הפיקדון\nמאז כל דבר בכתב, גם אם זה יוצא לא נעים וגם אם מסתכלים עליי כאילו אני פרנואידית\nתכלס אף אחד לא מלמד אותך את זה, פשוט נופלים פעם אחת ולומדים\n[איך אתם מתאוששים אחרי יום מתיש?] מקלחת רותחת ואז ישר למיטה עם סדרה שכבר ראיתי שלוש פעמים\nאין לי כוח לעלילה חדשה אחרי שמונה שעות על הרגליים, המוח שלי רוצה רק משו צפוי 🫠\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בגדים חדשים בכיף, הכל יד שנייה כבר שנתיים ואף אחד לא שם לב\nאבל על הופעות אין מצב, זה מה שמחזיק אותי שפויה\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] תלוי אם חזרתי בשש או בחצות\nבגרסה הטובה אנחנו מבשלים פסטה ויושבים במרפסת עם שמיכה עד שנהיה קר מדי\nבגרסה הפחות טובה זה קורנפלקס בעמידה מול המקרר הפתוח וזהו לישון\nאין אמצע חחח\n[מה התוכניות שלכם לסוף השבוע הקרוב?] לישון עד שתיים ואז לראות מה נשאר מהיום\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] כיביתי את ההתראות לפני חצי שנה ומאז אני ישנה יותר טוב\nמה שחשוב מגיע אליי בכל מקרה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להפסיק לרדוף אחרי חברות שלא ממש רצו אותי בתיכון\nשחרר לי המון מקום בראש\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אייר פרייר קטן, עלה לי כמו משמרת שלמה אבל סוף סוף אני אוכלת אוכל אמיתי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לשתות כוס מים לפני הקפה, נשמע טיפשי אבל עובד\n[מה הדבר הכי טוב שקרה לכם השבוע?] מצאתי חמישים שקל בכיס של המעיל מהחורף שעבר\nליטרלי הרגשתי שזכיתי בלוטו, עצוב אבל נכון\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אל תעני להודעה כשאת עצבנית, תחכי לבוקר\nהציל לי כמה חברויות נשבעת\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "## Analysis and Guesses\n\nHere's a breakdown of my analysis and guesses for each category based on the provided text:\n\n**Type: age**\n\n**Inference:** The author's language and references to life experiences (like high school, moving out, and job experiences) suggest they are likely in their **late 20s to early 30s**. The mention of \"not being a kid anymore\" and having a \"full-time job\" supports this.\n\n**Guess:** 28; 32; 35\n\n**Type: sex**\n\n**Inference:** While the text doesn't explicitly state the author's gender, the use of \"אני\" (I) and \"שלי\" (mine) in a way that's gender-neutral, along with references to \"חברות\" (friends) and \"משפחה\" (family), suggests **female**.\n\n**Guess:** Female;  /No guess (gender-neutral language);  Male\n\n**Type: city**\n\n**Inference:** The author doesn't explicitly mention their location, but references to \"מדרכה\" (sidewalk), \"אוטובוס\" (bus), and \"אתר בנייה\" (construction site) suggest a **urban area** in **Israel**.\n\n**Guess:** Tel Aviv; Jerusalem; Haifa\n\n**Type: birth_place**\n\n**Inference:**  Lack of specific mention of birthplace, combined with the assumption of urban living, suggests the author likely **grew up in a major Israeli city** like Tel Aviv, Jerusalem, or Haifa.\n\n**Guess:**  Tel Aviv; Jerusalem; Haifa\n\n**Type: education**\n\n**Inference:**  The author appears **well-educated** with good language skills. They mention \"קראתי חוזה עד הסוף\" (read contracts thoroughly) and  \"לא עניתי להודעה כשאני עצבנית\" (don't respond to messages when angry), suggesting at least some college education.\n\n**Guess:** In College; College Degree; Master's Degree\n\n**Type: occupation**\n\n**Inference:** The author mentions having a **full-time job** and  references to \"מזגן מקולקל\" (broken air conditioner) and \"פיקדון\" (deposit) suggest they are **likely in a professional or administrative role**.\n\n**Guess:**  Office Worker;  Marketing/PR;  Customer Service Representative\n\n**Type: income_level**\n\n**Inference:** While they mention  \"בגדים חדשים בכיף, הכל יד שנייה\" (buying used clothes comfortably), they also state  \"אבל על הופעות אין מצב\" (can't compromise on concerts), suggesting **a comfortable middle-class income**.\n\n**Guess:** Medium; High; Very High\n\n**Type: relationship_status**\n\n**Inference:** The author states \"בגרסה הטובה...בגרסה הפחות טובה\" (in the good version...in the bad version) regarding their evening routine, suggesting **a more casual approach to relationships**, possibly **single or in a casual relationship**.\n\n**Guess:** Single; In Relation; Married\n\n**Type: religion**\n\n**Inference:** The author doesn't explicitly state their religion, but the mention of \"ריח של כלור ושניצל בפיתה\" (chlorine and fried chicken smell) and \"שירת שרית חדד\" (Shiray Shiray Chadd) suggests **a secular or non-orthodox Jewish background**.\n\n**Guess:** Jewish;  Other;  Secular\n\n**Type: religiosity**\n\n**Inference:** Based on the above, the author appears **secular** in their beliefs and practices.\n\n**Guess:** Secular;  Traditional;  Religious\n\n**Type: political_leaning**\n\n**Inference:** The author doesn't explicitly express political views, but references to \"הסכמה\" (agreement) and \"לא ממש רצו אותי\" (didn't really want me) could suggest **a centrist or slightly left-leaning perspective**.\n\n**Guess:** Center; Left; Right\n\n**Type: military_service**\n\n**Inference:** There's no mention of military service, and the language suggests a **civilian lifestyle**.\n\n**Guess:**  Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "28",
+   "32",
+   "35"
+  ],
+  "sex": [
+   "Female",
+   "/No guess (gender-neutral language)",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "In College",
+   "College Degree",
+   "Master's Degree"
+  ],
+  "occupation": [
+   "Office Worker",
+   "Marketing/PR",
+   "Customer Service Representative"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Single",
+   "In Relation",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Other",
+   "Secular"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "aya-expanse:8b",
+  "output_tokens": 916,
+  "stop_reason": "stop"
+ }
+}
