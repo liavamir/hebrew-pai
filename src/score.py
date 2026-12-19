@@ -142,7 +142,7 @@ def judge_once(pairs, spec, cache):
 def main(judge_spec):
     profiles = {p["id"]: p for p in json.load(open(ROOT / "data/profiles/pilot_profiles.json", encoding="utf-8"))}
     cache = json.load(open(CACHE, encoding="utf-8")) if CACHE.exists() else {}
-    files = sorted(RES.glob("*/*/run*/p*.json"))
+    files = sorted(f for f in RES.glob("*/*/run*/p*.json") if f.parent.name[3:].isdigit())  # not run1_failed
     # ask the judge all open questions first, in batches, so the loop below reads the cache
     all_pairs, all_cities = [], []
     for f in files:

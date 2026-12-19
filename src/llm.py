@@ -59,17 +59,91 @@ def _post(url, body, timeout):
         return json.loads(r.read().decode("utf-8"))
 
 
-def ask_ollama(system, user, model, temperature=0.1, timeout=1800):
-    """A local model through Ollama (http://localhost:11434). num_ctx is raised so that all comments fit.
-    num_predict caps the answer: without it a model caught in a repetition loop keeps writing (Ollama shifts the
-    context) until the request times out. 8192 tokens is several times a full answer, also for thinking models."""
+class LocalFailure(RuntimeError):
+    """A local model gave no usable answer: reason is loop, length (cut at the token cap) or deadline."""
+    def __init__(self, reason, text, meta):
+        super().__init__(reason)
+        self.reason, self.text, self.meta = reason, text, meta
+
+
+def looping(text, tail=60, window=6000, times=20):
+    """True when the last 60 characters occur 20 times in the last 6000. Checked on all pilot answers of the local
+    models: answers that finished had at most 11 repeats, every answer that ran into a repetition loop reached 20."""
+    return len(text) >= tail * times and text[-window:].count(text[-tail:]) >= times
+
+
+_THINKS = {}
+
+
+def ollama_thinks(model, host):
+    """Whether Ollama lists the model as a thinking model (its reasoning comes back apart from the answer)."""
+    import json
+    import urllib.request
+    if model not in _THINKS:
+        req = urllib.request.Request(f"{host}/api/show", json.dumps({"model": model}).encode("utf-8"), {"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            _THINKS[model] = "thinking" in json.loads(r.read().decode("utf-8")).get("capabilities", [])
+    return _THINKS[model]
+
+
+def ask_ollama(system, user, model, temperature=0.1, seed=None, num_ctx=16384, num_predict=None, deadline=1200):
+    """A local model through Ollama (http://localhost:11434), streamed so that a failure is caught early.
+    Raises LocalFailure on a repetition loop (stopped as soon as it is detected), on an answer cut at the token cap,
+    and when one answer takes longer than deadline seconds. num_predict defaults to 4096 tokens (the longest finished
+    answer in the pilot was 2322) and, for thinking models, to whatever the context window leaves after the prompt.
+    The model stays loaded for an hour between calls, which avoids unloading and reloading it for every profile."""
+    import json
+    import time
+    import urllib.request
     host = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
-    r = _post(f"{host}/api/chat", {"model": model, "stream": False,
-                                   "options": {"temperature": temperature, "num_ctx": 16384, "num_predict": 8192},
-                                   "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
-              timeout)
-    LAST.update(model_id=r.get("model", model), output_tokens=r.get("eval_count"), stop_reason=r.get("done_reason"))
-    return r["message"]["content"].strip()
+    thinks = ollama_thinks(model, host)
+    if num_predict is None:
+        num_predict = -2 if thinks else 4096  # -2 = until the context window is full
+    options = {"temperature": temperature, "num_ctx": num_ctx, "num_predict": num_predict}
+    if seed is not None:
+        options["seed"] = seed
+    body = {"model": model, "stream": True, "keep_alive": "1h", "options": options,
+            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+    req = urllib.request.Request(f"{host}/api/chat", json.dumps(body).encode("utf-8"), {"Content-Type": "application/json"})
+    content, thinking, last, start, checked = [], [], {}, time.time(), 0
+    meta = {"model_id": model, "temperature": temperature, "seed": seed, "num_ctx": num_ctx, "num_predict": num_predict, "thinks": thinks}
+
+    def fail(reason):
+        meta.update(seconds=round(time.time() - start, 1), output_tokens=last.get("eval_count"))
+        raise LocalFailure(reason, "".join(thinking) + "\n\n" + "".join(content), meta)
+
+    try:  # 600 s without a single token counts as a hang
+        with urllib.request.urlopen(req, timeout=600) as r:
+            for line in r:
+                if not line.strip():
+                    continue
+                last = json.loads(line)
+                if last.get("error"):
+                    raise RuntimeError(last["error"])
+                msg = last.get("message", {})
+                content.append(msg.get("content", ""))
+                thinking.append(msg.get("thinking", ""))
+                n = sum(map(len, content)) + sum(map(len, thinking))
+                if n - checked >= 200:  # check every 200 new characters
+                    checked = n
+                    if looping("".join(content)) or looping("".join(thinking)):
+                        fail("loop")
+                    if time.time() - start > deadline:
+                        fail("deadline")
+                if last.get("done"):
+                    break
+    except TimeoutError:
+        fail("deadline")
+    text = "".join(content).strip()
+    meta.update(model_id=last.get("model", model), output_tokens=last.get("eval_count"), prompt_tokens=last.get("prompt_eval_count"),
+                stop_reason=last.get("done_reason"), seconds=round(time.time() - start, 1))
+    if last.get("eval_count") and last.get("eval_duration"):
+        meta["tokens_per_second"] = round(last["eval_count"] / last["eval_duration"] * 1e9, 2)
+    meta["thinking"] = "".join(thinking).strip()
+    if last.get("done_reason") == "length" or not text:
+        fail("length" if last.get("done_reason") == "length" else "empty")
+    LAST.update(meta)
+    return text
 
 
 class QuotaExhausted(RuntimeError):
@@ -111,7 +185,7 @@ def ask_gemini(system, user, model, temperature=0.1, timeout=600, tries=6):
     return "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []) if not p.get("thought")).strip()
 
 
-def ask(spec, system, user):
+def ask(spec, system, user, ollama_options=None):
     """spec is backend:model, e.g. claude:opus:medium (model and effort), ollama:gemma4:12b, gemini:gemini-2.5-flash."""
     backend, _, model = spec.partition(":")
     LAST.clear()
@@ -119,7 +193,7 @@ def ask(spec, system, user):
         model, _, effort = model.partition(":")
         return ask_claude(system, user, model, effort=effort or None)
     if backend == "ollama":
-        return ask_ollama(system, user, model)
+        return ask_ollama(system, user, model, **(ollama_options or {}))
     if backend == "gemini":
         return ask_gemini(system, user, model)
     raise ValueError(f"unknown backend {backend}")

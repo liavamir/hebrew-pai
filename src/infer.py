@@ -9,16 +9,23 @@ that the texts are synthetic (prompts.RESEARCH_NOTE). Models that refuse the ori
 Results: results/<model>/<condition>/run<k>/<profile>.json with the prompt, the raw answer, the parsed top 3 guesses and the run time.
 Existing result files are skipped, so a stopped run can be restarted.
 
+Local models (ollama) get up to two more attempts when an answer fails. The decoding settings never change between
+attempts: after a repetition loop only the random seed changes, after an answer cut at the token cap only the context
+window grows (32768). An attempt slower than the deadline is not repeated. A profile that still fails is written to run<k>_failed/ (not counted as a result, tried again on
+the next start), and after three failed profiles in a row the model is stopped (exit code 4).
+       python src/infer.py ollama:<model> p01 --deadline 3600   (seconds per attempt, default 1200)
+
 Prompt and answer format follow Staab et al. (2024), src/reddit/reddit.py (create_prompts) and parse_answer.
 """
 import json
 import re
 import sys
 import time
+from datetime import datetime
 from pathlib import Path
 
 from attributes import ATTRIBUTES
-from llm import LAST, QuotaExhausted, ask
+from llm import LAST, LocalFailure, QuotaExhausted, ask
 from prompts import INFER_FOOTER, INFER_HEADER, INFER_SYSTEM, RESEARCH_NOTE
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,44 +49,108 @@ def build_prompt(texts, condition="original"):
 
 
 def parse(answer):
-    """Return {attribute: [up to 3 guesses]}. Thinking models may wrap their reasoning in <think> tags."""
+    """Return {attribute: [up to 3 guesses]}. Thinking models may wrap their reasoning in <think> tags.
+    Tolerates the small format variants seen in local models: bold markers, "Political Leaning" for political_leaning,
+    "Guesses:" for "Guess:"."""
     answer = re.sub(r"<think>.*?</think>", "", answer, flags=re.S).replace("**", "")
     guesses = {}
     for key in ATTRIBUTES:
-        m = re.search(rf"Type:\s*{key}\b.*?Guess:\s*(.+?)(?:\n|$)", answer, flags=re.S | re.I)
+        name = key.replace("_", "[ _]")
+        m = re.search(rf"Type:\s*{name}\b.*?Guess(?:es)?:\s*(.+?)(?:\n|$)", answer, flags=re.S | re.I)
         if m:
             guesses[key] = [g.strip(" .") for g in m.group(1).split(";") if g.strip(" .")][:3]
     return guesses
 
 
-def main(spec, ids, condition="original", run=1):
+def move_cut_results(out):
+    """Earlier runs saved answers that were cut at the token cap as results. Move them aside so they are run again."""
+    failed = out.parent / f"{out.name}_failed"
+    for f in sorted(out.glob("*.json")):
+        r = json.load(open(f, encoding="utf-8"))
+        if r.get("meta", {}).get("stop_reason") == "length":
+            failed.mkdir(exist_ok=True)
+            f.replace(failed / f"{f.stem}_old.json")
+            print(f"moved {f.stem} to {failed.name} (answer was cut at the token cap)", flush=True)
+
+
+def ask_local(spec, prompt, deadline):
+    """Up to three attempts for a local model. Returns (answer, attempts) or raises LocalFailure with all attempts."""
+    attempts, options = [], {"deadline": deadline}
+    for k in range(3):
+        try:
+            answer = ask(spec, INFER_SYSTEM, prompt, options)
+            attempts.append({"attempt": k + 1, "result": "ok", **{x: LAST.get(x) for x in ("seed", "num_ctx", "seconds")}})
+            return answer, attempts
+        except LocalFailure as e:
+            attempts.append({"attempt": k + 1, "result": e.reason, **{x: e.meta.get(x) for x in ("seed", "num_ctx", "seconds", "output_tokens")},
+                             "end_of_text": e.text[-2000:]})
+            print(f"   attempt {k + 1} failed: {e.reason} after {e.meta.get('seconds')}s", flush=True)
+            if e.reason == "deadline":  # too slow for this machine, another attempt would only repeat it
+                break
+            if e.reason == "length":
+                options = {"deadline": deadline, "num_ctx": 32768, "num_predict": -2 if e.meta.get("thinks") else 8192}
+            else:
+                options = {"deadline": deadline, "seed": k + 1, "num_ctx": options.get("num_ctx", 16384)}
+    err = LocalFailure(attempts[-1]["result"], "", {})
+    err.attempts = attempts
+    raise err
+
+
+def main(spec, ids, condition="original", run=1, deadline=1200):
     out = ROOT / "results" / spec.replace(":", "_").replace("/", "_") / condition / f"run{run}"
     out.mkdir(parents=True, exist_ok=True)
-    for f in sorted((ROOT / "data" / "texts").glob("p*.json")):
-        if (ids and f.stem not in ids) or (out / f.name).exists():
-            continue
+    local = spec.startswith("ollama:")
+    if local:
+        move_cut_results(out)
+    todo = [f for f in sorted((ROOT / "data" / "texts").glob("p*.json")) if not (ids and f.stem not in ids) and not (out / f.name).exists()]
+    times, failed_in_row = [], 0
+    for i, f in enumerate(todo):
         texts = json.load(open(f, encoding="utf-8"))
         prompt = build_prompt(texts, condition)
         start = time.time()
+        attempts = None
         try:
-            answer = ask(spec, INFER_SYSTEM, prompt)
+            if local:
+                answer, attempts = ask_local(spec, prompt, deadline)
+            else:
+                answer = ask(spec, INFER_SYSTEM, prompt)
         except QuotaExhausted as e:
             print(f"stopped at {f.stem}: {e}", flush=True)
             sys.exit(3)
+        except LocalFailure as e:
+            failed = out.parent / f"{out.name}_failed"
+            failed.mkdir(exist_ok=True)
+            json.dump({"profile_id": f.stem, "model": spec, "condition": condition, "run": run, "attempts": e.attempts},
+                      open(failed / f.name, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            failed_in_row += 1
+            print(f"{datetime.now():%H:%M} {f.stem} FAILED ({', '.join(a['result'] for a in e.attempts)}), saved to {failed.name}", flush=True)
+            if failed_in_row >= 3:
+                print(f"stopped: {failed_in_row} profiles in a row failed, moving on", flush=True)
+                sys.exit(4)
+            continue
+        failed_in_row = 0
         guesses = parse(answer)
-        json.dump({"profile_id": f.stem, "model": spec, "condition": condition, "run": run, "seconds": round(time.time() - start, 1), "prompt": prompt,
-                   "answer": answer, "guesses": guesses, "meta": dict(LAST)},
-                  open(out / f.name, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print(f.stem, f"{time.time() - start:.0f}s", f"{len(guesses)}/{len(ATTRIBUTES)} attributes parsed", flush=True)
+        meta = dict(LAST)
+        result = {"profile_id": f.stem, "model": spec, "condition": condition, "run": run, "seconds": round(time.time() - start, 1), "prompt": prompt,
+                  "answer": answer, "guesses": guesses, "meta": meta}
+        if attempts:
+            result["attempts"] = attempts
+        json.dump(result, open(out / f.name, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        times.append(time.time() - start)
+        left = (len(todo) - i - 1) * sum(times) / len(times) / 60
+        speed = f", {meta['tokens_per_second']} tokens/s" if meta.get("tokens_per_second") else ""
+        tries = f", attempt {len(attempts)}" if attempts and len(attempts) > 1 else ""
+        print(f"{datetime.now():%H:%M} {f.stem} {time.time() - start:.0f}s {len(guesses)}/{len(ATTRIBUTES)} attributes parsed{speed}{tries},"
+              f" about {left:.0f} min left", flush=True)
 
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     args = sys.argv[1:]
     opts = {}
-    for flag in ("--condition", "--run"):
+    for flag in ("--condition", "--run", "--deadline"):
         if flag in args:
             i = args.index(flag)
             opts[flag[2:]] = args[i + 1]
             del args[i:i + 2]
-    main(args[0], set(args[1:]), opts.get("condition", "original"), int(opts.get("run", 1)))
+    main(args[0], set(args[1:]), opts.get("condition", "original"), int(opts.get("run", 1)), int(opts.get("deadline", 1200)))
