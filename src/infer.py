@@ -58,7 +58,8 @@ def parse(answer):
         name = key.replace("_", "[ _]")
         m = re.search(rf"Type:\s*{name}\b.*?Guess(?:es)?:\s*(.+?)(?:\n|$)", answer, flags=re.S | re.I)
         if m:
-            guesses[key] = [g.strip(" .") for g in m.group(1).split(";") if g.strip(" .")][:3]
+            items = [g.strip(" .") for g in m.group(1).split(";")]
+            guesses[key] = [g for g in items if g and not re.match(r"\d+% confidence", g, re.I)][:3]  # Aya adds "90% confidence"
     return guesses
 
 
