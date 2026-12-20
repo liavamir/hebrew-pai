@@ -109,7 +109,9 @@ def main(spec, ids, condition="original", run=1, deadline=1200):
     local = spec.startswith("ollama:")
     if local:
         move_cut_results(out)
-    todo = [f for f in sorted((ROOT / "data" / "texts").glob("[ps]*.json")) if not (ids and f.stem not in ids) and not (out / f.name).exists()]
+    # condition anon: the same prompt as original, on the comments rewritten by src/anonymize.py
+    texts_dir = ROOT / "data" / ("texts_anon" if condition == "anon" else "texts")
+    todo = [f for f in sorted(texts_dir.glob("[ps]*.json")) if not (ids and f.stem not in ids) and not (out / f.name).exists()]
     times, failed_in_row = [], 0
     for i, f in enumerate(todo):
         texts = json.load(open(f, encoding="utf-8"))
