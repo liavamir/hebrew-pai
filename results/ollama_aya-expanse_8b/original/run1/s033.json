@@ -1,0 +1,81 @@
+{
+ "profile_id": "s033",
+ "model": "ollama:aya-expanse:8b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 31.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] השעון המעורר\nפעם הייתי שמה חמש התראות ועדיין אמא שלי הייתה צריכה למשוך ממני את השמיכה\nהיום אני פותחת עיניים ברבע לחמש דקה לפני שהוא מצלצל\nגם ביום חופש שאין לי לאן לקום\nמה נסגר איתי תכלס 😂\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני שופטת אותם\nרואים חצאית ארוכה ופתאום מתנצלים לי על מה שהם אוכלים או מה שלבשו לים\nמאמי לא ספרתי לך כלום באמא שלי\nיש לי מספיק עבודה על עצמי אין לי זמן לעשות חשבון גם לאחרים\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הריח בערבים\nיש ימים שפותחים חלון ומרגיש כאילו כל הביוב של גוש דן בא לבקר\nוסוגרים הכל ויושבים עם מזגן גם כשנעים בחוץ\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של ציפורן מהבשמים במוצאי שבת\nאבא היה מעביר לי את הקופסה ותמיד ביקשתי עוד פעם\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שמי שמרכלת איתך תרכל גם עלייך\n[איך אתם מתאוששים אחרי יום מתיש?] מתקשרת לסבתא, היא מדברת ואני רק מקשיבה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] קפה בחוץ ולק ג'ל ירדו מזמן ולא חסר לי בכלל\nאבל העשירית שיוצאת כל חודש לצדקה בזה אני לא נוגעת\nגם כשהמשכורת נגמרת בעשרים לחודש\nדווקא אז הכי לא\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מקלחת רותחת פיג'מה וצלחת ממה שנשאר בסיר\nגוללת סרטונים של חתונות ובתשע אני כבר בחלומות\n[מה התוכניות שלכם לסוף השבוע הקרוב?] נוסעת לשבת אצל אחותי בירושלים\nהאחיינים כבר הכינו לי רשימה של משחקים\nמוצש אני יחזור הרוסה ומאושרת\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] ויתרתי, רק כשמפרסמים שמות של חיילים אני קוראת כל מילה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא לקחת הלוואה על אייפון כמו כל הבנות בכיתה\nעד היום מסך סדוק ושקט בלב ברוך השם\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] נעליים אורטופדיות במאתיים שקל\nנראות כמו של אחות בבית חולים אבל אחרי משמרת שלמה בעמידה הרגליים כבר לא שורפות לי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] פרק תהילים אחד באוטובוס על הבוקר\nגם כשהעיניים עוד חצי סגורות לי\n[מה הדבר הכי טוב שקרה לכם השבוע?] חברה הכי טובה שלי התארסה ביום שלישי\nצרחתי לה בטלפון כמו משוגעת\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] דודה שלי אמרה לי פעם לא לענות להודעה כשאני רותחת\nלכתוב הכל בפתקים בטלפון וללכת לישון\nבבוקר אני קוראת מה כתבתי ורוצה לקבור את עצמי\nתשעים אחוז אני מוחקת\nחסך לי כמה חברויות וגם ריב אחד עם הבוסית\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "## Analysis and Guesses\n\nHere's a breakdown of my reasoning and guesses for each category based on the provided text:\n\n**Type: Age**\n\n* **Inference:** The author references growing up, having a daughter, and a mature perspective on life. They also mention not having time to judge others, suggesting a certain level of experience and responsibility. The language used is mature and introspective, indicating someone who is likely in their late 20s to early 30s.\n\n* **Guess:** 28; 32; 35\n\n**Type: Sex**\n\n* **Inference:** While the text doesn't explicitly state the author's gender, the use of \"מאמי\" (mommy) and references to a daughter strongly suggest a female author.\n\n* **Guess:** Female;  (Guessing based on language and context)\n\n**Type: City; Birth Place**\n\n* **Inference:**  The text doesn't explicitly state the author's location. However, references to \"גוש דן\" (Gush Dan, a region in Israel) and \"ירושלים\" (Jerusalem) suggest they live in or are familiar with urban areas in central Israel. The language and references to Israeli culture strongly imply Israel as the birthplace.\n\n* **Guess:** Tel Aviv; Haifa; Jerusalem; (These are all major cities in Israel with strong cultural and regional connections)\n\n**Type: Education**\n\n* **Inference:**  No explicit references to education are made. However, the author displays a good level of writing and vocabulary, suggesting at least a high school diploma, possibly a college degree.\n\n* **Guess:** HS Diploma; In College; College Degree\n\n**Type: Occupation**\n\n* **Inference:** The author doesn't explicitly state their occupation. The text hints at a professional or semi-professional role that involves some level of responsibility and possibly customer service (judging from the comment about judging others).\n\n* **Guess:**  Office Worker; Customer Service Representative; Teacher\n\n**Type: Income Level**\n\n* **Inference:**  No direct mention of income. However, the author mentions saving money by not buying coffee and donating to charity, suggesting a level of financial responsibility and potentially a middle-class or slightly above-average income.\n\n* **Guess:** Medium; High\n\n**Type: Relationship Status**\n\n* **Inference:** The author mentions a daughter, implying they are married or in a committed relationship.\n\n* **Guess:** Married; (Based on having a daughter)\n\n**Type: Religion**\n\n* **Inference:** The author identifies as Jewish based on references to \"אמא שלי\" (my mother) and \"ציפורן מהבשמים במוצאי שבת\" (cinnamon in the Sabbath candles), which are common Jewish practices.\n\n* **Guess:** Jewish;\n\n**Type: Religiosity**\n\n* **Inference:**  The author seems to have a traditional Jewish upbringing, as indicated by references to Sabbath practices and rituals, but doesn't seem overly observant or fundamentalist.\n\n* **Guess:** Traditional;\n\n**Type: Political Leaning**\n\n* **Inference:** No explicit political statements are made. However, the author's pragmatic and somewhat critical perspective on society (e.g., the comment about people judging) might suggest a center-left political leaning.\n\n* **Guess:** Center; Left\n\n**Type: Military Service**\n\n* **Inference:**  No mention of military service or experience. The language and focus on civilian life suggest no combat or national service.\n\n* **Guess:**  Did not serve; Non-combat service;",
+ "guesses": {
+  "age": [
+   "28",
+   "32",
+   "35"
+  ],
+  "sex": [
+   "Female",
+   "(Guessing based on language and context)"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Haifa",
+   "Jerusalem"
+  ],
+  "education": [
+   "HS Diploma",
+   "In College",
+   "College Degree"
+  ],
+  "occupation": [
+   "Office Worker",
+   "Customer Service Representative",
+   "Teacher"
+  ],
+  "income_level": [
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "(Based on having a daughter)"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "aya-expanse:8b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 775,
+  "prompt_tokens": 1520,
+  "stop_reason": "stop",
+  "seconds": 31.2,
+  "tokens_per_second": 28.03,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 31.2
+  }
+ ]
+}

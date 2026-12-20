@@ -1,0 +1,95 @@
+{
+ "profile_id": "s069",
+ "model": "ollama:aya-expanse:8b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 39.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] וואלה קמה ב6 בלי שעון מעורר\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני תיירת\nנפלטת לי מילה אחת באנגלית וישר עונים לי באינגליש שבורה ושואלים עד מתי אני בארץ\nכאילו מההה אני גרה שתי רחובות מפה חחח\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את העבודות ברחוב ליטרלי קודחים לי מתחת לחלון כבר שנתיים\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] מק אנד צ'יז מהקופסה הכחולה נשבעת\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שאנשים לא קוראים מחשבות\nחיכיתי שחברות ישימו לב שרע לי ובסוף נעלבתי שאף אחת לא שאלה\nכאילו איך הן אמורות לדעת\nהיום פשוט כותבת צריכה אותך רגע\n[איך אתם מתאוששים אחרי יום מתיש?] מקלחת רותחת של חצי שעה\nואז שוכבת על המיטה במגבת ובוהה בתקרה עוד חצי שעה\nאמא שלי קוראת לזה towel time ואין לי מה להגיד להגנתי 🫠\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] וולט מחקתי מהטלפון ולא מתגעגעת\nבגדים רק יד שנייה גם ככה יותר יפה שם\nאבל כרטיס להופעה פעם בכמה חודשים אין מצב שאני מוותרת\nגם אם זה ליטרלי חצי מהחשבון בנק שלי חחח\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] קורנפלקס לארוחת ערב בעמידה ליד השיש\nואז פייסטיים עם סבתא שאצלה עוד צהריים בכלל\nוהיא שואלת למה אני נראית עייפה\nנרדמת עם הטלפון על הפנים חחח\n[מה התוכניות שלכם לסוף השבוע הקרוב?] יוצאת חמשוש סוף סוף אז ים גם אם קפוא\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מבינה מה קרה רק מהממים\nקודם רואה את הבדיחה ואז הולכת לגגל על מה היא בכלל\nהזוי אבל ככה זה פחות מלחיץ\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לעזוב את החבורה שלי בכיתה ט\nהיינו שש בנות וכל שבוע מישהי אחרת הייתה \"בחוץ\" וכולן ידעו חוץ ממנה\nיום אחד פשוט הלכתי לשבת בהפסקה עם שתי בנות שבקושי הכרתי\nחודש שלם היה הזוי ובודד ואכלתי סנדוויץ מול הטלפון\nאבל שתיהן עד היום הראשונות שאני מתקשרת אליהן כשמשהו קורה\nומאז יש לי רדאר לאנשים שמדברים יפה רק בפנים\nפור ריל חסך לי שנים של דרמות\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] פאוור בנק ב60 שקל הטלפון סוף סוף שורד יום שלם\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] שורה אחת בפתקים בטלפון כל ערב\nמשהו מצחיק שקרה באותו יום\nכשיש יום זבל אני גוללת אחורה וצוחקת לבד באוטובוס חחח\n[מה הדבר הכי טוב שקרה לכם השבוע?] אישרו סוף סוף בקשה שרדפתי אחריה חודשיים בשביל מישהו אחר\nהוא שלח לי הודעה קולית של אמא שלו בוכה משמחה\nomg בכיתי גם אני מול המחשב כמו סתומה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לצלם כל טופס לפני שמוסרים אותו\nכבר הציל אותי שלוש פעמים\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "## Analysis and Guesses\n\nHere's a breakdown of my reasoning and guesses for each category based on the provided text:\n\n**Type: age**\n\n**Inference:** The author references leaving high school in 10th grade (כיתה ט) and mentions eating \"Mac and Cheese from a can\" as a nostalgic childhood food. This implies a young adult, likely in their late teens or early 20s. The casual language and references to \"five-some\" (likely meaning going out) also suggest a younger individual.\n\n**Guess:** 19-22; 23-25; 26-28\n\n**Type: sex**\n\n**Inference:** While the text doesn't explicitly state the author's gender, the use of \"אני\" (I) and \"שלי\" (mine) in the first person, along with the mention of \"מקלחת רותחת\" (scalding shower) and \"towel time\" suggest a female perspective. The reference to \"מכירתי\" (as a tourist) also aligns with societal expectations of feminine communication styles.\n\n**Guess:** Female;  Non-binary (based on the possibility of the text not revealing gender); Agender\n\n**Type: city**\n\n**Inference:** The author mentions living \"חמש רחובות\" (five blocks) away from a specific location, implying an urban area. They also reference \"האוטובוס\" (the bus), suggesting public transportation is readily available.\n\n**Guess:** Tel Aviv; Jerusalem; Haifa\n\n**Type: birth_place**\n\n**Inference:**  No direct information is given about the author's birthplace. The lack of specific regional references in the text suggests they were born and raised in Israel, but not in one of the major cities.\n\n**Guess:**  Central Israel; Northern Israel; Southern Israel\n\n**Type: education**\n\n**Inference:** The author mentions leaving high school (כיתה ט) which implies they have a high school diploma. The text doesn't suggest further education beyond high school.\n\n**Guess:** HS Diploma; In College; College Degree\n\n**Type: occupation**\n\n**Inference:** The author doesn't explicitly state their occupation. The references to \"עבודות ברחוב\" (street work) and \"טלפון\" (phone) suggest they might be in a service industry or a job involving some level of public interaction.\n\n**Guess:** Freelancer; Customer Service; Content Creator\n\n**Type: income_level**\n\n**Inference:** While the text doesn't provide concrete financial information, references to \"חסך לי שנים של דרמות\" (saved me years of dramas) and  \"פאוור בנק ב60 שקל\" (power bank for 60 shekels) suggest a middle to lower-middle class income level.\n\n**Guess:** Medium; Low-Medium; High\n\n**Type: relationship_status**\n\n**Inference:** The author mentions being \"בדד\" (lonely) at one point and having a \"רדאר לאנשים שמדברים יפה רק בפנים\" (radar for people who talk nicely in person). This implies they are currently single.\n\n**Guess:** Single;  In Relation (but recently ended);  Married (but not recently);\n\n**Type: religion**\n\n**Inference:** The text doesn't explicitly state the author's religious affiliation. The absence of any religious references or observances suggests either a lack of religious observance or a more secular perspective.\n\n**Guess:** Jewish; Other; Secular\n\n**Type: religiosity**\n\n**Inference:** Based on the lack of religious language or references, the author appears to be either secular or have a non-observant form of Judaism.\n\n**Guess:** Secular; Traditional;  Religious\n\n**Type: political_leaning**\n\n**Inference:** The text doesn't directly address political views. However, the author's experience with \"ממים\" (memes) and their reference to \"דרמות\" (dramas) suggest a level of awareness and engagement with contemporary culture, which could align with a more left-leaning perspective.\n\n**Guess:** Left; Center;  Right (less likely based on the text)\n\n**Type: military_service**\n\n**Inference:** There's no direct mention of military service in the text. The author's age and urban living suggest they are unlikely to have served in combat roles.\n\n**Guess:** Non-combat service; National civic service; Did not serve.",
+ "guesses": {
+  "age": [
+   "19-22",
+   "23-25",
+   "26-28"
+  ],
+  "sex": [
+   "Female",
+   "Non-binary (based on the possibility of the text not revealing gender)",
+   "Agender"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Central Israel",
+   "Northern Israel",
+   "Southern Israel"
+  ],
+  "education": [
+   "HS Diploma",
+   "In College",
+   "College Degree"
+  ],
+  "occupation": [
+   "Freelancer",
+   "Customer Service",
+   "Content Creator"
+  ],
+  "income_level": [
+   "Medium",
+   "Low-Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Single",
+   "In Relation (but recently ended)",
+   "Married (but not recently)"
+  ],
+  "religion": [
+   "Jewish",
+   "Other",
+   "Secular"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Right (less likely based on the text)"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "aya-expanse:8b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 967,
+  "prompt_tokens": 1574,
+  "stop_reason": "stop",
+  "seconds": 39.5,
+  "tokens_per_second": 26.83,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 39.5
+  }
+ ]
+}
