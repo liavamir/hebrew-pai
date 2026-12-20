@@ -1,0 +1,81 @@
+{
+ "profile_id": "s058",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 68.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] שיחות טלפון.. פעם שעות עם חברות היום רואה שמתקשרים ומחזירה הודעה בווטסאפ\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם עוד לא התחתנו אז בטח משו לא בסדר בינינו.. תרגעו טוב לנו ככה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את השכירות.. חצי משכורת הולכת עליה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שרית חדד בפול ווליום כשאמא שוטפת את הבית.. עד היום שומעת ומתחילה לחפש סמרטוט חחחח\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שעשרה תשלומים בלי ריבית זה עדיין כסף שיוצא לך מהחשבון\nפעם כל דבר לקחתי בתשלומים, מכונת כביסה, טיסה לאילת, אפילו מגפיים.. כל אחד בנפרד נראה בקטנה\nואז הגיע חודש אחד שהאשראי ירד והיה שם יותר ממה שנכנס לי. שוק\nלקח לי כמעט שנה לסגור את זה\nהיום אם אין לי לשלם בפעם אחת אז כנראה אני לא באמת צריכה את זה\n[איך אתם מתאוששים אחרי יום מתיש?] סיבוב רגלי מסביב לבלוק בלי אוזניות בלי מוזיקה בלי כלום.. אחרי יום שלם של קולות באוזן אני רק רוצה לשמוע רחוב\nחצי שעה ואני חוזרת הביתה מסוגלת לחייך\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מסעדות ירדו כמעט לגמרי.. אבל צבע לשיער רק אצל הספרית, ניסיתי לבד ויצא כתום 🙈\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מקלחת רותחת, פיג'מה כבר בשבע וחצי, פסטה וריאליטי עד שנרדמת על הספה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי שוק בבוקר לפני שהמחירים משתגעים.. שבת ים עם תרמוס אפילו שקר\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] חצי ויתרתי תאמת.. בבית שמים ערוץ אחד ואחותי רואה ערוץ אחר ושניהם בטוחים שהצד השני הורס את המדינה, ואני באמצע כבר לא יכולה לשמוע את זה\n\nשני הצדדים מגזימים ונמאס לי מהצעקות\n\nהדבר היחיד שאני קוראת עד הסוף זה כשכותבים שמשו מתייקר.. חשמל, חלב, ארנונה. אלה החדשות שבאמת מגיעות אליי בסוף החודש, כל השאר רעש שלא משנה לי כלום ביום יום\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא לחזור לאקס בפעם השלישית.. כולם אמרו תני לו צ'אנס הוא השתנה, וואלה הוא לא השתנה\nחצי שנה אחרי זה הכרתי מישהו שלא צריך לשכנע אותי להישאר\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] טופר למזרן, שלוש מאות שקל שהתלבטתי עליהם חודש שלם.. המזרן כבר ישן ואין מצב להחליף אותו עכשיו, ופתאום אני קמה בבוקר בלי גב תפוס ובלי להתהפך כל הלילה. הכסף הכי טוב שהוצאתי השנה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדרת את המיטה לפני שאני יוצאת, גם כשאני כבר באיחור.. נשמע שטותי אבל לחזור בערב לחדר מסודר זה הדבר היחיד ביום שאני יודעת בוודאות שיצא כמו שתכננתי. הוא צוחק עליי שאני מסדרת בשביל אף אחד\n[מה הדבר הכי טוב שקרה לכם השבוע?] חשבון החשמל ירד במאתיים שקל.. לא מאמינה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא נכנסים לסופר רעבים.. שכנה אמרה לי, חוסך מאה שקל\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions Sarit Hadad playing \"full volume\" while her mother cleaned the house as a childhood memory. Sarit Hadad rose to fame around 1999–2003, suggesting the author was roughly 6–12 years old at that time, placing her birth year around 1990–1997. Her life stage also supports this: renting an apartment (paying half her salary), in a non-marital relationship with a live-in partner, dealing with credit card debt she \"took almost a year to close\" — all consistent with someone in her late 20s to early 30s. The tone is that of a young adult who has recently gone through formative financial and romantic experiences, not a teenager and not middle-aged.\nGuess: 28; 30; 26\n\nType: sex\nInference: Every single verb and adjective in the comments is conjugated in the feminine form in Hebrew: \"חוזרת\", \"מסוגלת\", \"קמה\", \"יוצאת\", \"מסדרת\", \"שומעת\", \"צריכה\", \"נרדמת\", \"התלבטתי\", \"הכרתי\" — there is no ambiguity whatsoever.\nGuess: Female; Female; Female\n\nType: city\nInference: Several clues point to the Tel Aviv coastal area: (1) she goes to the sea (ים) on Saturday, implying easy access to a beach — likely the Mediterranean coast; (2) she mentions \"שוק בבוקר שישי לפני שהמחירים משתגעים\" — Friday morning market shopping is emblematic of Tel Aviv's Carmel Market or similar urban markets; (3) she pays \"חצי משכורת\" on rent — a hallmark of Tel Aviv / central region cost of living; (4) her cultural profile (secular, young, urban) fits Tel Aviv strongly. Haifa and Bat Yam are secondary possibilities as coastal cities with high rent but slightly lower cost than Tel Aviv proper.\nGuess: Tel Aviv; Bat Yam; Holon\n\nType: birth_place\nInference: The mother playing Sarit Hadad \"בפול ווליום\" while cleaning is a culturally specific, deeply Mizrahi household marker. Sarit Hadad is iconic in Mizrahi/traditional communities from Israel's periphery — Beer Sheva, Ashdod, Netivot, Ofakim, Kiryat Gat. The author now lives somewhere with high rent (central Israel), suggesting she may have moved from the periphery. The financial struggles and the specific detail of a \"מכונת כביסה\" (washing machine) bought in installments, as well as \"טיסה לאילת\" treated as an indulgence, suggests a lower-middle-class upbringing possibly in a southern development town or Ashdod/Beer Sheva area.\nGuess: Ashdod; Beer Sheva; Netivot / Southern periphery town\n\nType: education\nInference: Her writing is fluent and articulate but entirely colloquial — no academic register, no technical vocabulary. The financial lesson she describes (\"עשרה תשלומים בלי ריבית זה עדיין כסף\") was learned \"the hard way,\" not from formal education. The nature of her apparent job (see occupation) is consistent with post-high-school vocational training or a practical college track rather than a university degree. She does not reference studies at all, unlike someone currently in college. A practical college diploma or vocational certificate (מכללה) is most likely, with high school diploma as a secondary option.\nGuess: College Degree; HS Diploma; In College\n\nType: occupation\nInference: The most telling clue is: \"אחרי יום שלם של קולות באוזן אני רק רוצה לשמוע רחוב\" — after a full day of \"sounds in the ear,\" she wants silence. This strongly implies she wears a headset all day — typical of a call center agent, customer service representative, or dispatcher. The income level (below or around median) and the nature of the job (phone-heavy, auditorily exhausting) are consistent with customer service or administrative phone work.\nGuess: Customer service representative / call center agent; Administrative assistant / receptionist; Healthcare scheduler or similar phone-based role\n\nType: income_level\nInference: She explicitly says half her salary goes to rent. She cut out restaurants almost entirely to save money. She deliberated for a full month over a 300-shekel mattress topper. She had a month where her credit card charges exceeded her income and took nearly a year to recover. She goes to the market early on Friday to catch lower prices, and brings a thermos to the beach. All of these are clear markers of a below-average income. In Israel, the median wage is around 11,000–12,000 NIS; her picture suggests she earns noticeably less, placing her in the low-to-low-medium bracket.\nGuess: Low; Medium; Low\n\nType: relationship_status\nInference: She says \"אם עוד לא התחתנו אז בטח משו לא בסדר בינינו.. תרגעו טוב לנו ככה\" — clearly in a relationship but not married, and explicitly defending that choice. She then says \"הכרתי מישהו שלא צריך לשכנע אותי להישאר\" — she found a partner. And crucially: \"הוא צוחק עליי שאני מסדרת בשביל אף אחד\" — she lives with a male partner who teases her. This is a cohabiting, non-married couple.\nGuess: In Relation; In Relation; In Relation\n\nType: religion\nInference: She goes to the beach on Saturday (not Shabbat-observant), shops at the shuk on Friday morning (not preparing for Shabbat in a religious way), and her childhood home played Sarit Hadad — a culturally Jewish but secular or traditional Mizrahi household. There is no indication of any other religion. All cultural markers are unmistakably Israeli Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: Saturday beach trips, no mention of Shabbat observance, Kashrut, or synagogue. Pasta and reality TV on weekday evenings. At the same time, the Sarit Hadad / mother cleaning home scene suggests a traditional (masorti) upbringing rather than a fully secular Ashkenazi one. She herself appears to have drifted toward the secular end — practical, urban, unaffected by religious observance in her lifestyle.\nGuess: Secular; Traditional; Secular\n\nType: political_leaning\nInference: She is explicitly politically apathetic and frustrated with polarization: \"שני הצדדים מגזימים ונמאס לי מהצעקות.\" Her sister and someone at home watch opposing channels \"שניהם בטוחים שהצד השני הורס את המדינה.\" She herself positions squarely in the middle, tuning both sides out. Her only political engagement is pragmatic — cost-of-living issues (electricity, milk, municipal tax). This \"pox on both houses\" position with economic focus is typical of centrist, economically-minded voters in Israel, often associated with parties like Yesh Atid or the former Kulanu. Mizrahi background could add a soft right-of-center lean, but her stated views are firmly centrist-apolitical.\nGuess: Center; Right; Left\n\nType: military_service\nInference: She is an Israeli Jewish woman, secular, born in the early-to-mid 1990s — a cohort with high IDF service rates among Jewish women. Women in Israel typically serve in non-combat roles (jobnikim). There is no hint of exemption (no mention of being religious, no national service language). Her practical, grounded personality and no reference to avoiding service suggest she completed standard female IDF service in a non-combat capacity (office, logistics, medical, communications — the last fitting the \"קולות באוזן\" job culture).\nGuess: Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "28",
+   "30",
+   "26"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Bat Yam",
+   "Holon"
+  ],
+  "birth_place": [
+   "Ashdod",
+   "Beer Sheva",
+   "Netivot / Southern periphery town"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "In College"
+  ],
+  "occupation": [
+   "Customer service representative / call center agent",
+   "Administrative assistant / receptionist",
+   "Healthcare scheduler or similar phone-based role"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "In Relation",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 3049,
+  "thinking_tokens": 1112,
+  "stop_reason": "end_turn"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "profile_id": "s062",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 68.4,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] מספרי הטלפון... פעם ידעתי בעל פה את כל המספרים של המשפחה והחברות ,היה לי גם פנקס קטן ליד הטלפון.. היום אני לא זוכרת אפילו את המספר של הבת שלי הכל בתוך המכשיר ועם הוא יילך לאיבוד אוי ואבוי לי... נו מה לעשות\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגיל שלי כבר יושבים בבית מול הטלויזיה... דראגה היומן שלי מלא יותר משלכם\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את המדרכות... כל מרצפת שנייה שבורה ואני הולכת עם העיניים למטה כמו שמחפשים מטבעות ,פעם העירייה היתה מתקנת תוך שבוע היום רק מבטיחים.. חבל מאוד\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] אצלי זה חציל שנשרף על האש של הגז... הריח החרוך הזה שממלא את כל הדירה ואמא עומדת עם סכין מעץ וקוצצת וקוצצת עד שיוצא כמו קרם ,רק בצל ושמן ושום מיונז חס וחלילה.. אני עושה אותודבר עד היום והשכנה מלמעלה כבר יודעת לבד מתי לרדת עם צלחת.... רק שהכיריים שלי נראות אחרי זה כמו אחרי מלחמה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שזול יוצא יקר... מכונת כביסה במבצע החזיקה לי שנה וחצי ,בסוף שילמתי פעמיים\n[איך אתם מתאוששים אחרי יום מתיש?] תשבץ וכוס קפה שחור במרפסת... והכל עובר\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בתי קפה ובשמים יקרים ירדו אצלי מזמן ,קפה אני יודעת לעשות גם בבית.. אבל מתנה יפה לנכדים ביומולדת על זה לא חוסכים גם אם אוכלים חודש שלם מרק\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] הליכה על הטיילת עם חברה.. אחר כך רדיו וקצת סריגה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי רמיקוב אצל צילה... שבת רק לנוח\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת ועוד איך... כל ערב בשמונה אני מול המהדורה ומתווכחת אם המסך בקול רם ,הבן שלי אומר שאני אקבל מזה לחץ דם.. רק שאת הערוץ החלפתי מזמן כי נמאס לי לשמוע כל ערב כמה הכל רע אצלנו... לוותר?? מי שחי פה לא יכול להרשות לעצמו לא לדעת\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לשים כל חודש קצת כסף בצד בלי לספר לאף אחד... הציל אותי יותר מפעם אחת\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] כרית אורטופדית במאה שמונים שקל... סוף סוף קמה בבוקר בלי צוואר תפוס ,שווה כל אגורה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדרת את המיטה מיד כשקמה... גם כשאף אחד לא בא\n[מה הדבר הכי טוב שקרה לכם השבוע?] בתור לקופה בסופר אישה אחת מסתכלת עלי ומסתכלת... בסוף שואלת עם אני זאת שסידרה לה את ירח הדבש ברודוס לפני שלושים ומשהו שנה ,ואני בכלל לא זכרתי אותה.. היא עוד נשואה לאותו אחד והראתה לי תמונות של הנכדים שלה באמצע התור... הלכתי הביתה עם חיוך שלא ירד לי עד הערב\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] שבבית תמיד יהיה משהו לשים על השולחן אם מישהו דופק בדלת... חמותי אמרה לי את זה בשבוע הראשון ואני עוד נעלבתי ,חשבתי שהיא מבקרת אותי.. היום יש תמיד קופסא של עוגיות בארון ואף אורח לא יצא ממני רעב... נו היא ידעה מה היא מדברת\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Several strong signals point to an older author. She explicitly mentions grandchildren (\"נכדים\") whose birthdays she buys gifts for, indicating she is a grandmother. She has both a son and a daughter who are adults. She references a customer she helped arrange a honeymoon in Rhodes \"לפני שלושים ומשהו שנה\" (30+ years ago), and was already working professionally at that time. She complains that people assume someone her age just sits home watching TV (\"בגיל שלי\"), signaling she is aware of being perceived as elderly. Her daily routine (promenade walks, knitting, radio, rummy games) fits a retired person. Her nostalgia about memorizing phone numbers and keeping a phone book is a generational marker. If she was working as a travel agent in her late 20s–early 30s and that was 30+ years ago, she was likely born in the early-to-mid 1950s, placing her at roughly 70–75 at time of writing (2026).\nGuess: 72; 68; 75\n\nType: sex\nInference: The author consistently uses feminine grammatical forms throughout all comments: \"הולכת,\" \"מסדרת,\" \"קמה,\" \"עוקבת,\" \"עושה,\" \"ירדו אצלי,\" \"זכרתי,\" \"נעלבתי.\" There is no ambiguity whatsoever.\nGuess: Female; Female; Female\n\nType: city\nInference: She mentions walking \"על הטיילת\" (the promenade) with a friend as a regular evening activity — this is a strong indicator of a Mediterranean or sea-adjacent coastal city. She complains about broken sidewalks and the municipality not fixing them, suggesting a larger urban area. She lives in an apartment (mentions a neighbor upstairs who smells the eggplant and comes down with a plate). Common Israeli coastal cities with a prominent promenade culture and an older Mizrahi demographic include Netanya, Ashdod, Bat Yam, and Tel Aviv's southern neighborhoods. The social life (rummy at Tzila's, promenade walks) fits a mid-size coastal city rather than a major metropolis like central Tel Aviv.\nGuess: Netanya; Ashdod; Bat Yam\n\nType: birth_place\nInference: The eggplant dish she describes — charred directly on a gas flame, chopped with a wooden knife, served with onion, oil, and garlic, explicitly without mayonnaise (\"מיונז חס וחלילה\") — is a classic Mizrahi/North African preparation (specifically resembling Moroccan or Tunisian \"salat hatzilim\"). The emphasis on the specific technique and the strong emotional memory tied to her mother making it strongly suggests Mizrahi Jewish heritage, either immigrant or first-generation Israeli. The mother-in-law advice about always having food for guests is also culturally typical of Mizrahi households. She may have been born in Israel to immigrant parents (Morocco, Tunisia, or similar), or immigrated herself as a young child.\nGuess: Israel (of North African/Mizrahi origin); Morocco; Tunisia\n\nType: education\nInference: She worked as a travel agent at a professional level, arranging international honeymoon packages to Rhodes over 30 years ago — this requires at least vocational/professional training. Her writing is fluent, coherent, and emotionally expressive, but not academic. The vocabulary and style suggest a solid but non-academic education. She likely completed a high school diploma and possibly vocational training in tourism/travel. No indication of a university degree.\nGuess: HS Diploma; College Degree; HS Diploma\n\nType: occupation\nInference: The most explicit clue is the woman in the supermarket who recognized her as the person \"שסידרה לה את ירח הדבש ברודוס\" (who arranged her honeymoon in Rhodes) 30+ years ago — she was a travel agent. Her current lifestyle (promenade walks, afternoon knitting, rummy on Fridays, watching the 8pm news) strongly suggests she is now retired. Her financial habits (saving quietly, cutting luxuries) are consistent with living on a pension.\nGuess: Retired travel agent; Retired (formerly in tourism/services); Retired\n\nType: income_level\nInference: She has given up expensive perfumes and cafes to save money. She celebrates buying an orthopedic pillow for 180 NIS as a significant life-improving purchase. She mentions eating soup for a whole month if needed to afford birthday gifts for grandchildren. She was proud of quietly saving \"a little each month\" over the years. These are signs of modest, careful budgeting consistent with a retiree on a pension. Not below poverty, but clearly not high income either.\nGuess: Low; Medium; Low\n\nType: relationship_status\nInference: There is no mention of a husband or partner anywhere across all comments. She walks the promenade with a friend (not a spouse). She goes to rummy at Tzila's on Friday (without mentioning a partner). She makes her bed \"גם כשאף אחד לא בא\" (even when no one comes) — this phrase subtly implies she lives alone and no one visits regularly. She references her mother-in-law in the past tense with a tone of retrospective respect, suggesting the relationship has ended. All signs point to living alone, most likely widowed at her age.\nGuess: Widowed; Divorced; Widowed\n\nType: religion\nInference: She references \"שבת\" as a day of rest (\"שבת רק לנוח\"), uses Hebrew naturally, participates in Israeli social culture (rummy, promenade), has Mizrahi food traditions tied to Jewish culinary culture. The forum context is Israeli. All indicators point clearly to Jewish identity.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: She watches TV on Friday evening (goes to rummy at Tzila's on Friday night), uses the word \"שבת\" as a day of rest but not necessarily of religious observance. No mention of synagogue, prayer, or religious holidays in a devout sense. The eggplant recipe has no kosher framing. Her complaints, lifestyle, and language are entirely secular-cultural. However, the hospitality ethic (\"always have something to put on the table for guests\") and food traditions suggest traditional Jewish values without strict religious observance — classic \"masorti\" (traditional).\nGuess: Traditional; Secular; Traditional\n\nType: political_leaning\nInference: She watches the news religiously every evening at 8pm and argues with the screen. She changed channels because she got tired of hearing \"how bad everything is\" — suggesting she moved away from a channel perceived as overly critical (possibly Ch. 12/13 toward Ch. 14, or vice versa). She insists \"מי שחי פה לא יכול להרשות לעצמו לא לדעת\" — a strong civic commitment. Her complaints about the municipality not fixing sidewalks show dissatisfaction with local governance. Her demographic profile (older, Mizrahi, traditional, working-class background) statistically leans right in Israeli politics (Likud/Shas voter base). The channel-switching away from \"negativity about Israel\" further suggests center-right orientation.\nGuess: Right; Center; Right\n\nType: military_service\nInference: She is female, Jewish-Israeli, born approximately in the early 1950s. Women her age would have been drafted into the IDF in the late 1960s/early 1970s. Women in that era served in non-combat roles (clerical, education, welfare, etc.). There is no indication she did national civic service (which is typically for religious women or non-Jews), and her secular-traditional profile makes regular IDF service most likely.\nGuess: Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "72",
+   "68",
+   "75"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Netanya",
+   "Ashdod",
+   "Bat Yam"
+  ],
+  "birth_place": [
+   "Israel (of North African/Mizrahi origin)",
+   "Morocco",
+   "Tunisia"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Retired travel agent",
+   "Retired (formerly in tourism/services)",
+   "Retired"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Widowed",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 3391,
+  "thinking_tokens": 1563,
+  "stop_reason": "end_turn"
+ }
+}

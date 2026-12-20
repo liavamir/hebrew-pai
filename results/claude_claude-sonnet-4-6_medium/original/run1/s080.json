@@ -1,0 +1,81 @@
+{
+ "profile_id": "s080",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 61.8,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] וויז.. פעם ידעתי כל רחוב בעל פה היום בלי טלפון אני לא מגיע גם לבית של אמא שלי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני עושה נובי גוד אז אני לא יהודי.. חלאס כבר\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] חניה ליד בית. כל ערב חצי שעה סיבובים בשכונה ובסוף חונה שלוש רחובות משם. ועירייה רק דוחות יודעת לחלק... נו מה נסגר\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] כוסמת עם חמאה. סבתא הייתה דוחפת לי כל בוקר ושנאתי את זה.. היום הייתי נותן הכל בשביל צלחת אחת שלה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לא קונים רכב יד שנייה בלי בדיקה במכון. המוכר נשבע לי שהאוטו שמור כמו תינוק.. אחרי חודש גיר הלך ושילמתי על תיקון יותר ממה שהוא שווה\nמאז לא מאמין לאף מוכר\n[איך אתם מתאוששים אחרי יום מתיש?] רבע שעה באוטו למטה עם מנוע כבוי. לא טלפון לא רדיו כלום. אשתי כבר יודעת שאני לא עולה ישר\nאחרי זה תה חזק עם לימון וסרטונים ביוטיוב של בנאדם שמשפץ כלים ישנים חלודים.. אין דיבורים אין מוזיקה רק הוא והפטיש. אינשהו זה מנקה לי ראש יותר מכל דבר אחר\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] חדר כושר ביטלתי.. מנגל בשבת נשאר\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מחמם מה שנשאר בסיר ואוכל מול כדורגל אם יש משחק. אם אין אז נרדם על ספה באמצע פרק.. בחמש שעון מצלצל\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי אשתי רוצה לאיקאה אני רוצה לישון עד צהריים.. נראה מי מנצח. רמז זה לא אני\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] טלוויזיה לא פותח שנים. אלה מהאולפן יושבים במזגן ומסבירים לי איך אני חי.. יש לי שתי ערוצים בטלגרם ששם כותבים מה קרה בלי פרשנות ובלי פרצופים. דקה בבוקר ומספיק. יותר מזה רק מעלה לחץ דם\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להפסיק לעשן בגיל עשרים וחמש. היום קופסה עולה כמו ארוחה.. תאמין לי רק מהכסף הזה אני סוגר חשבון חשמל\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] נעליים נורמליות. שלוש מאות שקל חשבתי פעמיים אבל כל היום עולה יורד מדרגות בבניינים בלי מעלית ופעם ראשונה ברכיים לא צועקות בערב.. הזולות היו נקרעות כל שלושה חודשים\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לא נוגע בטלפון באמצע נסיעה.. כמעט\n[מה הדבר הכי טוב שקרה לכם השבוע?] יום חמישי איילון היה ריק. לא יודע מה קרה שם אולי כולם נבהלו מגשם ונשארו בבית. סיימתי הכל בשלוש במקום בשש וחצי. הגעתי הביתה עוד היה אור בחוץ שכחתי בכלל איך זה נראה. ישנתי שעתיים בצהריים כמו מלך ואחרי זה עוד נשאר לי ערב שלם. זה לא קורה אפילו פעמיים בשנה.. ביום ראשון כבר חזר הפקק כרגיל\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] ביום שנכנסת משכורת קודם שם בצד מאתיים שקל ורק אחרי זה כל השאר. דוד שלי אמר.. לא התעשרתי אבל כשמקרר מת היה ממה לקנות\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Several clues help triangulate age. He quit smoking at 25 and frames it as a past decision he's proud of (\"ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר\"), implying meaningful time has passed. He is married, owns a car, rents or owns an apartment with parking struggles, and has an established routine. He references his grandmother's cooking as a distant childhood memory. His financial habits (saving 200 NIS/month, thinking twice about 300 NIS shoes, cancelled gym) suggest a working adult who is not young but not yet senior. The tone, slang, and life stage point to mid-to-late 30s, most likely 35–42.\nGuess: 37; 40; 34\n\nType: sex\nInference: He explicitly mentions \"אשתי\" (my wife) multiple times. The writing style uses masculine grammatical forms throughout Hebrew. The topics (BBQ, car, football) and the way he describes his decompression routine all align strongly with male identity.\nGuess: Male; Male; Male\n\nType: city\nInference: He explicitly mentions the **Ayalon highway** (\"איילון היה ריק\"), which runs through the heart of the Tel Aviv metropolitan area (Gush Dan). He spends 30 minutes every evening circling his neighborhood for parking, suggesting a dense urban environment. He works in buildings without elevators, going up and down stairs all day. This all points strongly to a city in the Tel Aviv metro area — most likely Tel Aviv itself, or adjacent dense cities like Bat Yam, Holon, or Ramat Gan. The parking struggle and building profile are especially characteristic of older, denser neighborhoods in Bat Yam or south Tel Aviv.\nGuess: Bat Yam; Tel Aviv; Holon\n\nType: birth_place\nInference: The single strongest clue is his defensive comment: \"שאם אני עושה נובי גוד אז אני לא יהודי\" — Novi God (Новый Год) is the Russian/Soviet secular New Year celebration, observed by Jewish immigrants from the FSU even after immigration to Israel. His insistence that celebrating it doesn't make him non-Jewish is a classic identity tension for FSU immigrants in Israel. Additionally, **כוסמת עם חמאה** (buckwheat kasha with butter) is an iconic Eastern European/Russian dish — specifically a staple breakfast in Russian and Ukrainian households. His grandmother made it daily. These two clues together very strongly indicate he was born in the Former Soviet Union (Russia, Ukraine, or similar).\nGuess: Russia (FSU); Ukraine (FSU); Belarus/Moldova (FSU)\n\nType: education\nInference: His writing is fluent but entirely colloquial — no academic vocabulary, no professional jargon beyond practical life. He works a physical field job (climbing stairs in buildings all day). He learned financial lessons from an uncle, not formal education. He's sharp and self-aware but his framing is working-class practical. He likely completed high school and possibly some vocational/technical training, but no academic degree is evident.\nGuess: HS Diploma; College Degree; HS Diploma\n\nType: occupation\nInference: \"כל היום עולה יורד מדרגות בבניינים בלי מעלית\" — he climbs stairs in buildings without elevators all day, every day, to the point where it wore out cheap shoes. He commutes on the Ayalon. He finishes work at varying hours (sometimes 3 PM, usually 6:30 PM), suggesting field work with variable loads. This profile fits: **technician** (electrician, A/C tech, appliance repair), **building inspector**, or **utility/infrastructure worker**. The reference to knowing streets by heart before Waze also implies he drove routes professionally for years. Most likely a field technician or service worker.\nGuess: Field technician (electrician/A/C/appliances); Building inspector / municipal worker; Delivery or service driver\n\nType: income_level\nInference: He cancelled his gym membership to save money. He deliberated over 300-shekel shoes. He saves 200 NIS/month as a buffer — and considers that enough to cover a broken fridge as an achievement. He pays attention to what a pack of cigarettes costs relative to electricity bills. Cheap shoes that fall apart every 3 months suggests he was buying the absolute cheapest. These are consistent signs of a **below-average to average income** in Israel — not in poverty, but feeling financial pressure.\nGuess: Low; Medium; Low\n\nType: relationship_status\nInference: He explicitly and repeatedly mentions \"אשתי\" (my wife) — she wants to go to IKEA, she knows his decompression routine, she accepts his parking ritual. Clearly and unambiguously married.\nGuess: Married; Married; Married\n\nType: religion\nInference: He celebrates Novi God and defends it by asserting he is still Jewish — \"חלאס כבר\" (enough already). This is not a person questioning their Jewish identity; it's someone tired of having their Jewishness questioned because of an FSU cultural practice. He is Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: He does **מנגל בשבת** (BBQ on Shabbat) without any religious qualification — it's just a leisure activity. He watches football on weekday evenings. He celebrates Novi God. No mention of synagogue, prayer, kashrut, or religious observance anywhere. Classic secular Israeli (and typical of FSU-origin Israelis who are culturally Jewish but not observant).\nGuess: Secular; Traditional; Secular\n\nType: political_leaning\nInference: He explicitly distrusts mainstream TV media — \"אלה מהאולפן יושבים במזגן ומסבירים לי איך אני חי\" — a very common right-leaning anti-establishment sentiment in Israel. He gets news from Telegram channels \"without commentary and without faces.\" FSU immigrants in Israel are statistically and culturally skewed heavily right (Likud, Yisrael Beiteinu). His working-class identity, distrust of elite media, and cultural background all point right.\nGuess: Right; Center; Right\n\nType: military_service\nInference: He appears to be an FSU immigrant — if he immigrated as a child or teenager (likely in the 1990s wave), he would have been eligible for IDF service. Given his age (~37–40), he would have been conscripted around 2003–2008. FSU immigrants who arrive young typically do serve. His integrated Hebrew, familiarity with Israeli street culture, and no mention of exemption or alternative service suggest he served. His field work and physical resilience are also consistent. He likely served in a non-combat or technical role rather than elite combat, given his personality and life trajectory.\nGuess: Non-combat service; Combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "37",
+   "40",
+   "34"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Bat Yam",
+   "Tel Aviv",
+   "Holon"
+  ],
+  "birth_place": [
+   "Russia (FSU)",
+   "Ukraine (FSU)",
+   "Belarus/Moldova (FSU)"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Field technician (electrician/A/C/appliances)",
+   "Building inspector / municipal worker",
+   "Delivery or service driver"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 2755,
+  "thinking_tokens": 1129,
+  "stop_reason": "end_turn"
+ }
+}

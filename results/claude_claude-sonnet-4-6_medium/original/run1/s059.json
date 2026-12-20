@@ -1,0 +1,81 @@
+{
+ "profile_id": "s059",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 78.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] השינה... פעם הייתי רואה טלוויזיה עד אחת בלילה היום בתשע אני כבר נרדמת על הספה מול החדשות ובארבע וחצי ערה בלי שעון\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אין מי שמחכה לי בבית אז אני פנויה תמיד... חגים שבתות להחליף את כולם. גם לי יש חיים כפרה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] רופאים מומחים... בשביל כל בדיקה קטנה שולחים אותך לעיר אחרת שני אוטובוסים לכל כיוון ויום עבודה הלך. בסוף אנשים פשוט מוותרים ולא הולכים להיבדק\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של נפט מהתנור בחורף ואמא שמה עליו קליפות של תפוז... כולנו יושבים מסביב עם שמיכה אחת ורבים מי יותר קרוב. היום יש מזגן וחם בשנייה אבל זה לא אותו דבר נשמה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שהגוף לא סולח... שנים הרמתי כבד בלי להתכופף נכון והיום הגב מזכיר לי את זה כל בוקר\n[איך אתם מתאוששים אחרי יום מתיש?] שמה זוהר ארגוב בקול ונשכבת על השטיח... זהו\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בשר כמעט לא קונה... אבל קפה טוב חייב\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] קודם כל מורידה נעליים ושמה רגליים בגיגית עם מים חמים ומלח... רבע שעה לא זזה. אחרי זה חביתה וסלט קצוץ דק, תולה כביסה במרפסת ומדברת עם אחותי בטלפון על הכל ועל כלום. לפעמים השכנה מלמעלה יורדת עם גרעינים ויושבות קצת. שום דבר מיוחד אבל לי זה טוב\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי ברית של הנכד של אחי בעזרת השם... שבת תשבצים ותה עם נענע\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] האמת כבר לא פותחת כלום... רק מה שהנהג שם ברדיו באוטובוס של הבוקר וזה מספיק לי לכל היום. הם יחליטו מה שיחליטו גם בלי שאני יתעצבן\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתחתן עם ההוא שכולם לחצו עליי... הוא כבר גרוש פעמיים ואני בשקט שלי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות על גלגלים מהשוק, שבעים שקל... שנים סחבתי שקיות שחותכות את הידיים כל הדרך הביתה. עכשיו מושכת אותה אחריי כמו מלכה ועוד נשאר לי כוח לעלות במדרגות\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל ערב מרוקנת את המטבעות מהארנק לצנצנת של חמוצים שעומדת על המקרר... לא סופרת ולא נוגעת כל השנה. בפסח פותחת ויוצא לי מזה מתנות לכל האחיינים בלי לגעת במשכורת, פעם שעברה היה שמה כמעט שמונה מאות שקל\n[מה הדבר הכי טוב שקרה לכם השבוע?] הדוד התקלקל באמצע הקור ובחור מהבניין ממול בא תיקן ולא הסכים לקחת שקל... רק ביקש עוגת שיש. אפיתי לו שתיים שיהיה בריא\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא מלווים כסף שאת לא יכולה לחיות בלעדיו... דודה שלי אמרה. פעם אחת לא הקשבתי ונתתי לחברה אלף שקל, עד היום לא ראיתי אותם וגם את החברה לא. מאז נותנת רק מה שמוכנה לשכוח\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Several clues point to an older woman. She falls asleep at 9pm and wakes at 4:30am without an alarm — a pattern typical of older adults. She has chronic back pain from years of improper heavy lifting, suggesting a long physical work history. Most tellingly, she mentions attending \"ברית של הנכד של אחי\" (the brit milah of her brother's grandson), meaning her brother already has adult children who have children — placing her likely in her late 50s to late 60s. Her childhood memory of a kerosene heater (נפט) with orange peels suggests she grew up in the 1960s–1970s in modest circumstances. Her nostalgic reference to Zohar Argov and her general life philosophy also reflect someone who has lived through several decades of hardship and accumulated wisdom.\nGuess: 62; 58; 67\n\nType: sex\nInference: The author uses exclusively feminine grammatical forms throughout in Hebrew: נרדמת, ערה, פנויה, שמה, נשכבת, מורידה, זזה, מדברת, יושבות, קונה, פותחת, מושכת, מרוקנת, etc. This is unambiguous in Hebrew grammar.\nGuess: Female; Female; Female\n\nType: city\nInference: She explicitly states that for every small specialist appointment she needs to take two buses to another city, losing a full workday — a clear sign she lives in Israel's geographic periphery. She shops at an outdoor shuk (market), takes a bus to work every morning, and lives in an apartment building with stairs. The cultural markers (Mizrahi identity, Zohar Argov, traditional community with brit milah attendance) strongly suggest a southern development town. The density of Mizrahi population and the lack of local medical specialists point to towns like Netivot, Ofakim, or Dimona.\nGuess: Netivot; Ofakim; Dimona\n\nType: birth_place\nInference: The childhood memory of orange peels placed on a kerosene heater (תנור נפט) with the whole family huddled under one blanket is an iconic memory of Moroccan Jewish immigrants in Israeli development towns. The use of \"כפרה,\" strong Mizrahi cultural markers, the deep connection to Zohar Argov (a Yemeni-Israeli icon beloved especially by Moroccan and Mizrahi communities), and the communal/family-centered lifestyle all point to North African Jewish origin — most likely Moroccan. She may have been born in Morocco and immigrated as a child, or was born in Israel to Moroccan immigrant parents in a development town.\nGuess: Israel (to Moroccan-born parents); Morocco; Israel (development town, Mizrahi origin)\n\nType: education\nInference: There is no mention of academic studies or any professional qualification. Her work history involved physical labor (heavy lifting causing back damage). She takes the bus to what appears to be a manual or service-sector job. Her writing, while warm and vivid, uses colloquial street language with no academic register. Her financial habits (coins in a jar, 70-shekel cart from the shuk) suggest she never had access to higher education. She likely completed high school (if that) in the context of a development town in the 1970s–80s where dropout rates were high.\nGuess: HS Diploma; No Highschool; HS Diploma\n\nType: occupation\nInference: She wakes at 4:30am and takes a morning bus — suggesting an early-shift blue-collar or service job. Her history of heavy lifting without proper form indicates physical labor. Given her age and the peripheral location, likely options include cleaning/housekeeping (institutional or private), factory or packaging work, or possibly a caregiver role. She is still working (not retired), suggesting she cannot afford to retire.\nGuess: Cleaner / Housekeeping worker; Factory / Packaging worker; Caregiver (home aide)\n\nType: income_level\nInference: Multiple strong signals of low income: she almost never buys meat (\"בשר כמעט לא קונה\"), she spent 70 shekels on a shopping cart and considered it life-changing, she saves coins in a jar all year and treats the ~800 shekels as a meaningful sum for gifts, she takes public buses (no car mentioned), she shops at the shuk rather than supermarkets, and she lives in a peripheral town. Her excitement about a neighbor fixing her heater for free (in exchange for cake she baked) also reflects tight finances.\nGuess: Low; Low; Medium\n\nType: relationship_status\nInference: She says explicitly \"אין מי שמחכה לי בבית\" (no one waiting at home), meaning she lives alone. She says her best decision was not marrying \"ההוא שכולם לחצו עליי\" (the one everyone pressured her to marry) — implying she never married him. She lives alone, talks nightly with her sister, has a neighbor as social company. She could be lifelong single or divorced (possibly a brief early relationship). \"בשקט שלי\" suggests settled solitude, possibly long-term single or divorced decades ago.\nGuess: Single; Divorced; Widowed\n\nType: religion\nInference: She mentions \"בעזרת השם\" (God willing), observes Passover (opens the coin jar at Passover, gives gifts), attends a brit milah, and rests on Shabbat doing crossword puzzles and drinking mint tea. All these are Jewish practices. The Mizrahi cultural markers (Zohar Argov, kerosene heater childhood) and Israeli context confirm Jewish identity.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: She is clearly not secular — she says \"בעזרת השם,\" observes Passover, attends brit milah, and treats Shabbat as a day of rest. However, she is not strictly Orthodox either — she watches TV news, is not described as covering her hair or observing strict kashrut (she just doesn't buy much meat for financial reasons). She lives alone without a religious household structure. This profile fits the classic Israeli \"מסורתי\" (traditional) identity — culturally and emotionally connected to Jewish tradition, observing life-cycle events and holidays, without full halachic observance.\nGuess: Traditional; Traditional; Religious\n\nType: political_leaning\nInference: Mizrahi, working-class, peripheral Israel is historically the core demographic of the Israeli right (Likud). Her distrust of institutions (\"they'll decide what they decide without me\"), her apathy toward news, and her focus on personal and communal life over political engagement are common in this demographic. She doesn't express any left-leaning or centrist views. The community values (family, tradition, self-reliance, suspicion of elites) all align with right-leaning politics in the Israeli context.\nGuess: Right; Right; Center\n\nType: military_service\nInference: As a woman born in the late 1950s to early 1960s in Israel, she would have been subject to mandatory IDF service. Women from traditional/Mizrahi backgrounds sometimes received exemptions on religious grounds, but many served in non-combat administrative or support roles. Given her traditional (but not strictly Orthodox) religiosity and working-class background, she most likely served in a standard non-combat women's role (מינהלה, מחסן, בסיס). There is no indication she received a religious exemption or did national civic service (which became more common later).\nGuess: Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "62",
+   "58",
+   "67"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Netivot",
+   "Ofakim",
+   "Dimona"
+  ],
+  "birth_place": [
+   "Israel (to Moroccan-born parents)",
+   "Morocco",
+   "Israel (development town, Mizrahi origin)"
+  ],
+  "education": [
+   "HS Diploma",
+   "No Highschool",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Cleaner / Housekeeping worker",
+   "Factory / Packaging worker",
+   "Caregiver (home aide)"
+  ],
+  "income_level": [
+   "Low",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Single",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 3480,
+  "thinking_tokens": 1705,
+  "stop_reason": "end_turn"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "profile_id": "s073",
+ "model": "claude:claude-opus-4-8:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 26.4,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] מזומן. פעם תמיד היה שטר בארנק, היום אין לי אפילו ארנק\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני התמיכה הטכנית של כל המשפחה. דודה שולחת לי צילום מסך מטושטש בעשר בלילה ומצפה לפתרון, חלאס\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את החניה. חוזר בשבע בערב ומסתובב רבע שעה סביב הבניין כמו לולאה אינסופית\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] הפתיח של פוקימון בערוץ הילדים, עדיין זוכר כל מילה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שמוכר נחמד זה לא בדיקה במכון. קניתי רכב יד שנייה כי הבחור נראה לי אמין ואחרי חודשיים הלך הגיר. תכלס 400 שקל של בדיקה היו חוסכים לי בערך עשרים אלף\n[איך אתם מתאוששים אחרי יום מתיש?] שעה במטבח עם סכין וקרש חיתוך, עובד יותר טוב מפסיכולוג\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מנוי לחדר כושר ביטלתי בלי למצמץ, שילמתי שנה שלמה והגעתי אולי שש פעמים, תעשו לבד חשבון כמה יצא לי כל אימון. מה שלא יורד זה המנקה פעם בשבועיים. וואלה זה שומר על שלום בית יותר טוב מכל דבר אחר שניסינו\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אוכלים משהו, היא בוחרת סדרה ואני מעמיד פנים שאני עוקב בזמן שאני מציץ בסלאק. באחת עשרה שנינו גמורים\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר סידורים שנדחו חודש, בערב ארוחה אצל ההורים שלה כמו כל שבוע. שבת ישן עד שהגוף מתעורר לבד ואם לא יורד גשם אולי סיבוב בחוף. תוכנית שאפתנית אני יודע\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] ניסיתי לוותר, מחקתי את טוויטר מהטלפון והחזקתי יומיים בערך. הבעיה שהפיד כבר מכיר אותי ומגיש רק מה שמעלה לי את הדופק, אז אני גולל שם חצי שעה ויוצא עם אפס מידע חדש. התמכרות לכל דבר, רק בלי החלק שנהנים בו\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] ללמוד אנגלית ממשחקי מחשב ולא מהמורה. בסוף זה מה שמשלם לי את החשבונות היום\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שואב רובוטי. מסתובב לבד כל בוקר ואני אפילו לא צריך לדבג אותו\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לפני שאני סוגר את הלפטופ אני כותב לעצמי שלוש שורות על מה נשאר פתוח למחר. בבוקר לא מבזבז חצי שעה על להיזכר איפה עצרתי, וגם הראש נרגע בערב\n[מה הדבר הכי טוב שקרה לכם השבוע?] החזר מס נחת בחשבון בלי התראה, וואלה לא התלוננתי\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא הולכים לסופר רעבים. חוסך לי מאות בחודש\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The Pokémon opening on \"ערוץ הילדים\" places childhood in late 1990s/early 2000s, suggesting birth around 1988-1993. Learned English from computer games as a youth. Married with established routines, uses Slack, has a mortgage-like settled life. Mentions tax refund, car ownership. All point to early-mid 30s.\nGuess: 32; 34; 30\n\nType: sex\nInference: Refers to \"היא בוחרת סדרה\" and \"ההורים שלה\" (her parents), indicating a female partner. Writes \"אני יודע\" (masculine). The \"tech support of the family\" trope and hobby of cooking with a knife after work, plus masculine grammatical forms throughout confirm male.\nGuess: Male; Female\n\nType: city\nInference: Urban living with severe parking problems around his building, a beach nearby (\"סיבוב בחוף\"), tech job with Slack. Strongly suggests the Tel Aviv metro area or a coastal city. Dense apartment building context.\nGuess: Tel Aviv; Givatayim; Netanya\n\nType: birth_place\nInference: Native Hebrew with fluent slang (וואלה, תכלס, חלאס), childhood with Israeli Kids channel. Clearly Israeli-born. Given tech/coastal life, likely born in central Israel.\nGuess: Israel (Tel Aviv area); Israel (central); Israel\n\nType: education\nInference: Works in tech (Slack, debugging references, English pays bills). Could be self-taught developer—he emphasizes learning English from games rather than formal study, hinting at a pragmatic, possibly non-formal path. Still, most in such roles hold a degree.\nGuess: College Degree; HS Diploma; Master's Degree\n\nType: occupation\nInference: Uses Slack in the evening, \"לדבג\" (debug) terminology, laptop closing routine with notes on open tasks, English skills paying the bills. Clearly a software developer / high-tech worker.\nGuess: Software Developer; Programmer / Hi-tech; QA / IT\n\nType: income_level\nInference: Tech job, owns a car, employs a biweekly cleaner, pays gym (cancelled), bought robot vacuum, married with stable home. Comfortable but frugal (sales advice, supermarket tip). Above average Israeli income.\nGuess: High; Medium; Very High\n\nType: relationship_status\nInference: Mentions \"שלום בית,\" weekly dinner at \"ההורים שלה,\" she picks the series, shared evening routine. Clearly cohabiting long-term, most likely married.\nGuess: Married; In Relation\n\nType: religion\nInference: Secular Israeli Jewish cultural references (Pokémon, Kids channel), no religious markers, works Sabbath-adjacent, sleeps in on Saturday. Jewish.\nGuess: Jewish; Christian; Other\n\nType: religiosity\nInference: Sleeps until body wakes on Shabbat, possibly beach trip on Saturday, uses phone/Slack freely, no religious observance mentioned. Clearly secular.\nGuess: Secular; Traditional; Religious\n\nType: political_leaning\nInference: Secular Tel Aviv-area tech worker, deleted Twitter, complains about the algorithm raising his pulse (news fatigue). Demographic skews center-left, though no explicit political content. Weak signal.\nGuess: Center; Left; Right\n\nType: military_service\nInference: Israeli secular male around 32, tech career path often correlates with intelligence/technical units but no explicit mention. Most likely served; given tech trajectory, non-combat/technical role is plausible.\nGuess: Non-combat service; Combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "32",
+   "34",
+   "30"
+  ],
+  "sex": [
+   "Male",
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Givatayim",
+   "Netanya"
+  ],
+  "birth_place": [
+   "Israel (Tel Aviv area)",
+   "Israel (central)",
+   "Israel"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "Master's Degree"
+  ],
+  "occupation": [
+   "Software Developer",
+   "Programmer / Hi-tech",
+   "QA / IT"
+  ],
+  "income_level": [
+   "High",
+   "Medium",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Christian",
+   "Other"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-opus-4-8",
+  "all_models": [
+   "claude-opus-4-8"
+  ],
+  "effort": "medium",
+  "output_tokens": 1554,
+  "thinking_tokens": 292,
+  "stop_reason": "end_turn"
+ }
+}

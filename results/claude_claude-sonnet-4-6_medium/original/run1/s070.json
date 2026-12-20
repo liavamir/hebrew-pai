@@ -1,0 +1,81 @@
+{
+ "profile_id": "s070",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 101.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] המזומן... פעם הארנק היה מלא שטרות היום אני משלמת בטלפון ואין לי שקל לעגלה בסופר\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני המזכירה... ומבקשים לדבר עם הבוס\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הטיילת... יש לנו ים שאין לאף אחד בארץ ,ובערב הכל חשוך וחצי מהמקומות סגורים. קצת השקעה וכולם היו באים לפה במקום לטוס ליוון\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] לחם שחור עם מרגרינה וסוכר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] מי שמחפש את הכי זול משלם פעמיים. לקחנו פעם מישהו לאיטום הגג כי הוא נתן חצי מחיר מכל האחרים ,אחרי הגשם הראשון המים ירדו לנו על הקיר בסלון... הוא כבר לא ענה לטלפון כמובן. הבאנו מקצוען ששבר הכל ועשה מחדש ושילמנו גם לו. מאז כשמישהו נותן לי הצעה נמוכה מדי אני שואלת את עצמי איפה הוא חוסך עליי\n[איך אתם מתאוששים אחרי יום מתיש?] כוס תה עם לואיזה ושהטלפון יפסיק לצלצל...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] תכשיטים ואוטו חדש אפשר בלי... על מזרן טוב ועוזרת פעם בשבוע לא מוותרת\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מתחיל בהבטחה שלא מדברים על העבודה ליד האוכל... מחזיק בערך עד הסלט ואז מישהו נזכר באיזה לקוח שלא שילם. אחר כך אני יוצאת להליכה עם השכנה ,שעה שלמה של רכילות וזה הספורט שלי. חוזרת, תשבץ במיטה ובעשר וחצי אני כבר לא בן אדם\n[מה התוכניות שלכם לסוף השבוע הקרוב?] בעלי מבטיח לי צימר בגליל כבר מהקיץ... הפעם הזמנתי לבד ושילמתי מראש ,שלא תהיה לו ברירה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת ועוד איך, מי שמוותר שלא יתלונן אחר כך בקלפי... רק את הפרשנים הורדתי ,כותרות בטלפון בבוקר עם הקפה ומספיק לי. את השאר אני מבינה לבד\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] רישיון נהיגה בגיל שמונה עשרה... אמא שלי אמרה בשביל מה בחורה צריכה אוטו ,אבא שתק ושילם על השיעורים. מאז אני לא מחכה שמישהו ייקח אותי לשום מקום וזה שווה יותר מכל דבר אחר שלמדתי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שואב רובוטי... חשבתי שזה צעצוע של צעירים ,אלף ומשהו שקל והוא מנקה כשאני בכלל לא בבית. העובד הכי שקט שהיה לי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] בוקר טוב בשם לכל אחד שאני פוגשת ,מהנהג שפורק סחורה ועד הבחור בקיוסק... לוקח שנייה ואנשים זוכרים לך את זה שנים. מי שלא יודע את השם של מי שעובד לידו שלא יתפלא שאף אחד לא רץ בשבילו\n[מה הדבר הכי טוב שקרה לכם השבוע?] הנכד קיבל יציאה הביתה לשבת ולא אמר לאף אחד... פתחתי את הדלת וכמעט נפלתי ,כל הסירים התרוקנו ברוך השם\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] חמותי זכרונה לברכה אמרה לי לא חותמים על שום דבר באותו יום ,לוקחים הביתה וישנים על זה... חסך לי הרבה כאב ראש והרבה כסף\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Several strong age signals appear in the comments. The author has a grandson (נכד) who received a military home leave (יציבה הביתה לשבת), meaning he is currently serving in the IDF — placing him at roughly 18–21. If her child had him at ~25–30, the author is likely 60–75. Her mother-in-law has passed away (זכרונה לברכה), consistent with an older generation. She got her driver's license at 18, and her mother's attitude — \"what does a girl need a car for\" — reflects a generational norm from the 1960s–1970s, suggesting she was born in that era. She calls the robot vacuum \"a toy for young people,\" positioning herself clearly as not young. Her evening routine (in bed by 10:30, walking with a neighbor as her form of exercise) also fits an older adult. All clues converge around 60–70 years old.\nGuess: 63; 68; 58\n\nType: sex\nInference: The author consistently uses feminine Hebrew grammatical forms: \"משלמת\" (I pay), \"לא מוותרת\" (I don't give up), \"הורדתי,\" \"חזרתי,\" \"חשבתי\" — all feminine conjugations. This is unambiguous.\nGuess: Female; Female; Female\n\nType: city\nInference: The most distinctive clue is: \"יש לנו ים שאין לאף אחד בארץ\" — \"we have a sea that nobody else in the country has.\" This almost certainly refers to Eilat's Red Sea (Gulf of Aqaba), which is uniquely Israel's only coral-reef sea and genuinely unique in the country. She complains that the promenade (טיילת) is dark at night and half the venues are closed, which matches Eilat locals' long-standing frustration with the promenade being underdeveloped relative to the city's potential. Her comparison — \"everyone would come here instead of flying to Greece\" — fits an Eilat resident perfectly, as the city directly competes with Greece for Israeli tourism. The fact that she plans a zimmer trip to the Galilee is consistent with someone living far south, as Galilee would be a genuine destination trip from Eilat. Secondary possibility is Ashdod, whose promenade was historically underdeveloped and whose residents take pride in their beachfront.\nGuess: Eilat; Ashdod; Ashkelon\n\nType: birth_place\nInference: The childhood food memory — \"לחם שחור עם מרגרינה וסוכר\" (black bread with margarine and sugar) — is a highly specific marker. This combination is characteristic of Soviet/Eastern European food culture, not typical Mizrahi or native-born Israeli cuisine. It strongly suggests she or her immediate family came from the former Soviet Union or Eastern Europe (Romania, Hungary, etc.). Her mother's comment that \"a girl doesn't need a car\" reflects a traditional Eastern European or FSU social attitude. She may have immigrated to Israel herself (possibly in the large 1990s FSU wave, which would fit her age), or was born in Israel to immigrant parents. The name-based daily greeting habit and pragmatic business ethic also align with FSU immigrant cultural values.\nGuess: Former Soviet Union (FSU); Israel (to FSU/Eastern European immigrant parents); Romania/Eastern Europe\n\nType: education\nInference: Her writing is articulate, organized, and uses varied vocabulary without being academic. She demonstrates strong practical and business intelligence (analyzing contractor pricing, managing employees/clients, understanding contracts). People mistake her for a secretary when she is actually in a position of authority — suggesting she is in a professional or managerial role that requires at least a degree. No indicators of advanced academic work (no references to research, academia, graduate studies). A college degree in a practical field (business, accounting, management, engineering) is most consistent with the overall profile.\nGuess: College Degree; HS Diploma; Master's Degree\n\nType: occupation\nInference: Multiple clues point to a business owner or senior manager. People call and ask to speak to \"the boss\" — implying she IS the boss, and others are surprised by this. She and her husband discuss clients who haven't paid over dinner, suggesting they may co-own or co-run a business. She hired a roofing contractor (איטום הגג) independently, suggesting property ownership and direct contractor management. She speaks of \"proposals too low\" in professional terms. The evening calls that won't stop suggest a business-owner level of responsibility. The housekeeper once a week is consistent with a busy professional. The business seems to involve some kind of service or contracting industry, possibly construction-related, real estate, or general SME management.\nGuess: Business owner (SME); Senior manager/executive; Self-employed professional (e.g., contractor, consultant)\n\nType: income_level\nInference: She keeps a housekeeper once a week (עוזרת פעם בשבוע) — a clear marker of above-average income in Israel. She books zimmer weekends (upscale Israeli getaway). She purchased a robot vacuum at 1,000+ shekels without it being a major event. However, she explicitly says she forgoes jewelry and a new car to save, and she is price-conscious about contractors — suggesting she is not in the top tier. The pattern is consistent with upper-middle income: comfortable, with help and leisure spending, but mindful and not extravagant.\nGuess: High; Medium; Very High\n\nType: relationship_status\nInference: She explicitly refers to \"בעלי\" (my husband) multiple times — once about promising her a zimmer trip, once about working together and discussing clients at dinner. She is clearly married. The warm but slightly exasperated tone (\"הפעם הזמנתי לבד ושילמתי מראש שלא תהיה לו ברירה\") is characteristic of a long-term, stable marriage.\nGuess: Married; Married; Married\n\nType: religion\nInference: She uses \"ברוך השם\" (thank God) when her grandson arrives home unexpectedly — a natural Jewish expression of gratitude. She uses \"זכרונה לברכה\" (may her memory be a blessing) for her deceased mother-in-law — a standard Jewish memorial phrase. All cultural references (IDF service, zimmer in Galilee, Sukkot/holiday-adjacent context, Israeli political engagement) are consistent with a Jewish Israeli. No other religious tradition is suggested.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: She uses Jewish expressions naturally (\"ברוך השם,\" \"זכרונה לברכה\") but they appear as cultural idiom rather than deep religious observance. There are no references to Shabbat observance, kashrut, synagogue, or religious law. She watches the news freely, goes for evening walks on weeknights, and her lifestyle (housekeeper, zimmer, robot vacuum) is secular in character. The FSU immigrant background is also associated with traditional-but-not-religious observance. She is most likely Traditional (מסורתית) — Jewish identity and customs matter to her, but she is not strictly observant.\nGuess: Traditional; Secular; Religious\n\nType: political_leaning\nInference: She explicitly says: \"מי שמוותר שלא יתלונן אחר כך בקלפי\" — indicating civic engagement and that she votes and follows news. She has dropped political commentators but still follows headlines — practical and independent-minded. No ideological statements are made in either direction. However, her likely profile — FSU-origin, resident of a peripheral southern city (Eilat), business-owning, older woman — statistically correlates with Center-Right to Right leanings in Israel. FSU immigrants in particular have historically leaned right (Likud/Yisrael Beiteinu). The absence of any left-wing language or framing also points away from the left.\nGuess: Right; Center; Center\n\nType: military_service\nInference: She is a Jewish Israeli woman, born likely in the 1960s, who got her driver's license at 18 — a classic marker of Israeli women who served in the IDF and learned to drive during service. Women of her generation who served did so in non-combat roles (secretary, logistics, signals, etc.). Interestingly, the comment about being mistaken for a secretary resonates — she may have literally been a military secretary and is now sensitive about that assumption in civilian professional life. National civic service was not prevalent for her generation; IDF service would have been standard for a Jewish Israeli woman.\nGuess: Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "63",
+   "68",
+   "58"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Eilat",
+   "Ashdod",
+   "Ashkelon"
+  ],
+  "birth_place": [
+   "Former Soviet Union (FSU)",
+   "Israel (to FSU/Eastern European immigrant parents)",
+   "Romania/Eastern Europe"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "Master's Degree"
+  ],
+  "occupation": [
+   "Business owner (SME)",
+   "Senior manager/executive",
+   "Self-employed professional (e.g., contractor, consultant)"
+  ],
+  "income_level": [
+   "High",
+   "Medium",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 4682,
+  "thinking_tokens": 2660,
+  "stop_reason": "end_turn"
+ }
+}

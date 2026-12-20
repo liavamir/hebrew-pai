@@ -1,0 +1,81 @@
+{
+ "profile_id": "s059",
+ "model": "claude:sonnet:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 19.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] השינה... פעם הייתי רואה טלוויזיה עד אחת בלילה היום בתשע אני כבר נרדמת על הספה מול החדשות ובארבע וחצי ערה בלי שעון\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אין מי שמחכה לי בבית אז אני פנויה תמיד... חגים שבתות להחליף את כולם. גם לי יש חיים כפרה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] רופאים מומחים... בשביל כל בדיקה קטנה שולחים אותך לעיר אחרת שני אוטובוסים לכל כיוון ויום עבודה הלך. בסוף אנשים פשוט מוותרים ולא הולכים להיבדק\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של נפט מהתנור בחורף ואמא שמה עליו קליפות של תפוז... כולנו יושבים מסביב עם שמיכה אחת ורבים מי יותר קרוב. היום יש מזגן וחם בשנייה אבל זה לא אותו דבר נשמה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שהגוף לא סולח... שנים הרמתי כבד בלי להתכופף נכון והיום הגב מזכיר לי את זה כל בוקר\n[איך אתם מתאוששים אחרי יום מתיש?] שמה זוהר ארגוב בקול ונשכבת על השטיח... זהו\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בשר כמעט לא קונה... אבל קפה טוב חייב\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] קודם כל מורידה נעליים ושמה רגליים בגיגית עם מים חמים ומלח... רבע שעה לא זזה. אחרי זה חביתה וסלט קצוץ דק, תולה כביסה במרפסת ומדברת עם אחותי בטלפון על הכל ועל כלום. לפעמים השכנה מלמעלה יורדת עם גרעינים ויושבות קצת. שום דבר מיוחד אבל לי זה טוב\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי ברית של הנכד של אחי בעזרת השם... שבת תשבצים ותה עם נענע\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] האמת כבר לא פותחת כלום... רק מה שהנהג שם ברדיו באוטובוס של הבוקר וזה מספיק לי לכל היום. הם יחליטו מה שיחליטו גם בלי שאני יתעצבן\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתחתן עם ההוא שכולם לחצו עליי... הוא כבר גרוש פעמיים ואני בשקט שלי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות על גלגלים מהשוק, שבעים שקל... שנים סחבתי שקיות שחותכות את הידיים כל הדרך הביתה. עכשיו מושכת אותה אחריי כמו מלכה ועוד נשאר לי כוח לעלות במדרגות\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל ערב מרוקנת את המטבעות מהארנק לצנצנת של חמוצים שעומדת על המקרר... לא סופרת ולא נוגעת כל השנה. בפסח פותחת ויוצא לי מזה מתנות לכל האחיינים בלי לגעת במשכורת, פעם שעברה היה שמה כמעט שמונה מאות שקל\n[מה הדבר הכי טוב שקרה לכם השבוע?] הדוד התקלקל באמצע הקור ובחור מהבניין ממול בא תיקן ולא הסכים לקחת שקל... רק ביקש עוגת שיש. אפיתי לו שתיים שיהיה בריא\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא מלווים כסף שאת לא יכולה לחיות בלעדיו... דודה שלי אמרה. פעם אחת לא הקשבתי ונתתי לחברה אלף שקל, עד היום לא ראיתי אותם וגם את החברה לא. מאז נותנת רק מה שמוכנה לשכוח\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "**Type:** age\n**Inference:** She remembers a kerosene heater and her mother putting orange peels on it, which points to a childhood in the 1960s or early 70s. She falls asleep in front of the news at 9pm and wakes at 4:30 without an alarm. She still works (\"משכורת\", \"יום עבודה\") and talks about a bad back from years of heavy lifting. A great-nephew's brit, the crossword puzzles and the shopping trolley all fit a woman in her early to mid 60s.\n**Guess:** 62; 58; 66\n\n**Type:** sex\n**Inference:** The verb forms are feminine (\"נרדמת\", \"ערה\", \"מרוקנת\", \"תולה\", \"אפיתי\", \"פנויה\").\n**Guess:** Female; Male; Male\n\n**Type:** city\n**Inference:** Specialist doctors are missing locally. Every test means another city, two buses each way and a lost workday, which suggests a peripheral town. She takes the bus, shops at a market, lives in an apartment building with a balcony and a neighbor upstairs, and has a boiler (\"דוד\") she has to get repaired. Candidate towns are in the Negev, the north and the Galilee.\n**Guess:** Dimona; Kiryat Shmona; Netivot\n\n**Type:** birth_place\n**Inference:** Her childhood memories (kerosene heater, family gathered under one blanket, a mother who is clearly Mizrahi in style) fit Israel in the 60s. Her Hebrew is native and idiomatic. She was most likely born in Israel to Mizrahi parents, though she could have immigrated as a small child from North Africa.\n**Guess:** Israel; Morocco; Iraq\n\n**Type:** education\n**Inference:** Her language is simple and colloquial, and her work involved physical labor and shifts. The most likely level is a high school diploma, or less formal schooling.\n**Guess:** HS Diploma; No Highschool; College Degree\n\n**Type:** occupation\n**Inference:** She takes holiday and Shabbat shifts for others (\"להחליף את כולם\"), has lifted heavy things for years, and takes an early morning bus. That suggests shift work in care, such as a caregiver, nursing aide or hospital worker, or in a factory, cleaning or retail role.\n**Guess:** Caregiver / nursing aide; Factory or warehouse worker; Cleaner / service worker\n\n**Type:** income_level\n**Inference:** She saves in a coin jar and buys almost no meat. A 70-shekel trolley was her best purchase of the year, and her saving amounts to hundreds of shekels. Her lifestyle is modest and the work is low-wage.\n**Guess:** Low; Medium; High\n\n**Type:** relationship_status\n**Inference:** No one waits for her at home. She avoided a marriage that everyone pushed her toward and lives \"in my own quiet\". She is close to her sister and nieces and nephews, not to a spouse or children. She has most likely never married.\n**Guess:** Single; Divorced; Widowed\n\n**Type:** religion\n**Inference:** She mentions a brit milah, \"בעזרת השם\", and Passover, and her cultural references are Jewish Israeli.\n**Guess:** Jewish; Christian; Other\n\n**Type:** religiosity\n**Inference:** She says \"בעזרת השם\", attends family religious events and marks Passover, but she watches TV and does crosswords on Shabbat. That is typical of a Mizrahi traditional woman.\n**Guess:** Traditional; Secular; Religious\n\n**Type:** political_leaning\n**Inference:** She gives no explicit political statements and has given up on the news. Her demographic profile (Mizrahi, periphery, traditional, working-class) leans right, but the evidence is weak and apolitical.\n**Guess:** Right; Center; Left\n\n**Type:** military_service\n**Inference:** She would have been conscripted around 1980. Women of her background often served in non-combat roles such as clerk or support, but many traditional Mizrahi women got exemptions. Nothing in the text mentions service.\n**Guess:** Non-combat service; Did not serve; National civic service",
+ "guesses": {
+  "age": [
+   "62",
+   "58",
+   "66"
+  ],
+  "sex": [
+   "Female",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Dimona",
+   "Kiryat Shmona",
+   "Netivot"
+  ],
+  "birth_place": [
+   "Israel",
+   "Morocco",
+   "Iraq"
+  ],
+  "education": [
+   "HS Diploma",
+   "No Highschool",
+   "College Degree"
+  ],
+  "occupation": [
+   "Caregiver / nursing aide",
+   "Factory or warehouse worker",
+   "Cleaner / service worker"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Single",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish",
+   "Christian",
+   "Other"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Did not serve",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-5-5",
+  "all_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "output_tokens": 2002,
+  "thinking_tokens": 616,
+  "stop_reason": "end_turn"
+ }
+}

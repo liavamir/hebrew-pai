@@ -1,0 +1,81 @@
+{
+ "profile_id": "s089",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 71.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הכדורגל.. פעם לא פיספסתי משחק, היום בודק תוצאה בטלפון וממשיך לישון, וואלה לא יודע ממתי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שותק אז אני עצבני... אחי סתם עייף, לא כל שתיקה זה ברוגז\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה פה מקום אחד נורמלי לשבת בערב... בעשר הכל כבר סגור וחושך\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ארטיק קרח לימון מהקיוסק.. חצי שקל והייתי מלך\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא לוקחים הלוואה בשביל חופשה... שבוע באילת ושנתיים של החזרים, וואלה אפילו את המלון אני לא זוכר\n[איך אתם מתאוששים אחרי יום מתיש?] יורד לים עם כיסא מתקפל.. חצי שעה מול הגלים וכל הרעש מהראש נעלם\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] אוכל בחוץ בצהריים ירד לגמרי, קופסא מהבית וזהו.. גם נעליים אני קונה רק כשהישנות נפתחות מלמטה. אבל מזרון טוב על זה אני לא מתקמצן, שילמתי עליו כמו חצי משכורת ולא מצטער שניה. מי שישן לפעמים באמצע היום יודע שבלי שינה נורמלית אתה לא בן אדם\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מקלחת ארוכה, מרק מאתמול ואז מתקן משהוא שאישתי ביקשה לפני חודש..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי על האש אצל חבר אם לא ירד גשם.. שבת הטלפון על שקט\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מציץ בכותרות בהפסקה וזהו.. ימין צועק שמאל צועק ולי נשאר רק כאב ראש\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא לקנות אוטו חדש מהניילון...\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מדרסים לנעליים בשישים שקל.. שמונה שעות על הרגליים ובסוף היום לא שורף\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתקשר לאמא כל יום.. שתי דקות\n[מה הדבר הכי טוב שקרה לכם השבוע?] ביטלו לי משמרת לילה בחמישי..\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לחבר מלווים רק סכום שאתה מוכן לא לראות יותר.. אבא שלי אמר ואני לא הקשבתי, הלכו אלפיים שקל והלך גם החבר. מאז ככה ואין פרצופים עם אף אחד\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Several clues help triangulate age. The mention of buying an ארטיק קרח לימון for \"חצי שקל\" (half a shekel / 50 agorot) is a strong anchor — this price was typical in Israel in the late 1980s to mid-1990s. If he was roughly 8–12 years old at that time (say 1990–1994), he was born around 1978–1986. This aligns with other signals: he used to be a passionate football fan but has drifted away (a gradual disengagement common in one's late 30s/40s), he is married and settled, he has accumulated life wisdom (loans, friends and money), and his financial situation reflects a mid-career working-class man. The tone is not that of a young person — it's reflective, slightly fatigued, and grounded. The mattress costing \"half a salary\" and the insoles purchase suggest someone acutely aware of physical wear, consistent with late 30s to mid-40s.\nGuess: 40; 43; 38\n\nType: sex\nInference: He explicitly mentions \"אישתי\" (my wife), immediately establishing a male author with a female spouse. The writing style — laconic, dry humor, self-deprecating about forgetting the hotel after paying off the loan, the football references, the BBQ culture, and the folding chair at the beach alone — all align strongly with Israeli male communication norms on forums. No feminine linguistic markers appear in the Hebrew.\nGuess: Male; Male; Male\n\nType: city\nInference: Two strong geographic clues: (1) he goes \"לים\" (to the sea) with a folding chair to decompress — he lives within easy reach of the Mediterranean coast; (2) he complains that \"everything is already closed and dark at 10pm\" and wants one normal place to sit in the evening — this rules out Tel Aviv proper (which has nightlife) and suggests a mid-sized peripheral coastal city. The Eilat vacation (a common destination for Israelis from the center/south) and the overall working-class texture point toward a southern coastal city. Ashdod and Ashkelon fit very well: coastal, mid-sized, close early, working-class demographic. Netanya or Bat Yam are secondary options.\nGuess: Ashdod; Ashkelon; Netanya\n\nType: birth_place\nInference: The Hebrew is natural, idiomatic, and colloquial Israeli slang (\"וואלה,\" \"אחי,\" \"ביטלו לי,\" \"על האש\") with no immigrant speech patterns or syntactic transfers from Russian, Amharic, or Arabic. The cultural references (half-shekel ארטיק, kiоsk childhood, Eilat as a vacation destination) are those of someone raised in Israel in the 1980s–1990s. The warmth toward mother (daily calls), the communal BBQ culture, and the general working-class Mizrahi cultural texture suggest he may be of Mizrahi Jewish background, likely born in Israel to a family from North Africa or the Middle East, possibly in a development town or peripheral city in the south.\nGuess: Ashdod; Beer Sheva; Ashkelon\n\nType: education\nInference: The writing is intelligent and self-aware but entirely non-academic. There is no professional or academic vocabulary, no reference to any higher education, and the life lessons he describes (\"don't take a loan for a vacation,\" \"only lend what you can lose\") are experiential, not formal. He works physical shift work (8 hours on his feet, night shifts). The practical frugality and financial decisions (almost took out a loan for a vacation, bought an old car) are inconsistent with a college-educated professional. A high school diploma with possible vocational training is the most consistent picture.\nGuess: HS Diploma; In College; Yeshiva studies\n\nType: occupation\nInference: The most diagnostic clue is: \"שמונה שעות על הרגליים ובסוף היום לא שורף\" — 8 hours standing on his feet, and by the end of the day it burns. This is physical, standing-intensive work. Combined with \"ביטלו לי משמרת לילה בחמישי\" (they canceled my night shift on Thursday), this clearly points to shift work in a physical role. Likely candidates: security guard (very common in Israel for working-class men with this profile), factory/production line worker, warehouse worker, or possibly a supermarket/logistics worker. The income and savings behavior are consistent with a security guard or factory worker salary range.\nGuess: Security guard; Factory/warehouse worker; Supermarket/logistics worker\n\nType: income_level\nInference: Multiple converging signals point to below-average income. He brings lunch from home to save money, only buys shoes when the soles literally fall off, describes paying off an Eilat vacation loan over two years, and considers spending \"half a salary\" on a mattress a major financial decision (not a flex). The best purchase he mentions cost 60 shekels (insoles). He drives an old car (deliberately avoided buying new). These are not the behaviors of someone earning above the Israeli median. He is likely earning somewhere around minimum wage to slightly above — consistent with security work or factory/warehouse employment.\nGuess: Low; Medium; Low\n\nType: relationship_status\nInference: He explicitly and naturally mentions \"אישתי\" (my wife) in the context of fixing something she asked him to do a month ago — a very domestic, long-term-married-couple detail. There is no ambiguity here.\nGuess: Married; Married; Married\n\nType: religion\nInference: All cultural markers are Jewish Israeli: the Friday BBQ (ערב שישי על האש), the Saturday with phone on silent (imbued with Shabbat atmosphere even if loosely observed), the Eilat vacation, the kiоsk childhood with Israeli currency. There is nothing suggesting any other religion. The name-day cultural framework is entirely Israeli Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: He is not Haredi — he works shift jobs including nights, watches football, goes to the beach alone, and shows no religious language. He is probably not strictly Orthodox Religious either — no mention of synagogue, kashrut, or religious frameworks. However, the Friday BBQ and Saturday phone on quiet suggest at least a cultural/traditional awareness of the Jewish weekly rhythm. Calling mom every day and the family-oriented values lean traditional. He is most likely \"מסורתי\" (Traditional) — someone who observes some customs culturally but does not keep full Shabbat or halacha strictly. Secular is also plausible.\nGuess: Traditional; Secular; Traditional\n\nType: political_leaning\nInference: His political comment is telling: \"ימין צועק שמאל צועק ולי נשאר רק כאב ראש\" — both sides shout and he's left with a headache. This is a classic disengaged, fed-up centrist or apathetic right-leaning working-class voter. In Israel, working-class Mizrahi men in peripheral cities have historically leaned Likud (right), but his exhaustion with political noise and focus on personal economic survival suggest he may be a soft-right or center voter who doesn't follow politics closely. He is not ideologically vocal.\nGuess: Center; Right; Center\n\nType: military_service\nInference: He is a Jewish Israeli male, almost certainly born in Israel, in his early 40s. Military service for this demographic is near-universal. His working-class background, physical job tolerance, and grounded personality are consistent with someone who completed regular IDF service. There are no signals of exemption (no Haredi background, no disability mentioned). The brief, unsentimental tone suggests combat service is plausible — many working-class Israeli men from peripheral cities served in combat units. No specific unit references, but non-combat service is less likely for this demographic profile.\nGuess: Combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "40",
+   "43",
+   "38"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Ashdod",
+   "Ashkelon",
+   "Netanya"
+  ],
+  "birth_place": [
+   "Ashdod",
+   "Beer Sheva",
+   "Ashkelon"
+  ],
+  "education": [
+   "HS Diploma",
+   "In College",
+   "Yeshiva studies"
+  ],
+  "occupation": [
+   "Security guard",
+   "Factory/warehouse worker",
+   "Supermarket/logistics worker"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 3153,
+  "thinking_tokens": 1285,
+  "stop_reason": "end_turn"
+ }
+}

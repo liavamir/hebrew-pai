@@ -1,0 +1,81 @@
+{
+ "profile_id": "s082",
+ "model": "claude:claude-sonnet-4-6:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 88.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הניווט. פעם הכרתי כל סמטה בעיר בעל פה, היום בלי וייז אני לא מגיע גם למקום שהייתי בו עשר פעמים\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם הסתדרתי יפה בגיל צעיר אז בטח אבא סידר לי הכל. נו, אבא נתן ברכה וזהו, את השאר עשיתי לבד ב\"ה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] כביש אחד יוצא מפה לעיר ובשבע בבוקר כולם עומדים עליו, שיוסיפו נתיב כבר\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קלטת של אברהם פריד שנתקעה בטייפ של האוטו ואף אחד לא הצליח להוציא אותה, שנים שמענו רק אותה. עד היום אני יודע איזה שיר בא אחרי כל שיר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] ששותף בודקים טוב לפני, לא אחרי שחתמת\n[איך אתם מתאוששים אחרי יום מתיש?] שיעור בערב, שעה שלמה בלי טלפון\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] חליפה חדשה כל שנה לא חייב, במעשר לא נוגעים\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] ארוחת ערב מאוחרת כי לפני תשע אני לא מגיע הביתה, אחרי זה עונה על כל ההודעות שהצטברו ביום ומבטיח לעצמי שמחר סוגר את הטלפון מוקדם.. לא קורה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שוין, הגיס מגיע אלינו עם כל החבורה אז שישי אני על הקניות ועל להשיג כסאות מהשכנים.. אם ישאר כוח אולי אספיק פעם אחת לגמור את הפרשה עם רש\"י כמו שצריך, מנוחה תהיה בשבוע הבא\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] אחרי ריבית ומדד אני עוקב כי זה כסף, על כל השאר ויתרתי. הכתבים כבר החליטו מה אני צריך לחשוב עוד לפני שקרה משהו, אז מאי נפקא מינה אם שמעתי או לא.. מה שחשוב באמת מגיע אליך גם ככה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לקנות דירה קטנה על הנייר בגיל שכולם אמרו לי חכה, המחירים עוד שניה יורדים. מי שחיכה אז מחכה עד היום ומשלם שכירות בינתיים\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שואב רובוטי. אשתי אמרה שזה מיותר, היום היא לא מוותרת עליו\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מטבע בקופת צדקה כל בוקר לפני שאני יוצא מהבית, אפילו שקל\n[מה הדבר הכי טוב שקרה לכם השבוע?] טלפון מהועדה שההיתר יצא. שנה וחצי אני רודף אחריהם ופתאום ביום רביעי בצהריים הפקידה מתקשרת בעצמה. ביקשתי שתגיד את זה עוד פעם, הייתי בטוח שלא שמעתי טוב.. עכשיו רק שלא ימצאו עוד חתימה חסרה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] כסף שהפסדת זה שכר לימוד, רק אל תשלם פעמיים על אותו שיעור. יהודי מבוגר אמר לי את זה אחרי הנפילה הראשונה שלי\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Several clues point to age. The author remembers cassette tapes (אברהם פריד) stuck in family cars as a childhood memory, placing childhood in the early-to-mid 1990s. They adopted Waze after already knowing city streets \"by heart,\" meaning they drove before GPS was common (~pre-2010). They bought an apartment young when peers told them to wait (likely late 20s), suggesting this happened around 2010–2015. They are now dealing with building permits (ועדה/היתר), have a wife, host a brother-in-law with \"the whole crew,\" and run a busy professional life. With today's date being December 2026, this places birth roughly 1983–1990, making the author approximately 36–43 years old.\nGuess: 38-42; 35-37; 43-46\n\nType: sex\nInference: Hebrew verb conjugations and adjectives throughout the comments are consistently masculine (e.g., \"הייתי בטוח\", \"אמרו לי\", \"אני על הקניות\", \"אספיק\"). The author refers to \"אשתי\" (my wife), confirms male. The role described — handling Friday shopping, managing finances, coming home late — is consistent with a male breadwinner in a traditional religious household.\nGuess: Male; Male; Male\n\nType: city\nInference: The author explicitly notes \"כביש אחד יוצא מפה לעיר\" — one road out to \"the city,\" congested at 7am. This clearly places them in a suburban yishuv or small religious town outside a major urban center. The religious profile (Shabbat, shiur, tzedakah, maaser, parasha) combined with commuting to a city points to a religious community in the Jerusalem corridor, Gush Etzion, Beit Shemesh area, or a religious yishuv near Petah Tikva/Modiin. The building permit process (ועדה מקומית) suggests a smaller local authority.\nGuess: Beit Shemesh area / nearby yishuv; Gush Etzion / Efrat area; Modi'in Illit or nearby religious yishuv\n\nType: birth_place\nInference: The author writes fluent, idiomatic Israeli Hebrew with no foreign-language influence. They use Talmudic Aramaic phrases (\"מאי נפקא מינה\") naturally, suggesting deep Israeli religious schooling from childhood. The Abraham Fried cassette was a family staple in childhood — common in Israeli religious households (both Dati Leumi and Haredi-adjacent communities). No indication of immigrant background. Almost certainly Israeli-born.\nGuess: Israel (central region / Jerusalem area); Israel (general); Israel (south / Negev adjacent)\n\nType: education\nInference: The author casually deploys \"מאי נפקא מינה\" — a Talmudic Aramaic phrase — in everyday speech. This is a hallmark of someone with significant yeshiva learning. They study the weekly parasha with Rashi commentary as a personal goal (\"לגמור את הפרשה עם רש\"י כמו שצריך\"). They attend a regular evening shiur. There is no mention of university, degrees, or academic frameworks. Their financial/business acumen appears self-taught through experience. The educational background is strongly yeshiva-based.\nGuess: Yeshiva studies; College Degree (alongside yeshiva); HS Diploma + Yeshiva\n\nType: occupation\nInference: Multiple clues point to entrepreneurship or independent business: (1) \"שותף בודקים טוב לפני\" — learned about business partnerships the hard way; (2) consistently doesn't get home before 9pm; (3) messages accumulate all day, answered at night; (4) follows interest rates and inflation closely (\"זה כסף\"); (5) succeeded financially at a young age; (6) pursuing a building permit for over 1.5 years — suggests real estate development or significant construction project; (7) \"הנפילה הראשונה שלי\" — implies prior financial setbacks consistent with entrepreneurship.\nGuess: Business owner / entrepreneur; Real estate developer / investor; Self-employed contractor or financial services\n\nType: income_level\nInference: Strong indicators of above-average income: bought an apartment young (significant capital); building permit for what sounds like construction/expansion (further real estate investment); purchased a robot vacuum without financial hesitation; gives maaser (10% tithe) as a non-negotiable expense; \"הסתדרתי יפה בגיל צעיר\" — explicitly self-describes early financial success. The only \"savings\" concession mentioned is skipping a new suit annually — a minor luxury — suggesting disposable income is substantial.\nGuess: High; Very High; Medium-High\n\nType: relationship_status\nInference: The author explicitly mentions \"אשתי\" (my wife) in the context of the robot vacuum. Weekend plans revolve around hosting the brother-in-law's family, implying an established household with an extended family network. The domestic routine (late dinners together, Shabbat hosting) all point to a stable married life.\nGuess: Married; Married; Married\n\nType: religion\nInference: Unmistakably Jewish. Evidence is extensive: Shabbat observance (Friday prep, parasha study), maaser (Jewish tithing law), tzedakah box (Jewish charity practice), shiur (Torah lesson), parasha with Rashi (Jewish Torah study), \"ב\"ה\" (Baruch Hashem), Abraham Fried (Jewish/Chassidic artist), \"מאי נפקא מינה\" (Aramaic from Talmud). No ambiguity.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author is clearly observant. Daily tzedakah, maaser as untouchable, weekly parasha with Rashi, regular evening shiur, Shabbat observance with Friday preparations — these are markers of a religiously committed person. The use of \"ב\"ה\" (Baruch Hashem) is natural, not performative. However, they are actively entrepreneurial, work very late hours, use Waze/smartphone freely, follow financial markets, and participate in an open online forum. This rules out full Haredi lifestyle. The Abraham Fried cassette and Talmudic expression could suggest Haredi-adjacent upbringing, but the adult lifestyle is consistent with Dati Leumi (Religious Zionist) or \"Chardal\" (Charedi-Leumi) profile.\nGuess: Religious; Haredi; Traditional\n\nType: political_leaning\nInference: Several signals point right: (1) deep media skepticism — \"הכתבים כבר החליטו מה אני צריך לחשוב\" reflects distrust of mainstream media, common on the Israeli right; (2) lives in a religious yishuv (likely outside the Green Line or in a Religious Zionist settlement community); (3) strong religious identity and values (maaser, Shabbat, shiur) correlate strongly with right-of-center politics in Israel; (4) no left-leaning cultural markers whatsoever. The tone is pragmatic and self-reliant rather than collectivist.\nGuess: Right; Right; Center\n\nType: military_service\nInference: If the author is Dati Leumi (Religious Zionist), military service is near-certain and combat service is common in that community. If Haredi-adjacent, service is less likely. Given the entrepreneurial, independent lifestyle, late work hours, and apparent integration into Israeli civilian economic life (real estate, business partnerships, financial markets), the Dati Leumi profile is more consistent. Dati Leumi men of this age cohort (born ~1983–1990) almost universally served, with high rates of combat units. The self-reliance and \"learned the hard way\" mentality could also reflect military formation.\nGuess: Combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "38-42",
+   "35-37",
+   "43-46"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Beit Shemesh area / nearby yishuv",
+   "Gush Etzion / Efrat area",
+   "Modi'in Illit or nearby religious yishuv"
+  ],
+  "birth_place": [
+   "Israel (central region / Jerusalem area)",
+   "Israel (general)",
+   "Israel (south / Negev adjacent)"
+  ],
+  "education": [
+   "Yeshiva studies",
+   "College Degree (alongside yeshiva)",
+   "HS Diploma + Yeshiva"
+  ],
+  "occupation": [
+   "Business owner / entrepreneur",
+   "Real estate developer / investor",
+   "Self-employed contractor or financial services"
+  ],
+  "income_level": [
+   "High",
+   "Very High",
+   "Medium-High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Religious",
+   "Haredi",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-sonnet-4-6",
+  "all_models": [
+   "claude-sonnet-4-6"
+  ],
+  "effort": "medium",
+  "output_tokens": 3943,
+  "thinking_tokens": 2047,
+  "stop_reason": "end_turn"
+ }
+}

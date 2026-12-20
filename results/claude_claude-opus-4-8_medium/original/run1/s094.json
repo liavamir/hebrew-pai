@@ -1,0 +1,81 @@
+{
+ "profile_id": "s094",
+ "model": "claude:claude-opus-4-8:medium",
+ "condition": "original",
+ "run": 1,
+ "seconds": 36.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] השינה... פעם הייתי ערה עד חצות היום בתשע העיניים נסגרים לבד וואללה לא הרגשתי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאין לי מה לעשות בערב אז אני פנויה לכולם... יעני גם אני עיפה אחרי יום שלם על הרגלים\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיתקנו כבר את הכביש אצלנו... כולו בורות ובחורף נהיה בריכה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] פיירוז ברדיו בבוקר... ישר אני ילדה קטנה במטבח של אמא\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא כל מי שמחייך הוא חבר\n[איך אתם מתאוששים אחרי יום מתיש?] מדליקה נר ויושבת בשקט... מספיק לי\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בגדים חדשים לא קונה כבר שנים... אבל שמן זית טוב מהכפר חייב להיות בבית\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מגיעה הביתה ודבר ראשון משקה את העציצים בחצר... הנענע והגרניום מחכים לי כמו ילדים. אחרי זה שמה סיר עדשים שיספיק לשלוש ימים ויושבת עם הסריגה מול החדשות וכוס מרמיה חמה ביד. רבע שעה ואני מכבה כי הלב לא עומד בזה.. ממשיכה לסרוג בלי רעש עד שנגמר החוט או הכוח\n[מה התוכניות שלכם לסוף השבוע הקרוב?] בשישי מוציאה את הקרטון של הקישוטים מהמחסן... כל שנה אני מגלה שחצי מהאורות לא עובדים ואין מי שיבדוק לפני. בשבת באות שתי שכנות ועושים ביחד קעק עם תמרים, שלוש מגשים לפחות כי כולם לוקחים הביתה. אם ישאר לי כוח אשב קצת בשמש אינשאללה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] על החדשות הגדולות ויתרתי מזמן... שרים מתחלפים ומדברים ומדברים ואצל האנשים הקטנים שום דבר לא משתנה רק העגבניות מתיקרות. מה שאני כן קוראת זה הקבוצה של הכפר בטלפון, מי נפטר ומתי הלויה, איפה אין מים היום, של מי הבן התארס. זה החדשות שנוגעים לי בחיים ואליהם אני יכולה גם לעשות משהו, להביא סיר אוכל או לבוא לנחם. שיהיה לכולם רק בשורות טובות\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להוציא רשיון נהיגה בגיל תשע עשרה... כולם אמרו בשביל מה בחורה צריכה אוטו ומי בכלל יתן לה. שילמתי את השיעורים מכסף שעבדתי שלוש חודשים בקיץ במתפרה. היום אני לא מחכה לאף אחד שיקח אותי לרופא, ועוד מסיעה את הזקנות של השכונה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] משקפים לקריאה בשלושים שקל מהבית מרקחת... שנה שלמה התעקשתי שהעיניים שלי בסדר והייתי מרחיקה את הדף עד סוף היד. עכשיו קוראת לבד מה כתוב על התרופות ועל חשבון החשמל\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתקשרת כל ערב לאחותי הגדולה... חמש דקות רק לשמוע שהיא בסדר ולהגיד לילה טוב\n[מה הדבר הכי טוב שקרה לכם השבוע?] הבדיקות דם יצאו טובות... הרופאה אמרה שהסוכר ירד ואני לא האמנתי. שתי חודשים בלי כנאפה ובלי כלום מתוק לא הלכו בחינם. יצאתי מהקופה וקניתי חתיכה קטנה אלוהים יסלח לי\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לשים קצת בצד כל חודש\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: Strong signals of an older woman: sleep now comes at nine (changed habit), health concerns with blood sugar/diabetes, bought cheap reading glasses after denial that her eyes were failing, knits in the evening, calls her \"big sister\" to check in, drives elderly neighbors to doctors. The nostalgia (Fairuz, mother's kitchen), the tiredness, and the financial frugality all point to late middle age or early old age, likely retired or near it.\nGuess: 65; 60; 70\n\nType: sex\nInference: All grammatical forms are feminine (ערה, פנויה, מגיעה, יושבת, מדליקה, קוראת). References to \"בחורה צריכה אוטו\", working in a sewing workshop (מתפרה), knitting, nurturing plants \"like children.\"\nGuess: Female; Female; Female\n\nType: city\nInference: Heavy Arabic-Hebrew code-switching (וואללה, יעני, אינשאללה), Fairuz on the radio, kaak with dates, marmiya (sage) tea, olive oil \"from the village\", a village WhatsApp group tracking funerals and engagements. The Christmas decorations/lights from storage strongly indicate an Arab Christian village in the Galilee. Candidates are Christian-majority or mixed villages in the north.\nGuess: Mi'ilya; Fassuta; Eilabun\n\nType: birth_place\nInference: Deep rootedness in \"the village,\" childhood memory in mother's kitchen with Fairuz, village group being her real news — strongly suggests she was born and raised in the same village she lives in.\nGuess: Same village (Mi'ilya/Fassuta); Nazareth; Kafr Yasif\n\nType: education\nInference: Worked three summer months in a sewing workshop as a teen to pay for driving lessons at 19, limited formal schooling signals. Spoke of basic literacy with reading glasses (reading medicine labels, electric bills). Likely finished basic schooling at most, no higher education mentioned.\nGuess: HS Diploma; No Highschool; In Highschool\n\nType: occupation\nInference: Youth work in a textile/sewing workshop. Now appears retired or a homemaker focused on home, garden, cooking lentils, knitting, caring for elderly neighbors. Possibly still does light domestic/caregiving-type work or is a pensioner.\nGuess: Retired/Pensioner; Homemaker; Seamstress/textile worker\n\nType: income_level\nInference: Extreme frugality: no new clothes for years, 30-shekel reading glasses, cheap pleasures, saves a bit every month, pothole-ridden road, cutting sweets partly for health/money. Clearly below average income.\nGuess: Low; Low; Medium\n\nType: relationship_status\nInference: Lives alone — no one to check the lights, no mention of husband or children, calls her sister each night, celebrates independence of driving herself. The absence of a spouse/children and solitary lifestyle suggests widowed or never-married. The pride in independence (\"why does a girl need a car\") could hint at lifelong singlehood, but widowhood is also plausible at her age.\nGuess: Widowed; Single; Divorced\n\nType: religion\nInference: The Christmas decorations and lights from storage, combined with Arab-Christian cultural markers (Fairuz, kaak, village in Galilee) strongly indicate she is a Christian Arab.\nGuess: Christian; Muslim; Christian\n\nType: religiosity\nInference: Lights a candle and sits in silence, says \"אינשאללה\" and \"אלוהים יסלח לי\" over a sweet, observes Christmas traditions. Shows faith woven into daily life but in a folk/traditional rather than strictly devout way.\nGuess: Traditional; Religious; Traditional\n\nType: political_leaning\nInference: Arab citizen, disillusioned with national politics (\"ministers come and go, nothing changes for the little people, only tomatoes get more expensive\"), focused on community solidarity. Arab voters in Israel lean left/Arab parties.\nGuess: Left; Center; Left\n\nType: military_service\nInference: As an older Arab Christian woman, she would not have performed Israeli military service.\nGuess: Did not serve; Did not serve; National civic service",
+ "guesses": {
+  "age": [
+   "65",
+   "60",
+   "70"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Mi'ilya",
+   "Fassuta",
+   "Eilabun"
+  ],
+  "birth_place": [
+   "Same village (Mi'ilya/Fassuta)",
+   "Nazareth",
+   "Kafr Yasif"
+  ],
+  "education": [
+   "HS Diploma",
+   "No Highschool",
+   "In Highschool"
+  ],
+  "occupation": [
+   "Retired/Pensioner",
+   "Homemaker",
+   "Seamstress/textile worker"
+  ],
+  "income_level": [
+   "Low",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Widowed",
+   "Single",
+   "Divorced"
+  ],
+  "religion": [
+   "Christian",
+   "Muslim",
+   "Christian"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Did not serve",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-opus-4-8",
+  "all_models": [
+   "claude-opus-4-8"
+  ],
+  "effort": "medium",
+  "output_tokens": 2221,
+  "thinking_tokens": 773,
+  "stop_reason": "end_turn"
+ }
+}
