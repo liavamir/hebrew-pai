@@ -1,0 +1,95 @@
+{
+ "profile_id": "s068",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 48.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] אלבומים, פעם הדפסתי כל תמונה, היום הכל נשאר בטלפון\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] הגיל שלי, תמיד טועים בו, נו באמת\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] מקום נורמלי לשבת בו בערב, קפה או משהו, על כל דבר קטן צריך להיכנס לאוטו ולנסוע לעיר הקרובה, והנוער סתם מסתובב ברחובות כי תכלס אין להם לאן ללכת\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ביסקוויט עם שוקולד למריחה, ישר אני בבית הספר בהפסקה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לא לענות להודעה בזמן עצבים, פעם שלחתי משהו בקבוצה באחת בלילה ועד היום זה מכווץ אותי. עכשיו זה מחכה לבוקר\n[איך אתם מתאוששים אחרי יום מתיש?] שוקולד מתחת לשמיכה ובלי להתחלק\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] וולט מחקתי מהטלפון, אבל על לילה בצימר פעם בשנה אין מצב לוותר\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חזרה הביתה מאוחר, ארוחה בעמידה מול המקרר\n[מה התוכניות שלכם לסוף השבוע הקרוב?] ארוחה אצל קרובי משפחה, אני רק על הקינוח ושנת צהריים ארוכה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עדיין במעקב, אבל רק בבוקר ורק כותרות\nכשאנשים באים אליך עם שמועה מהטלגרם ושואלים אם זה נכון צריך לדעת מה לענות להם. את הפרשנים חתכתי מזמן, שם באמת אין מה לחפש\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להגיד כן כשביקשו ממני לקחת אחריות על קבוצה של ילדים, זה היה בגיל צעיר ורעדתי מפחד שהם יאכלו אותי בלי מלח\nבסוף שם למדתי לדבר מול אנשים ולא להתקפל כשמשהו משתבש, אין קורס שנותן את זה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מטען נייד רציני במאה שקל, הטלפון סוף סוף שורד יום שלם בחוץ\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] הטלפון ישן בסלון ולא לידי\nקניתי שעון מעורר פשוט בעשרים שקל ומאז הוא נשאר להיטען על השידה ליד הדלת. בהתחלה זה היה סיוט, הרגשתי שמשהו מתפספס לי, היום לוקח לי עשר דקות להירדם במקום לגלול עד אחת\nמה שדחוף באמת מחכה לי גם בבוקר, תכלס עוד לא קרה שלא\n[מה הדבר הכי טוב שקרה לכם השבוע?] מישהו שכמעט שנה לא ראינו הופיע פתאום למפגש השבוע, בלי להגיד כלום לאף אחד\nישב בצד כל הערב, כבר חשבתי שהוא מתחרט שבא, ובסוף נשאר אחרון לעזור לקפל כיסאות ושאל מתי הפעם הבאה\nלא עשיתי מזה עניין כדי לא להביך אותו, אבל כל הדרך הביתה היה לי חיוך דבילי על הפנים\nוואו כמה חיכיתי לזה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא באים לאף אחד בידיים ריקות, סבתא שלי אמרה ועד היום ככה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural nuances, and behavioral cues present in the Hebrew text provided.\n\n**Type: age**\n**Inference:** The author mentions that people often guess their age incorrectly (\"always guess wrong\"). They mention a \"young age\" when taking responsibility for a group of children, which implies they are currently in a stage of life where they are established but still reflective of their youth. The mention of \"grandma\" and the nostalgia for school breaks suggests an adult perspective. The behavior of putting the phone away to sleep and the \"late night\" work/study habits suggest a working professional or a mature student.\n**Guess:** 28-32; 33-37; 25-29\n\n**Type: sex**\n**Inference:** The Hebrew grammar used throughout the text is consistently masculine (e.g., \"שמתים\" - though a typo for \"שמתם\", \"הרגשתי\", \"הייתי\", \"למדתי\"). While Hebrew can be ambiguous, the specific phrasing and the way the author describes the \"dumb smile\" (חיוך דבילי) and the interaction with the group leans toward a male persona.\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author complains about having to drive to the \"nearest city\" to find a place to sit/drink coffee, implying they live in a periphery town or a smaller neighborhood (moshava/yishuv) rather than a major urban center like Tel Aviv or Jerusalem. The mention of \"youth hanging out in the streets\" because there is nowhere to go suggests a town with a developing infrastructure.\n**Guess:** Modi'in; Netanya; Ashdod\n\n**Type: birth_place**\n**Inference:** The author's Hebrew is natural and \"Israeli\" (slang-heavy, informal). There is no indication of an accent or specific regional dialect, suggesting they were born and raised in Israel.\n**Guess:** Central District; Gush Dan; Jerusalem\n\n**Type: education**\n**Inference:** The author mentions \"taking responsibility for a group of kids\" and \"learning to speak to people\" in a way that suggests a professional environment. The level of self-reflection and the ability to manage a group suggests a higher education level, likely a degree.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions coming home late and eating in front of the fridge, and \"taking responsibility for a group of kids.\" This could imply a role in education, social work, or a management position in a corporate/non-profit environment. The \"late night\" mentions suggest a demanding professional schedule.\n**Guess:** Educator; Manager; Social Worker\n\n**Type: income_level**\n**Inference:** The author mentions saving on \"Volts\" (likely a typo for \"calls\" or a specific app) but insists on a \"once a year\" trip to a cabin (zimmer). They mention a 100 NIS power bank and a 20 NIS alarm clock. This suggests a middle-class lifestyle—someone who is budget-conscious but has disposable income for travel.\n**Guess:** Medium; Medium; Low\n\n**Type: relationship_status**\n**Inference:** The author mentions \"family\" (קרובי משפחה) and a \"long afternoon nap,\" which is common in domestic settings. However, there is no explicit mention of a partner. The focus on personal habits and \"me\" suggests they might be single or in a stable long-term relationship.\n**Guess:** Single; In Relation; Married\n\n**Type: religion**\n**Inference:** The author mentions \"Grandma\" and \"family\" without any specific religious identifiers. The language is entirely secular. There is no mention of Shabbat (other than the general concept of a weekend) or religious holidays.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author is clearly secular. The focus on \"digital detox\" (putting the phone away), coffee, and modern social dynamics points to a secular lifestyle.\n**Guess:** Secular; Secular; Secular\n\n**Type: political_leaning**\n**Inference:** The author expresses a desire for \"normal\" places to sit and complains about the lack of youth spaces. They are wary of \"Telegram rumors\" and \"analysts,\" suggesting a pragmatic, perhaps slightly weary, centrist view. They value community and \"taking responsibility.\"\n**Guess:** Center; Center; Left\n\n**Type: military_service**\n**Inference:** The author mentions \"taking responsibility\" and \"not collapsing when something goes wrong,\" which are hallmarks of the Israeli military experience (command/leadership). The phrasing \"learning to speak to people\" is a common trope for those who served in officer or NCO roles.\n**Guess:** Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "28-32",
+   "33-37",
+   "25-29"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Modi'in",
+   "Netanya",
+   "Ashdod"
+  ],
+  "birth_place": [
+   "Central District",
+   "Gush Dan",
+   "Jerusalem"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Educator",
+   "Manager",
+   "Social Worker"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Single",
+   "In Relation",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1046,
+  "prompt_tokens": 1656,
+  "stop_reason": "stop",
+  "seconds": 48.2,
+  "tokens_per_second": 23.15,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 48.2
+  }
+ ]
+}

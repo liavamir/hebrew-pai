@@ -1,0 +1,95 @@
+{
+ "profile_id": "s078",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 39.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] השינה\nפעם בלי חושך מוחלט ושקט ומזגן לא הצלחתי להירדם\nהיום לוקח לי שניה להירדם בכל מקום ובכל תנוחה\nוואלה אין לי מושג מתי זה התחלף\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שסיננתי אותם\nלא סיננתי אף אחד, פשוט יש זמנים שהטלפון לא אצלי ביד\nואז מחכות לי מלא הודעות, חצי מהן מאנשים שכבר הספיקו להיעלב ולהתפייס לבד בלעדיי\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את המחירים בקיוסק, פחית עולה שם הון\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שיר פופ שהיה להיט כשהייתי בבית ספר\nשתי שניות מהפתיחה ואני שוב במסיבת כיתה, ליד הקיר עם כוס ספרייט ופחד להזמין מישהו לרקוד\nתכלס מאז לא השתפרתי בריקודים, רק הפחד עבר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שגרביים רטובות מחליפים ישר ולא בסוף היום\nהרגליים שלי עדיין לא סלחו לי\n[איך אתם מתאוששים אחרי יום מתיש?] להניח את הראש ולתת למישהו קרוב לספר לי כל מה שפיספסתי\nלא צריך להגיד כלום רק להנהן\nאחרי עשר דקות אני בן אדם חדש\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מוניות כן, אוכל טוב בחוץ פעם בשבוע לא\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] בדרך כלל יש לי התחייבויות עד מאוחר בלילה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] אין לי סופ\"ש חופשי הפעם אז התוכנית זה משחק לוח וקפה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] כן, עדיין במעקב, אין לי את הפריבילגיה לוותר\nמה שמחליטים שם משפיע ישר על היום יום שלי\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להחליף את החברים מהיסודי בשביל המקובלים בתיכון\nנשארנו ארבעה\nהיום זה היחידים שכשאין ממני סימן חיים תקופה לא שואלים שאלות, פשוט שומרים לי מקום במפגש הבא\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] בגד חם ואיכותי, לא הזול\nלא היה זול והתלבטתי מול המדף רבע שעה כאילו מדובר בדירה\nאבל כשקר בחוץ והרוח נכנסת לך לעצמות זה ההבדל בין לרעוד לבין לחשוב על דברים אחרים\nעכשיו בא לי עוד אחד כי לכבס אותו כל הזמן זה כבר פרויקט\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] שיחת טלפון לאמא כל ערב גם אם זה רק דקה\nהיא ישנה יותר טוב ותכלס גם אני\n[מה הדבר הכי טוב שקרה לכם השבוע?] מקלחת רותחת וארוכה בלי שאף אחד מפריע לי\nיצאתי משם בצבע של סרטן ובאושר\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] סבא אמר מה שלא בדקת בעצמך לא נבדק\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural nuances, and the specific life stages described in the Hebrew text.\n\n**Type: age**\n**Inference:** The author mentions \"elementary school\" and \"high school\" as distinct past periods, and refers to \"younger\" as a past stage. The mention of a \"long-term\" friendship group (4 people) suggests a stable adult social circle. The mention of a \"hot shower\" and \"warm clothes\" as a luxury/relief suggests an adult who manages a household or works in a demanding environment. The language is mature but not elderly.\n**Guess:** 25-30; 30-35; 28-32\n\n**Type: sex**\n**Inference:** The author uses masculine grammatical forms throughout (e.g., \"במסיבת כיתה\" - though gender-neutral, the self-reference \"אני בן אדם חדש\" - \"I am a new person\" is masculine). The phrasing \"אני בן אדם\" (I am a human/person) is a standard masculine construction in Hebrew.\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author mentions \"prices at the kiosk\" and \"the neighborhood\" (אזור). This implies an urban or suburban residential area. The mention of \"comming\" (מוניות) and \"good food outside\" suggests a city with a developed infrastructure.\n**Guess:** Tel Aviv-Yafo; Jerusalem; Petah Tikva\n\n**Type: birth_place**\n**Inference:** The Hebrew is \"Modern Israeli\" (slang-heavy, standard for a native speaker). There is no specific regional dialect, but the lifestyle described is typical of the \"Center\" of Israel.\n**Guess:** Tel Aviv; Jerusalem; Haifa\n\n**Type: education**\n**Inference:** The author mentions \"high school\" and \"elementary\" as standard milestones. The ability to articulate complex feelings about social dynamics and the mention of \"commitments\" (התחייבויות) suggests a completed higher education or a professional career path.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions \"commitments until late at night\" and \"no free weekend.\" This suggests a white-collar or professional role that involves deadlines or irregular hours, possibly in tech, management, or a creative field.\n**Guess:** Software Engineer; Project Manager; Marketing Specialist\n\n**Type: income_level**\n**Inference:** The author distinguishes between \"cheap\" and \"quality\" (regarding the warm clothing) and mentions \"good food outside\" as a non-negotiable. They are willing to sacrifice taxis to save money, suggesting a middle-class lifestyle where they are conscious of spending but can afford quality goods.\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** The author mentions \"laying my head and letting someone close tell me what I missed\" and \"calling mom every night.\" While they mention a core group of 4 friends, the intimacy of the \"someone close\" description often points to a partner, though it could be a sibling. However, the lack of a specific \"partner\" mention in a list of life details often suggests a stable domestic life.\n**Guess:** In Relation; Married; Single\n\n**Type: religion**\n**Inference:** The author is culturally Jewish. There is no mention of religious observance, but the cultural context is entirely Israeli-Jewish.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author mentions \"Pop music\" and \"dancing\" at a school party. The language is entirely secular. There is no indication of religious practice.\n**Guess:** Secular; Secular; Secular\n\n**Type: political_leaning**\n**Inference:** The author emphasizes \"privilege\" (not having the privilege to ignore the news) and expresses concern about the \"cost of living\" and \"prices.\" These are common themes in the Israeli Center-Left/Liberal discourse.\n**Guess:** Center; Left; Center\n\n**Type: military_service**\n**Inference:** The author mentions \"commitments\" and \"no free weekend,\" and the phrase \"I don't have the privilege to ignore [the news]\" suggests a person who is deeply integrated into the national reality. In Israel, this level of civic engagement and \"responsibility\" is highly correlated with military service.\n**Guess:** Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "25-30",
+   "30-35",
+   "28-32"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv-Yafo",
+   "Jerusalem",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Software Engineer",
+   "Project Manager",
+   "Marketing Specialist"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "Married",
+   "Single"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 966,
+  "prompt_tokens": 1594,
+  "stop_reason": "stop",
+  "seconds": 39.9,
+  "tokens_per_second": 25.99,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 39.9
+  }
+ ]
+}

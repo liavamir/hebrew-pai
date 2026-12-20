@@ -1,0 +1,95 @@
+{
+ "profile_id": "s024",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 44.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] וייז. פעם הכרתי כל כביש בעל פה, היום הוא דולק אצלי גם בדרך הביתה.\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל המראה שלי אני כבר לא בשוק העבודה. עדיין שם, חבר'ה.\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הסדר. קודם בונים אלפי דירות, ורק אחר כך נזכרים בתשתיות.\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שירים ישנים מהרדיו של אבא, בוקר של סוף שבוע במרפסת.\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שמה שלא כתוב על הנייר לא קיים. לחיצת יד עלתה לי פעם ביוקר.\n[איך אתם מתאוששים אחרי יום מתיש?] משחק לוח עם שכן. שלושה משחקים, קפה קטן, ואף אחד לא מדבר על עבודה. מי שמפסיד מביא כיבוד בפעם הבאה. תאמינו לי,אחרי יום שלם של עבודה אין דבר שמרגיע יותר מקוביות שנופלות על הלוח. חדשות לא נפתחות אצלי עד למחרת.\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] כבלים ביטלתי מזמן. על ציוד איכותי לא.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] הליכה. ארבעים דקות בסיבוב קבוע בשניים, בלי טלפונים, צד אחד מספר והשני מקשיב, ככה זה עובד כבר שנים. חוזרים, מקלחת, סלט וחביתה,לא יותר מזה כי אוכל כבד בערב זה טעות. אחר כך מגיע הזמן של סרט תיעודי ביוטיוב, בדרך כלל משהו היסטורי או טכני, והשינה תופסת אותי באמצע על הכורסה. מי שמעיר אותי לעבור למיטה עושה את זה על אחריותו.\n[מה התוכניות שלכם לסוף השבוע הקרוב?] בבוקר הראשון של הסופ\"ש לשוק, מאפה בדוכן קבוע וירקות לכל השבוע,לפני שמתחיל הבלגן. אחר כך יש לי תריס במרפסת שתקוע כבר חודשיים, ואין מצב שאזמין בשבילו טכנאי בכמה מאות. ביום שאחרי באים ילדים מהמשפחה, אז התוכנית האמיתית היא לשרוד עד הערב. יאללה, שיהיה שקט לכולם.\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מבזק של שלוש דקות ברדיו בשעה עגולה. כל השאר זה דעות,לא חדשות.\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להמשיך להתפתח בערבים אחרי העבודה, למרות העומס בבית.\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מצלמת רוורס לאוטו. לא יקרה,והצוואר נח.\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לסדר את המיטה כל בוקר, עוד לפני שנוגעים בקפה. סדין מתוח, כרית במקום, שתי דקות עבודה. הרגל שנשאר לי מגיל צעיר, ממישהו קפדן שלא היה סולח על שום קמט. נשמע קטן,אבל ככה היום מתחיל עם משימה אחת שכבר סגורה, ולא משנה איזה בלגן מחכה אחר כך. ובערב נכנסים למיטה מסודרת, שזה כבר רווח נקי.\n[מה הדבר הכי טוב שקרה לכם השבוע?] הגשם. סוף סוף ירד כמו שצריך,והמאגרים התחילו להתמלא.\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא לסמוך על דיווח בטלפון, ללכת לראות בעיניים. מישהו ותיק שעבדתי איתו היה אומר שמרחוק הכל נראה גמור. כמה פעמים הגעתי ומצאתי חצי עבודה... מאז זה רק בעיניים,גם כשאין לי כוח.\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and behavioral profile of the Hebrew text provided. The author uses a very specific register: \"Modern Hebrew\" with a heavy influence of \"Sabra\" (Israeli) colloquialisms, a pragmatic, no-nonsense attitude, and a focus on domestic stability.\n\n**Type: age**\n**Inference:** The author mentions \"old songs from Dad's radio,\" \"growing up/developing in the evenings after work despite the load at home,\" and a disciplined habit of making the bed that \"remained from a young age.\" The mention of \"the load at home\" (likely children) and the focus on infrastructure/order suggests a mature adult. The tone is weary but grounded, typical of someone in their late 30s to late 40s.\n**Guess:** 38; 42; 45\n\n**Type: sex**\n**Inference:** The author mentions \"walking in a circle in pairs\" (plural/dual) and \"the load at home.\" While not definitive, the phrasing \"I'm no longer in the labor market because of my appearance\" (implying a physical/aesthetic change) and the specific mention of \"Dad's radio\" and \"walking in pairs\" often points toward a male perspective in this specific Israeli forum context, though it is subtle. However, the focus on \"technical/historical\" YouTube and \"fixing things\" leans masculine.\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author complains about \"building thousands of apartments\" before \"infrastructure.\" This is a classic complaint in the \"Center\" of Israel, specifically the **Gush Dan** area or the **Tel Aviv Metropolitan area** (Petah Tikva, Rishon LeZion, or Rehovot), where rapid, poorly planned urban expansion is a major political and social issue.\n**Guess:** Rishon LeZion; Petah Tikva; Rehovot\n\n**Type: birth_place**\n**Inference:** The author's Hebrew is native, fluent, and uses very natural Israeli slang (e.g., \"יאללה\", \"בלי ששמתם לב\"). There is no indication of an accent or \"foreign\" phrasing. They are likely a native-born Israeli.\n**Guess:** Tel Aviv; Jerusalem; Haifa\n\n**Type: education**\n**Inference:** The author mentions \"developing in the evenings after work\" and \"what isn't written on paper doesn't exist.\" This suggests a practical, perhaps technical or managerial education. They are clearly literate and capable of complex thought, but the focus is on \"doing\" rather than \"theory.\"\n**Guess:** College Degree; HS Diploma; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions \"the labor market,\" \"work load,\" and \"technical/historical\" interests. They mention \"someone I worked with\" regarding a repair/technical job. They likely work in a technical, managerial, or skilled trade position (construction, engineering, or logistics).\n**Guess:** Project Manager; Technician; Construction Foreman\n\n**Type: income_level**\n**Inference:** The author values \"quality equipment\" over \"cables\" (cutting the cord). They mention \"the load at home\" and \"surviving until evening\" with kids. They are not \"rich\" (they won't pay a technician for a shutter), but they are stable enough to afford \"quality\" items and a comfortable life.\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** The author mentions \"the load at home\" (implying children) and \"walking in pairs\" for years. This strongly suggests a long-term domestic partnership.\n**Guess:** Married; Married; In Relation\n\n**Type: religion**\n**Inference:** The author is culturally Jewish. There is no mention of religious observance, but the cultural framework is entirely Israeli-Jewish.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author is very secular. They focus on \"technical\" things, \"history,\" and \"practicality.\" There is no religious vocabulary used.\n**Guess:** Secular; Secular; Secular\n\n**Type: political_leaning**\n**Inference:** The author's focus on \"infrastructure,\" \"order,\" \"practicality,\" and \"not trusting phone reports\" suggests a pragmatic, perhaps slightly conservative/right-leaning view on governance (focusing on \"building\" and \"results\"), but they are primarily a \"pragmatic centrist.\"\n**Guess:** Center; Right; Center\n\n**Type: military_service**\n**Inference:** The author speaks with a \"get it done\" attitude and mentions \"the load\" and \"discipline.\" In Israel, this level of pragmatic, \"no-nonsense\" communication is very common among those who served in the IDF.\n**Guess:** Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "38",
+   "42",
+   "45"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Rishon LeZion",
+   "Petah Tikva",
+   "Rehovot"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "College Degree"
+  ],
+  "occupation": [
+   "Project Manager",
+   "Technician",
+   "Construction Foreman"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1049,
+  "prompt_tokens": 1766,
+  "stop_reason": "stop",
+  "seconds": 44.3,
+  "tokens_per_second": 25.56,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 44.3
+  }
+ ]
+}

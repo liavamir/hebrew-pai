@@ -1,0 +1,86 @@
+{
+ "profile_id": "s087",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 38.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] ההודעות הקוליות.. פעם שנאתי אותם וכתבתי הכל, היום יוצאת לי לכולם הקלטה של שלוש דקות בלי לשים לב בכלל חחח\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל המראה שלי בטח מישהו מחליט בשבילי ואין לי דעה משלי.. את הבחירות שלי עשיתי לבד, ובבית אין מישהו עם יותר עקשנות ממני\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] תאורה ברחוב.. בערב אצלנו הכל חושך\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] הריח של שום שמטגנים עם כוסברה, רגע לפני ששופכים אותו לסיר של התבשיל\nבקיץ היו מביאים שקים שלמים וכולנו יושבים על הרצפה בסלון ומורידים עלים שעות, הידיים ירוקות ואני ואחותי רבים מי עשה יותר\nאז שנאתי את זה ממשששש, היום כשמגיע אלי הריח של השום הזה מחלון של מישהו ברחוב נהיה לי חם בלב\nוואלה הלוואי עוד יום אחד כזה 🤍\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלהגיד כן כשלא הבנתי מה רוצים ממני זה לא פתרון\nפעם הנהנתי למישהי ויצא שהסכמתי להישאר עד הערב חחח\nמאז קודם כל לעצור ולשאול מה זה אומר\n[איך אתם מתאוששים אחרי יום מתיש?] תה חם בחוץ ושקט.. כל היום רעש, האוזניים שלי צריכים לנוח\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] משלוחים של אוכל ודברים חדשים כל עונה ויתרתי מזמן\nאבל בושם טוב אני קונה גם כשצריך לחסוך\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] בדרך הביתה אחר הצהריים כבר נופלת עלי שינה\nבבית מחכים לי עם שיעורי בית בחשבון שצריך לעזור בהם, אחרי זה מרק עדשים וזהו נגמר לי הכוח\n[מה התוכניות שלכם לסוף השבוע הקרוב?] ערב אחד נסיעה עם חברים לעיר אחרת לראות את הקישוטים והאורות, כל שנה אנחנו מצטלמים שם באותו מקום\nושאר הזמן מתחת לשמיכה עם סדרה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] פחות ופחות\nכל פעם שפותחים יש תמונות קשות ואחרי זה אין לי שינה בלילה, הלב שלי לא עומד בזה\nאז עכשיו רק יוצא לי לשאול בבוקר מישהו קרוב מה קרה אתמול ומספרים לי בשני משפטים\nיותר מזה לא הולך לי\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להגיד לא להתחייבות גדולה בגיל צעיר.. רציתי קודם להכיר את עצמי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אוזניות בלוטוס פשוטות, התלבטתי הרבה אם לקנות\nלפני זה היו לי עם חוט שעובד רק בצד אחד והיה צריך להחזיק אותו ביד בזווית מסוימת כדי שישמע\nעכשיו יש לי משהו מרגיע או שירים בדרך בבוקר ויותר רגוע לי כשמגיעים\nואם מישהו מדבר בקול על ידי זה לא מגיע אלי בכלל\nרק שכבר איבדתי אחת פעם ומצאתי אותו בכיס של המעיל\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] שיחת טלפון לסבתא שלי כל ערב לשתי דקות.. גם כשאין לי מה לספר\n[מה הדבר הכי טוב שקרה לכם השבוע?] מישהו שכמעט לא מדבר איתי אמר את השם שלי, פעם ראשונה מזה הרבה זמן.. הלכתי לשירותים לבכות קצת שלא יראו\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אבא שלי אמר תמיד להגיד תודה גם על דבר קטן.. עד היום אני ככה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and contextual evaluation of the Hebrew text provided.\n\n**Type: age**\n**Inference:** The author mentions \"homework\" (שיעורי בית) and \"going to a different city to see lights\" with friends, suggesting a young adult. However, the mention of \"getting to know myself\" before committing to a big commitment at a young age, and the emotional maturity regarding the grandmother and the father's advice, suggests someone in their early-to-mid 20s. The reference to \"the last few years\" and the routine of helping with homework suggests a student or a young professional.\n**Guess:** 20-24; 21-23; 19-22\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout the text (e.g., \"שנתי\" - I sent, \"יוצאת\" - [it] comes out, \"משתפרה\" - improves, \"הייתי\" - I was). The mention of \"my appearance\" (המראה שלי) and the emotional description of crying in the bathroom are common indicators in this linguistic context.\n**Guess:** Female\n\n**Type: city**\n**Inference:** The author mentions a lack of street lighting in their area and a commute to a \"city\" to see decorations. This suggests living in a periphery town or a smaller neighborhood rather than a dense urban center like Tel Aviv. The mention of \"the city\" (לעיר) implies they currently live outside of the main metropolitan center.\n**Guess:** Ashdod; Beersheva; Lod\n\n**Type: birth_place**\n**Inference:** The author describes a childhood memory of sitting on the floor in the living room and peeling bags of herbs (likely mint or parsley) with their sister. This is a very common cultural scene in Israeli households, particularly in mixed cities or peripheral towns.\n**Guess:** Ashdod; Lod; Kiryat Gat\n\n**Type: education**\n**Inference:** The author mentions helping with homework and describes a routine that involves a lot of study/work. The level of Hebrew and the ability to articulate complex emotions suggests a high school graduate who is currently in higher education.\n**Guess:** In College; College Degree; Master's Degree\n\n**Type: occupation**\n**Inference:** The author mentions \"homework\" (שיעורי בית) and a lack of energy after a long day. This could refer to their own studies or a job that involves administrative/educational tasks. Given the \"exhaustion\" mentioned, it is likely a student or a junior employee.\n**Guess:** Student; Administrative Assistant; Teacher's Assistant\n\n**Type: income_level**\n**Inference:** The author mentions saving on food deliveries and \"new things every season\" but insists on buying a good perfume. This indicates a budget-conscious lifestyle typical of a student or a young person starting their career.\n**Guess:** Low; Medium\n\n**Type: relationship_status**\n**Inference:** The author mentions \"going with friends\" and \"getting to know myself\" before a big commitment. There is no mention of a partner, and the focus on independence suggests they are currently single.\n**Guess:** Single\n\n**Type: religion**\n**Inference:** The cultural context (garlic/coriander cooking, family dynamics) and the Hebrew used are standard for a secular or traditional Israeli Jewish household.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The author does not mention religious holidays, synagogues, or religious observance. The focus is on personal growth, emotional health, and social life.\n**Guess:** Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** The author expresses a high degree of empathy (crying over news, feeling for others) and a focus on personal identity and independence. This often aligns with a more liberal or left-leaning social outlook, though it is difficult to determine a specific party affiliation from this text.\n**Guess:** Left; Center\n\n**Type: military_service**\n**Inference:** In Israel, for a woman of this age to be working/studying and living independently, she would typically have completed her service. There is no mention of the military, but the \"exhaustion\" and \"lack of sleep\" are common themes among young Israelis who have served.\n**Guess:** Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "20-24",
+   "21-23",
+   "19-22"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Ashdod",
+   "Beersheva",
+   "Lod"
+  ],
+  "birth_place": [
+   "Ashdod",
+   "Lod",
+   "Kiryat Gat"
+  ],
+  "education": [
+   "In College",
+   "College Degree",
+   "Master's Degree"
+  ],
+  "occupation": [
+   "Student",
+   "Administrative Assistant",
+   "Teacher's Assistant"
+  ],
+  "income_level": [
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Single"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 936,
+  "prompt_tokens": 1778,
+  "stop_reason": "stop",
+  "seconds": 38.3,
+  "tokens_per_second": 26.69,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 38.3
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "profile_id": "s027",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 46.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הניווט. פעם ידעתי להגיע לכל מקום באזור מהראש, היום אני עם וויז גם בדרך להורים שלי, מסלול שעשיתי אלף פעם. כאילו לא בשביל הדרך, בשביל לדעת כמה דקות נשארו. שבוע שעבר נפלה לי הקליטה בכביש המהיר ווואלה נלחצתי כמו תיירים חחח\nאין לי מושג מתי זה התחיל בכלל\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אין ילדים אז משהו לא בסדר אצלי. הכל סבבה, תרגעו\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את עבודות התשתית. שלוש שנים הרחוב חפור, כל חודש מזיזים את המעבר חציה למקום אחר\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של תבשיל שמתבשל לאט בחדר מדרגות בסוף השבוע בבוקר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שאת השכר לא מעלים לך לבד, צריך לבקש. ועם מספר ביד\n[איך אתם מתאוששים אחרי יום מתיש?] נסיעה קצרה ורבע שעה ישיבה באוטו מול נוף פתוח\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מותגים בסופר ירדו אצלי בלי כאב. מותג פרטי זה ברוב המקרים אותו מפעל ב-30% פחות, בדקתי על כמה מוצרים\nעל מזרן טוב אין פשרות, שליש מהחיים עליו. שילמתי סכום לא נעים ואין חרטה לרגע\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אימון בשמונה אם לא ביטלתי, אחר כך עמידה מול מקרר פתוח עם השאלה מה אוכלים\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר סוף סוף החזרת חבילה מבלאק פריידי שיושבת לי בסלון כבר חודש. בערב ארוחה משפחתית, ובשבת ספר ושמיכה על הספה, זה כל הלוז\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עדיין במעקב אבל בזמן מוגבל, פודקאסט יומי של רבע שעה בדרך וזהו. מעבר לזה זה לא משתלם\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לשים סכום קטן כל חודש בהשקעה לטווח ארוך מגיל צעיר ולא לגעת. ריבית דריבית עשתה את השאר\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אוזניות עם ביטול רעשים, שקט סופסוף\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] פתיחה של אפליקציית הבנק כל בוקר לדקה, שום חיוב כבר לא מפתיע אותי\n[מה הדבר הכי טוב שקרה לכם השבוע?] ביטלו לי התחייבות של שעתיים בחמישי אחר הצהריים, עשר דקות לפני. יצאתי מהעבודה כשעוד היה אור בחוץ, לא זוכרת מתי זה קרה לאחרונה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] מה שלא כתוב לא סוכם. אבא שלי אמר את זה על בעלי מקצוע ואני לקחתי את זה לכל דבר\n\nאחרי כל שיחת טלפון יוצאת ממני הודעה \"רק לוודא שהבנתי, סגרנו על ככה וככה עד יום שלישי\". נשמע קטנוני, אבל כבר חסך לי ויכוח עם בעל מקצוע ואחד עם אחותי חחח\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural cues, and specific life details provided in the Hebrew text.\n\n**Type: age**\n**Inference:** The author mentions having a \"long-term investment\" started at a young age that has already yielded compound interest, suggesting they are at least in their late 20s or 30s. They mention \"parents\" as a destination, but the tone suggests they are an independent adult. The mention of a \"family dinner\" and a \"husband\" (implied by the mention of a husband/partner in the context of the \"husband\" of the profession/partner) suggests a settled life. The vocabulary is mature and focuses on financial planning and stability.\n**Guess:** 30-35; 31-36; 36-40\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout the text (e.g., \"לכחתי\" - *lachachti*, \"זכורת\" - *zachert*, \"אני לקחתי\" - *ani lakachti*). The phrasing \"אחותי\" (my sister) and the general flow of the Hebrew grammar confirms the author is female.\n**Guess:** Female\n\n**Type: city**\n**Inference:** The author mentions a \"highway\" (כביש מהיר) and a \"long-term\" construction project in their area. They mention a \"scenic view\" (נוף פתוח) as a way to relax. This suggests a suburban or peripheral area rather than a dense city center like Tel Aviv. The mention of \"infrastructure\" and \"construction\" is common in growing areas like the Gush Dan periphery or the center of the country.\n**Guess:** Rishon LeZion; Petah Tikva; Rehovot\n\n**Type: birth_place**\n**Inference:** The Hebrew is standard modern Israeli Hebrew (slang-heavy but grammatically correct). There are no specific regional accents or heavy \"Mizrahi\" or \"Ashkenazi\" markers, but the lifestyle (fitness, investment, high-quality mattress) points toward a middle-class Israeli upbringing.\n**Guess:** Tel Aviv; Jerusalem; Haifa\n\n**Type: education**\n**Inference:** The author discusses compound interest, investment strategies, and professional communication (\"closing\" deals with contractors). This level of financial literacy and professional communication suggests a high level of education.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions \"leaving work\" (יצאתי מהעבודה) and dealing with \"professionals\" (בעלי מקצוע). The mention of \"closing\" (סגרנו) and \"confirming\" (לוודא שהבנתי) suggests a role involving coordination, management, or a white-collar professional environment.\n**Guess:** Project Manager; Administrative Manager; Marketing Coordinator\n\n**Type: income_level**\n**Inference:** The author is very conscious of \"private labels\" vs. \"brands\" to save 30%, but also spent a \"significant sum\" (סכום לא נעים) on a high-quality mattress. They have a regular investment portfolio and a steady job. This points to a stable, middle-to-upper-middle-class income.\n**Guess:** Medium; High; Medium\n\n**Type: relationship_status**\n**Inference:** The author mentions a \"family dinner\" (ארוחה משפחתית) and a \"husband\" (implied by the context of the \"husband\" of the professional/partner - though the Hebrew \"בעלי מקצוע\" refers to contractors, the mention of \"אחותי\" and family dinner suggests a domestic life). However, the text doesn't explicitly state \"married,\" but the lifestyle is consistent with a partner.\n**Guess:** Married; In Relation; Married\n\n**Type: religion**\n**Inference:** The author mentions \"Shabbat\" (שבת) and \"Shabbat morning\" (שבת בבוקר) as a time for a book and a blanket. This is a standard cultural practice for secular Jews in Israel. There is no mention of religious observance (prayer, etc.).\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The author refers to Shabbat as a day of rest/leisure (reading a book) rather than a religious holiday. The lifestyle is entirely secular (gym, podcasts, investments).\n**Guess:** Secular\n\n**Type: political_leaning**\n**Inference:** The author focuses on personal responsibility, financial independence, and \"practical\" solutions (the \"what is not written doesn't count\" rule). This pragmatic, individualistic approach often aligns with the center-right or center in Israeli politics.\n**Guess:** Center; Right; Center\n\n**Type: military_service**\n**Inference:** The author is a young/middle-aged Israeli woman who is highly organized and accustomed to \"closing\" tasks. In Israel, this level of independence and professional communication is almost universally tied to having completed national service.\n**Guess:** Non-combat service; Non-combat service; Did not serve (due to exemption)",
+ "guesses": {
+  "age": [
+   "30-35",
+   "31-36",
+   "36-40"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Rishon LeZion",
+   "Petah Tikva",
+   "Rehovot"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Project Manager",
+   "Administrative Manager",
+   "Marketing Coordinator"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation",
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve (due to exemption)"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1103,
+  "prompt_tokens": 1666,
+  "stop_reason": "stop",
+  "seconds": 46.6,
+  "tokens_per_second": 25.22,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 46.6
+  }
+ ]
+}

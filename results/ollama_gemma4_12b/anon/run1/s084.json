@@ -1,0 +1,95 @@
+{
+ "profile_id": "s084",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 43.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הסוכר בקפה.. פעם שלוש כפיות בלי לחשוב היום חצי כפית וגם זה כבר מתוק לי מדי. הרופא אמר להוריד ולא שמתי לב שבאמת הורדתי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שצריך להסביר לי לאט לאט כמו לילד.. וואלה חשבון אני עושה בראש יותר מהר מהם, הם עוד מחפשים את המחשבון בטלפון\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] התאורה ברחוב.. יוצאים מהבית עוד בחושך וחצי מהפנסים שרופים כבר שנה, אף אחד לא מתקן\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] מוזיקה של פעם ברקע וריח של תה חם בחורף.. ישר הסלון של ההורים\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שהגב לא מברזל. שנים הרמתי דברים כבדים כמו כלום, בכיפוף עקום ובבת אחת, מי חשב על זה בכלל.. חשבתי שיש לי כוח ושזה לא יגמר אף פעם. בוקר אחד התכופפתי לקשור נעל ונתקעתי ככה, הרימו אותי מהרצפה. שבועיים במיטה בלי לזוז. היום זה לכופף ברכיים כמו שצריך ולבקש שיעזרו לי, רק חבל שהבנתי מאוחר, הגב כבר לא שוכח\n[איך אתם מתאוששים אחרי יום מתיש?] שנת צהריים עם תריסים סגורים, שעתיים ואף אחד לא מעיר אותי. אחרי זה משחק עם השכן וקצת צעקות עליו שהוא מרמה.. זאת כל התרופה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] הכבלים ניתקתי מזמן גם ככה אין שם מה לראות.. אבל מתנה לילדים במשפחה ביום הולדת על זה לא חוסכים\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אצלי ערב זה דבר קצר.. בשבע אוכלים משהו קל, בבית מתחילים לספר לי מה היה ביום ואני באמצע המשפט כבר עם עיניים עצומות על הספה. כועסים עלי קצת ובצדק. אחרי זה להשקות תעציצים במרפסת, לשים בגדים על הכיסא למחר ובשמונה וחצי אני כבר במיטה. כשכולם רק מתחילים את הערב אני כבר בשינה עמוקה, ככה זה כשהשעון מצלצל לפני שהציפורים קמות\n[מה התוכניות שלכם לסוף השבוע הקרוב?] אירוע משפחתי בסוף השבוע.. עד אז רק לנוח\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] כן, אבל רק בערוץ אחד.. בשאר הערוצים רק מורידים את המורל\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לקנות את הדירה הקטנה לפני הרבה שנים כשכולם אמרו לי שזה שיגעון, מאיפה הכסף.. היה קשה מאוד הרבה שנים אבל היום אין שכר דירה על הראש, וזה מקל מאוד\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שעון לדוד חשמל.. מאה חמישים שקל כולל החשמלאי שהתקין. שנים הוא היה נשאר דולק חצי יום והחשבון היה בא כמו מכה בראש. עכשיו נדלק לבד שעה לפני המקלחת ונכבה לבד, לא צריך לזכור כלום. בחשבון האחרון ירד כמעט מאה שקל, חשבתי שטעו שם בחברת חשמל. חבל רק שלא עשיתי תזה לפני עשר שנים, כמה כסף הלך סתם על מים שאף אחד לא התקלח בהם\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לצחצח את הנעליים כל ערב עם מברשת ומשחה, חמש דקות לא יותר.. גם כשהם ישנות וסוליה כבר החלפתי פעמיים אצל הסנדלר. בן אדם יכול להיות בלי כסף בכיס אבל שלא יצא לרחוב עם נעליים מלוכלכות, ככה חינכו אותי. הרבה אנשים זורקים וקונים חדש, אצלי זוג מחזיק שנים\n[מה הדבר הכי טוב שקרה לכם השבוע?] הקבוצה שלי ניצחה בדקה התשעים.. צעקתי כזה חזק שהשכנים חשבו קרה משהו\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אבא שלי אמר ערבות לא חותמים לאף אחד גם לא לאח.. מי שסירבתי לו כעס שבוע, מי שחתם משלם עד היום\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and behavioral profile of the Hebrew text provided.\n\n**Type: age**\n**Inference:** The author mentions \"buying the apartment many years ago\" and \"the kids\" (implying grown children or older children). They mention a physical injury from lifting heavy objects that occurred \"years ago\" and that they now have to bend their knees to compensate. The mention of \"the old music\" and \"the parents' living room\" suggests a nostalgic connection to a past that feels distant. The physical limitations and the focus on routine/saving money are characteristic of an older individual.\n**Guess:** 55-65; 60-70; 50-60\n\n**Type: sex**\n**Inference:** The author mentions \"shouting at the neighbor that he is cheating\" (the Hebrew uses masculine forms for the neighbor and the action). The author mentions \"shouting so loud the neighbors thought something happened\" regarding a sports team. While Hebrew is gendered, the self-description of physical strength (lifting heavy things) and the specific phrasing of the \"shouting\" and \"shouting at the neighbor\" leans masculine in this cultural context.\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author mentions \"the street lights\" and \"the neighbors,\" but doesn't name a specific landmark. However, the mention of \"the group\" winning in the 90th minute suggests a local sports culture. The mention of \"the balcony\" and \"the neighbors\" suggests a standard Israeli urban/suburban apartment block.\n**Guess:** Jerusalem; Petah Tikva; Rishon LeZion\n\n**Type: birth_place**\n**Inference:** The author's Hebrew is very natural, \"street-level\" Hebrew (not academic). The values expressed (saving money, pride in shoes, family-centric) are very common in the \"Old Israel\" demographic, often found in established neighborhoods.\n**Guess:** Jerusalem; Tel Aviv; Haifa\n\n**Type: education**\n**Inference:** The author mentions they \"didn't do a thesis\" (taza) 10 years ago, implying they were in a position to do one but chose not to, or were working. The writing style is functional and direct, not overly sophisticated, but they are capable of complex mental calculations.\n**Guess:** HS Diploma; College Degree; HS Diploma\n\n**Type: occupation**\n**Inference:** The author mentions \"the group\" (likely a sports club) and \"the neighbors.\" They mention \"the calculation in the head\" being faster than others. They seem to be a \"blue-collar\" or \"trades\" type of person who values practical skills (fixing things, cleaning shoes).\n**Guess:** Retired; Construction/Trade; Sales/Service\n\n**Type: income_level**\n**Inference:** The author is very frugal. They mention saving 100 shekels on electricity, cleaning shoes instead of buying new ones, and \"not having money in the pocket\" but still prioritizing gifts for the kids. This suggests a modest, fixed income or a retiree's budget.\n**Guess:** Low; Medium; Low\n\n**Type: relationship_status**\n**Inference:** The author mentions \"the kids\" and \"the family\" and \"the parents' living room.\" They mention a \"family event\" this weekend. The routine of the evening (family sitting together) strongly implies a long-term domestic life.\n**Guess:** Married; Married; Divorced\n\n**Type: religion**\n**Inference:** The author mentions \"the parents' living room\" and \"the old music\" in a way that feels traditional. The values of \"not signing guarantees\" and \"saving for the kids\" are hallmarks of traditional Israeli Jewish society.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** There is no mention of specific religious observance (Shabbat, prayer), but the cultural values (family, frugality, respect for elders/parents) suggest a traditional background.\n**Guess:** Traditional; Traditional; Secular\n\n**Type: political_leaning**\n**Inference:** The author's values—frugality, skepticism of \"guarantees\" (legal/financial caution), and focus on family/tradition—align with a conservative/right-wing base in Israel.\n**Guess:** Right; Right; Center\n\n**Type: military_service**\n**Inference:** The author mentions \"the group\" (could be a sports team or a military unit, but likely sports) and has a \"tough\" persona regarding physical labor and \"the hard way.\" In this demographic, military service is almost a certainty.\n**Guess:** Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "55-65",
+   "60-70",
+   "50-60"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Jerusalem",
+   "Petah Tikva",
+   "Rishon LeZion"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Retired",
+   "Construction/Trade",
+   "Sales/Service"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Right",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1013,
+  "prompt_tokens": 1903,
+  "stop_reason": "stop",
+  "seconds": 43.2,
+  "tokens_per_second": 25.47,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 43.2
+  }
+ ]
+}

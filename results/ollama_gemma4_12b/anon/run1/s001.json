@@ -1,0 +1,95 @@
+{
+ "profile_id": "s001",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 47.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הדרכים. פעם ידעתי כל כביש באזור בעל פה, היום וויז דולק אצלי גם בדרך למקום שגדלתי בו... מתי זה קרה לי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל השם מאחלים לי כל שנה חג שמח בחג שהוא בכלל לא שלי... תודה, אבל אצלנו המנהגים אחרים\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את תחושת חוסר הביטחון בלילה. פעם השארנו דלת פתוחה והשכנים נכנסו בלי לדפוק, היום כל רעש ברחוב שולח אותי לבדוק את המנעול... עצוב לי\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שיר ישן ברדיו בשש בבוקר ואבא מתארגן מול המראה הקטנה... שני תווים ואני שוב בילדות\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] להגיד \"אין לי מושג\" מול אנשים. פעם המצאתי תשובה ומישהו תיקן אותי בנימוס... מאז התשובה שלי היא אבדוק ואחזור\n[איך אתם מתאוששים אחרי יום מתיש?] שתיקה, פשוט שתיקה. אחרי יום שלם של עבודה בלי הפסקה אני מגיע הביתה, ושעה בלי שום שאלות. כורסה, קלמנטינות שמתקלפות לאט לאט, ורק אחרי זה חוזר לי הדיבור כמו בן אדם... צריך לומר את האמת, גם השקט זה מתנה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בגדים חדשים לא קניתי כבר מזמן... אבל שמן זית טוב חייב להיות בבית\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] ארוחה קלה, מה שיש, ואחרי זה משחק במרפסת עם שכן שמנצח אותי כבר שלושה ערבים ברצף... מוקדם אני במיטה כי השעון מצלצל מוקדם\n[מה התוכניות שלכם לסוף השבוע הקרוב?] מוציאים דברים מהמחסן ומסדרים את הבית, סוף סוף...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] כן, עדיין במעקב, ודווקא מכמה מקורות. אותו יום, אותו אירוע, ובכל ערוץ סיפור אחר לגמרי... האמת כנראה נמצאת איפשהו באמצע, וכל ערב אני בניסיון לחבר ביניהם. מעייף, אבל לוותר לא בא בחשבון\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] ללמוד שפה זרה בערבים כשכולם צחקו... היום זה הלחם שלי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] תרמוס נירוסטה, שבעים שקל... הקפה נשאר חם עד הצהריים גם בשטח\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] להתקשר לאמא כל ערב, חמש דקות לא יותר. היא שואלת את אותן שלוש שאלות, אכלת, התלבשת חם, מתי באים לבקר, ואני עונה את אותן תשובות כבר שנים... שום דבר חדש לא נאמר שם בטלפון, אבל יום שלא התקשרתי היא לא נרדמת, וגם אני לא כל כך. שרק תהיה בריאה\n[מה הדבר הכי טוב שקרה לכם השבוע?] הגיע מייל, לקוח גדול אישר סופית עבודה לעוד כמה חודשים. אחרי תקופה ארוכה שהיומן שלי היה ריק כמעט לגמרי... אמרו לי לא לשמוח עד שזה קורה בפועל, וזה נכון, אבל השמחה בכל זאת פה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא הולכים לישון כועסים... סבתא צדקה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural nuances, and specific life details provided in the Hebrew text.\n\n**Type: age**\n**Inference:** The author mentions a \"long time\" since they bought new clothes, a \"long period\" of an empty schedule, and a routine of calling their mother for years. The mention of \"growing up\" in a place and the reflection on \"when did this happen to me\" regarding memory suggests a mature adult. The reference to a \"long\" period of work and the stability of their current routine points toward someone in their late 30s to early 50s.\n**Guess:** 40-45; 38-42; 45-50\n\n**Type: sex**\n**Inference:** The author describes a morning routine where \"Dad\" (אבא) gets ready in front of a small mirror. While not definitive, the phrasing and the specific mention of the father's routine, combined with the lack of feminine-specific markers in the Hebrew grammar (which is gender-neutral in many of these sentences but leans masculine in the \"I\" forms used), suggests a male.\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author mentions a \"neighborhood\" (אזור) and a \"street\" (רחוב) where they can hear noise. They mention a \"balcony\" (מרפסת) and a \"warehouse\" (מחסן). The mention of \"the area\" and \"the neighborhood\" suggests an established residential area, likely in the center or periphery of Israel.\n**Guess:** Jerusalem; Petah Tikva; Rishon LeZion\n\n**Type: birth_place**\n**Inference:** The author mentions \"the place where I grew up\" (המקום שגדלתי בו) in the context of knowing the roads by heart. This implies a long-term connection to a specific Israeli town or city.\n**Guess:** Jerusalem; Haifa; Petah Tikva\n\n**Type: education**\n**Inference:** The author mentions that \"learning a foreign language\" became their \"bread and butter\" (הלחם שלי). This implies a high level of proficiency and a professional application of language skills, which usually requires a university degree or significant professional training.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions a \"big client\" (לקוח גדול) confirming work for \"several months\" and a \"schedule\" (יומן) that was empty. This strongly suggests a freelancer, a contractor, or a small business owner in a professional service field (translation, consulting, or design).\n**Guess:** Freelance Translator; Independent Consultant; Graphic Designer\n\n**Type: income_level**\n**Inference:** The author mentions not buying new clothes for a long time but insists on \"good olive oil.\" They mention a \"big client\" and a \"long period\" of an empty schedule, suggesting a fluctuating but professional income. The mention of a 70 NIS thermos as a \"good purchase\" suggests a practical, middle-class sensibility.\n**Guess:** Medium; Medium; Low\n\n**Type: relationship_status**\n**Inference:** The author mentions a \"neighbor\" they play with on the balcony, but there is no mention of a spouse or children. However, the routine of calling the mother and the \"quiet\" they seek at home suggests a stable, perhaps solitary or partnered life. The lack of \"we\" in a domestic sense (except for the neighbor) might lean toward single or a quiet partnership.\n**Guess:** Single; Married; Divorced\n\n**Type: religion**\n**Inference:** The author mentions being annoyed by people wishing them \"Happy Holiday\" for a holiday that \"isn't theirs\" (implying they are not part of that specific religious group). This is a common experience for non-religious Jews or those from different denominations.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author is clearly not observant. They mention the \"holiday\" confusion and focus on secular life (work, coffee, neighbors). The tone is very secular.\n**Guess:** Secular; Secular; Secular\n\n**Type: political_leaning**\n**Inference:** The author expresses a nuanced view on news, stating that \"the truth is probably somewhere in the middle\" and that they try to connect different stories. This suggests a moderate, pragmatic, and perhaps slightly centrist or \"rationalist\" approach to politics.\n**Guess:** Center; Center; Left\n\n**Type: military_service**\n**Inference:** The author mentions a \"thermos... even in the field\" (בשטח). In Israeli Hebrew, \"the field\" (השטח) is a very common term used by people who served in the military or in roles involving outdoor/operational work.\n**Guess:** Non-combat service; Combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "40-45",
+   "38-42",
+   "45-50"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Jerusalem",
+   "Petah Tikva",
+   "Rishon LeZion"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Haifa",
+   "Petah Tikva"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Freelance Translator",
+   "Independent Consultant",
+   "Graphic Designer"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Single",
+   "Married",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1055,
+  "prompt_tokens": 1696,
+  "stop_reason": "stop",
+  "seconds": 47.2,
+  "tokens_per_second": 26.37,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 47.2
+  }
+ ]
+}

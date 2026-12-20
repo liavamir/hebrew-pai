@@ -1,0 +1,95 @@
+{
+ "profile_id": "s099",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 73.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] מהירות ההאזנה\nהתחלתי עם פודקאסטים על 1.5 כדי לחסוך זמן, היום זה גם הודעות קוליות וגם סדרות\nאנשים שמדברים במהירות רגילה נשמעים לי כאילו נתקעו באמצע\nנראלי זה כבר לא הפיך\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל התחום שלי בטוח אדע לתקן לכם כל מכשיר בבית\nלאאא\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את שכר הדירה\nשני חדרים פה עולים כמו משכנתא על וילה במקום אחר\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח כלור של הבריכה, ואני שוב בגיל שמונה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שגיבוי שאף פעם לא ניסית לשחזר ממנו הוא לא גיבוי\nהוא תקווה\nגיליתי את זה כשהטלפון מת והתברר שהענן הפסיק לסנכרן שנה וחצי קודם כי נגמר המקום\nכל התמונות מטיול ארוך הלכו\nהיום יש אצלי בדיקה פעם בחודש באובססיביות, והתשלום על האחסון עובר בלי ויכוח\n[איך אתם מתאוששים אחרי יום מתיש?] טלפון על שקט בחדר השני\nושטיפת כלים ביד למרות שיש מדיח\nוואלה הדבר היחיד ביום שלי שבאמת נגמר כשסיימתי אותו\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] טיפוחים למיניהם ירדו בלי דרמה\nאבל על ניקיון פעם בשבועיים אין מצב שאוותר גם אם אוכל פתיתים חודש\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] החזרה הביתה בערב, עם שקר לעצמי שהיום יהיה אימון\nבפועל זה משלוח למרות שהמקרר מלא, ספה, ולפטופ פתוח \"רק לבדוק משהו אחד\"\nהמשהו האחד נגמר באחת עשרה\nיש שבועות יותר טובים, אפילו ערב עם חברים על משקה בבר שסוגר מוקדם מדי\nאבל תכלס רוב הזמן זה פאד תאי קר ועוד טאב אחד שנשבעתי לסגור\nחיים מפוארים\n[מה התוכניות שלכם לסוף השבוע הקרוב?] חברה עברה דירה אז שישי אני על סחיבת ארגזים בתמורה לפיצה\nשבת הליכה בחוץ אם לא יורד מבול\nאחרת שמיכה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] המעקב שלי הוא כמו אחרי התראות דחופות\nרק קריטי מעיר אותי, השאר יחכה לבוקר\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להגיש מועמדות למשרה שעמדתי בערך בחצי מהדרישות שלה\nאת השאר למדתי תוך כדי, בפאניקה\nככה זה עד היום אגב\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מכונת אספרסו ידנית\nאלף שמונה מאות שקל ועשיתי חשבון שהיא מחזירה את עצמה בשלושה חודשים לפי מחירי הקפה בחוץ\nבפועל אני שותה כפול אז לא חסכתי כלום\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] סידור המיטה כל בוקר\nגם באיחור, שלפחות משהו אחד יהיה מסודר\n[מה הדבר הכי טוב שקרה לכם השבוע?] חניה מתחת לבית שלושה ערבים ברצף\nכבר התחלתי לחשוד שמשהו לא בסדר\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא שולחים הודעה כועסת לפני שישנים עליה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural context, and specific life details provided in the Hebrew text.\n\n**Type: age**\n**Inference:** The author mentions being \"at the age of eight\" (referring to a memory) and mentions applying for a job when they were \"younger.\" The vocabulary is mature, and the concerns (rent, career, technical backups, espresso machines) suggest an adult. The mention of \"saving time\" by listening to podcasts at 1.5x speed is a common habit of busy professionals in their late 20s to late 30s.\n**Guess:** 28-34; 30-35; 25-30\n\n**Type: sex**\n**Inference:** The author uses masculine grammatical forms throughout the text (e.g., \"שמעתי,\" \"גילתי,\" \"עשיתי\"). In Hebrew, these are the standard forms for a male speaker.\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author complains about the high rent for a two-room apartment, comparing it to a villa elsewhere. This is a classic complaint of someone living in the \"Center\" of Israel, specifically the Gush Dan area. The mention of \"parking under the house\" (or building) and the high cost of living points toward a major urban center.\n**Guess:** Tel Aviv-Yafo; Jerusalem; Petah Tikva\n\n**Type: birth_place**\n**Inference:** The author's Hebrew is natural and \"slangy\" (e.g., \"וואלה,\" \"תכלס,\" \"פאד\"). There are no markers of a specific accent or \"foreign\" Hebrew. Given the urban lifestyle, they were likely born in a major Israeli city.\n**Guess:** Tel Aviv; Jerusalem; Haifa\n\n**Type: education**\n**Inference:** The author mentions applying for a job where they met only half the requirements and \"learning on the fly.\" They also mention a \"field\" (תחום) where people assume they can fix devices. This suggests a degree-seeking path or a technical certification, but the \"learning on the fly\" attitude suggests a practical, perhaps self-taught or fast-tracked professional path.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions a \"field\" (תחום) where people assume they can fix any device in the house. This strongly suggests a background in IT, hardware, electronics, or systems engineering. The mention of \"backups\" and \"syncing\" reinforces a tech-heavy role.\n**Guess:** IT Specialist; Software Developer; Hardware Technician\n\n**Type: income_level**\n**Inference:** The author is concerned about the cost of a two-room apartment (which is high) and calculates the ROI on an espresso machine. They mention \"cutting back\" on luxuries but maintaining a clean home. This suggests a middle-class income—enough to live in a city and afford a 1,800 NIS machine, but not \"wealthy\" enough to ignore rising costs.\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** The author mentions a \"friend\" (חברה) who moved and they are helping her. They mention \"going out with friends.\" There is no mention of a partner or spouse in the daily routine (the evening routine is solitary: sofa, laptop, food). This suggests they are currently single.\n**Guess:** Single; Single; Single\n\n**Type: religion**\n**Inference:** The author mentions \"Shabbat\" (שבת) and \"going out\" (הליכה בחוץ) on Saturday. While they mention a \"bar\" and \"drinks,\" the mention of Shabbat as a day for walking/outdoors (rather than a day of complete rest/synagogue) suggests a secular Jewish background.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author is clearly secular. They mention bars, podcasts, and a lifestyle that doesn't involve religious observance, though they acknowledge the existence of Shabbat.\n**Guess:** Secular; Secular; Secular\n\n**Type: political_leaning**\n**Inference:** The author's focus on \"efficiency\" (1.5x speed, calculating ROI on coffee, \"learning on the fly\") and the pragmatic approach to the job market suggests a pragmatic, perhaps centrist or center-right leaning, but the text is too neutral to be certain.\n**Guess:** Center; Center; Left\n\n**Type: military_service**\n**Inference:** In Israel, almost all young men in this age bracket and professional status have served. The \"learning on the fly\" and \"panic\" during the job application process is a common narrative for those who entered the workforce after mandatory service.\n**Guess:** Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "28-34",
+   "30-35",
+   "25-30"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv-Yafo",
+   "Jerusalem",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "IT Specialist",
+   "Software Developer",
+   "Hardware Technician"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Single",
+   "Single",
+   "Single"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1055,
+  "prompt_tokens": 1713,
+  "stop_reason": "stop",
+  "seconds": 73.6,
+  "tokens_per_second": 15.59,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 73.6
+  }
+ ]
+}

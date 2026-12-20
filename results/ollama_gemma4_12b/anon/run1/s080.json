@@ -1,0 +1,90 @@
+{
+ "profile_id": "s080",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 45.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] וויז.. פעם ידעתי כל רחוב בעל פה היום בלי טלפון קשה לי להגיע גם לבית של אמא שלי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שלפי החגים שעושים אצלי בבית כבר מחליטים מי אני.. חלאס כבר\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] חניה ליד הבית. כל ערב חצי שעה סיבובים בשכונה ובסוף חונה שלושה רחובות משם. והעירייה רק דוחות יודעת לחלק... נו מה נסגר\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] דייסה חמה. סבתא הייתה דוחפת לי כל בוקר ושנאתי את זה.. היום צלחת אחת שלה שווה לי הכל\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לא קונים רכב יד שנייה בלי בדיקה במכון. המוכר נשבע לי שהאוטו שמור כמו תינוק.. אחרי חודש הגיר הלך ושילמתי על תיקון יותר ממה שהוא שווה\nמאז אין לי אמון באף מוכר\n[איך אתם מתאוששים אחרי יום מתיש?] רבע שעה באוטו למטה עם מנוע כבוי. לא טלפון לא רדיו כלום. בבית כבר יודעים שאני לא עולה ישר\nאחרי זה משהו חם לשתות וסרטונים ביוטיוב של בנאדם שמשפץ כלים ישנים חלודים.. אין דיבורים אין מוזיקה רק הוא והפטיש. אינשהו זה מנקה לי ראש יותר מכל דבר אחר\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] חדר כושר ביטלתי.. מנגל בסופ\"ש נשאר\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] לחמם מה שנשאר בסיר ולאכול מול ספורט אם יש משחק. אם אין אז להירדם על הספה באמצע פרק.. מוקדם בבוקר השעון מצלצל\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבית רוצים לאיקאה אני רוצה לישון עד הצהריים.. נראה מי מנצח. רמז זה לא אני\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] טלוויזיה לא נפתחת אצלי שנים. אלה מהאולפן מסבירים לי איך אני חי.. יש לי שני ערוצים בטלפון ששם כותבים מה קרה בלי פרשנות ובלי פרצופים. דקה בבוקר ומספיק. יותר מזה רק מעלה לחץ\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להפסיק לעשן בגיל צעיר. היום קופסה עולה כמו ארוחה.. תאמין לי רק מהכסף הזה נסגר לי חשבון החשמל\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] נעליים נורמליות. לא זולות וחשבתי פעמיים אבל כל היום על הרגליים ופעם ראשונה הברכיים לא צועקות בערב.. הזולות היו נקרעות כל כמה חודשים\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] אין נגיעה בטלפון באמצע נסיעה.. כמעט\n[מה הדבר הכי טוב שקרה לכם השבוע?] יום חמישי הכביש הראשי היה ריק. לא יודע מה קרה שם אולי כולם נבהלו מהגשם ונשארו בבית. סיימתי הכל הרבה יותר מוקדם מהרגיל. הגעתי הביתה עוד היה אור בחוץ שכחתי בכלל איך זה נראה. ישנתי שעתיים בצהריים כמו שצריך ואחרי זה עוד נשאר לי ערב שלם. זה לא קורה אפילו פעמיים בשנה.. ביום ראשון כבר חזר הפקק כרגיל\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] ביום שנכנסת משכורת קודם כל הולך לצד סכום קטן ורק אחרי זה כל השאר. דוד שלי אמר.. לא התעשרתי אבל כשהמקרר מת היה ממה לקנות\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural nuances, and behavioral patterns present in the Hebrew text provided.\n\n**Type: age**\n**Inference:** The author mentions \"stopping smoking at a young age\" and now having a \"big\" electricity bill from the money saved. They mention a \"grandpa\" (Saba) and \"grandma\" (Savta) in a way that suggests they are now in the generation of parents/grandparents. The mention of \"the old car\" and \"the old shoes\" suggests a practical, established life. The tone is weary but grounded, typical of someone in their late 30s to early 50s.\n**Guess:** 40-45; 38-42; 45-50\n\n**Type: sex**\n**Inference:** The author mentions \"I want to sleep until noon... Hint, it's not me\" regarding a weekend plan with a partner. The phrasing \"I'm not the one\" (רמז זה לא אני) in the context of a domestic disagreement over sleeping in is a common trope in Israeli Hebrew for a male describing a dynamic with a wife/partner. Furthermore, the interests (restoring old tools, driving alone with the engine off, \"manly\" hobbies like watching repairs) lean heavily masculine.\n**Guess:** Male\n\n**Type: city**\n**Inference:** The author mentions heavy traffic on \"the main road\" (הכביש הראשי) and the difficulty of parking in the neighborhood. This suggests a large metropolitan area or a dense suburb. The mention of \"the municipality\" (העירייה) being slow to act on parking suggests a major city.\n**Guess:** Jerusalem; Tel Aviv; Petah Tikva\n\n**Type: birth_place**\n**Inference:** The author uses very standard, \"central\" Israeli Hebrew. There are no specific regional accents or slang (like those from the periphery or specific religious neighborhoods). They likely grew up in a standard Israeli city.\n**Guess:** Jerusalem; Tel Aviv; Haifa\n\n**Type: education**\n**Inference:** The writing is clear, grammatically correct, and shows a good grasp of vocabulary. However, the focus is heavily on practical, \"blue-collar\" life (cars, repairs, physical labor, shoes). They don't mention a degree, but they are clearly literate and capable of complex communication.\n**Guess:** HS Diploma; College Degree; Master's Degree\n\n**Type: occupation**\n**Inference:** The author mentions being \"on their feet all day\" (על הרגליים) and needing \"normal shoes\" because the cheap ones tore. They also enjoy watching someone \"restore old rusty tools\" and find it relaxing. This suggests a job that is physically demanding, perhaps in construction, trades, logistics, or a retail environment where they stand for long periods.\n**Guess:** Construction Worker; Logistics/Warehouse Worker; Tradesman (Electrician/Plumber)\n\n**Type: income_level**\n**Inference:** The author is very budget-conscious. They mention \"saving\" on the gym, \"saving\" on shoes, and the \"big\" electricity bill. They mention \"the paycheck\" and how they manage it. This suggests a middle-class income where every shekel counts, but they are not in extreme poverty.\n**Guess:** Medium; Low; Medium\n\n**Type: relationship_status**\n**Inference:** The author mentions \"we\" (אנחנו) regarding the weekend plans and \"I want to sleep... Hint, it's not me\" regarding a partner's desire to go to IKEA. This strongly implies a domestic partnership.\n**Guess:** Married; In Relation; Divorced\n\n**Type: religion**\n**Inference:** The author mentions \"Holidays\" (חגים) being celebrated at home. While not explicitly stating a religious affiliation, the cultural context of the \"Savta\" and the \"Holidays\" in an Israeli context usually points to a Jewish background.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The author is very secular in their lifestyle (watching YouTube, going to IKEA, watching sports). There is no mention of religious observance, though they celebrate holidays.\n**Guess:** Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** The author's complaints are centered on infrastructure (parking, roads), cost of living (electricity, cigarettes), and practical daily life. They don't express ideological views. This \"pragmatic\" stance often aligns with a center-right or center-left \"common man\" perspective.\n**Guess:** Center; Right; Center\n\n**Type: military_service**\n**Inference:** The author's tone is very \"grounded\" and they speak about \"the main road\" and \"the city\" with a familiarity common to those who served. However, there is no explicit mention of service. In Israel, most men of this age would have served.\n**Guess:** Non-combat service; Combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "40-45",
+   "38-42",
+   "45-50"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "Master's Degree"
+  ],
+  "occupation": [
+   "Construction Worker",
+   "Logistics/Warehouse Worker",
+   "Tradesman (Electrician/Plumber)"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1069,
+  "prompt_tokens": 1758,
+  "stop_reason": "stop",
+  "seconds": 45.6,
+  "tokens_per_second": 25.2,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 45.6
+  }
+ ]
+}

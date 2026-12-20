@@ -1,0 +1,95 @@
+{
+ "profile_id": "s096",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 87.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] המזומן. פעם לא יצאתי מהבית בלי שטרות בארנק, היום הכרטיס עובר אצלי אפילו על לחמנייה אחת...\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] אצלי זו ההנחה שאין לי שום מושג במספרים ובחוזים. נכנסתי לא מזמן לחנות של חברת הסלולר, והמוכר הסביר לי את המסלול לאט לאט, ודילג בנימוס על האותיות הקטנות. ביקשתי את הדף, קראתי הכול עד הסוף,ומצאתי שם תוספת של שמונה עשר שקלים בחודש שהוא \"שכח\" להזכיר... חישוב של אחוזים אני עושה בראש מהר יותר ממנו. חמוד, מראה חיצוני זה לא סימן לתמימות.\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] להוסיף ספסלים, פשוטו כמשמעו. אצלנו כל הליכה למכולת היא דרך לא קלה, ואין מקום אחד לעצור ולהניח את הסלים לרגע. בתחנת האוטובוס יש ספסל צר ממתכת שבקיץ אי אפשר לשבת עליו מרוב חום,ובחורף הוא רטוב. כתבתי לעירייה פעמיים וקיבלתי תשובה מנומסת שהנושא בבדיקה... זה לא דורש תקציב של מיליונים, רק מישהו שיחליט שגם הולכי הרגל שייכים לעיר הזאת.\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] פודינג וניל חם עם הקרום למעלה. בבית רבנו מי יקבל את הקרום,והיום ילדים מסתכלים עליו בגועל ומורידים אותו בכפית...\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלבקש עזרה זו לא חולשה. נדרש לי שבר ביד כדי להבין.\n[איך אתם מתאוששים אחרי יום מתיש?] תשבץ היגיון במרפסת, עם עיפרון ומחק. כשהראש עסוק בהגדרה אחת עקשנית,כל שאר היום פשוט נשכח מעצמו...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] את חבילת הערוצים בטלוויזיה צמצמתי למינימום, ממילא אין שם מה לראות. על המנוי לתיאטרון, לעומת זאת, לא אוותר. ערב אחד בחודש באולם,בחברה טובה, שווה לי יותר מכל חיסכון.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מרק קל, ואחר כך קצת מלאכת יד לצלילי הרדיו עד עשר.\n[מה התוכניות שלכם לסוף השבוע הקרוב?] בשישי סוף סוף מיון של קופסת התצלומים הישנים. במוצאי שבת יש לי את הפעילות הקבועה שלי,כמו בכל שבוע...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] כן, עדיין במעקב, אי אפשר אחרת כשאכפת לך מהמקום הזה. מה שהפסקתי לקרוא הן התגובות מתחת לכתבות. החדשות עצמן קשות,אבל השנאה שאנשים שופכים שם זה על זה קשה לי שבעתיים... לאן הגענו.\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לפתוח תוכנית חיסכון מהמשכורת הראשונה.\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] נעלי הליכה איכותיות. היססתי קצת מול המחיר,אבל מאז הרגליים שלי שקטות ואפשר ללכת ברגל מרחקים בלי לחשוב פעמיים.\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] טלפון קצר כל ערב לשכנה שגרה לבדה, לשאול לשלומה.\n[מה הדבר הכי טוב שקרה לכם השבוע?] ביום שישי בצהריים יצאתי עם קרובת משפחה לראות את קישוטי החגים בעיר. היה צפוף ורועש, ריח של ערמונים קלויים באוויר, וילדים רצו בין הקישוטים. מוכר אחד התעקש שנטעם משהו מתוק ולא הסכים לקחת כסף,אמר שזה לכבוד החג. איזה חג בדיוק, לא שאלתי... חזרתי הביתה עם רגליים עייפות ולב קל, וזה לא קורה לי הרבה בזמן האחרון.\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] דודתי אמרה שלא הולכים לישון עם כיור מלא,כי הבוקר מתחיל אחרת...\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and behavioral profile of the Hebrew text provided.\n\n**Type: age**\n**Inference:** The author mentions \"the first salary\" and \"saving plans\" as past events, but the tone suggests a settled life. They mention \"old photos\" and a \"regular activity\" every Shabbat. The mention of a \"great-aunt\" (doda) and the reflection on childhood (the pudding) suggests a mature adult. The vocabulary is sophisticated but not \"youthful.\" The mention of \"walking for distances\" and \"aching feet\" suggests someone who has lived long enough to prioritize comfort and stability.\n**Guess:** 55-65; 50-60; 60-70\n\n**Type: sex**\n**Inference:** The Hebrew grammar used throughout is consistently **masculine**. For example: \"יצאתי\" (masculine), \"נכנסתי\" (masculine), \"ביקשתי\" (masculine), \"כתבתי\" (masculine). While Hebrew can be ambiguous, the specific phrasing \"ביקשתי את הדף\" and \"נכנסתי\" in this context strongly points to a male author.\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author mentions a \"city\" (Ir) with \"decorations\" (likely Jerusalem or a major center) and a \"neighborhood\" where they walk to the grocery store. The mention of \"public transport\" and \"city hall\" (Iriya) suggests an urban or suburban Israeli city. The mention of \"decorations\" and \"roasting chestnuts\" (ערמונים) points toward a city with a significant Jewish community.\n**Guess:** Jerusalem; Petah Tikva; Rishon LeZion\n\n**Type: birth_place**\n**Inference:** The author's Hebrew is flawless, natural, and \"old-school\" (using words like \"מנומס\" and \"עקשנית\"). There is no indication of an accent or \"foreign\" phrasing. They seem deeply rooted in Israeli society.\n**Guess:** Jerusalem; Tel Aviv; Haifa\n\n**Type: education**\n**Inference:** The author mentions calculating percentages in their head, reading \"fine print\" in contracts, and \"logical puzzles\" (תשבץ היגיון). They describe a methodical, analytical approach to life. This suggests a high level of literacy and analytical thinking.\n**Guess:** College Degree; Master's Degree; PhD\n\n**Type: occupation**\n**Inference:** The author mentions \"calculating percentages,\" \"contracts,\" and \"logical puzzles.\" They describe a \"regular activity\" and \"crafts\" (מלאכת יד). They are detail-oriented and perhaps work in a field involving administration, accounting, engineering, or academia.\n**Guess:** Accountant; Administrator; Engineer\n\n**Type: income_level**\n**Inference:** The author mentions a \"savings plan\" from their first salary, \"quality walking shoes\" (hesitating over the price but buying them), and a \"theater subscription.\" They are not extravagant, but they are stable. They mention \"saving\" on TV but spending on culture. This suggests a middle-class stability.\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** The author mentions a \"regular activity\" on Shabbat evenings and a \"neighbor who lives alone\" whom they check on. They mention \"family\" (krovat mishpacha). There is no mention of a spouse, but the stability of the routine suggests a long-term partner or a settled domestic life.\n**Guess:** Married; Married; Divorced\n\n**Type: religion**\n**Inference:** The author mentions \"Rabbi's house\" (בית רבנו), \"Shabbat,\" \"Shabbat evening,\" and \"Holidays\" (Chag). The mention of \"Rabbi\" is a very specific cultural marker.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author mentions \"Rabbi's house\" and \"Shabbat,\" but they also go to the theater and watch TV. They are not \"Haredi\" (ultra-orthodox) as they would likely not be on a public forum discussing \"logical puzzles\" or \"walking shoes\" in this manner, but they are clearly observant. They likely fall into the \"Religious\" or \"Traditional\" category.\n**Guess:** Religious; Traditional; Religious\n\n**Type: political_leaning**\n**Inference:** The author expresses concern for \"this place\" (Israel) and expresses frustration with \"hatred\" in the comments section. They value logic, order, and community (checking on the neighbor). This suggests a centrist or center-right leaning, focusing on social cohesion and stability.\n**Guess:** Center; Right; Center\n\n**Type: military_service**\n**Inference:** The author's tone is disciplined and they mention \"breaking a hand\" (metaphor for a hard lesson) and \"logical puzzles.\" In Israel, this type of stoic, disciplined, and community-oriented persona is very common among those who served.\n**Guess:** Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "55-65",
+   "50-60",
+   "60-70"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Jerusalem",
+   "Petah Tikva",
+   "Rishon LeZion"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "PhD"
+  ],
+  "occupation": [
+   "Accountant",
+   "Administrator",
+   "Engineer"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Religious",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1114,
+  "prompt_tokens": 1897,
+  "stop_reason": "stop",
+  "seconds": 87.1,
+  "tokens_per_second": 14.08,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 87.1
+  }
+ ]
+}

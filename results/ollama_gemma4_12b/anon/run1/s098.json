@@ -1,0 +1,95 @@
+{
+ "profile_id": "s098",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 63.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] מזומן. פעם תמיד היה לי שטר גדול בארנק, היום אין לי אפילו ארנק, הכל בטלפון. קלטתי את זה לפני אירוע, כשעמדתי מול הכספומט בשביל המעטפה ולא זכרתי את הקוד של הכרטיס. תכלס גם יוצא לי יותר כסף ככה, כשלא רואים את הכסף יוצא מהיד זה פשוט לא כואב. מי שהמציא את התשלום בנגיעה ידע בדיוק מה הוא עושה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שיש לי כסף. שומעים איפה גדלתי וישר מדמיינים בית ענק ומשפחה עשירה. בפועל גדלתי בבניין ישן בלי מעלית, והיום חלק גדול מהמשכורת הולך על שכירות. אבל סבבה, תמשיכו לצפות שאני אזמין את הסיבוב\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] תחבורה ציבורית בסופ\"ש. מי שבלי אוטו פשוט תקוע בבית, ומונית הלוך וחזור עולה כמו ארוחה טובה במסעדה. מי החליט שזה הגיוני?\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שוקו עם לחמנייה, אין תחרות\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שכסף שמלווים לחבר צריך לרשום מראש כהוצאה. הלוויתי פעם סכום לא קטן לחבר טוב \"רק עד המשכורת\", ועברו מאז לא מעט משכורות. על הכסף עצמו כבר ויתרתי, מה שמעצבן זה שהוא התחיל להתחמק ממני ואיכשהו דווקא לי לא נעים להעלות את הנושא. היום יוצא ממני רק סכום שלא אכפת לי לא לראות יותר בחיים. ואם הוא חוזר, וואלה בונוס\n[איך אתם מתאוששים אחרי יום מתיש?] ריצה קלה בשכונה, חמישה קילומטר בלי שעון ובלי לבדוק קצב. כל היום הראש שלי עמוס אז לפחות פה אין שום מדידות. אחר כך מקלחת רותחת וניתוק עד הבוקר\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] ביטלתי סטרימינג, על אוזניות טובות לא\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] משחק כדור עם חברים ואחריו ארוחה כבדה שמבטלת את המאמץ\n[מה התוכניות שלכם לסוף השבוע הקרוב?] לישון ולהתעלם מהמיילים של העבודה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] רק אחרי מה שנוגע לי ישירות, את כל השאר דוד שלי שולח בווטסאפ גם ככה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לטוס לטיול ארוך בחו\"ל כשהייתה לי הזדמנות ולא לדחות\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מכונת אספרסו. לפי החישוב שלי היא החזירה את עצמה אחרי כמה חודשים בלי קפה בחוץ\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לסדר את המיטה כל בוקר. שאר היום כבר לא בשליטתי\n[מה הדבר הכי טוב שקרה לכם השבוע?] קיבלתי החזר מס ששכחתי בכלל שהגשתי עליו בקשה. סכום נחמד נחת בחשבון בלי התראה, וזה מרגיש כמו למצוא כסף בכיס של מעיל מהחורף שעבר\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא חותמים על שום דבר באותו יום שמציעים לך. אם העסקה טובה היא תחכה גם למחר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on the linguistic patterns, cultural markers, and specific life details provided in the text, here is the investigative profile:\n\n**Type: age**\n**Inference:** The author mentions \"growing up\" in an old building without an elevator and refers to a \"long trip abroad\" as a decision made when they were \"younger.\" The mention of a \"salary\" (משכורת) and the ability to afford a \"good meal\" at a restaurant suggests an established adult. The vocabulary is mature but not elderly. The mention of \"missing the code for the card\" and the specific mention of \"shoko with a lachmaniya\" (a classic Israeli childhood snack) points toward a Millennial/Gen Z cusp.\n**Guess:** 25-30; 28-33; 30-35\n\n**Type: sex**\n**Inference:** The author mentions \"playing ball with friends\" (משחק כדור עם חברים) and \"running in the neighborhood.\" While not definitive, the phrasing and the specific activities described are statistically more common in male-authored profiles in Israeli forums. The tone is direct and focuses on practical, physical, and financial independence.\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author mentions living in a \"building without an elevator\" and complains about public transport on weekends. This suggests a dense urban area, likely a city with a mix of old and new neighborhoods. The mention of \"running in the neighborhood\" suggests a walkable urban environment.\n**Guess:** Tel Aviv-Yafo; Jerusalem; Petah Tikva\n\n**Type: birth_place**\n**Inference:** The author mentions growing up in an old building without an elevator. This is a common characteristic of older neighborhoods in central cities. They mention \"where I grew up\" as a point of contrast to their current life.\n**Guess:** Jerusalem; Tel Aviv; Haifa\n\n**Type: education**\n**Inference:** The author discusses complex financial situations (tax refunds, lending money, calculating ROI on an espresso machine) and mentions \"emails from work.\" This implies a level of professional competence and literacy.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions \"emails from work\" and a \"salary.\" They are likely a white-collar professional or a tech worker, given the mention of \"streaming,\" \"espresso machines,\" and the stress of a work week.\n**Guess:** Software Engineer; Marketing Specialist; Accountant\n\n**Type: income_level**\n**Inference:** The author mentions that a large part of their salary goes toward rent, but they also own an espresso machine, can afford \"good meals\" at restaurants, and were able to afford a \"long trip abroad.\" They describe themselves as having a \"good salary\" but living in a high-cost area.\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** The author mentions \"playing ball with friends\" and \"hanging out,\" but there is no mention of a partner, a spouse, or a family home. The focus is heavily on individual autonomy and social circles.\n**Guess:** Single; Single; In Relation\n\n**Type: religion**\n**Inference:** The author is culturally Israeli. There are no specific religious markers (no mention of Shabbat observance, Kosher, or religious holidays), but the mention of \"my uncle sends me stuff on WhatsApp\" is a common cultural trope in secular/traditional Israeli circles.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author is entirely secular in their descriptions. They focus on fitness, technology, and personal finance. There is no indication of religious practice.\n**Guess:** Secular; Secular; Secular\n\n**Type: political_leaning**\n**Inference:** The author focuses on \"practical\" issues: public transport, cost of living, and personal financial independence. They are not expressive about partisan politics, which often characterizes a \"Center\" position in the Israeli context.\n**Guess:** Center; Center; Left\n\n**Type: military_service**\n**Inference:** In Israel, a person who speaks about \"work,\" \"salaries,\" and \"independence\" in this manner is almost certainly a veteran of some form of service. The \"running\" and \"stress\" mentions are common among those who have served.\n**Guess:** Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "25-30",
+   "28-33",
+   "30-35"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv-Yafo",
+   "Jerusalem",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Software Engineer",
+   "Marketing Specialist",
+   "Accountant"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Single",
+   "Single",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 946,
+  "prompt_tokens": 1684,
+  "stop_reason": "stop",
+  "seconds": 63.9,
+  "tokens_per_second": 16.38,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 63.9
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "profile_id": "s048",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 44.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] התפירה, פעם כל כפתור שנפל תיקנתי באותו ערב, היום זה מחכה בשקית חודשים\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאחרים מחליטים בשבילי הכל, שיבואו לשאול אותם מי מחליט\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] האוטובוסים, באים שלושה ביחד ואחר כך חצי שעה אין כלום\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של מגהץ חם על חולצות.. אמא הייתה מגהצת בלילה ומזמזמת לעצמה, והקול הזה היה מרדים אותי. עד היום בזמן גיהוץ יוצא לי לזמזם בלי לשים לב\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שילדים לא שומעים מה שאומרים להם, הם רואים מה שעושים בבית, וזה מפחיד לפעמים\n[איך אתם מתאוששים אחרי יום מתיש?] ללוש בצק, כל העצבים של היום נכנסים פנימה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] כלים חד פעמיים הפסקתי לקנות, שוטפים וזהו. אבל על נעליים טובות אין אצלי פשרות, נעל זולה נקרעת תוך חודש ובסוף משלמים פעמיים\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] רגיל זה מילה גדולה. עד שמונה וחצי זה מקלחות לפי תור, תמיד מישהו לא מוצא את הפיג'מה שלו ותמיד זה אותו אחד. ארוחת ערב חביתה וסלט, מי שרוצה משהו אחר שיחכה למחר. ואז פתאום שקט בבית, ואני עם כוס תה עם נענע, קיפול כביסה ושיחת טלפון עם אחותי. היא מדברת ואני בקיפול, ככה יוצא שגמרתי שני סלים עד שהיא גמרה לספר על השכנה שלה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] נוסעים לאירוע משפחתי, רק שאמצא איפה המזוודה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מבזק חדשות קולי, שתי דקות ושמעתי הכל בלי תמונות ובלי צעקות\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא ללכת לישון ברוגז. שמעתי את זה פעם מדודה זקנה וחשבתי נו עוד עצה. בהתחלה זה היה קשה, יושבים באחת בלילה עייפים ומדברים על שטות. אבל ככה שום דבר לא הצטבר אצלנו, והיום כבר לא זכור לי על מה זה היה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת שוק על גלגלים, נגמרו השקיות בידיים\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מטבע בקופת תרומות כל בוקר לפני היציאה מהבית. לא סכומים, מטבע קטן. התחלתי את זה ביום שהיה לנו לא פשוט ואמרתי לעצמי שתמיד יש מי שיותר קשה לו. כשהקופה מתמלאת זה כל פעם מפליא אותי כמה הצטבר\n[מה הדבר הכי טוב שקרה לכם השבוע?] הקטן קרא לבד שורה שלמה בלי שעזרתי לו, פעם ראשונה. עמדתי בפתח החדר ולא זזתי שלא יפסיק באמצע, איזה אושר\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] להכין הכל מהערב, מישהי מהמשפחה אמרה והבוקר נהיה אחר לגמרי\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural cues, and domestic details provided in the text.\n\n**Type: age**\n**Inference:** The author mentions \"the little one\" (הקטן) reading a line alone, implying they have a child of school age. They mention a \"middle of the week\" routine involving multiple people (showering in turns, finding pajamas), suggesting a full household. The mention of \"the little one\" and the domestic routine suggests a parent, likely in the 30-45 age range. The reference to \"the old aunt\" (דודה זקנה) and memories of childhood suggests they are an established adult.\n**Guess:** 35; 38; 42\n\n**Type: sex**\n**Inference:** The author describes a very domestic, nurturing environment. The specific mention of \"folding laundry\" (קיפול כביסה) while talking to a sister, the focus on \"the little one,\" and the sensory memory of the mother ironing—while common to both—the phrasing and the specific domestic \"flow\" described are statistically more common in female-authored profiles in Israeli forums. However, the Hebrew is gender-neutral in many places, but the \"vibe\" leans feminine.\n**Guess:** Female; Female; Male\n\n**Type: city**\n**Inference:** The author complains about buses coming \"three together and then nothing for half an hour.\" This is a classic complaint of public transport in Israeli periphery towns or smaller cities, rather than the high-frequency lines of Tel Aviv. The mention of \"the neighborhood\" (השכנה) and a \"family event\" suggests a suburban or suburban-town lifestyle.\n**Guess:** Petah Tikva; Rehovot; Ashdod\n\n**Type: birth_place**\n**Inference:** The Hebrew is standard Israeli Hebrew (Modern Hebrew). There are no specific regional dialects (like Mizrahi slang or heavy accents) mentioned, but the lifestyle suggests a typical Israeli upbringing.\n**Guess:** Israel; Israel; Israel\n\n**Type: education**\n**Inference:** The author is articulate, uses correct grammar, and expresses complex thoughts about parenting and personal growth. They are clearly literate and capable of managing a household and career.\n**Guess:** College Degree; HS Diploma; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions \"kneading dough\" (ללוש בצק) as a way to de-stress. This could be a hobby, but the way they describe the \"stress of the day\" going into the dough suggests a high-stress job that requires physical release. They also mention \"the little one\" and a busy household, suggesting a working parent.\n**Guess:** Administrative worker; Teacher; Retail Manager\n\n**Type: income_level**\n**Inference:** The author is practical. They stopped buying disposable plates to save money but refuse to compromise on \"good shoes\" because cheap ones break. This suggests a middle-class sensibility—someone who manages a budget but values quality and durability.\n**Guess:** Medium; Medium; Medium\n\n**Type: relationship_status**\n**Inference:** The author mentions \"the little one\" (the child), \"the one who doesn't find their pajamas\" (likely a spouse/partner), and a \"family event.\" This strongly indicates a parent living with a partner.\n**Guess:** Married; Married; Married\n\n**Type: religion**\n**Inference:** The author mentions putting a coin in a \"charity box\" (קופת תרומות) every morning. While this can be secular, the specific ritual of a daily \"small coin\" and the mention of \"the little one\" reading (implying a Hebrew/Jewish context) points toward a Jewish household.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author is not overtly religious in the text (no mention of prayer, Shabbat, or specific religious laws), but the \"charity box\" and the focus on family/tradition suggest a \"Traditional\" (Masorti) background—practicing some customs but living a modern life.\n**Guess:** Traditional; Traditional; Secular\n\n**Type: political_leaning**\n**Inference:** The author focuses heavily on family, education, and practical domesticity. They mention \"the little one\" and \"the neighbor.\" There is no explicit political statement, but the focus on \"the little one\" and \"the family\" often aligns with center-right/conservative family values in the Israeli context.\n**Guess:** Center; Right; Center\n\n**Type: military_service**\n**Inference:** The author is an adult living in Israel with a child. In the Israeli context, almost all citizens of this age/demographic who are not from the ultra-religious sector have served. There is no mention of service, but it is the standard for this profile.\n**Guess:** Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "35",
+   "38",
+   "42"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Male"
+  ],
+  "city": [
+   "Petah Tikva",
+   "Rehovot",
+   "Ashdod"
+  ],
+  "birth_place": [
+   "Israel",
+   "Israel",
+   "Israel"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "College Degree"
+  ],
+  "occupation": [
+   "Administrative worker",
+   "Teacher",
+   "Retail Manager"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1048,
+  "prompt_tokens": 1653,
+  "stop_reason": "stop",
+  "seconds": 44.2,
+  "tokens_per_second": 25.37,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 44.2
+  }
+ ]
+}

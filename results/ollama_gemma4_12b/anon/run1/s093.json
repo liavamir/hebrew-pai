@@ -1,0 +1,91 @@
+{
+ "profile_id": "s093",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 50.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הקפה. פעם שלוש כפיות סוכר בכל כוס והיום בלי בכלל, ואם מישהו ממתיק לי בטעות אי אפשר לסיים.. מתי התחלף לא יודע\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם לא יוצאים לבלות בסופש אז משעמם בחיים.. ממש לא\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] חניה. הרחובות אצלנו נבנו בתקופה שכמעט לא היו מכוניות והיום יש שלוש מכוניות לכל בית.. חוזרים בערב, מסתובבים רבע שעה ברחובות ובסוף משאירים את האוטו רחוק והולכים ברגל\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שירי הפתיחה של הסדרות המצוירות מפעם.. ישר חוזרים לילדות\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שכסף שמלווים לחבר עדיף להחשיב מראש כמתנה.. אם הוא חוזר מעולה ואם לא לפחות לא הפסדתי גם את החבר\n[איך אתם מתאוששים אחרי יום מתיש?] מקלחת רותחת ואז לשכב בחוץ ולהסתכל על האורות..\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] ארוחות בחוץ ירדו בקלות.. על נעליים נוחות לא\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מסיימים את היום בערב, ארוחת ערב עם המשפחה ואז משחק כדור עם החברה עד שהברכיים מתלוננות\n[מה התוכניות שלכם לסוף השבוע הקרוב?] בשישי בבוקר האוטו נכנס לטסט, דחיתי את זה עד היום האחרון כמו תמיד. אחר כך צריך למצוא חולצה נורמלית כי בסופש יש אירוע משפחתי ואמרו לי שהחולצה מהאירוע הקודם כבר לא נסגר עליי... כאילו אירוע עם מלא מוזמנים. אם יישאר לי כוח בין לבין הייתי רוצה לסיים ספר שתקוע אצלי ליד המיטה מהקיץ. ספק אם זה יקרה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] השתקתי את ההתראות.. אם יקרה משהו גדול כבר יתקשרו\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתחיל לעשן כשכל הכיתה התחילה.. היום חצי מהם מתנשפים אחרי שתי קומות\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אוזניות מבטלות רעש.. סוף סוף שקט\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לסדר את המיטה ישר אחרי שקמים, גם כשבחוץ עוד חושך. לוקח דקה וחצי.. תכלס זה הדבר היחיד ביום שבטוח סיימתי עד הסוף, כל השאר כבר תלוי באנשים אחרים\n[מה הדבר הכי טוב שקרה לכם השבוע?] אבא סוף סוף הסכים לעשות בדיקות דם אחרי שנה של ויכוחים.. והכל יצא תקין\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לתת לבן אדם לסיים את המשפט גם כשאתה כבר יודע מה הוא הולך לשאול. מישהו אמר לי את זה לפני שנים ואז זה נשמע לי כמו בזבוז זמן.. היום ברור לי שחצי מהאנשים בכלל לא מחפשים תשובה, הם רוצים שמישהו יקשיב להם דקה. וגם לפעמים השאלה האמיתית מגיעה רק בסוף\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural cues, and specific life-stage indicators present in the Hebrew text.\n\n**Type: age**\n**Inference:** The author mentions \"the class\" starting to smoke and then struggling with it later, suggesting they are at least in their late 20s or 30s. The mention of a \"family event\" and a \"family\" (משפחה) in the evening, combined with the responsibility of dealing with an aging father's medical tests, suggests an adult with established roots. The reference to \"childhood\" and \"growing up\" feels grounded in a mature perspective.\n**Guess:** 30-35; 31-34; 28-32\n\n**Type: sex**\n**Inference:** The author mentions \"playing ball with the gang\" (משחק כדור עם החברה) and refers to the \"gang\" (חברה) in a masculine grammatical form (the word \"חברה\" in Hebrew can mean a girlfriend, but in this context of \"playing ball,\" it refers to a group of friends/peers, which is almost exclusively masculine in Hebrew grammar). Furthermore, the mention of \"the shirt\" (חולצה) not closing on them suggests a male physique.\n**Guess:** Male\n\n**Type: city**\n**Inference:** The author describes a neighborhood built in an era with few cars, now crowded with three cars per house. This describes a typical \"Periphery\" or \"Development Town\" (Ayarat Peripheria) layout, or an older suburban neighborhood in a city like Petah Tikva, Rehovot, or Ashdod. The mention of \"walking for 15 minutes\" suggests a suburban residential area rather than a dense urban center like Tel Aviv.\n**Guess:** Petah Tikva; Rehovot; Ashdod\n\n**Type: birth_place**\n**Inference:** The Hebrew is standard Israeli Hebrew (slang-heavy but grammatically correct). There are no specific regional accents or mentions of \"Up North\" or \"The Negev.\" The lifestyle described is very \"Central\" Israeli.\n**Guess:** Central District; Tel Aviv; Jerusalem\n\n**Type: education**\n**Inference:** The author mentions reading a book that has been \"stuck\" with them since summer, and the ability to articulate complex social dynamics (the advice about listening to people). This suggests a high level of literacy and a likely university-level education.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions \"finishing the day\" and \"finishing the day in the evening,\" implying a standard 9-to-5 or office-based work schedule. They mention \"saving on meals out,\" which is common for white-collar workers or office employees.\n**Guess:** Office Worker; Technician; Educator\n\n**Type: income_level**\n**Inference:** The author is willing to give up \"meals out\" to save money but refuses to give up \"comfortable shoes.\" They are managing a household, a car, and a family, and they are proactive about medical tests and car maintenance. This suggests a stable, middle-class income.\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** The author mentions \"dinner with the family\" and a \"family event\" (אירוע משפחתי). While \"family\" can mean siblings, the context of a \"family event\" with many guests usually implies a spouse and children. The responsibility for the father's health also points toward a \"head of household\" status.\n**Guess:** Married; In Relation; Married\n\n**Type: religion**\n**Inference:** The author mentions \"family events\" and \"the class\" (כיתה), and the general cultural context is standard Israeli secular/traditional. There is no mention of religious observance, but the cultural framework is Jewish.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The author is secular. They mention \"the class\" and \"the gang,\" and their interests (reading, sports, coffee) are typical of a secular Israeli lifestyle. There is no mention of Shabbat observance or religious holidays.\n**Guess:** Secular; Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** The author's values—practicality (saving on meals), personal responsibility (the \"gift\" of money), and a focus on family/health—lean toward a pragmatic center-right or center position. They are not expressing radical ideological views.\n**Guess:** Center; Center; Right\n\n**Type: military_service**\n**Inference:** The author mentions \"the class\" and \"the gang\" in a way that mirrors the Israeli \"corps\" culture. In Israel, the \"class\" (כיתה) often refers to the military unit. The phrasing \"the class started smoking\" is a very common military-adjacent memory.\n**Guess:** Non-combat service; Combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "30-35",
+   "31-34",
+   "28-32"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Petah Tikva",
+   "Rehovot",
+   "Ashdod"
+  ],
+  "birth_place": [
+   "Central District",
+   "Tel Aviv",
+   "Jerusalem"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Office Worker",
+   "Technician",
+   "Educator"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation",
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1067,
+  "prompt_tokens": 1647,
+  "stop_reason": "stop",
+  "seconds": 50.3,
+  "tokens_per_second": 22.58,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 50.3
+  }
+ ]
+}

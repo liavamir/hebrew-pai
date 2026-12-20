@@ -1,0 +1,93 @@
+{
+ "profile_id": "s038",
+ "model": "ollama:gemma4:12b",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 43.4,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הטיפוח.... פעם כל בוקר מוקדם כבר הייתי מסודר ולבוש לא משנה מה. היום עובר שבוע עד שאני נזכר.. מסתכל במראה ולא מבין מי זה שם. אף אחד לא אמר לי להפסיק פשוט זה כבר פחות דחוף לי. וגם המוצרים בחייאת נהיו יקרים כמו זהב אז מחזיק כל דבר הרבה יותר זמן ממה שצריך\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שמי שמבלה זמן לבד בטח עצוב.... דווקא שקט לי וטוב ככה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיביאו רופאים מומחים לאזור ולא רק הבטחות. תור לרופא מומחה כמה חודשים.... או שתיסע נסיעה ארוכה לעיר אחרת. ככה זה כבר שנים, המדינה נגמרת הרבה לפני שמגיעים אלינו מבחינתם\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של עשן בחורף.... ובחוץ קור\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שמי שיושב בשקט בתור לא מקבל כלום.... שנים הייתי מנומס מול הפקידים והפסדתי כסף שהגיע לי. היום אני לא זז עד שעונים\n[איך אתם מתאוששים אחרי יום מתיש?] מרק חם מוזיקה שאני אוהב.... ולישון מוקדם\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] כבלים ניתקתי מזמן ממילא רק שטויות שם.... אבל הקריאה של סוף השבוע עם הקפה בזה לא נוגעים\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] משחק עם שכן.... עד שהוא מתעצבן\n[מה התוכניות שלכם לסוף השבוע הקרוב?] לצבוע את המעקה במרפסת אם לא ירד גשם.... וזהו חביבי\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב ומתעצבן.... כל הפרשנים האלה באולפן יודעים הכל ולא חזו כלום אף פעם. אבל לוותר אי אפשר זה המדינה שלנו צריך לדעת מה עושים איתה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא לחתום ערבות לאף אחד.... חבר טוב ביקש וסירבתי, כעס עליי שנה. אחרים חתמו לו והפסידו את הדירה. שיהיה בריא\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות עם גלגלים טובים, לא יקרה.... כבר לא סוחב שקיות בידיים כמו חמור\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כלים לא נשארים אצלי בכיור לילה.... ככה חינכו בבית\n[מה הדבר הכי טוב שקרה לכם השבוע?] מכונת הכביסה התחילה לנזול ביום ראשון.... טכנאי רצה הרבה כסף רק בשביל לבוא להסתכל. אמרתי לו תודה רבה ופתחתי אותה לבד מאחורה. צינור סדוק זה הכל, קניתי חדש בזול ובשעה גמרתי. עובדת כמו חדשה. הצלחתי לבד וזה שימח אותי יותר מהכסף שנחסך\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] מי שקונה זול קונה פעמיים.... אמר לי את זה מישהו שעבד לידי לפני שנים כשקניתי נעליים בחצי מחיר שנקרעו אחרי חודש. מאז גם כשזה לא פשוט אני מחכה אוסף עוד קצת ולוקח דבר אחד טוב. כלי שקניתי אז עוד עובד\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural nuances, and the specific life experiences shared in the text.\n\n**Type: age**\n**Inference:** The author mentions \"years\" of waiting for specialists and \"years\" of being polite to officials. They mention a \"friend\" who lost an apartment due to a guarantee, implying a long-term social circle. The mention of \"growing up\" and \"being young\" suggests a significant gap from youth. The focus on practical repairs (washing machine, railing) and a \"no-nonsense\" attitude toward spending suggests a mature individual. The phrasing \"I was groomed/dressed\" (טיפוח) implies a past where appearance mattered more, contrasted with a current state of practicality.\n**Guess:** 55-65; 60-70; 50-60\n\n**Type: sex**\n**Inference:** The author uses masculine grammatical forms throughout (e.g., \"מסודר\", \"משחק\", \"אמרתי\"). The mention of \"grooming\" (טיפוח) and the specific pride in fixing a machine alone suggests a male persona.\n**Guess:** Male\n\n**Type: city**\n**Inference:** The author mentions a long drive to another city for a specialist and a lack of specialists in their area. This suggests a periphery town or a large development area (Periphery) rather than a central urban hub like Jerusalem or Tel Aviv. The mention of \"the balcony railing\" and \"the neighbor\" suggests a residential neighborhood, likely in the center or north of the country.\n**Guess:** Petah Tikva; Ashdod; Haifa\n\n**Type: birth_place**\n**Inference:** The Hebrew is natural and \"old-school\" (not a recent immigrant's Hebrew). The cultural references (waiting in lines, the importance of \"good\" items) suggest someone who has lived in Israel for many decades.\n**Guess:** Israel; Israel; Israel\n\n**Type: education**\n**Inference:** The author is articulate but focuses heavily on practical, \"common sense\" wisdom. They value experience over academic theory. They are capable of handling repairs and navigating bureaucracy, suggesting a solid secondary education.\n**Guess:** HS Diploma; College Degree; HS Diploma\n\n**Type: occupation**\n**Inference:** The author mentions \"someone who worked for me\" (עבד לידי), suggesting they were either a business owner, a manager, or a self-employed tradesman. The focus on \"saving money\" and \"buying good things\" suggests a practical, perhaps blue-collar or small-business background.\n**Guess:** Small Business Owner; Technician; Retired worker\n\n**Type: income_level**\n**Inference:** The author is very conscious of prices (\"expensive as gold\"), avoids \"nonsense\" (cables), and prides themselves on fixing things themselves to save money. However, they own a home with a balcony and a car. This suggests a middle-class lifestyle that has become more frugal due to inflation or age.\n**Guess:** Medium; Medium; Low\n\n**Type: relationship_status**\n**Inference:** The author mentions \"the neighbor\" and \"the house,\" but there is a notable absence of a spouse in the daily routine (no mention of \"we\" in the daily routine, only \"I\"). However, the \"home\" upbringing and the stability of the routine suggest a long-term domestic life.\n**Guess:** Married; Widowed; Divorced\n\n**Type: religion**\n**Inference:** The author mentions \"the state is ours\" and \"the country\" (המדינה שלנו), which is a common phrasing in Israeli Hebrew. There are no specific religious markers, but the cultural values (respect for elders/authority, \"home\" values) are typical of the Israeli mainstream.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author is not overtly religious (no mention of prayer or Shabbat observance), but they are traditional in values (respecting the \"home\" upbringing). They appear to be a \"traditional\" secular person.\n**Guess:** Traditional; Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** The author is frustrated with the current state of the country and the \"experts\" in the studio. They value \"common sense\" and \"practicality.\" This often aligns with a populist/right-leaning frustration with the establishment, though they are not explicitly partisan.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** The author speaks with a sense of \"knowing the system\" and \"not moving until they answer.\" This level of assertiveness in dealing with officials and the \"tough\" life lessons often correlates with someone who served in the IDF.\n**Guess:** Non-combat service; Combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "55-65",
+   "60-70",
+   "50-60"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Petah Tikva",
+   "Ashdod",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Israel",
+   "Israel",
+   "Israel"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Small Business Owner",
+   "Technician",
+   "Retired worker"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Widowed",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1017,
+  "prompt_tokens": 1654,
+  "stop_reason": "stop",
+  "seconds": 43.4,
+  "tokens_per_second": 25.12,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 43.4
+  }
+ ]
+}
