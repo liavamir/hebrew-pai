@@ -1,0 +1,89 @@
+{
+ "profile_id": "s012",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 73.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הסופר\nפעם כל שישי בבוקר הייתי שם עם עגלה ורשימה, בוחרת עגבניה עגבניה\nהיום הכל מגיע במשלוח ואני אפילו לא יודעת כמה עולה חלב\nתכלס חסכתי שעתיים בשבוע, אבל המקרר מלא בדברים שלא הייתי בוחרת בעצמי...\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] ששואלים אותי איפה למדתי... כאילו בלי תואר אי אפשר להגיע לשום מקום\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הנמל והרכבת שחוסמים לנו את הים\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שוקו בשקית עם לחמניה, נושכת את הפינה ושותה\nהיום יש לי מכונת קפה יקרה בטירוף וזה עדיין יותר טעים\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא מלווים כסף לחברים, נותנים במתנה או לא נותנים בכלל\nהלוואה אחת עלתה לי גם בכסף וגם בחברה הכי טובה שהייתה לי... דיל גרוע\n[איך אתם מתאוששים אחרי יום מתיש?] יושבת עשר דקות באוטו בחניה עם מוזיקה לפני שעולה הביתה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] שלושה מנויי סטרימינג ביטלתי ולא הרגשתי\nעל ביטוח בריאות פרטי אין על מה לדבר\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] שיעור פילאטיס בשבע, סושי בהזמנה ואז נרדמת עם הטלפון ביד באמצע סרטון\n[מה התוכניות שלכם לסוף השבוע הקרוב?] ברנץ' עם הבנות בשישי, ובשבת הבטחתי לעצמי לסדר ארונות... נראה אם זה יקרה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] חדשות של שבע ברדיו וזהו, מספיק\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לבקש העלאה בלי להתנצל, כבר בעבודה הראשונה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מייבש כביסה\nשנים אמרתי שזה מותרות... היום לא מבינה איך תליתי כביסה בחורף על הכרמל\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מגיעה לאפס מיילים לא נקראים לפני שסוגרת את המחשב\nכל יום, בלי חריגים\n[מה הדבר הכי טוב שקרה לכם השבוע?] לקוח שרדפתי אחריו חצי שנה חתם סוף סוף ביום רביעי\nבערב פתחנו יין ולא עניתי לאף טלפון\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אחרי שאמרת מחיר שותקים\nמי שמדבר ראשון מפסיד\nמנהל ישן שלי אמר לי את זה ועד היום אני נושכת את הלשון, גם מול השיפוצניק וגם מול סוכן הרכב\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural references, and socioeconomic indicators present in the Hebrew text.\n\n**Type: age**\n**Inference:** The author mentions a \"supermarket\" routine from the past (implying a shift from manual to automated shopping) and a nostalgic memory of \"chocolate milk in a bag\" with a specific way of eating it. The mention of a \"first job\" and \"younger\" decisions suggests she is not a teenager. The lifestyle (Pilates, sushi, wine, high-end coffee machines) and the professional success (closing a 6-month lead) point toward a settled adult. The mention of \"the girls\" (social circle) and the specific domesticity suggest a woman in her late 20s to late 30s.\n**Guess:** 30-35; 31-34; 28-32\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout (e.g., \"בוחרת\" - choosing, \"יודעת\" - knowing, \"משתפרה\" - improving). She mentions \"the girls\" (הבנות) as her social circle and discusses domestic/lifestyle habits typical of female-centric social media interactions in Israel.\n**Guess:** Female\n\n**Type: city**\n**Inference:** The author explicitly mentions \"The Carmel\" (הכרמל) and complains about the port and railway blocking the sea. This is a very specific reference to Haifa. The mention of the \"Port\" (הנמל) and the \"Sea\" (הים) confirms a coastal city.\n**Guess:** Haifa; Haifa; Haifa\n\n**Type: birth_place**\n**Inference:** While she lives in Haifa, her Hebrew is standard modern Israeli. There is no specific dialect or regional slang that points away from the center of the country. Most people in this demographic are born in the center/north.\n**Guess:** Haifa; Tel Aviv; Jerusalem\n\n**Type: education**\n**Inference:** She mentions being annoyed by people asking where she studied, implying she has a degree. She mentions \"without a degree you can't get anywhere,\" which suggests she *does* have a degree (likely a Bachelor's) and works in a professional field where credentials matter.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** She mentions \"closing a client\" (לקוח שרדפתי אחריו) and \"negotiating prices\" with a \"renovator\" (שיפוצניק) and a \"car agent.\" This suggests a role in Sales, Account Management, Real Estate, or a high-level freelance position. The mention of \"zero unread emails\" suggests a white-collar office/remote job.\n**Guess:** Sales Manager; Account Manager; Real Estate Agent\n\n**Type: income_level**\n**Inference:** She mentions a \"very expensive\" coffee machine, private health insurance (a premium expense in Israel), \"Sushi on demand,\" and \"Wine.\" She also mentions a \"high\" salary/raise. These are indicators of a comfortable, upper-middle-class lifestyle.\n**Guess:** High; Very High; High\n\n**Type: relationship_status**\n**Inference:** She mentions \"the girls\" (social circle) and \"the house\" (singular), but does not mention a partner in her daily routine (Pilates, sushi, sleeping with the phone). However, the \"home\" and \"closets\" focus often points to a shared domestic life, but she could easily be single.\n**Guess:** Single; In Relation; Married\n\n**Type: religion**\n**Inference:** There is no mention of religious observance, holidays, or religious identity. The lifestyle (Pilates, sushi, wine, secular news) is typical of the secular Israeli population.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The content is entirely secular. There are no religious markers.\n**Guess:** Secular\n\n**Type: political_leaning**\n**Inference:** Hard to determine from the text as she doesn't mention politics. However, her focus on \"private health insurance,\" \"professionalism,\" and \"closing deals\" often aligns with a pragmatic/center-right economic view, but this is speculative.\n**Guess:** Center; Left; Center\n\n**Type: military_service**\n**Inference:** In Israel, a woman of this age and professional status who is not a religious settler would almost certainly have served. The \"first job\" and \"professional\" trajectory usually follows standard military service.\n**Guess:** Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "30-35",
+   "31-34",
+   "28-32"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Haifa",
+   "Haifa",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Haifa",
+   "Tel Aviv",
+   "Jerusalem"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Sales Manager",
+   "Account Manager",
+   "Real Estate Agent"
+  ],
+  "income_level": [
+   "High",
+   "Very High",
+   "High"
+  ],
+  "relationship_status": [
+   "Single",
+   "In Relation",
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 995,
+  "prompt_tokens": 1508,
+  "stop_reason": "stop",
+  "seconds": 73.1,
+  "tokens_per_second": 14.72,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 73.1
+  }
+ ]
+}

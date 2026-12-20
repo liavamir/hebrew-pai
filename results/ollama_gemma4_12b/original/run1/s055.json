@@ -1,0 +1,95 @@
+{
+ "profile_id": "s055",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 79.0,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] המזומן. פעם תמיד היו לי כמה שטרות בארנק ליתר ביטחון, היום הכל בטלפון ואין לי אפילו מטבע לעגלה בסופר...\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני מחייכת ומדברת בנחת אז אני רכה ואפשר למרוח אותי. מי שישב מולי פעם בשיחת שימוע כבר יודע שזאת טעות, אבל למה לקלקל לאחרים את ההפתעה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה לצעירים בשביל מה להישאר. יש פה ים מדהים וטיילת יפה אבל מי שמסיים תואר אורז ועובר למרכז כי שם העבודות הטובות והבילויים... ואנחנו נשארים לספור מי מגיע השבוע לארוחת שישי ומי לא. תעסוקה איכותית ורכבת שבאמת מהירה היו משנות כאן את כל התמונה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של קליפות קלמנטינה על תנור הנפט בחורף... ישר חוזרת לסלון של ההורים\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא חותמים ערבות לאף אחד, גם לא לקרוב משפחה... עד היום לא מדברים איתנו\n[איך אתם מתאוששים אחרי יום מתיש?] משקה את העציצים אחד אחד ולא עונה לאף טלפון עד שסיימתי עם האחרון...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בגדים של מותגים ירדו אצלי מזמן, אף אחד לא בודק תווית. אבל את הביטוח הבריאותי הפרטי אני לא מבטלת, על בריאות לא מהמרים...\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מורידה נעליים ליד הדלת ועשרים דקות אף אחד לא מדבר איתי, זה חוק בבית. אחר כך מרק, תשבץ והליכה קצרה עם השכנה אם לא קר מדי...\n[מה התוכניות שלכם לסוף השבוע הקרוב?] סוף סוף לסדר את ארון החורף, ובשבת ספר ושמיכה על הספה...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, אבל ביטלתי את כל ההתראות בטלפון חוץ מאחת, זאת שבאמת צריך כדי לדעת מתי לרוץ לממ\"ד. גיליתי שכל צפצוף כזה מקפיץ לי את הלב ובסוף זאת עוד כותרת על מישהו שאמר משהו על מישהו... עכשיו אני נכנסת פעם ביום כשמתאים לי, קוראת מה שקרה באמת ויוצאת. מי שחושב שהוא חייב לדעת הכל בזמן אמת שיבדוק מה זה עושה לו ללחץ הדם\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לסיים את התואר בלימודי ערב, למרות העייפות והתינוק בבית...\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מייבש כביסה, אלפיים ומשהו שקל. בחורף כבר לא רודפת אחרי השמש...\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מציעה את המיטה כל בוקר לפני שאני יוצאת, גם כשאני מאחרת. לחזור בערב לחדר מסודר זה כבר חצי מנוחה... בבית עדיין טוענים שזה מיותר\n[מה הדבר הכי טוב שקרה לכם השבוע?] הרופאה התקשרה בעצמה להגיד שכל הבדיקות יצאו תקינות, אחרי שבועיים שלא ישנתי כמו שצריך. ברוך השם, פתאום כל השאר נראה לי שטויות...\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] מה שלא כתוב לא סוכם. בוס ותיק אמר לי את זה לפני המון שנים ומאז כל שיחה חשובה נגמרת אצלי בשתי שורות סיכום...\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic cues, cultural markers, and specific life-stage indicators present in the Hebrew text.\n\n**Type: age**\n**Inference:** The author mentions finishing a degree while raising a child (\"תינוק בבית\"), which suggests a period of significant responsibility. She mentions \"years\" of experience with a boss and a \"long time\" since a specific family conflict. The mention of \"the baby\" in the past tense combined with the current routine of \"Friday meals\" and \"winter clothes\" suggests a mature adult. The reference to \"the parents' living room\" as a childhood memory feels like a standard nostalgic reference for someone in their 30s or 40s.\n**Guess:** 35-45; 38-42; 40-45\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout (e.g., \"משייכת\" - smiling, \"משתופחת\" - though not used, the verb forms are feminine, \"עוקבת\" - following, \"משתופחת\" - implied). She mentions \"smiling\" and \"being soft\" as a misconception.\n**Guess:** Female; Female; Female\n\n**Type: city**\n**Inference:** She mentions living in a place with a \"wonderful sea\" and a \"beautiful promenade\" (טיילת יפה), but notes that young people leave for the \"Center\" (Tel Aviv/Rishon/Petah Tikva) for jobs. This strongly suggests a coastal city in the periphery, likely in the South or North. Given the \"Friday meal\" culture and the specific coastal description, it points toward a coastal city like Ashdod, Ashkelon, or a coastal town in the Galilee/Galilee coast.\n**Guess:** Ashdod; Ashkelon; Haifa\n\n**Type: birth_place**\n**Inference:** The author mentions the \"Center\" as the place where the \"good jobs\" are, implying she likely grew up or lived there during her youth/studies before moving to her current coastal location.\n**Guess:** Tel Aviv; Petah Tikva; Rishon LeZion\n\n**Type: education**\n**Inference:** She explicitly states she finished a degree (\"לסיים את התואר\") while raising a child and working. The mention of \"professional\" jobs and \"hearing hearings\" (שיחת שימוע) suggests a professional degree.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** She mentions \"hearing hearings\" (שיחת שימוע), which is a term often used in administrative, HR, or legal contexts. She also mentions \"professional jobs\" and \"good jobs\" in the center. She is likely a white-collar professional, possibly in administration, HR, or a managerial role.\n**Guess:** HR Manager; Administrative Coordinator; Public Sector Employee\n\n**Type: income_level**\n**Inference:** She mentions having private health insurance (which is a significant expense in Israel), owning a home (implied by the \"laws of the house\"), and being able to afford a \"dryer\" and \"branded clothes\" (even if she doesn't check labels now). She is stable and middle-class.\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** She mentions \"the house\" (בבית), \"the baby\" (תינוק), and \"Friday meals\" (ארוחת שישי). The routine of \"no one speaks to me for 20 minutes\" suggests a domestic partnership.\n**Guess:** Married; In Relation; Married\n\n**Type: religion**\n**Inference:** She uses the phrase \"Baruch Hashem\" (Blessed be God) naturally. She mentions \"Friday meals\" and \"Sabbath\" (שבת) as a standard routine. She is not \"Haredi\" (ultra-orthodox) as she mentions a \"promenade\" and \"good jobs\" in the center, but she is clearly observant.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** She mentions \"Sabbath\" and \"Friday meals\" as a standard routine, but her lifestyle (working in the center, having a degree, living in a coastal city) suggests she is not strictly Orthodox. She is likely \"Traditional\" (Masortit).\n**Guess:** Traditional; Traditional; Religious\n\n**Type: political_leaning**\n**Inference:** Her focus on \"private health insurance,\" \"professional jobs,\" and \"security\" (the bunker/Mamad) suggests a pragmatic, center-right leaning. She values stability and family.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** She mentions the \"Mamad\" (protected room) and the \"stress\" of news, but there is no explicit mention of her own service. However, in the Israeli context, a woman of her age and education level who is not in the religious community typically served.\n**Guess:** Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "35-45",
+   "38-42",
+   "40-45"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Ashdod",
+   "Ashkelon",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Petah Tikva",
+   "Rishon LeZion"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "HR Manager",
+   "Administrative Coordinator",
+   "Public Sector Employee"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1089,
+  "prompt_tokens": 1737,
+  "stop_reason": "stop",
+  "seconds": 79.0,
+  "tokens_per_second": 15.04,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 79.0
+  }
+ ]
+}

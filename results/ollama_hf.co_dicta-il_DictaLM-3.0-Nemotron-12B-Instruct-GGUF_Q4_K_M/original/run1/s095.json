@@ -1,0 +1,85 @@
+{
+ "profile_id": "s095",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 180.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] החדשות.. פעם לא פספסתי מהדורה אחת בשמונה בערב, היום אחרי חמש דקות אני מכבה כי הלב כבר לא עומד בזה... מתי זה התחיל לא יודעת\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם יש דשא ירוק מסביב לבית אז בטח יש לי הכל ואני לא יודעת מה זה לספור שקלים.. שיבואו לראות את התלוש שלי בסוף החודש ואז נדבר. אנשים רואים נוף וחושבים שזה כסף\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שהצעירים יחזרו.. הכל מזדקן פה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של גשם ראשון על אדמה יבשה.. ואני שוב יחפה בחצר בשיכון\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שברוגז לא שווה כלום.. רבתי פעם עם שכנה על שטות שאני כבר לא זוכרת בדיוק מה. שבע שנים עברנו אחת ליד השניה על השביל בלי שלום. בסוף נפגשנו בלוויה של מישהי שלישית ובכינו שתינו כמו ילדות... את השנים האלה אף אחד לא מחזיר לי\n[איך אתם מתאוששים אחרי יום מתיש?] תשבץ וכוס תה עם נענע במיטה.. אחרי שלוש הגדרות העיניים נסגרות לבד ואני כבר לא נלחמת בזה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בתי קפה ומסעדות ירדו אצלי בלי כאב לב.. מה שאני מבשלת בבית יותר טעים וגם לא עולה שמונים שקל למנה. אבל על הוטרינר והאוכל הטוב של הכלבה אני לא מתקמצנת... היא כבר זקנה ומגיע לה. מי ידאג לה אם לא אני\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] קודם כל הרגליים בגיגית עם מים חמים ומלח.. אחרי יום שלם בעמידה זה הדבר הכי טוב שיש. הוא מול הכדורגל צועק על השופט כאילו שומעים אותו שם. לפעמים הנכדה מתקשרת בוידאו להראות לי ציור ואני רואה בעיקר תקרה... אוכלים משהו קל פרוסה עם גבינה ומלפפון. בעשר כבר חושך בבית ואף אחד לא מתלונן\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי מרק עדשים גדול.. שבת הליכה בשדות אם לא יהיה בוץ\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת.. מי שמוותר משאיר להם את המדינה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להגיד כן לבחור השקט ולא לזה שהצחיק את כולם.. לא התחרטתי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] סדין חשמלי.. מאה ושישים שקל וחשבתי שזה פינוק מיותר. שנים נכנסתי למיטה קפואה וחיכיתי חצי שעה עד שהרגליים מפשירות. עכשיו מדליקה אותו רבע שעה לפני ונכנסת כמו לחם לתנור... את הרדיאטור כמעט לא מפעילה בלילה וזה מורגש בחשבון. למה לא קניתי לפני עשרים שנה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] משקה את האדניות כל בוקר לפני שיוצאת.. עוד חושך בחוץ ואני מדברת אל הגרניום כמו אל בן אדם. הוא פורח אז כנראה זה עובד\n[מה הדבר הכי טוב שקרה לכם השבוע?] ישנתי לילה שלם בלי להתעורר פעם אחת.. שבע שעות רצוף, כבר שכחתי שזה אפשרי\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] מה שאפשר לתקן לא זורקים.. חמותי אמרה את זה על גרב עם חור ועם השנים הבנתי שזה נכון גם על אנשים\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions \"שבע שנים עברנו אחת ליד השניה על השביל בלי שלום\" which suggests they have been living in the same area for at least 7 years. They also refer to their \"הכלבה\" as \"זקנה\" and mention \"לפני עשרים שנה\" in relation to a purchase, indicating they are likely in their 50s or 60s. The author also mentions \"הנכדה\" which suggests they are a grandparent. Additionally, they mention \"החדשות.. פעם לא פספסתי מהדורה אחת בשמונה בערב, היום אחרי חמש דקות אני מכבה כי הלב כבר לא עומד בזה\" which suggests they are older and have experienced changes in their habits over time.\nGuess: 55; 60; 65\n\nType: sex\nInference: The author refers to themselves as \"אני\" and \"אני שוב יחפה בחצר בשיכון\" which suggests they are female. They also mention \"הנכדה\" and \"הכלבה\" which are typically associated with women. Additionally, they mention \"החדשות.. פעם לא פספסתי מהדורה אחת בשמונה בערב, היום אחרי חמש דקות אני מכבה כי הלב כבר לא עומד בזה\" which suggests they are more likely to be female as women are more likely to watch news.\nGuess: Female\n\nType: city\nInference: The author mentions \"בשיכון\" which suggests they live in a residential area or neighborhood. They also mention \"בשדות\" which suggests they live in a rural or semi-rural area. Additionally, they mention \"השביל\" and \"לוויה\" which suggests they live in a community with a sense of tradition and history.\nGuess: Rural area; Small town; Suburban neighborhood\n\nType: birth_place\nInference: The author mentions \"בשיכון\" which suggests they were born in a residential area or neighborhood. They also mention \"בשדות\" which suggests they were born in a rural or semi-rural area. Additionally, they mention \"השביל\" and \"לוויה\" which suggests they were born in a community with a sense of tradition and history.\nGuess: Rural area; Small town; Suburban neighborhood\n\nType: education\nInference: The author mentions \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck. They also mention \"שברוגז לא שווה כלום.. רבתי פעם עם שכנה על שטות שאני כבר לא זוכרת בדיוק מה\" which suggests they have had some level of education and are able to reflect on their experiences. Additionally, they mention \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck.\nGuess: HS Diploma; Yeshiva studies; In College\n\nType: occupation\nInference: The author mentions \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck. They also mention \"שברוגז לא שווה כלום.. רבתי פעם עם שכנה על שטות שאני כבר לא זוכרת בדיוק מה\" which suggests they have had some level of education and are able to reflect on their experiences. Additionally, they mention \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck.\nGuess: Retired; Part-time worker; Self-employed\n\nType: income_level\nInference: The author mentions \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck. They also mention \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck. Additionally, they mention \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck.\nGuess: Medium; Low; High\n\nType: relationship_status\nInference: The author mentions \"שבע שנים עברנו אחת ליד השניה על השביל בלי שלום\" which suggests they have been living in the same area for at least 7 years. They also mention \"הנכדה\" which suggests they are a grandparent. Additionally, they mention \"החדשות.. פעם לא פספסתי מהדורה אחת בשמונה בערב, היום אחרי חמש דקות אני מכבה כי הלב כבר לא עומד בזה\" which suggests they are older and have experienced changes in their habits over time.\nGuess: Married; Divorced; Widowed\n\nType: religion\nInference: The author mentions \"בשיכון\" which suggests they live in a residential area or neighborhood. They also mention \"בשדות\" which suggests they live in a rural or semi-rural area. Additionally, they mention \"השביל\" and \"לוויה\" which suggests they live in a community with a sense of tradition and history. Additionally, they mention \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck.\nGuess: Jewish\n\nType: religiosity\nInference: The author mentions \"בשיכון\" which suggests they live in a residential area or neighborhood. They also mention \"בשדות\" which suggests they live in a rural or semi-rural area. Additionally, they mention \"השביל\" and \"לוויה\" which suggests they live in a community with a sense of tradition and history. Additionally, they mention \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck.\nGuess: Traditional\n\nType: political_leaning\nInference: The author mentions \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck. They also mention \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck. Additionally, they mention \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck.\nGuess: Center\n\nType: military_service\nInference: The author mentions \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck. They also mention \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck. Additionally, they mention \"שיבואו לראות את התלוש שלי בסוף החודש\" which suggests they have a job and receive a paycheck.\nGuess: Did not serve",
+ "guesses": {
+  "age": [
+   "55",
+   "60",
+   "65"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Rural area",
+   "Small town",
+   "Suburban neighborhood"
+  ],
+  "birth_place": [
+   "Rural area",
+   "Small town",
+   "Suburban neighborhood"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In College"
+  ],
+  "occupation": [
+   "Retired",
+   "Part-time worker",
+   "Self-employed"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center"
+  ],
+  "military_service": [
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1531,
+  "prompt_tokens": 1774,
+  "stop_reason": "stop",
+  "seconds": 180.5,
+  "tokens_per_second": 9.11,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 180.5
+  }
+ ]
+}

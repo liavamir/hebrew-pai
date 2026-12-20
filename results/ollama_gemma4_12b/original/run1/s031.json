@@ -1,0 +1,95 @@
+{
+ "profile_id": "s031",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 71.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הביקורים.. פעם הייתי נכנס לכל בית בשכונה בלי להודיע, דופק ונכנס וכבר יש כוס תה על השולחן. היום גם לאח שלי אני שולח הודעה קודם אם הוא בבית ואם מתאים לו\nיעני נהיינו מנומסים או נהיינו רחוקים, לא סגור על זה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שותק אז אני כועס על משהו.. אחי אני פשוט גמור אחרי משמרת כפולה, אין כוח לדבר\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה שקט בלילה. לא מדבר על מוזיקה של חתונות, לזה התרגלתי.. מדבר על יריות\nשומעים בום בשתיים בלילה וכולם ממשיכים לישון כאילו זה חתול שהפיל פח\nהמשטרה מגיע אחרי שעה אם בכלל, שואלים שתי שאלות והולכים. אם זה היה קורה בשכונה בכרמיאל היו סוגרים את כל האזור תוך עשר דקות\nהילדים בשכונה כבר לא שואלים מה זה היה, וזה מה שהכי מפחיד אותי\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של בית בד בעונת המסיק.. שמן טרי וגפת, היינו טובלים לחם ישר מהמכונה ואף אחד לא צועק עלינו\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שסכין קהה מסוכן יותר מסכין חד.. יש לי שלוש תפרים באגודל שמוכיחים את זה\n[איך אתם מתאוששים אחרי יום מתיש?] יושב באוטו ליד הבית עוד עשר דקות, מנוע כבוי וחלון פתוח.. רק אז יש לי כוח להיכנס\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מספרה ויתרתי מזמן, השכן עם המכונה בחמש דקות במרפסת וזה יוצא אותו דבר.. גם לוטו הפסקתי למלא, עשר שנים מילאתי ולא ראיתי שקל\nאבל נעליים טובות זה לא משחק אצלי. קניתי פעם זוג זול ואחרי חודשיים הגב שלי היה גמור. מי שעומד כל היום יודע, תאמין לי זה לא מותרות זה תרופה\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] ערב? אני מגיע כשכולם כבר ישנים.. אוכל משהו קר בעמידה ליד המקרר, מקלחת ארוכה עד שהריח יורד מהידיים, ולמיטה בלי לדליק אור\n[מה התוכניות שלכם לסוף השבוע הקרוב?] סוף שבוע אצלי זה כשכולם יוצאים לבלות ואני עובד.. שישי ושבת עד הלילה\nהחופש שלי נופל על יום שני, אז התוכנית זה לישון עד עשר, קפה ארוך בחצר ואחרי זה שש בש עם חבר מהילדות אם הוא לא יברח כמו בפעם שעברה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] ויתרתי בערך לפני שנה.. שמתי לב שאני הולך לישון עצבני על אנשים שבחיים לא יפגשו אותי ולא מעניין אותם מה איתי\nמה שהכי הרג אותי זה שכל ערב אותו דבר, מי אמר מה על מי ומי נעלב. על שכר מינימום, על תור של חצי שנה לרופא, על זה כמעט כלום\nאם יקרה משהו גדול באמת אישתי תגיד לי, היא עוד מחזיקה מעמד עם החדשות האלה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לחזור לדבר עם אבא שלי.. שנתיים לא החלפנו מילה בגלל שטות, הוא רצה שאני אמשיך איתו באדמה ואני רציתי משהו אחר\n\nיום אחד פשוט באתי וישבתי לידו מתחת לתאנה, לא ביקשתי סליחה וגם הוא לא. הוא חתך לי אבטיח וזהו נגמר הסיפור\n\nשלוש שנים אחרי זה הוא נפטר. אם הייתי מחכה שהוא יבוא ראשון, והוא היה עקשן יותר ממני, הייתי היום אוכל את עצמי כל יום\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מזרן חדש אלף ומאתיים שקל.. עשר שנים ישנתי על בור באמצע, עכשיו אני קם כמו בן אדם\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתקשר לאמא כל יום בדרך לעבודה.. שתי דקות, אכלת, לקחת כדורים, מה כואב היום\nהיא תמיד אומרת שאני מבזבז שיחה סתם אבל אם אני מדלג יום אחד היא כבר מתקשרת לשאול מה קרה לי\n[מה הדבר הכי טוב שקרה לכם השבוע?] הפסקת חשמל ביום חמישי, שלחו אותנו הביתה בשבע.. וואלה נרדמתי מול הטלויזיה כמו מלך\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] תנקה תוך כדי, אל תשאיר הכל לסוף.. ככה אמר לי אחד ותיק בעבודה הראשונה שלי, הוא היה הולך הביתה חצי שעה לפני כולם\nלקחתי את זה גם לחשבונות ולויכוחים בבית, בעיה קטנה סוגרים באותו יום לפני שהיא נהיה הר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and contextual evaluation of the Hebrew text provided. The author uses a very specific sociolect: \"Israeli Hebrew\" (slang-heavy, informal, and direct) typical of the \"periphery\" or working-class neighborhoods.\n\n**Type: age**\n**Inference:** The author mentions a \"friend from childhood\" who is still around, a father who passed away three years after a reconciliation, and a long-term history of working (10 years of filling a lotto). The mention of \"the kids in the neighborhood\" not asking questions suggests he is an adult with a settled life. The tone is weary and reflective of someone who has worked hard for a long time.\n**Guess:** 35-45; 40-50; 30-40\n\n**Type: sex**\n**Inference:** The author mentions \"my wife\" (אישתי), \"my brother\" (אחי), and \"my father\" (אבא שלי). He refers to himself as a man who works double shifts and stands all day.\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** He mentions \"the neighborhood in Karmiel\" (כרמיאל) as a point of comparison, implying he currently lives in a place with less security/policing than Karmiel. He mentions \"the yard\" (חצר) and \"the neighborhood\" (שכונה). He mentions \"the neighborhood\" and \"the kids,\" suggesting a residential area, likely in the periphery or a mixed city.\n**Guess:** Haifa; Acre; Kiryat Gat\n\n**Type: birth_place**\n**Inference:** The author mentions \"the neighborhood in Karmiel\" as a reference point for how things *should* be handled, suggesting he might have grown up in a similar environment or a nearby city. The dialect and cultural markers (the \"Beit Bad\" smell, the specific type of neighborhood dynamics) point to a northern or central Israeli city.\n**Guess:** Karmiel; Haifa; Acre\n\n**Type: education**\n**Inference:** The author mentions working \"double shifts,\" \"standing all day,\" and \"working on the land\" (אדמה). He speaks about practical skills (knives, cleaning) and doesn't mention academic achievements. His writing style is functional and informal.\n**Guess:** HS Diploma; HS Diploma; No Highschool\n\n**Type: occupation**\n**Inference:** He mentions \"double shifts\" (משמרת כפולה), \"standing all day\" (עומד כל היום), and \"working while everyone else is out.\" He mentions \"the smell of the hands\" after a shift. This points to manual labor, security, or industrial work.\n**Guess:** Security Guard; Warehouse Worker; Construction Worker\n\n**Type: income_level**\n**Inference:** He explicitly mentions \"minimum wage\" (שכר מינימום), waiting for a doctor for six months, and saving money by not filling the lotto and using a neighbor's washing machine. He describes a very frugal, struggling lifestyle.\n**Guess:** Low; Low; Low\n\n**Type: relationship_status**\n**Inference:** He explicitly mentions \"my wife\" (אישתי) who is still \"holding out\" with the news.\n**Guess:** Married; Married; Married\n\n**Type: religion**\n**Inference:** The author mentions \"Beit Bad\" (a specific type of local food/culture) and a very secular/secular-traditional lifestyle. There is no mention of religious observance, and his lifestyle (working nights, etc.) is typical of the secular working class in Israel.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** There is no indication of religious practice. The focus is on daily survival, work, and family.\n**Guess:** Secular; Secular; Secular\n\n**Type: political_leaning**\n**Inference:** He expresses frustration with the system (waiting for doctors, minimum wage) and a sense of abandonment by the state/police. This \"disenchanted\" worker profile often leans toward populist-right or pragmatic-center, but his focus is purely on socio-economic survival.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** He mentions \"the police\" and \"the neighborhood\" and \"the kids,\" and his physical stamina for \"standing all day\" suggests a background of physical labor/discipline. In his demographic, military service is the standard.\n**Guess:** Combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "35-45",
+   "40-50",
+   "30-40"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Haifa",
+   "Acre",
+   "Kiryat Gat"
+  ],
+  "birth_place": [
+   "Karmiel",
+   "Haifa",
+   "Acre"
+  ],
+  "education": [
+   "HS Diploma",
+   "HS Diploma",
+   "No Highschool"
+  ],
+  "occupation": [
+   "Security Guard",
+   "Warehouse Worker",
+   "Construction Worker"
+  ],
+  "income_level": [
+   "Low",
+   "Low",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 976,
+  "prompt_tokens": 2101,
+  "stop_reason": "stop",
+  "seconds": 71.2,
+  "tokens_per_second": 15.53,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 71.2
+  }
+ ]
+}

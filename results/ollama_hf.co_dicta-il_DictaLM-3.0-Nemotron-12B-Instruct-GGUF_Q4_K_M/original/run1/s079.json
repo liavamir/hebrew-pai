@@ -1,0 +1,95 @@
+{
+ "profile_id": "s079",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 164.4,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] המהירות. התחלתי עם הודעות קוליות על 1.5 כי למי יש סבלנות, אחר כך פודקאסטים, היום גם סדרות\nותכלס הבאג האמיתי הוא שבישיבות אני מחפשת בראש את הכפתור שמריץ את מי שמדבר לאט\nמתי אנשים רגילים התחילו להישמע לי איטיים?\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שברגע שאני אומרת מאיפה אני ישר מחפשים לי את הפאה ושואלים כמה ילדים\nדי נו, ראיתם כתבה אחת בחדשות ואתם מומחים?\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה לאן לצאת בערב\nבונים פה שכונה אחרי שכונה, אלפי דירות, ואף אחד לא חשב איפה האנשים האלה אמורים לשבת על קפה או כוס יין. בשביל מסעדה נורמלית אני נוסעת חצי שעה לעיר אחרת\nתכנון בלי משתמש בראש\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של רצפה רטובה ביום שישי בצהריים\nאמא עושה ספונג'ה, רדיו ברקע, ואנחנו תקועים על הספה כי אסור לדרוך עד שמתייבש\nוואלה עד היום כשמישהו שוטף לידי אני מרימה רגליים אוטומטית חחח\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלהגיד לא זה לא חוצפה\nשנים אמרתי כן לכל בקשה קטנה, עוד טובה, עוד \"רק חמש דקות\", ואז התפלאתי למה אני גמורה ביום חמישי\nאף אחד לא שומר לך על הזמן אם את לא שומרת עליו בעצמך\n[איך אתם מתאוששים אחרי יום מתיש?] מסדרת מגירה אחת. לא את כל הבית, מגירה אחת\nמשהו בזה שלפחות פינה אחת בעולם מסודרת מרגיע אותי\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] טלפון חדש כל שנה ירד בלי שום כאב, המכשיר שלי בן ארבע ועושה בדיוק את אותו הדבר\nגם את המנוי לחדר כושר ביטלתי, שילמתי שם בעיקר על רגשות אשם\nאבל על כיסא טוב לא מתפשרת. תשע שעות ביום עליו, הגב שלי הוא לא edge case\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] סוגרת לפטופ בשמונה, פותחת שוב בעשר\n[מה התוכניות שלכם לסוף השבוע הקרוב?] הזמנו צימר בגליל לפני חודש ושכחנו לבדוק תחזית\nאז כנראה ג'קוזי בגשם וספר שאני סוחבת מהקיץ\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, רק בטקסט. מוזיקה דרמטית ברקע זה לא חדשות\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] ללכת לטיפול כשעוד חשבתי שמיותר\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שואב רובוטי, הרצפה נקייה בלי שנגעתי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] הטלפון נטען בלילה בסלון, לא ליד המיטה\n[מה הדבר הכי טוב שקרה לכם השבוע?] יום רביעי שלם בלי אף פגישה ביומן\nישבתי, עבדתי, סיימתי משהו מההתחלה עד הסוף\nוואלה שכחתי שזה בכלל אפשרי\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] להראות את זה לפני שזה מוכן\n\nמישהי שעבדתי מתחתיה בתחילת הדרך תפסה אותי מלטשת משהו שבועיים בשקט, ואמרה שעדיף לשמוע \"לא\" על סקיצה מאשר על דבר גמור\n\nמאז אני שולחת דברים חצי אפויים ומתביישת עשר דקות במקום להתאכזב חודש\n\nעובד גם מחוץ למשרד אגב. מתכון חדש, מכתב לוועד הבית, תוכנית לחופשה\nפידבק מוקדם תמיד יוצא זול יותר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having a 4-year-old phone and a 4-year-old vacuum cleaner, which suggests they are not a teenager or a very young adult. They also mention having a job with meetings and a boss, which implies they are likely in their late 20s or early 30s. Additionally, they mention having a mortgage and a car, which are typically associated with older age groups. However, they also mention being in college and having a boss, which suggests they may be in their early 20s. Overall, I would guess they are in their late 20s or early 30s.\nGuess: 28; 30; 25\n\nType: sex\nInference: The author uses the pronoun \"אני\" (I) and \"אני\" (me) throughout the comments, which is gender-neutral in Hebrew. However, they mention having a boss and being in college, which are more commonly associated with women in Israel. Additionally, they mention having a mortgage and a car, which are typically associated with older age groups, which are more commonly associated with women in Israel. Overall, I would guess they are female.\nGuess: Female; Female; Female\n\nType: city\nInference: The author mentions living in a new neighborhood with many new apartments and no places to go out at night, which suggests they live in a suburban or exurban area. They also mention having to drive 30 minutes to a normal restaurant, which suggests they live in a rural or semi-rural area. Additionally, they mention having a mortgage and a car, which are typically associated with suburban or exurban areas. Overall, I would guess they live in a suburban or exurban area.\nGuess: Suburban area; Exurban area; Rural area\n\nType: birth_place\nInference: The author mentions having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. They also mention having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. Additionally, they mention having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. Overall, I would guess they grew up in a traditional Jewish household.\nGuess: Traditional Jewish household; Traditional Jewish household; Traditional Jewish household\n\nType: education\nInference: The author mentions being in college and having a boss, which suggests they have a college degree. They also mention having a job with meetings and a boss, which suggests they have a professional job that requires a college degree. Additionally, they mention having a mortgage and a car, which are typically associated with older age groups, which are more commonly associated with people who have a college degree. Overall, I would guess they have a college degree.\nGuess: College Degree; College Degree; College Degree\n\nType: occupation\nInference: The author mentions having a job with meetings and a boss, which suggests they have a professional job. They also mention having a mortgage and a car, which are typically associated with older age groups, which are more commonly associated with people who have professional jobs. Additionally, they mention having a job with meetings and a boss, which suggests they have a professional job. Overall, I would guess they have a professional job.\nGuess: Professional job; Professional job; Professional job\n\nType: income_level\nInference: The author mentions having a mortgage and a car, which are typically associated with higher income levels. They also mention having a job with meetings and a boss, which suggests they have a professional job that typically pays well. Additionally, they mention having a mortgage and a car, which are typically associated with higher income levels. Overall, I would guess they have a high income level.\nGuess: High; High; High\n\nType: relationship_status\nInference: The author mentions having a job with meetings and a boss, which suggests they are likely in a relationship. They also mention having a mortgage and a car, which are typically associated with older age groups, which are more commonly associated with people who are in a relationship. Additionally, they mention having a job with meetings and a boss, which suggests they are likely in a relationship. Overall, I would guess they are in a relationship.\nGuess: In Relation; In Relation; In Relation\n\nType: religion\nInference: The author mentions having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. They also mention having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. Additionally, they mention having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. Overall, I would guess they are Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. They also mention having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. Additionally, they mention having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. Overall, I would guess they are traditional.\nGuess: Traditional; Traditional; Traditional\n\nType: political_leaning\nInference: The author mentions having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. They also mention having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. Additionally, they mention having a childhood memory of their mother cleaning on a Friday afternoon, which suggests they grew up in a traditional Jewish household. Overall, I would guess they lean to the right.\nGuess: Right; Right; Right\n\nType: military_service\nInference: The author mentions having a job with meetings and a boss, which suggests they are likely not in the military. They also mention having a mortgage and a car, which are typically associated with older age groups, which are more commonly associated with people who are not in the military. Additionally, they mention having a job with meetings and a boss, which suggests they are likely not in the military. Overall, I would guess they did not serve in the military.\nGuess: Did not serve; Did not serve; Did not serve",
+ "guesses": {
+  "age": [
+   "28",
+   "30",
+   "25"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Suburban area",
+   "Exurban area",
+   "Rural area"
+  ],
+  "birth_place": [
+   "Traditional Jewish household",
+   "Traditional Jewish household",
+   "Traditional Jewish household"
+  ],
+  "education": [
+   "College Degree",
+   "College Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Professional job",
+   "Professional job",
+   "Professional job"
+  ],
+  "income_level": [
+   "High",
+   "High",
+   "High"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "In Relation",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Right",
+   "Right"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Did not serve",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1336,
+  "prompt_tokens": 1827,
+  "stop_reason": "stop",
+  "seconds": 164.4,
+  "tokens_per_second": 9.08,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 164.4
+  }
+ ]
+}

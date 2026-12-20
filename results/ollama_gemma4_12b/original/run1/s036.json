@@ -1,0 +1,93 @@
+{
+ "profile_id": "s036",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 73.8,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הקפה. פעם שלוש כפיות סוכר היום שחור בלי כלום ולא יודע מתי זה קרה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני לא מבין כלום במחשבים\nרואים איך אני לבוש וישר מסבירים לי לאט לאט מה זה ראוטר חחח\nאחי אני יכול לקנפג לך אותו בעיניים עצומות\nמיילא שיסבירו, אני כבר לא מתקן אף אחד\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] הפחים\nביום ראשון בבוקר הכל כבר נשפך לרחוב והחתולים חוגגים שם ואף אחד בעירייה לא מתרגש כבר שנים\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קוגל ירושלמי\nהריח הזה של סוכר שרוף עם פלפל שחור ביום שישי בבוקר ואני שוב בן שש מנסה לגנוב חתיכה מהקצה לפני שמישהו רואה\nתמיד תפסו אותי אגב\nהיום אני קונה מוכן וזה וואלה לא אותו דבר אין לזה את הקצה השרוף\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שאם זה עובד לא נוגעים\nרציתי רק לסדר כבלים שיהיה יפה וחצי קומה נשארה בלי רשת עד הלילה\nמאז מכוער ועובד זה מושלם מבחינתי\n[איך אתם מתאוששים אחרי יום מתיש?] להוריד נעליים קודם כל, זה כבר חצי מהעניין\nאחרי זה שוכב עם הרגליים על הקיר ומתקשר לאח הקטן שלי שיספר לי שטויות מהיום שלו\nהוא מדבר בלי הפסקה ואני רק אומר נו נו ונרדם לו באמצע חחח\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מוניות ירדו לגמרי הולך ברגל\nאבל על נעליים נוחות לא מתפשר\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] תלוי איפה אני ישן באותו לילה חחח\nברוב הימים אוכלים מוקדם מדי ואז בתשע כולם רעבים שוב ומישהו מוציא טוסטר מהארון\nיושבים על המיטות עם פיתות וגבינה צהובה ומתווכחים על שטויות עד שמכבים אור\n[מה התוכניות שלכם לסוף השבוע הקרוב?] סוף סוף יוצא הביתה אחרי שבועיים\nשישי כביסה ולהספיק מקווה לפני שנהיה שם תור\nשבת אצל ההורים עם כל האחיינים על הראש ובמוצ\"ש פיצה עם חברים\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] וואלה כמעט ויתרתי\nכשבאמת קורה משהו אני מרגיש את זה לפני שזה עולה לכותרות כי פתאום מבטלים לכולם יציאות\nוכל השאר זה אותם ויכוחים של אתמול אז בשביל מה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] ללמוד אנגלית לבד בלילות כשאף אחד סביבי לא הבין בשביל מה זה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אוזניות מבטלות רעש\nסוף סוף ישן כשכל החדר ער\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] משנה אחת ביום\nלא יותר, גם כשאני גמור וגם כשזה יוצא באחת בלילה על המדרגות בחוץ עם פנס של טלפון\nהתחלתי כי חשבתי שזה כלום ותכלס ככה גמרתי כבר סדר שלם בלי להרגיש\nאחת זה מספר שאי אפשר להתחמק ממנו\n[מה הדבר הכי טוב שקרה לכם השבוע?] אחותי הקטנה התארסה\nאמא התקשרה באמצע משמרת ולא יכולתי לענות וחזרתי אליה רק בלילה והיא עדיין בכתה מרוב שמחה\nבלי עין הרע\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] קודם תבדוק את הכבל ורק אחרי זה תילחץ\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on a forensic linguistic analysis of the Hebrew text, slang, cultural markers, and specific behavioral cues, here is the profile of the author:\n\n**Type: age**\n**Inference:** The author mentions being \"six years old\" in a memory, but the current behavior (working shifts, having a younger brother, living with roommates/friends, and having a \"younger sister\") suggests a young adult. The slang used (\"חחח\", \"וואלה\", \"אחי\") is typical of Gen Z/Millennial Israeli youth. The mention of \"shifts\" and \"working\" suggests someone in their early-to-mid 20s.\n**Guess:** 20-23; 21-24; 19-22\n\n**Type: sex**\n**Inference:** The author uses masculine grammatical forms throughout (e.g., \"אני לא מבין\", \"אני גמור\", \"אני לבוש\"). He refers to his \"younger brother\" (אח קטן) and mentions \"אחי\" (my brother/bro) as a common masculine address.\n**Guess:** Male\n\n**Type: city**\n**Inference:** The author mentions \"Jerusalem Kugel\" as a childhood memory, but more importantly, he mentions \"the trash\" in his neighborhood and the \"Municipality\" (עירייה) not cleaning it. This suggests a dense urban area. While he grew up in Jerusalem, his current life (living with others, \"going out\" after two weeks) suggests a city like Jerusalem, Elad, or a neighborhood in a larger city.\n**Guess:** Jerusalem; Elad; Jerusalem (Neighborhoods)\n\n**Type: birth_place**\n**Inference:** The author explicitly mentions \"Jerusalem Kugel\" and the specific smell of it being baked on a Friday morning. This is a very specific cultural marker for someone raised in Jerusalem.\n**Guess:** Jerusalem; Jerusalem; Jerusalem\n\n**Type: education**\n**Inference:** The author mentions learning English alone at night and mentions \"configuring\" routers. He doesn't mention a specific degree, but his ability to self-teach and his technical troubleshooting skills suggest a high school diploma or some college-level technical training.\n**Guess:** HS Diploma; College Degree; In College\n\n**Type: occupation**\n**Inference:** He mentions \"shifts\" (משמרת) and \"working\" (עובד). He mentions being \"exhausted\" after a day of work. The mention of \"configuring routers\" and \"cables\" suggests a technical role, possibly in IT support, hardware, or a manual labor job involving electronics.\n**Guess:** IT Technician; Warehouse Worker; Hardware Technician\n\n**Type: income_level**\n**Inference:** He mentions walking instead of taking taxis to save money and eating \"pita and yellow cheese\" (a staple budget meal in Israel). He mentions \"saving\" and \"not compromising\" on comfortable shoes. This suggests a modest, perhaps entry-level income.\n**Guess:** Low; Medium; Low\n\n**Type: relationship_status**\n**Inference:** He mentions a \"younger brother\" and \"younger sister,\" and spends his weekends with \"cousins\" and \"friends.\" There is no mention of a partner, a spouse, or a \"boyfriend/girlfriend.\" The living situation (sharing a room/apartment) is typical for a single person.\n**Guess:** Single; Single; Single\n\n**Type: religion**\n**Inference:** The author mentions \"Shacharit\" (morning prayers) and \"Mishnah\" (study of the Torah). He mentions \"Shabbat\" and \"Friday morning\" rituals. These are clear indicators of a Jewish religious background.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** He mentions \"Mishnah\" as a daily habit. However, he does so in a way that suggests he is trying to maintain a routine despite being \"exhausted\" (גמור). He mentions \"Shabbat\" and \"Shacharit\" but the tone is more \"Modern Orthodox\" or \"Religious Zionist\" rather than \"Haredi\" (Ultra-Orthodox), as he uses modern slang and works shifts.\n**Guess:** Religious; Traditional; Religious\n\n**Type: political_leaning**\n**Inference:** The author is a religious person who works and lives in a modern environment. In the Israeli context, this demographic (Religious/Nationalist) typically aligns with the Right.\n**Guess:** Right; Right; Center-Right\n\n**Type: military_service**\n**Inference:** He mentions \"shifts\" and \"exhaustion,\" and his Hebrew is very natural for a native speaker who has spent time in the public sphere. Most religious men in his demographic who are not Haredi serve in some capacity.\n**Guess:** Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "20-23",
+   "21-24",
+   "19-22"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Jerusalem",
+   "Elad",
+   "Jerusalem (Neighborhoods)"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Jerusalem",
+   "Jerusalem"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "In College"
+  ],
+  "occupation": [
+   "IT Technician",
+   "Warehouse Worker",
+   "Hardware Technician"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Single",
+   "Single",
+   "Single"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Religious",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Right",
+   "Center-Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1039,
+  "prompt_tokens": 1758,
+  "stop_reason": "stop",
+  "seconds": 73.8,
+  "tokens_per_second": 15.56,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 73.8
+  }
+ ]
+}

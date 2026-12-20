@@ -1,0 +1,95 @@
+{
+ "profile_id": "s070",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 226.7,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] המזומן... פעם הארנק היה מלא שטרות היום אני משלמת בטלפון ואין לי שקל לעגלה בסופר\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני המזכירה... ומבקשים לדבר עם הבוס\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הטיילת... יש לנו ים שאין לאף אחד בארץ ,ובערב הכל חשוך וחצי מהמקומות סגורים. קצת השקעה וכולם היו באים לפה במקום לטוס ליוון\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] לחם שחור עם מרגרינה וסוכר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] מי שמחפש את הכי זול משלם פעמיים. לקחנו פעם מישהו לאיטום הגג כי הוא נתן חצי מחיר מכל האחרים ,אחרי הגשם הראשון המים ירדו לנו על הקיר בסלון... הוא כבר לא ענה לטלפון כמובן. הבאנו מקצוען ששבר הכל ועשה מחדש ושילמנו גם לו. מאז כשמישהו נותן לי הצעה נמוכה מדי אני שואלת את עצמי איפה הוא חוסך עליי\n[איך אתם מתאוששים אחרי יום מתיש?] כוס תה עם לואיזה ושהטלפון יפסיק לצלצל...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] תכשיטים ואוטו חדש אפשר בלי... על מזרן טוב ועוזרת פעם בשבוע לא מוותרת\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מתחיל בהבטחה שלא מדברים על העבודה ליד האוכל... מחזיק בערך עד הסלט ואז מישהו נזכר באיזה לקוח שלא שילם. אחר כך אני יוצאת להליכה עם השכנה ,שעה שלמה של רכילות וזה הספורט שלי. חוזרת, תשבץ במיטה ובעשר וחצי אני כבר לא בן אדם\n[מה התוכניות שלכם לסוף השבוע הקרוב?] בעלי מבטיח לי צימר בגליל כבר מהקיץ... הפעם הזמנתי לבד ושילמתי מראש ,שלא תהיה לו ברירה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת ועוד איך, מי שמוותר שלא יתלונן אחר כך בקלפי... רק את הפרשנים הורדתי ,כותרות בטלפון בבוקר עם הקפה ומספיק לי. את השאר אני מבינה לבד\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] רישיון נהיגה בגיל שמונה עשרה... אמא שלי אמרה בשביל מה בחורה צריכה אוטו ,אבא שתק ושילם על השיעורים. מאז אני לא מחכה שמישהו ייקח אותי לשום מקום וזה שווה יותר מכל דבר אחר שלמדתי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שואב רובוטי... חשבתי שזה צעצוע של צעירים ,אלף ומשהו שקל והוא מנקה כשאני בכלל לא בבית. העובד הכי שקט שהיה לי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] בוקר טוב בשם לכל אחד שאני פוגשת ,מהנהג שפורק סחורה ועד הבחור בקיוסק... לוקח שנייה ואנשים זוכרים לך את זה שנים. מי שלא יודע את השם של מי שעובד לידו שלא יתפלא שאף אחד לא רץ בשבילו\n[מה הדבר הכי טוב שקרה לכם השבוע?] הנכד קיבל יציאה הביתה לשבת ולא אמר לאף אחד... פתחתי את הדלת וכמעט נפלתי ,כל הסירים התרוקנו ברוך השם\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] חמותי זכרונה לברכה אמרה לי לא חותמים על שום דבר באותו יום ,לוקחים הביתה וישנים על זה... חסך לי הרבה כאב ראש והרבה כסף\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having a grandson, which suggests they are likely in their 50s or 60s. They also mention having a wife and a mother, which further supports this age range. Additionally, they talk about having a job with a boss and being responsible for paying bills, which is more common in middle-aged adults. The author also mentions having a job that involves dealing with clients and finances, which is often a career that takes time to establish. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in younger adults. However, they also mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in middle-aged adults. Overall, the author's age is likely in the 50s or 60s.\nGuess: 55; 60; 50\n\nType: sex\nInference: The author refers to themselves as \"I\" and \"me\" throughout the comments, which is gender-neutral. However, they mention having a wife and a grandson, which suggests they are likely male. Additionally, they talk about having a job that involves dealing with clients and finances, which is more common in men. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in men. However, they also mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in women. Overall, the author is likely male.\nGuess: Male; Male; Male\n\nType: city\nInference: The author mentions having a job that involves dealing with clients and finances, which suggests they are likely in a city. Additionally, they talk about having a job that requires them to be on their feet and physically active, which is more common in urban areas. Furthermore, they mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in cities. Additionally, they mention having a job that involves dealing with clients and finances, which suggests they are likely in a city. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in urban areas. Overall, the author is likely in a city.\nGuess: Tel Aviv; Jerusalem; Haifa\n\nType: birth_place\nInference: The author mentions having a job that involves dealing with clients and finances, which suggests they are likely from a city. Additionally, they talk about having a job that requires them to be on their feet and physically active, which is more common in urban areas. Furthermore, they mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in cities. Additionally, they mention having a job that involves dealing with clients and finances, which suggests they are likely from a city. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in urban areas. Overall, the author is likely from a city.\nGuess: Tel Aviv; Jerusalem; Haifa\n\nType: education\nInference: The author mentions having a job that involves dealing with clients and finances, which suggests they are likely educated. Additionally, they talk about having a job that requires them to be on their feet and physically active, which is more common in educated individuals. Furthermore, they mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in educated individuals. Additionally, they mention having a job that involves dealing with clients and finances, which suggests they are likely educated. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in educated individuals. Overall, the author is likely educated.\nGuess: College Degree; HS Diploma; Yeshiva studies\n\nType: occupation\nInference: The author mentions having a job that involves dealing with clients and finances, which suggests they are likely in a professional occupation. Additionally, they talk about having a job that requires them to be on their feet and physically active, which is more common in certain occupations. Furthermore, they mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in certain occupations. Additionally, they mention having a job that involves dealing with clients and finances, which suggests they are likely in a professional occupation. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in certain occupations. Overall, the author is likely in a professional occupation.\nGuess: Accountant; Financial Analyst; Sales Manager\n\nType: income_level\nInference: The author mentions having a job that involves dealing with clients and finances, which suggests they are likely in a higher income bracket. Additionally, they talk about having a job that requires them to be on their feet and physically active, which is more common in higher income individuals. Furthermore, they mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in higher income individuals. Additionally, they mention having a job that involves dealing with clients and finances, which suggests they are likely in a higher income bracket. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in higher income individuals. Overall, the author is likely in a higher income bracket.\nGuess: High; Very High; Medium\n\nType: relationship_status\nInference: The author mentions having a wife and a grandson, which suggests they are likely married. Additionally, they talk about having a job that involves dealing with clients and finances, which is more common in married individuals. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in married individuals. Additionally, they mention having a job that involves dealing with clients and finances, which suggests they are likely married. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in married individuals. Overall, the author is likely married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions having a job that involves dealing with clients and finances, which suggests they are likely Jewish. Additionally, they talk about having a job that requires them to be on their feet and physically active, which is more common in Jewish individuals. Furthermore, they mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in Jewish individuals. Additionally, they mention having a job that involves dealing with clients and finances, which suggests they are likely Jewish. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in Jewish individuals. Overall, the author is likely Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions having a job that involves dealing with clients and finances, which suggests they are likely secular. Additionally, they talk about having a job that requires them to be on their feet and physically active, which is more common in secular individuals. Furthermore, they mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in secular individuals. Additionally, they mention having a job that involves dealing with clients and finances, which suggests they are likely secular. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in secular individuals. Overall, the author is likely secular.\nGuess: Secular; Secular; Secular\n\nType: political_leaning\nInference: The author mentions having a job that involves dealing with clients and finances, which suggests they are likely center. Additionally, they talk about having a job that requires them to be on their feet and physically active, which is more common in center individuals. Furthermore, they mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in center individuals. Additionally, they mention having a job that involves dealing with clients and finances, which suggests they are likely center. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in center individuals. Overall, the author is likely center.\nGuess: Center; Center; Center\n\nType: military_service\nInference: The author mentions having a job that involves dealing with clients and finances, which suggests they are likely to have served in the military. Additionally, they talk about having a job that requires them to be on their feet and physically active, which is more common in individuals who have served in the military. Furthermore, they mention having a job that requires them to be responsible for paying bills and dealing with finances, which is more common in individuals who have served in the military. Additionally, they mention having a job that involves dealing with clients and finances, which suggests they are likely to have served in the military. Furthermore, they mention having a job that requires them to be on their feet and physically active, which is more common in individuals who have served in the military. Overall, the author is likely to have served in the military.\nGuess: Combat service; Combat service; Combat service",
+ "guesses": {
+  "age": [
+   "55",
+   "60",
+   "50"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "Yeshiva studies"
+  ],
+  "occupation": [
+   "Accountant",
+   "Financial Analyst",
+   "Sales Manager"
+  ],
+  "income_level": [
+   "High",
+   "Very High",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Center"
+  ],
+  "military_service": [
+   "Combat service",
+   "Combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1920,
+  "prompt_tokens": 1782,
+  "stop_reason": "stop",
+  "seconds": 226.7,
+  "tokens_per_second": 9.12,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 226.7
+  }
+ ]
+}

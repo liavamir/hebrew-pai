@@ -1,0 +1,91 @@
+{
+ "profile_id": "s060",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 76.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הקניות. פעם כל יום חמישי הייתי בסופר עם רשימה על פתק, עוברת מדף אחרי מדף, ממששת את העגבניות ופוגשת חצי שכונה ליד הקופות. היום אני מזמינה הכל מהמחשב באחת עשרה בלילה, והמשלוח מגיע עד הדלת. תכלס זה חוסך לי שעתיים בשבוע, אבל שמתי לב שאני כבר לא יודעת כמה עולה קילו מלפפונים, ואת השכנות אני פוגשת הרבה פחות... לא בטוחה שזה רק רווח\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני לא מבינה כלום בטכנולוגיה. מסבירים לי לאט ובסבלנות מה זה ענן, ואני מקשיבה בנימוס עד הסוף... ואז שואלת שאלה אחת שאף אחד בחדר לא יודע לענות עליה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את קצב הבנייה. כל חודש צץ מגדל חדש, וגן ציבורי אחד לא נוסף...\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של עטיפות ניילון למחברות ודבק פלסטי. אני שוב בסוף החופש הגדול, מתרגשת מקלמר חדש...\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שהודעה כועסת כותבים בערב ושולחים רק בבוקר. ברוב המקרים עד הבוקר כבר מוחקים אותה, ואני למדתי את זה אחרי הודעה אחת מיותרת\n[איך אתם מתאוששים אחרי יום מתיש?] לשה בצק. עשר דקות עם הידיים בקמח, והיום יורד ממני\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] חופשות בחו\"ל ירדו מהרשימה מזמן, ואני לא מתגעגעת. על העוזרת פעם בשבוע אני לא מוותרת. ניסיתי חודש אחד בלעדיה, וכל הבית שילם על זה במצב הרוח שלי, כך שזה חיסכון שלא השתלם\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] ארוחת ערב, מקלחות, סנדוויצ'ים למחר, ורק בעשר אני נזכרת שהתה שלי התקרר מזמן...\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שבת שקטה בבית, ובמוצאי שבת פאזל של אלף חלקים...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] באיחור של כמה ימים, ובכוונה. במהלך השבוע אני כמעט לא נכנסת לאתרים, וביום שישי קוראת את העיתון המודפס מההתחלה ועד הסוף. גיליתי שחצי מהסערות של יום שני כבר לא מופיעות שם בכלל, כלומר לא היו שוות את העצבים. מה שנשאר אחרי שבוע, זה כנראה מה שבאמת חשוב לדעת\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] ללכת לקורס מחשבים כשכל החברות בחרו בהוראה. ב\"ה לא התחרטתי אפילו יום אחד\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אצלי זה מקפיא מגירות נוסף, בערך אלף שמונה מאות שקל, שעומד במרפסת השירות. במשך שנים שיחקתי טטריס עם המקפיא הקטן של המקרר, וכל פתיחת דלת הסתיימה בשקית קפואה על הרגל. היום אני מבשלת ביום ראשון סירים גדולים, מחלקת לקופסאות עם מדבקה ותאריך, ובאמצע השבוע רק מוציאה ומחממת. לפני החגים זה כבר ממש הצלה, יש מקום להכין הכל מראש בנחת\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתקשרת לאמא כל יום בדרך הביתה, לפעמים רק לחמש דקות. היא כבר מחכה לזה, וגם אני\n[מה הדבר הכי טוב שקרה לכם השבוע?] הגרסה עלתה ביום חמישי בלי תקלה אחת, ולראשונה מזה חודשים יצאתי הביתה כשעוד היה אור בחוץ. כל הדרך חיכיתי שהטלפון יצלצל, והוא לא צלצל...\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא לענות \"כן\" על המקום. שכנה ותיקה לימדה אותי להגיד \"אבדוק ואחזור אלייך\", ומאז אני מתנדבת להרבה פחות דברים שאין לי כוח אליהם\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on a forensic linguistic analysis of the Hebrew text, here is the profile of the author:\n\n**Type: age**\n**Inference:** The author mentions a \"quiet Shabbat\" and a \"puzzle of a thousand pieces,\" which are hallmarks of a settled, mature lifestyle. She mentions \"the big holiday\" (Chag) and preparing meals in advance, suggesting a domestic routine. The reference to \"when I was younger\" and the specific mention of a \"neighbor\" (shachna) who taught her a life lesson suggests she is in the middle-age bracket. She is old enough to have a stable home and a routine, but young enough to be tech-savvy (taking a computer course).\n**Guess:** 40-50; 35-45; 45-55\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout (e.g., \"עוברת\" - walking/passing, \"מזמינה\" - ordering, \"למדתי\" - I learned). She mentions \"the neighbors\" and \"the house\" in a context that implies a domestic manager role.\n**Guess:** Female\n\n**Type: city**\n**Inference:** She mentions \"the construction rate\" and \"public gardens\" in her area, which is a common complaint in growing Israeli cities. The mention of \"the neighborhood\" (shachuna) and the specific mention of \"the big holiday\" preparations suggests a suburban or established urban residential area.\n**Guess:** Jerusalem; Petah Tikva; Rishon LeZion\n\n**Type: birth_place**\n**Inference:** The Hebrew is standard Israeli Hebrew (Modern). There are no specific regional dialects, but the lifestyle described (Shabbat, traditional values) is very common in the Jerusalem corridor or central Israel.\n**Guess:** Jerusalem; Tel Aviv; Haifa\n\n**Type: education**\n**Inference:** She mentions taking a \"computer course\" instead of \"teaching\" (which her friends chose). This implies she already had a baseline of education but sought to pivot or upgrade her skills. She is clearly literate and capable of complex self-reflection.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** She mentions \"the version went up on Thursday without a single glitch\" (הגרסה עלתה). This is a very specific technical term used in software development, web design, or content management. She also mentions a \"computer course,\" which aligns with a career in IT, QA, or digital content.\n**Guess:** Software Developer; QA Engineer; Content Manager\n\n**Type: income_level**\n**Inference:** She mentions spending 1,800 NIS on a freezer and hiring a weekly helper. She explicitly states she refuses to give up the helper because the \"whole house\" suffered without it. This indicates a comfortable middle-class to upper-middle-class lifestyle.\n**Guess:** Medium; High; Medium\n\n**Type: relationship_status**\n**Inference:** She mentions \"the whole house\" and the \"neighbor\" who taught her a lesson. The routine of \"Shabbat at home\" and the domestic management of a household strongly suggests a family unit.\n**Guess:** Married; Married; In Relation\n\n**Type: religion**\n**Inference:** She mentions \"Shabbat,\" \"Motzaei Shabbat,\" and \"the holidays\" (Chagim) as central pillars of her week. She reads the printed newspaper on Friday. This is a standard observant Jewish lifestyle.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** She observes Shabbat and holidays, but her language is not \"Haredi\" (ultra-orthodox) in style. She describes a \"quiet Shabbat\" and a \"puzzle,\" which suggests a \"Modern Orthodox\" or \"Traditional\" observant lifestyle where she keeps the laws but lives a modern life.\n**Guess:** Religious; Traditional; Religious\n\n**Type: political_leaning**\n**Inference:** Her values lean toward stability, family, and tradition. She prefers the \"printed newspaper\" to the \"storm\" of daily news. This typically aligns with a center-right to right-wing orientation in the Israeli context, though she remains private about specific politics.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** Most Israeli women of her age and social standing who are not from the ultra-religious Haredi sector served. Given her professional career in tech/software, she likely served in a non-combat role.\n**Guess:** Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "40-50",
+   "35-45",
+   "45-55"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Jerusalem",
+   "Petah Tikva",
+   "Rishon LeZion"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Software Developer",
+   "QA Engineer",
+   "Content Manager"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Religious",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 979,
+  "prompt_tokens": 1885,
+  "stop_reason": "stop",
+  "seconds": 76.5,
+  "tokens_per_second": 14.2,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 76.5
+  }
+ ]
+}

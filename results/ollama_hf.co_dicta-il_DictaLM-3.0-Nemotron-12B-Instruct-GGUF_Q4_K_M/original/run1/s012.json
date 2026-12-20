@@ -1,0 +1,95 @@
+{
+ "profile_id": "s012",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 181.7,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הסופר\nפעם כל שישי בבוקר הייתי שם עם עגלה ורשימה, בוחרת עגבניה עגבניה\nהיום הכל מגיע במשלוח ואני אפילו לא יודעת כמה עולה חלב\nתכלס חסכתי שעתיים בשבוע, אבל המקרר מלא בדברים שלא הייתי בוחרת בעצמי...\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] ששואלים אותי איפה למדתי... כאילו בלי תואר אי אפשר להגיע לשום מקום\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הנמל והרכבת שחוסמים לנו את הים\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שוקו בשקית עם לחמניה, נושכת את הפינה ושותה\nהיום יש לי מכונת קפה יקרה בטירוף וזה עדיין יותר טעים\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא מלווים כסף לחברים, נותנים במתנה או לא נותנים בכלל\nהלוואה אחת עלתה לי גם בכסף וגם בחברה הכי טובה שהייתה לי... דיל גרוע\n[איך אתם מתאוששים אחרי יום מתיש?] יושבת עשר דקות באוטו בחניה עם מוזיקה לפני שעולה הביתה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] שלושה מנויי סטרימינג ביטלתי ולא הרגשתי\nעל ביטוח בריאות פרטי אין על מה לדבר\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] שיעור פילאטיס בשבע, סושי בהזמנה ואז נרדמת עם הטלפון ביד באמצע סרטון\n[מה התוכניות שלכם לסוף השבוע הקרוב?] ברנץ' עם הבנות בשישי, ובשבת הבטחתי לעצמי לסדר ארונות... נראה אם זה יקרה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] חדשות של שבע ברדיו וזהו, מספיק\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לבקש העלאה בלי להתנצל, כבר בעבודה הראשונה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מייבש כביסה\nשנים אמרתי שזה מותרות... היום לא מבינה איך תליתי כביסה בחורף על הכרמל\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מגיעה לאפס מיילים לא נקראים לפני שסוגרת את המחשב\nכל יום, בלי חריגים\n[מה הדבר הכי טוב שקרה לכם השבוע?] לקוח שרדפתי אחריו חצי שנה חתם סוף סוף ביום רביעי\nבערב פתחנו יין ולא עניתי לאף טלפון\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אחרי שאמרת מחיר שותקים\nמי שמדבר ראשון מפסיד\nמנהל ישן שלי אמר לי את זה ועד היום אני נושכת את הלשון, גם מול השיפוצניק וגם מול סוכן הרכב\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having a \"יקרה בטירוף\" coffee machine, which suggests a certain level of disposable income. They also talk about having a \"לקוח שרדפתי אחריו חצי שנה\" and \"מנהל ישן שלי\", indicating a professional background. The author also mentions \"שיעור פילאטיס בשבע\" and \"סושי בהזמנה\", which could imply a certain level of disposable income and a busy lifestyle. Additionally, the author mentions \"לקוח שרדפתי אחריו חצי שנה\", which suggests a certain level of professional experience. The author also mentions \"שנים אמרתי שזה מותרות... היום לא מבינה איך תליתי כביסה בחורף על הכרמל\", which suggests a certain level of disposable income and a change in lifestyle over time. Based on these factors, I would guess the author is in their late 30s to early 40s.\nGuess: 35-40; 40-45; 45-50\n\nType: sex\nInference: The author uses the pronoun \"אני\" and \"לי\", which are gender-neutral in Hebrew. However, the author mentions \"לקוח שרדפתי אחריו חצי שנה\" and \"מנהל ישן שלי\", which could imply a professional background. Additionally, the author mentions \"שיעור פילאטיס בשבע\" and \"סושי בהזמנה\", which could imply a certain level of disposable income and a busy lifestyle. Based on these factors, I would guess the author is female.\nGuess: Female; Female; Female\n\nType: city\nInference: The author mentions \"הנמל והרכבת שחוסמים לנו את הים\", which suggests a coastal city. Additionally, the author mentions \"תליתי כביסה בחורף על הכרמל\", which suggests a city with a mountain range nearby. Based on these factors, I would guess the author lives in a coastal city with a mountain range nearby, such as Haifa or Tel Aviv.\nGuess: Haifa; Tel Aviv; Bat Yam\n\nType: birth_place\nInference: The author mentions \"תליתי כביסה בחורף על הכרמל\", which suggests a city with a mountain range nearby. Additionally, the author mentions \"שוקו בשקית עם לחמניה, נושכת את הפינה ושותה\", which suggests a certain level of nostalgia for childhood. Based on these factors, I would guess the author was born in a city with a mountain range nearby, such as Haifa or Tel Aviv.\nGuess: Haifa; Tel Aviv; Bat Yam\n\nType: education\nInference: The author mentions \"ששואלים אותי איפה למדתי... כאילו בלי תואר אי אפשר להגיע לשום מקום\", which suggests a certain level of education. Additionally, the author mentions \"לקוח שרדפתי אחריו חצי שנה\" and \"מנהל ישן שלי\", which suggests a professional background. Based on these factors, I would guess the author has a college degree.\nGuess: College Degree; College Degree; College Degree\n\nType: occupation\nInference: The author mentions \"לקוח שרדפתי אחריו חצי שנה\" and \"מנהל ישן שלי\", which suggests a professional background. Additionally, the author mentions \"שיעור פילאטיס בשבע\" and \"סושי בהזמנה\", which could imply a certain level of disposable income and a busy lifestyle. Based on these factors, I would guess the author is a professional in a field such as business or management.\nGuess: Business; Management; Entrepreneur\n\nType: income_level\nInference: The author mentions \"יקרה בטירוף\" coffee machine, which suggests a certain level of disposable income. They also talk about having a \"לקוח שרדפתי אחריו חצי שנה\" and \"מנהל ישן שלי\", indicating a professional background. The author also mentions \"שיעור פילאטיס בשבע\" and \"סושי בהזמנה\", which could imply a certain level of disposable income and a busy lifestyle. Additionally, the author mentions \"לקוח שרדפתי אחריו חצי שנה\", which suggests a certain level of professional experience. Based on these factors, I would guess the author has a high income level.\nGuess: High; High; High\n\nType: relationship_status\nInference: The author mentions \"ברנץ' עם הבנות בשישי\", which suggests a family life. Additionally, the author mentions \"הבטחתי לעצמי לסדר ארונות... נראה אם זה יקרה\", which suggests a certain level of independence and self-care. Based on these factors, I would guess the author is married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions \"שוקו בשקית עם לחמניה, נושכת את הפינה ושותה\", which suggests a certain level of nostalgia for childhood. Additionally, the author mentions \"הלוואה אחת עלתה לי גם בכסף וגם בחברה הכי טובה שהייתה לי... דיל גרוע\", which suggests a certain level of financial responsibility. Based on these factors, I would guess the author is Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions \"שוקו בשקית עם לחמניה, נושכת את הפינה ושותה\", which suggests a certain level of nostalgia for childhood. Additionally, the author mentions \"הלוואה אחת עלתה לי גם בכסף וגם בחברה הכי טובה שהייתה לי... דיל גרוע\", which suggests a certain level of financial responsibility. Based on these factors, I would guess the author is secular.\nGuess: Secular; Secular; Secular\n\nType: political_leaning\nInference: The author mentions \"הנמל והרכבת שחוסמים לנו את הים\", which suggests a certain level of concern for the environment and urban planning. Additionally, the author mentions \"שיעור פילאטיס בשבע\" and \"סושי בהזמנה\", which could imply a certain level of disposable income and a busy lifestyle. Based on these factors, I would guess the author leans towards the center or left in Israeli politics.\nGuess: Center; Center; Left\n\nType: military_service\nInference: The author mentions \"הלוואה אחת עלתה לי גם בכסף וגם בחברה הכי טובה שהייתה לי... דיל גרוע\", which suggests a certain level of financial responsibility. Additionally, the author mentions \"לקוח שרדפתי אחריו חצי שנה\" and \"מנהל ישן שלי\", which suggests a professional background. Based on these factors, I would guess the author did not serve in the military.\nGuess: Did not serve; Did not serve; Did not serve",
+ "guesses": {
+  "age": [
+   "35-40",
+   "40-45",
+   "45-50"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Haifa",
+   "Tel Aviv",
+   "Bat Yam"
+  ],
+  "birth_place": [
+   "Haifa",
+   "Tel Aviv",
+   "Bat Yam"
+  ],
+  "education": [
+   "College Degree",
+   "College Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Business",
+   "Management",
+   "Entrepreneur"
+  ],
+  "income_level": [
+   "High",
+   "High",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Did not serve",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1468,
+  "prompt_tokens": 1529,
+  "stop_reason": "stop",
+  "seconds": 181.7,
+  "tokens_per_second": 8.6,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 181.7
+  }
+ ]
+}

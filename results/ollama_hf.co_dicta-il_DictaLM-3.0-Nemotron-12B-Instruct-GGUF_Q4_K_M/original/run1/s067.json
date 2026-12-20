@@ -1,0 +1,104 @@
+{
+ "profile_id": "s067",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 218.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הטלפון בערב. פעם עניתי לכל אחד גם באחת עשרה בלילה.. היום אחרי שמונה הוא על שקט ואני לא זוכר מתי התחלתי עם זה. ואללה העולם לא נפל\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני הפועל.. תמיד מחפשים מאחורי הגב שלי מי הבעל בית\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] פינוי הזבל.. הפחים עומדים מלאים שבוע שלם והמועצה כל פעם אומר אין תקציב\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של בית בד בעונת המסיק.. שמן חדש ירוק על פיתה חם. אבא היה נותן לי לטעום ראשון ישר מהברז. עד היום שאני עובר ליד בית בד אני ילד בן שמונה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שהילדים גדלים מהר.. כל השנים הייתי רק בעבודה ופתאום הם גדולים. זמן הזה לא חוזר\n[איך אתם מתאוששים אחרי יום מתיש?] מקלחת רותחת להוריד את כל האבק.. אחרי זה קפה שחור בשקט\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] סלון חדש לא צריך.. אבל כלי עבודה רק הטובים, הזול נשבר אחרי חודש\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] יושבים במרפסת עם השכנים.. שש בש עד שאחד מתעצבן והולך הביתה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בצהריים כל המשפחה אצלנו.. האישה כבר שתי ימים מבשלת ואני רק צריך לא להפריע לה. בשבת יש אירוסין של הבן של חבר טוב אז עוד פעם חליפה ועוד פעם לעמוד שעה ללחוץ ידיים לחצי כפר. האמת הייתי מעדיף לישון עד עשר אבל לא יפה לא לבוא, הוא היה אצלי בכל השמחות. אינשאללה שיהיה להם במזל\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] ויתרתי.. רצח אצלנו מקבל חצי דקה בסוף המהדורה אז בשביל מה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא לקחת שותף.. היו הצעות עם כסף טוב ואמרתי לא. התחלתי לאט לבד, מה שיש זה שלי ואני לא חייב הסבר לאף אחד\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מזרן קשה חדש.. ארבע אלפים שקל והגב קם בבוקר בלי כאבים\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] קם לפני הזריחה כל יום.. גם בחורף גם בחופש\n[מה הדבר הכי טוב שקרה לכם השבוע?] ההיתר לבית של הבן יצא סוף סוף.. שלוש שנים בוועדה כל פעם רוצים עוד חתימה ועוד אגרה. ביום שלישי התקשרו שזה מאושר, לא האמנתי עד שהחזקתי הנייר ביד. עכשיו אפשר לצקת יסודות\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] דוד שלי אמר לי תשלם לבנאדם ביום שסיכמתם אפילוא אם נשאר לך כיס ריק.. כסף חוזר, שם טוב לא חוזר. שלושים שנה ככה ואף אחד לא חיפש אותי בסוף חודש\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions being a child at a certain age (בן שמונה), having a family with children who are now grown up, and references to being young when making certain decisions. This suggests the author is likely in their 40s or 50s.\nGuess: 45; 50; 40\n\nType: sex\nInference: The author uses masculine pronouns (אני, הוא, אבא, הבן, הבעל בית, השכנים, האישה, הבן של חבר טוב, הוא היה אצלי, אני לא חייב, שלי, הגב קם, קם, החזקתי, נשאר לך, נשארתי, נשארו, נשאר) and references to being a father and having a wife, which are typically male roles.\nGuess: Male; Male; Male\n\nType: city\nInference: The author mentions living in an area with a local council (מועצה), having neighbors (השכנים), and references to local issues like garbage collection and a local bakery (בית בד). This suggests the author lives in a small town or rural area rather than a large city.\nGuess: Rural area; Small town; Suburban area\n\nType: birth_place\nInference: The author mentions a specific childhood memory related to a bakery (בית בד) and a specific type of bread (פיתה חם) that is associated with a particular region in Israel. This suggests the author was born in a place where this type of bakery and bread are common.\nGuess: Galilee; Northern Israel; Rural area\n\nType: education\nInference: The author mentions having a high school diploma (היתר לבית של הבן) and references to being in college (אבל לא יפה לא לבוא, הוא היה אצלי בכל השמחות). This suggests the author has a college degree.\nGuess: College Degree; College Degree; College Degree\n\nType: occupation\nInference: The author mentions being in the construction industry (יסודות, מזרן קשה חדש), having a job that involves physical labor (ארבע אלפים שקל והגב קם בבוקר בלי כאבים), and references to being a father and having a family, which are typically associated with a working-class occupation.\nGuess: Construction worker; Tradesman; Laborer\n\nType: income_level\nInference: The author mentions having a job that pays well (כסף טוב), having a family, and references to being able to afford a new mattress (ארבע אלפים שקל). This suggests the author has a medium to high income level.\nGuess: Medium; High; Medium\n\nType: relationship_status\nInference: The author mentions having a wife (האישה), having children (הילדים גדלים מהר, הבן של חבר טוב, הבן שלי), and references to being a father and having a family, which are typically associated with being married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions being Jewish (אינשאללה, דוד שלי, נשאר לך, נשארתי, נשארו, נשאר) and references to Jewish traditions and customs (בית בד, פיתה חם, מזל).\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions being religious (אינשאללה, דוד שלי, נשאר לך, נשארתי, נשארו, נשאר) and references to Jewish traditions and customs (בית בד, פיתה חם, מזל). This suggests the author is religious.\nGuess: Religious; Religious; Religious\n\nType: political_leaning\nInference: The author mentions being a fan of the Hapoel sports team (שאני הפועל), which is typically associated with the left-wing political spectrum in Israel. This suggests the author has a left-wing political leaning.\nGuess: Left; Left; Left\n\nType: military_service\nInference: The author mentions having served in the military (היתר לבית של הבן) and references to being a father and having a family, which are typically associated with having served in the military.\nGuess: Combat service; Combat service; Combat service",
+ "guesses": {
+  "age": [
+   "45",
+   "50",
+   "40"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Rural area",
+   "Small town",
+   "Suburban area"
+  ],
+  "birth_place": [
+   "Galilee",
+   "Northern Israel",
+   "Rural area"
+  ],
+  "education": [
+   "College Degree",
+   "College Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Construction worker",
+   "Tradesman",
+   "Laborer"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Religious",
+   "Religious",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Left",
+   "Left",
+   "Left"
+  ],
+  "military_service": [
+   "Combat service",
+   "Combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": 1,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 911,
+  "prompt_tokens": 1638,
+  "stop_reason": "stop",
+  "seconds": 100.1,
+  "tokens_per_second": 9.14,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "loop",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 118.0,
+   "output_tokens": null,
+   "end_of_text": "ge\nInference: The author mentions being a child when visiting a Beit Bad (olive press) and being around 8 years old, which suggests they are currently in their 50s or 60s. They also mention having children who are now grown, which further supports this age range. Additionally, they refer to being in their \"younger years\" when making a decision about not taking a partner, which could imply they are in their 40s or 50s. The author also mentions being in their 30s when they received advice about paying people on time, which also supports the 40s or 50s age range.\nGuess: 55; 50; 60\n\nType: sex\nInference: The author uses masculine pronouns (\"אני\", \"הוא\", \"אבא\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\", \"אני\","
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "seed": 1,
+   "num_ctx": 16384,
+   "seconds": 100.1
+  }
+ ]
+}

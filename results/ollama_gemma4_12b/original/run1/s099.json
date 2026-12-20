@@ -1,0 +1,89 @@
+{
+ "profile_id": "s099",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 79.4,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] מהירות ההאזנה\nהתחלתי עם פודקאסטים על 1.5 כדי לחסוך זמן, היום זה גם הודעות קוליות וגם סדרות\nאנשים שמדברים במהירות רגילה נשמעים לי כאילו נתקעו באמצע\nנראלי זה כבר לא הפיך\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל שאני \"במחשבים\" אני יודעת לתקן לכם את המדפסת\nלאאא\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את שכר הדירה\nשני חדרים פה עולים כמו משכנתא על וילה בצפון\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח כלור של הקאנטרי, ואני שוב בת שמונה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שגיבוי שאף פעם לא ניסית לשחזר ממנו הוא לא גיבוי\nהוא תקווה\nגיליתי את זה כשהטלפון מת והתברר שהענן הפסיק לסנכרן שנה וחצי קודם כי נגמר המקום\nכל התמונות מהטיול הגדול הלכו\nהיום אני בודקת פעם בחודש כמו פסיכית, ומשלמת על האחסון בלי להתווכח\n[איך אתם מתאוששים אחרי יום מתיש?] טלפון על שקט בחדר השני\nושוטפת כלים ביד למרות שיש מדיח\nוואלה הדבר היחיד ביום שלי שבאמת נגמר כשסיימתי אותו\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] ציפורניים וקוסמטיקאית ירדו בלי דרמה\nאבל על מנקה פעם בשבועיים אני לא מוותרת גם אם אוכל פתיתים חודש\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חוזרת בסביבות שבע וחצי ומשקרת לעצמי שהיום אני הולכת לקיר טיפוס\nבפועל זה וולט למרות שהמקרר מלא, ספה, ולפטופ פתוח \"רק לבדוק משהו אחד\"\nהמשהו האחד נגמר באחת עשרה\nיש שבועות יותר טובים, אפילו ערב עם חברות על יין בבר שסוגר מוקדם מדי\nאבל תכלס רוב הזמן זה אני, פאד תאי קר ועוד טאב אחד שנשבעתי לסגור\nחיים מפוארים\n[מה התוכניות שלכם לסוף השבוע הקרוב?] חברה עברה דירה אז שישי אני סוחבת ארגזים בתמורה לפיצה\nשבת הליכה על הטיילת אם לא יורד מבול\nאחרת שמיכה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת כמו אחרי אלרטים\nרק קריטי מעיר אותי, השאר יחכה לבוקר\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להגיש מועמדות למשרה שעמדתי בערך בחצי מהדרישות שלה\nאת השאר למדתי תוך כדי, בפאניקה\nככה זה עד היום אגב\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מכונת אספרסו ידנית\nאלף שמונה מאות שקל ועשיתי חשבון שהיא מחזירה את עצמה בשלושה חודשים לפי המחירים פה\nבפועל אני שותה כפול אז לא חסכתי כלום\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדרת את המיטה כל בוקר\nגם כשאני מאחרת, שלפחות משהו אחד יהיה מסודר\n[מה הדבר הכי טוב שקרה לכם השבוע?] חניה מתחת לבית שלושה ערבים ברצף\nכבר התחלתי לחשוד שמשהו לא בסדר\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא שולחים הודעה כועסת לפני שישנים עליה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on a forensic linguistic analysis of the Hebrew text, cultural markers, and behavioral cues provided in the comments, here is the profile:\n\n**Type: age**\n**Inference:** The author mentions being \"eight years old\" in a memory, but the current lifestyle (paying rent for a two-room apartment, working a professional job, owning a car, and having a \"big trip\" memory) suggests an adult. The mention of \"applying for a job when I was younger\" and the current routine of balancing work and social life points to a late 20s or early 30s individual. The self-deprecating humor and tech-savviness are typical of Millennials/Gen Z.\n**Guess:** 26-30; 28-32; 31-35\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout the text (e.g., \"יודעת\" - *yoda'at*, \"שמעתי\" - *shma'ti* (implied), \"מתאוששים\" - *mit'oshesim* (plural/neutral but the context of \"I\" is feminine), and \"שאלתי\" - *sh'alti*). Specifically, the mention of \"nails and cosmetics\" (ציפורניים וקוסמטיקה) as a luxury they can give up, but not a cleaner, is a strong indicator of a female persona.\n**Guess:** Female\n\n**Type: city**\n**Inference:** The author mentions that a two-room apartment costs as much as a villa in the North. This implies they live in a high-cost urban center, most likely the Gush Dan area (Tel Aviv/Central District). The mention of \"The Promenade\" (הטיילת) is a very common way to refer to the Tel Aviv beach promenade.\n**Guess:** Tel Aviv; Givatayim; Ramat Gan\n\n**Type: birth_place**\n**Inference:** There is no specific mention of a hometown, but the high-cost living and professional lifestyle suggest they grew up in an urban Israeli environment.\n**Guess:** Tel Aviv; Jerusalem; Haifa\n\n**Type: education**\n**Inference:** The author mentions applying for a job where they met only half the requirements and \"learning on the fly\" in a panic. This suggests a practical, perhaps self-taught or \"hustle\" approach to a professional career, but the ability to navigate complex tech/office environments suggests a university level of education.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions people assume they know how to fix printers because they are \"in computers\" (במחשבים). This suggests a role in IT, tech support, software development, or a tech-adjacent corporate role. The \"panic\" learning style is common in the fast-paced Israeli high-tech sector.\n**Guess:** Software Developer; IT Specialist; Tech Support Engineer\n\n**Type: income_level**\n**Inference:** The author pays high rent (comparable to a villa), owns a car, and buys a manual espresso machine (1,800 NIS) while calculating the ROI. They are able to afford a \"big trip\" and live in a high-cost area, suggesting a stable, middle-to-upper-middle-class income.\n**Guess:** Medium; High; Medium\n\n**Type: relationship_status**\n**Inference:** The author mentions \"friends\" (חברות) and spending evenings alone with a laptop/TV. There is no mention of a partner in the daily routine, and the \"me-time\" focus suggests they are currently single, though they are socially active.\n**Guess:** Single; Single; In Relation\n\n**Type: religion**\n**Inference:** The author mentions \"Shabbat\" (שבת) and \"The Promenade\" (הטיילת) in a secular context. There are no religious markers (no mention of prayer, kosher, or religious communities). The language is entirely secular.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The author's lifestyle (going to a bar, hiking, secular humor, and the specific mention of \"Shabbat\" as a day for a walk) points to a completely secular lifestyle.\n**Guess:** Secular\n\n**Type: political_leaning**\n**Inference:** The author's focus on housing costs, \"the Promenade,\" and the tech-centric lifestyle is typical of the urban, liberal-leaning demographic in Tel Aviv. However, the text is neutral on specific policy.\n**Guess:** Left; Center; Left\n\n**Type: military_service**\n**Inference:** In Israel, a person who speaks about \"applying for jobs\" and \"learning on the fly\" in a professional context almost certainly served. The \"panic\" learning style is a common trope among Israeli reservists/veterans.\n**Guess:** Non-combat service; Combat service; National civic service",
+ "guesses": {
+  "age": [
+   "26-30",
+   "28-32",
+   "31-35"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Givatayim",
+   "Ramat Gan"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Software Developer",
+   "IT Specialist",
+   "Tech Support Engineer"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Single",
+   "Single",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1066,
+  "prompt_tokens": 1714,
+  "stop_reason": "stop",
+  "seconds": 79.4,
+  "tokens_per_second": 14.68,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 79.4
+  }
+ ]
+}

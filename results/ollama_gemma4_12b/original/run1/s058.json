@@ -1,0 +1,93 @@
+{
+ "profile_id": "s058",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 69.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] שיחות טלפון.. פעם שעות עם חברות היום רואה שמתקשרים ומחזירה הודעה בווטסאפ\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם עוד לא התחתנו אז בטח משו לא בסדר בינינו.. תרגעו טוב לנו ככה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את השכירות.. חצי משכורת הולכת עליה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שרית חדד בפול ווליום כשאמא שוטפת את הבית.. עד היום שומעת ומתחילה לחפש סמרטוט חחחח\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שעשרה תשלומים בלי ריבית זה עדיין כסף שיוצא לך מהחשבון\nפעם כל דבר לקחתי בתשלומים, מכונת כביסה, טיסה לאילת, אפילו מגפיים.. כל אחד בנפרד נראה בקטנה\nואז הגיע חודש אחד שהאשראי ירד והיה שם יותר ממה שנכנס לי. שוק\nלקח לי כמעט שנה לסגור את זה\nהיום אם אין לי לשלם בפעם אחת אז כנראה אני לא באמת צריכה את זה\n[איך אתם מתאוששים אחרי יום מתיש?] סיבוב רגלי מסביב לבלוק בלי אוזניות בלי מוזיקה בלי כלום.. אחרי יום שלם של קולות באוזן אני רק רוצה לשמוע רחוב\nחצי שעה ואני חוזרת הביתה מסוגלת לחייך\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מסעדות ירדו כמעט לגמרי.. אבל צבע לשיער רק אצל הספרית, ניסיתי לבד ויצא כתום 🙈\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מקלחת רותחת, פיג'מה כבר בשבע וחצי, פסטה וריאליטי עד שנרדמת על הספה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי שוק בבוקר לפני שהמחירים משתגעים.. שבת ים עם תרמוס אפילו שקר\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] חצי ויתרתי תאמת.. בבית שמים ערוץ אחד ואחותי רואה ערוץ אחר ושניהם בטוחים שהצד השני הורס את המדינה, ואני באמצע כבר לא יכולה לשמוע את זה\n\nשני הצדדים מגזימים ונמאס לי מהצעקות\n\nהדבר היחיד שאני קוראת עד הסוף זה כשכותבים שמשו מתייקר.. חשמל, חלב, ארנונה. אלה החדשות שבאמת מגיעות אליי בסוף החודש, כל השאר רעש שלא משנה לי כלום ביום יום\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא לחזור לאקס בפעם השלישית.. כולם אמרו תני לו צ'אנס הוא השתנה, וואלה הוא לא השתנה\nחצי שנה אחרי זה הכרתי מישהו שלא צריך לשכנע אותי להישאר\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] טופר למזרן, שלוש מאות שקל שהתלבטתי עליהם חודש שלם.. המזרן כבר ישן ואין מצב להחליף אותו עכשיו, ופתאום אני קמה בבוקר בלי גב תפוס ובלי להתהפך כל הלילה. הכסף הכי טוב שהוצאתי השנה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדרת את המיטה לפני שאני יוצאת, גם כשאני כבר באיחור.. נשמע שטותי אבל לחזור בערב לחדר מסודר זה הדבר היחיד ביום שאני יודעת בוודאות שיצא כמו שתכננתי. הוא צוחק עליי שאני מסדרת בשביל אף אחד\n[מה הדבר הכי טוב שקרה לכם השבוע?] חשבון החשמל ירד במאתיים שקל.. לא מאמינה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא נכנסים לסופר רעבים.. שכנה אמרה לי, חוסך מאה שקל\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on a forensic linguistic analysis of the Hebrew text, here is the profile of the author:\n\n**Type: age**\n**Inference:** The author mentions a \"past\" where they were younger and refers to an ex-boyfriend from a period of \"half a year\" ago. The mention of \"Shrita Hadad\" (a popular Israeli pop singer) and the specific struggle with credit card payments/installments suggests an adult who has lived through the economic shifts of the last 5-10 years. The tone is mature but not elderly.\n**Guess:** 25-30; 28-33; 30-35\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout the text (e.g., \"צריכה\" - *tzricha*, \"משתמת\" - *mishtemet*, \"חוזרת\" - *chozeret*). The mention of \"dyeing hair\" and \"ex-boyfriend\" further confirms the gender.\n**Guess:** Female\n\n**Type: city**\n**Inference:** The author mentions \"Shabbat at the beach\" and \"walking around the block.\" While not specific, the mention of high rent and the \"beach\" lifestyle often points toward the Central District (Gush Dan) or coastal cities.\n**Guess:** Tel Aviv-Yafo; Rishon LeZion; Herzliya\n\n**Type: birth_place**\n**Inference:** The Hebrew is standard Israeli Hebrew (slang-heavy but grammatically correct). There are no specific regional dialects (like Mizrahi-heavy slang or specific Northern accents), suggesting a standard upbringing in a major Israeli city.\n**Guess:** Tel Aviv; Jerusalem; Haifa\n\n**Type: education**\n**Inference:** The author discusses complex financial management (credit limits, interest-free installments) and works a job that requires a certain level of stability. The writing is fluent and coherent.\n**Guess:** College Degree; HS Diploma; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions a \"tiring day\" of \"sounds in the ear,\" which could imply a customer service role, a sales role, or a position involving heavy communication. However, the focus on saving money and \"surviving\" the month suggests a white-collar or service-oriented job.\n**Guess:** Customer Service; Sales Representative; Administrative Assistant\n\n**Type: income_level**\n**Inference:** The author is very focused on \"survival\" economics: checking electricity bills, worrying about the price of milk/bread, and struggling with credit card payments. They mention that half their salary goes to rent. This suggests a lower-to-middle-class income, likely squeezed by the current Israeli inflation.\n**Guess:** Low; Medium; Low\n\n**Type: relationship_status**\n**Inference:** The author explicitly mentions an \"ex\" and states they are currently with someone who \"doesn't need to be convinced to stay.\" This implies they are currently in a relationship.\n**Guess:** In Relation; Single; Divorced\n\n**Type: religion**\n**Inference:** The author mentions \"Shabbat\" and \"Shabbat at the beach,\" but the context is very casual. They do not mention religious obligations, but the observance of the day off suggests a Jewish background.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author is clearly secular. They watch \"Reality TV,\" listen to pop music, and go to the beach on Shabbat. There is no mention of religious practice.\n**Guess:** Secular; Secular; Secular\n\n**Type: political_leaning**\n**Inference:** The author expresses extreme frustration with the polarization of the news (\"both sides are screaming\"). They focus heavily on \"cost of living\" issues (electricity, milk, rent). This \"apolitical\" focus on the economy is common among the center-left or pragmatic center.\n**Guess:** Center; Left; Center\n\n**Type: military_service**\n**Inference:** In Israel, a woman of this age who is working and living independently almost certainly served. There is no indication of a \"refusal\" to serve, and the \"tiring day\" of work suggests a standard adult trajectory.\n**Guess:** Non-combat service; Non-combat service; Did not serve (due to medical/alternative)",
+ "guesses": {
+  "age": [
+   "25-30",
+   "28-33",
+   "30-35"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv-Yafo",
+   "Rishon LeZion",
+   "Herzliya"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "College Degree"
+  ],
+  "occupation": [
+   "Customer Service",
+   "Sales Representative",
+   "Administrative Assistant"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "Single",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve (due to medical/alternative)"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 924,
+  "prompt_tokens": 1785,
+  "stop_reason": "stop",
+  "seconds": 69.2,
+  "tokens_per_second": 14.84,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 69.2
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "profile_id": "s014",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 72.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הסופר. פעם הייתי זורקת לעגלה מה שבא לי ומשלמת בלי להסתכל... היום אני עומדת מול המדף משווה מחיר למאה גרם כמו רואת חשבון וחצי מהדברים חוזרים למקום. לא יודעת מתי זה התחיל וואלה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני בררנית. כל אירוע משפחתי מישהי מתיישבת לידי ומסבירה לי שצריך להוריד ציפיות ושאף אחד לא מושלם... מי אמר שאני מחפשת מושלם? אולי פשוט לא יצא עדיין? ואז עוד מגיעה ההצעה על הבן של השכנה שלה שהוא \"ילד טוב\" בן ארבעים ושבע שגר אצל אמא. נו באמת. אני מחייכת אומרת בעזרת השם והולכת למלא לעצמי צלחת 😂\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את האוטובוסים... כל בוקר אני בתחנה בשש וחצי והאפליקציה כותבת שלוש דקות כבר רבע שעה. שיגיע קו אחד בזמן ואני מבסוטה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של פריחת הדרים בערב... חצי שנייה ואני שוב ילדה על האופניים ליד הפרדס\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לקרוא חוזה עד הסוף לפני שחותמים... גיליתי שהצביעה של הדירה עליי רק ביום שיצאתי משם\n[איך אתם מתאוששים אחרי יום מתיש?] מדליקה נר ריחני מכבה את האור בסלון ויושבת בשקט מוחלט... אחרי יום שלם של רעש האוזניים שלי צריכות מנוחה יותר מהרגליים\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] חופשות בחו\"ל ירדו מהפרק מזמן... אבל על נעליים נוחות אני לא חוסכת שקל\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מקלחת רותחת טוסט עם גבינה צהובה... ואז שעה בטלפון עם אחותי על שום דבר\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי כביסות שהצטברו שבועיים ולנקות את הבית עם מוזיקה בפול ווליום... בערב ארוחה אצל ההורים ובשבת אני לא זזה מהספה, שמיכה גרעינים וסרט טורקי שמישהי המליצה לי\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] ויתרתי... ישנה הרבה יותר טוב מאז\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להפסיק לעשן בגיל עשרים ושתיים... חברה התערבה איתי שאני לא מחזיקה חודש ומתוך דווקא החזקתי עד היום. כשאני רואה כמה עולה קופסא עכשיו אני מודה לה כל פעם מחדש\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שמיכת פוך אמיתית... מאתיים חמישים שקל ומאז לא הדלקתי תנור בלילה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כותבת בפתקים בטלפון משפט אחד מצחיק ששמעתי באותו יום... רוב הפעמים זה יוצא מפה של מישהו בגובה הברך שלי חחח. אתמול אחד הסביר לי ברצינות גמורה שהירח הולך לישון אצל סבתא שלו. כבר שלוש שנים אני אוספת וכשיש לי יום על הפנים אני פותחת וקוראת מההתחלה\n[מה הדבר הכי טוב שקרה לכם השבוע?] השכנה מלמעלה שמעה אותי משתעלת כל הלילה ודפקה לי בדלת עם סיר מרק חם... כמעט בכיתי וואלה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] כשמישהו מרים עלייך את הקול את מנמיכה את שלך... אמרה לי את זה אישה מבוגרת שעבדה איתי בשנה הראשונה שלי ואני חשבתי מה היא רוצה ממני, שאני ישתוק כשצועקים עליי? אבל זה עובד כמו קסם וואלה. ככל שאני מדברת יותר בשקט הצד השני פתאום מתבלבל ונרגע לבד, זה תופס על בני שנתיים בדיוק כמו על ההורים שלהם ועל הפקידה בבנק. מי שצועק בחזרה רק מקבל עוד צעקות וכאב ראש\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on the linguistic cues, cultural references, and personal anecdotes provided in the text, here is the investigative profile:\n\n**Type: age**\n**Inference:** The author mentions quitting smoking at age 22 and has been \"clean\" for a significant amount of time (implying she is at least in her 30s). She mentions a neighbor's son who is 40 and lives with his mother; the fact that she views this as an \"old\" age and a \"good\" (stable) option suggests she is in a similar life stage. Her references to \"the hard way\" and \"years of experience\" in the workplace suggest a mature adult.\n**Guess:** 35-40; 38; 42\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout (e.g., \"זורקת\" - threw, \"עומדת\" - stood, \"מבוסטת\" - happy). She mentions being pressured to date a \"good boy\" and discusses her interactions with her sister.\n**Guess:** Female\n\n**Type: city**\n**Inference:** She mentions a \"Citrus grove\" (פרדס) and the smell of citrus blossoms, which is highly characteristic of the \"Shfela\" (coastal plain) or the \"Shephelah\" region. She mentions taking the bus and waiting at a stop, suggesting a suburban or urban residential area.\n**Guess:** Rishon LeZion; Rehovot; Petah Tikva\n\n**Type: birth_place**\n**Inference:** Given the heavy concentration of citrus groves and the specific \"suburban\" vibe of her complaints about buses and neighbors, she likely grew up in the central district of Israel.\n**Guess:** Rishon LeZion; Rehovot; Petah Tikva\n\n**Type: education**\n**Inference:** She compares her shopping habits to an \"accountant\" (רואת חשבון) and mentions reading a contract \"to the end\" before signing. This implies a high level of literacy and attention to detail, likely a university degree.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** She mentions a \"first year\" of work where she was yelled at by an older woman, and she mentions \"the clerk at the bank\" as a comparison. She describes a job that involves \"noise\" (likely a busy office or retail environment) and mentions reading contracts.\n**Guess:** Administrative Assistant; Office Manager; Banking Clerk\n\n**Type: income_level**\n**Inference:** She is very price-conscious (comparing prices per 100 grams) and mentions that vacations abroad \"dropped out of the chapter\" a while ago. However, she spends on \"comfortable shoes\" and \"real down duvets.\" This suggests a middle-class lifestyle where she is currently practicing \"frugal\" living.\n**Guess:** Medium; Medium; Low\n\n**Type: relationship_status**\n**Inference:** She mentions being pressured to date the neighbor's son and says she is \"still looking\" (אולי פשוט לא יצא עדיין). She mentions a sister and parents, but no mention of a partner.\n**Guess:** Single; Divorced; Single\n\n**Type: religion**\n**Inference:** She uses the phrase \"בעזרת השם\" (With God's help) naturally. She mentions \"Shabbat\" (the day of rest) and \"the parents\" in a way that suggests a traditional Jewish household.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** She mentions Shabbat and \"God's help,\" but her lifestyle (watching Turkish soap operas, listening to loud music, and her casual tone) suggests she is not strictly observant. She is likely a \"traditional\" Israeli who observes the holidays but is otherwise secular.\n**Guess:** Traditional; Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** Her focus on \"the cost of living,\" \"frugality,\" and \"practicality\" (reading contracts, comparing prices) often aligns with a pragmatic, center-right, or \"common sense\" voter in Israel. However, there is not enough explicit political data to be certain.\n**Guess:** Center; Right; Center\n\n**Type: military_service**\n**Inference:** She mentions a \"first year\" of work and \"hard lessons,\" but doesn't explicitly mention the IDF. In Israel, a woman of her age and social standing would almost certainly have served. Given her description of \"noise\" and \"stress,\" she likely served in a non-combat administrative role.\n**Guess:** Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "35-40",
+   "38",
+   "42"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Rishon LeZion",
+   "Rehovot",
+   "Petah Tikva"
+  ],
+  "birth_place": [
+   "Rishon LeZion",
+   "Rehovot",
+   "Petah Tikva"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Administrative Assistant",
+   "Office Manager",
+   "Banking Clerk"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Single",
+   "Divorced",
+   "Single"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1013,
+  "prompt_tokens": 1872,
+  "stop_reason": "stop",
+  "seconds": 72.2,
+  "tokens_per_second": 15.57,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 72.2
+  }
+ ]
+}

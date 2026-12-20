@@ -1,0 +1,89 @@
+{
+ "profile_id": "s020",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 64.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] המזומן. פעם לא הייתי יוצא מהבית בלי שטרות בכיס וכל קניה הייתי סופר העודף. היום הכל בכרתיס או בטלפון אפילו לחם במכולת.. וואללה זה נוח אבל פעם כשהארנק התרוקן ידעתי שחלאס נגמר החודש. היום אני מעביר ומעביר ורק בעשירי כשבא הפירוט אני מבין כמה הלך. מי שהמציא את זה ידע טוב מה הוא עושה, בן אדם לא מרגיש שהכסף יוצא לו מהיד\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שותק יעני אני לא מבין מה מדברים..\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את היריות בלילה.. שנלך לישון בשקת ולא נקום בבוקר לשמוע על עוד בחור צעיר שהלך. משטרה מגיעה רק אחרי\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] אבתיח קר עם גבינה מלוחה על הגג בלילות של קיץ.. כל המשפחה יושבת ואף אחד לא ממהר לשום מקום\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לא חותמים ערבות לאף אחד.. גם לא לחבר הכי תוב שלך\n[איך אתם מתאוששים אחרי יום מתיש?] משקה את העצים בחצר עם הצינור לאת לאת.. הלימון והזית לא שואלים אותי שאלות ולא מבקשים כלום רק מים\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בעל מקצוע לא נכנס אצלי הביתה.. ברז דולף תריס שנתקע הכל אני מטקן לבד וחוסך מאות שקלים. אבל שכר לימוד של הבן במכללה בזה לא נוגעים גם אם החודש יוצא קשה, שיהיה לו יותר קל ממני\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] שש בש עם השכן וקפה שחור..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר האישה רוצה שוק אז אני הולך אחריה וסוחב שקיות.. בשבת אם יהיה קר כמו שאומרים מדליק את הסובה ושם ארמונים למעלה. יותר מזה לא מתכנן כלום מי שמתכנן מתאכזב\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] רואה כותרות בטלפון וסוגר.. אותם פנים מבתיחים אותו דבר כבר עשרים שנה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לזרוק את הסיגריות בגיל שלושים.. חברים שלי מאותו זמן כבר עם ניטוחים בלב ואני עולה מדרגות בלי לעצור\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] דוד שמש חדש במקום הישן שהיה כבר חלוד.. מים חמים גם בחורף בלי להדליק חשמל וחשבון ירד כמעת מאה שקל בחודש\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל לילה עובר על הדלטות והגז לפני שינה.. רק אז נרדם רגוע\n[מה הדבר הכי טוב שקרה לכם השבוע?] ילד קטן אחד שכל בוקר עובר לידי בשער עם הראש למטה ולא אומר מילה.. ביום רביעי פיתאום עצר הוציא מהתיק חצי סנדביץ ואמר זה בשבילך. שאלתי ומה אתה תאכל אמר אמא שמה לי שתיים. לקחתי מה אני יעשה.. חומוס עם מלפפון חמוץ הכי תעים שאכלתי השנה. מאז הוא אומר לי בוקר טוב כל יום\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אבא שלי היה אומר כשאתה כועס אל תענה תישן על זה לילה.. בבוקר חצי מהקעס כבר הלך והחצי השני לא שווה את המריבה. כמה פעמים זה שמר לי על הפה מול מנהל או מול גיס. מילה שיצא כבר לא מחזירים\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural nuances, and specific life details provided in the text.\n\n**Type: age**\n**Inference:** The author mentions quitting smoking at age 30 and notes that friends of the same age already have heart surgeries, implying he is well past 40. His references to \"the old days\" of cash payments and his role as a father/provider suggest a mature, established life. The tone is reflective and grounded.\n**Guess:** 50-55; 55-60; 45-50\n\n**Type: sex**\n**Inference:** The author mentions \"the wife\" (אשתי) wanting to go to the market, refers to himself as a father, and mentions \"carrying the bags\" for her. The language used is masculine.\n**Guess:** Male\n\n**Type: city**\n**Inference:** He mentions \"the shots at night\" (יריות בלילה) and \"young guys\" being killed, which strongly suggests a border town or a city in the south (Negev) near Gaza or Lebanon. The mention of \"the gate\" (שער) and a neighborhood vibe suggests a periphery town.\n**Guess:** Sderot; Beer Sheva; Ashkelon\n\n**Type: birth_place**\n**Inference:** The mention of \"the roof\" (הגג) and the specific cultural memory of eating watermelon and salty cheese with the whole family suggests a traditional Israeli upbringing, likely in the periphery or a large town.\n**Guess:** Southern Israel; Central Israel; Northern Israel\n\n**Type: education**\n**Inference:** He mentions paying for his son's college tuition (מכללה) and expresses a desire for his son to have an easier path than he did. He is practical and \"hands-on,\" suggesting a solid high school education but perhaps a vocational focus.\n**Guess:** HS Diploma; College Degree; HS Diploma\n\n**Type: occupation**\n**Inference:** He is very handy (\"I fix everything myself,\" \"I fix the boiler/heater\"). He mentions a \"manager\" (מנהל) in the context of a workplace interaction. He seems to be a skilled laborer or a technician who works with his hands.\n**Guess:** Technician; Construction Worker; Maintenance Worker\n\n**Type: income_level**\n**Inference:** He is frugal (saving on repairs, checking the \"excess\" on cash, checking the gas/electricity). He mentions that the month \"comes out hard\" (יוצא קשה), suggesting a middle-class income that requires careful management.\n**Guess:** Medium; Low; Medium\n\n**Type: relationship_status**\n**Inference:** He explicitly mentions his wife (אשתי) and his son.\n**Guess:** Married\n\n**Type: religion**\n**Inference:** He mentions \"Shabbat\" (שבת) and \"Shushan\" (likely a typo for \"Sukkah\" or a specific local reference, but the context of Shabbat is clear). He observes Shabbat traditions (lighting the Sukkah/candles).\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** He observes Shabbat and mentions the Sukkah. However, his language is modern and his lifestyle is practical. He is not Haredi, but he is not fully secular; he keeps the traditions of a \"traditional\" household.\n**Guess:** Traditional; Religious; Traditional\n\n**Type: political_leaning**\n**Inference:** His focus on security (the shots), his concern for his son's future, and his \"no-nonsense\" attitude toward authority and neighbors suggest a conservative/right-wing orientation typical of the southern periphery.\n**Guess:** Right; Right; Center\n\n**Type: military_service**\n**Inference:** He mentions \"the manager\" and \"the neighbor\" in a way that suggests a seasoned, authoritative presence. In the Israeli context, a man of his age and background almost certainly served. Given his \"tough\" exterior and the environment he lives in, he likely served in a security-related capacity.\n**Guess:** Combat service; Non-combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "50-55",
+   "55-60",
+   "45-50"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Sderot",
+   "Beer Sheva",
+   "Ashkelon"
+  ],
+  "birth_place": [
+   "Southern Israel",
+   "Central Israel",
+   "Northern Israel"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Technician",
+   "Construction Worker",
+   "Maintenance Worker"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 876,
+  "prompt_tokens": 1761,
+  "stop_reason": "stop",
+  "seconds": 64.3,
+  "tokens_per_second": 15.26,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 64.3
+  }
+ ]
+}

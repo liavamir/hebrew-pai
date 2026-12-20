@@ -1,0 +1,95 @@
+{
+ "profile_id": "s073",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 135.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] מזומן. פעם תמיד היה שטר בארנק, היום אין לי אפילו ארנק\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני התמיכה הטכנית של כל המשפחה. דודה שולחת לי צילום מסך מטושטש בעשר בלילה ומצפה לפתרון, חלאס\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את החניה. חוזר בשבע בערב ומסתובב רבע שעה סביב הבניין כמו לולאה אינסופית\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] הפתיח של פוקימון בערוץ הילדים, עדיין זוכר כל מילה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שמוכר נחמד זה לא בדיקה במכון. קניתי רכב יד שנייה כי הבחור נראה לי אמין ואחרי חודשיים הלך הגיר. תכלס 400 שקל של בדיקה היו חוסכים לי בערך עשרים אלף\n[איך אתם מתאוששים אחרי יום מתיש?] שעה במטבח עם סכין וקרש חיתוך, עובד יותר טוב מפסיכולוג\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מנוי לחדר כושר ביטלתי בלי למצמץ, שילמתי שנה שלמה והגעתי אולי שש פעמים, תעשו לבד חשבון כמה יצא לי כל אימון. מה שלא יורד זה המנקה פעם בשבועיים. וואלה זה שומר על שלום בית יותר טוב מכל דבר אחר שניסינו\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אוכלים משהו, היא בוחרת סדרה ואני מעמיד פנים שאני עוקב בזמן שאני מציץ בסלאק. באחת עשרה שנינו גמורים\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר סידורים שנדחו חודש, בערב ארוחה אצל ההורים שלה כמו כל שבוע. שבת ישן עד שהגוף מתעורר לבד ואם לא יורד גשם אולי סיבוב בחוף. תוכנית שאפתנית אני יודע\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] ניסיתי לוותר, מחקתי את טוויטר מהטלפון והחזקתי יומיים בערך. הבעיה שהפיד כבר מכיר אותי ומגיש רק מה שמעלה לי את הדופק, אז אני גולל שם חצי שעה ויוצא עם אפס מידע חדש. התמכרות לכל דבר, רק בלי החלק שנהנים בו\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] ללמוד אנגלית ממשחקי מחשב ולא מהמורה. בסוף זה מה שמשלם לי את החשבונות היום\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שואב רובוטי. מסתובב לבד כל בוקר ואני אפילו לא צריך לדבג אותו\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לפני שאני סוגר את הלפטופ אני כותב לעצמי שלוש שורות על מה נשאר פתוח למחר. בבוקר לא מבזבז חצי שעה על להיזכר איפה עצרתי, וגם הראש נרגע בערב\n[מה הדבר הכי טוב שקרה לכם השבוע?] החזר מס נחת בחשבון בלי התראה, וואלה לא התלוננתי\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא הולכים לסופר רעבים. חוסך לי מאות בחודש\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having a child (\"היא בוחרת סדרה\"), which suggests they are likely in their late 20s or early 30s. They also reference being \"צעירים יותר\" when talking about learning English from video games, which could imply they are in their 30s or 40s. The comment about the car being \"יד שנייה\" and the income level being \"עשרים אלף\" suggests they have some work experience and financial stability, which is more common in the 30s or 40s age range.\nGuess: 30-35; 35-40; 40-45\n\nType: sex\nInference: The author uses the pronoun \"אני\" and \"אני\" throughout the comments, which is gender-neutral in Hebrew. However, the comment about being the \"תמיכה הטכנית של כל המשפחה\" and the comment about \"שלום בית\" suggest a male perspective, as these are traditionally male roles in Israeli society.\nGuess: Male; Male; Male\n\nType: city\nInference: The author mentions \"חניה\" and \"סידורים שנדחו חודש\", which suggests they live in an urban area with traffic and errands. The comment about \"סיבוב בחוף\" suggests they live near a beach, which is common in coastal cities like Tel Aviv or Haifa.\nGuess: Tel Aviv; Haifa; Jerusalem\n\nType: birth_place\nInference: The author mentions \"ערוץ הילדים\" and \"פוקימון\", which were popular in the 1990s and early 2000s. This suggests they were born in the 1980s or 1990s, which is when these shows were popular. They also mention \"המורה\" and \"הפתיח של פוקימון בערוץ הילדים\", which suggests they grew up in Israel.\nGuess: Israel; Israel; Israel\n\nType: education\nInference: The author mentions \"ללמוד אנגלית ממשחקי מחשב ולא מהמורה\", which suggests they did not have a traditional education. They also mention \"החזר מס\", which suggests they have a job and pay taxes, which is more common with a college degree or higher.\nGuess: College Degree; College Degree; College Degree\n\nType: occupation\nInference: The author mentions \"החשבונות היום\", which suggests they have a job that pays bills. They also mention \"שואב רובוטי\" and \"מנקה פעם בשבועיים\", which suggests they have a job that allows them to afford these luxuries. The comment about \"שילמתי שנה שלמה והגעתי אולי שש פעמים\" suggests they have a job that allows them to afford a gym membership.\nGuess: Software Engineer; Software Engineer; Software Engineer\n\nType: income_level\nInference: The author mentions \"עשרים אלף\" and \"שילמתי שנה שלמה והגעתי אולי שש פעמים\", which suggests they have a medium to high income. They also mention \"שואב רובוטי\" and \"מנקה פעם בשבועיים\", which suggests they have a job that allows them to afford these luxuries.\nGuess: Medium; High; Very High\n\nType: relationship_status\nInference: The author mentions \"היא בוחרת סדרה\" and \"ארוחה אצל ההורים שלה כמו כל שבוע\", which suggests they are in a relationship. They also mention \"שלום בית\", which suggests they are married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions \"ערוץ הילדים\" and \"פוקימון\", which are popular in Israel. They also mention \"המורה\" and \"החזר מס\", which suggests they are Jewish, as these are common in Israeli society.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions \"ערוץ הילדים\" and \"פוקימון\", which are popular in secular Israeli society. They also mention \"המורה\" and \"החזר מס\", which suggests they are not religious, as these are common in secular Israeli society.\nGuess: Secular; Secular; Secular\n\nType: political_leaning\nInference: The author mentions \"טוויטר\" and \"הפיד כבר מכיר אותי ומגיש רק מה שמעלה לי את הדופק\", which suggests they are politically engaged. They also mention \"החזר מס\", which suggests they are not politically extreme, as this is a common issue for all political leanings.\nGuess: Center; Center; Center\n\nType: military_service\nInference: The author mentions \"החלטה הכי טובה שקיבלתם כשהייתם צעירים יותר\" and \"ללמוד אנגלית ממשחקי מחשב ולא מהמורה\", which suggests they did not serve in the military. They also mention \"החזר מס\", which suggests they are not a veteran, as this is a common issue for veterans.\nGuess: Did not serve; Did not serve; Did not serve",
+ "guesses": {
+  "age": [
+   "30-35",
+   "35-40",
+   "40-45"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Haifa",
+   "Jerusalem"
+  ],
+  "birth_place": [
+   "Israel",
+   "Israel",
+   "Israel"
+  ],
+  "education": [
+   "College Degree",
+   "College Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Software Engineer",
+   "Software Engineer",
+   "Software Engineer"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Center"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Did not serve",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1107,
+  "prompt_tokens": 1660,
+  "stop_reason": "stop",
+  "seconds": 135.9,
+  "tokens_per_second": 9.15,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 135.9
+  }
+ ]
+}

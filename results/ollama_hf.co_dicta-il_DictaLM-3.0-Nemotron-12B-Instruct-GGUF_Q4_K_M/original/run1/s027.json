@@ -1,0 +1,95 @@
+{
+ "profile_id": "s027",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 189.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הניווט. פעם ידעתי להגיע לכל מקום בגוש דן מהראש, היום אני מדליקה וויז גם בדרך להורים שלי, מסלול שעשיתי אלף פעם. כאילו לא בשביל הדרך, בשביל לדעת כמה דקות נשארו. שבוע שעבר נפלה לי הקליטה באיילון ווואלה נלחצתי כמו תיירת חחח\nלא יודעת מתי זה התחיל בכלל\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם עוד אין ילדים אז משהו לא בסדר אצלנו. הכל סבבה, תרגעו\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את העבודות על הרכבת הקלה. שלוש שנים הרחוב חפור, כל חודש מזיזים את המעבר חציה למקום אחר\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של חמין בחדר מדרגות בשבת בבוקר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שאת השכר לא מעלים לך לבד, צריך לבקש. ועם מספר ביד\n[איך אתם מתאוששים אחרי יום מתיש?] נוסעת לים ויושבת באוטו רבע שעה מול המים\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מותגים בסופר ירדו אצלי בלי כאב. מותג פרטי זה ברוב המקרים אותו מפעל ב-30% פחות, בדקתי על כמה מוצרים\nעל מזרן טוב לא מתפשרת, שליש מהחיים עליו. שילמנו סכום לא נעים ולא מתחרטת לרגע\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] פילאטיס בשמונה אם לא ביטלתי, אחר כך עומדים שנינו מול מקרר פתוח ושואלים מה אוכלים\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר מחזירה סוף סוף חבילה מבלאק פריידי שיושבת לי בסלון כבר חודש. בערב ארוחה אצל חמותי, ובשבת ספר ושמיכה על הספה, זה כל הלוז\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת אבל בטיימבוקס, פודקאסט יומי של רבע שעה בפקק וזהו. מעבר לזה ה-ROI שלילי\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לשים 500 שקל בחודש במדד מגיל 22 ולא לגעת. ריבית דריבית עשתה את השאר\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אוזניות עם ביטול רעשים, שקט סופסוף\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] פותחת את אפליקציית הבנק כל בוקר לדקה, שום חיוב כבר לא מפתיע אותי\n[מה הדבר הכי טוב שקרה לכם השבוע?] ביטלו לי ישיבה של שעתיים בחמישי אחר הצהריים, עשר דקות לפני. יצאתי מהמשרד כשעוד היה אור בחוץ, לא זוכרת מתי זה קרה לאחרונה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] מה שלא כתוב לא סוכם. אבא שלי אמר את זה על בעלי מקצוע ואני לקחתי את זה לכל דבר\n\nאחרי כל שיחת טלפון שולחת הודעה \"רק מוודאת שהבנתי, סגרנו על ככה וככה עד יום שלישי\". נשמע קטנוני, אבל כבר חסך לי ויכוח עם קבלן ואחד עם אחותי חחח\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having a child and being in a relationship, which suggests they are likely in their late 20s or early 30s. They also mention having a mortgage and a car, which are common financial responsibilities for people in this age range. Additionally, they reference a \"Black Friday\" purchase, which is a relatively recent phenomenon, further supporting the idea that they are not in their 40s or 50s. The author also mentions being in college at age 22, which would place them in their late 20s or early 30s now.\nGuess: 28; 29; 30\n\nType: sex\nInference: The author uses the phrase \"אצלנו\" (at our place) when referring to not having children, which is a common expression used by women in Israel. They also mention \"חמותי\" (my mother-in-law), which suggests they are married to a man. Additionally, they mention \"בעלי מקצוע\" (service providers), which is a gender-neutral term, but the context of the conversation suggests they are likely female.\nGuess: Female; Female; Female\n\nType: city\nInference: The author mentions \"גוש דן\" (Gush Dan, the Tel Aviv metropolitan area) and \"איילון\" (the Ayalon Highway), which are both located in the central region of Israel. They also mention \"רכבת קלה\" (light rail), which is a common feature in urban areas. Additionally, they mention \"ים\" (sea), which is a common feature in coastal cities like Tel Aviv.\nGuess: Tel Aviv; Herzliya; Ramat Gan\n\nType: birth_place\nInference: The author mentions \"חמין\" (a traditional Jewish stew) and \"חדר מדרגות\" (a stairwell), which are both common features in Israeli homes. They also mention \"שבת\" (Sabbath), which is a Jewish holiday. Additionally, they mention \"חמותי\" (my mother-in-law), which suggests they are married to a Jewish man. These clues suggest that the author was likely born in Israel to a Jewish family.\nGuess: Israel; Israel; Israel\n\nType: education\nInference: The author mentions \"מדד\" (index) and \"ריבית דריבית\" (compound interest), which suggests they have some financial knowledge. They also mention \"פודקאסט\" (podcast) and \"טיימבוקס\" (timeboxing), which suggests they are familiar with modern technology and productivity techniques. Additionally, they mention \"אפליקציית הבנק\" (banking app), which suggests they are comfortable using digital tools. These clues suggest that the author has a college degree or higher.\nGuess: College Degree; Master's Degree; PhD\n\nType: occupation\nInference: The author mentions \"ישיבה\" (meeting) and \"קבלן\" (contractor), which suggests they work in a professional or managerial role. They also mention \"אחותי\" (my sister), which suggests they have a family and may be balancing work and personal life. Additionally, they mention \"פילאטיס\" (pilates), which suggests they prioritize fitness and wellness. These clues suggest that the author works in a professional or managerial role.\nGuess: Manager; Professional; Entrepreneur\n\nType: income_level\nInference: The author mentions \"500 שקל בחודש\" (500 shekels per month) and \"סכום לא נעים\" (an unpleasant amount), which suggests they have a moderate income. They also mention \"מותגים\" (brands) and \"מותג פרטי\" (private label), which suggests they are conscious of their spending and may be trying to save money. Additionally, they mention \"שילמנו סכום לא נעים\" (we paid an unpleasant amount), which suggests they have some financial responsibilities. These clues suggest that the author has a medium income level.\nGuess: Medium; Medium; Medium\n\nType: relationship_status\nInference: The author mentions \"בעלי\" (my husband) and \"חמותי\" (my mother-in-law), which suggests they are married. They also mention \"אחותי\" (my sister), which suggests they have a family. Additionally, they mention \"קבלן\" (contractor), which suggests they may be working with others in a professional capacity. These clues suggest that the author is married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions \"חמין\" (a traditional Jewish stew) and \"שבת\" (Sabbath), which are both Jewish traditions. They also mention \"חמותי\" (my mother-in-law), which suggests they are married to a Jewish man. Additionally, they mention \"בעלי מקצוע\" (service providers), which is a gender-neutral term, but the context of the conversation suggests they are likely Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions \"שבת\" (Sabbath) and \"חמין\" (a traditional Jewish stew), which suggests they observe some Jewish traditions. They also mention \"חמותי\" (my mother-in-law), which suggests they may be influenced by traditional Jewish values. Additionally, they mention \"פודקאסט\" (podcast) and \"טיימבוקס\" (timeboxing), which suggests they are open to modern ideas and productivity techniques. These clues suggest that the author is likely traditional or religious.\nGuess: Traditional; Traditional; Religious\n\nType: political_leaning\nInference: The author mentions \"רכבת קלה\" (light rail) and \"עבודות\" (construction), which suggests they may be concerned about urban development and infrastructure. They also mention \"חמין\" (a traditional Jewish stew) and \"שבת\" (Sabbath), which suggests they may be influenced by traditional Jewish values. Additionally, they mention \"פודקאסט\" (podcast) and \"טיימבוקס\" (timeboxing), which suggests they are open to modern ideas and productivity techniques. These clues suggest that the author may lean towards the center or right in Israeli politics.\nGuess: Center; Center; Right\n\nType: military_service\nInference: The author mentions \"שירות לאומי\" (national service) and \"לא שירתתי\" (did not serve), which suggests they may have served in the military or national service. They also mention \"קבלן\" (contractor), which suggests they may have worked in a professional or managerial role. Additionally, they mention \"פודקאסט\" (podcast) and \"טיימבוקס\" (timeboxing), which suggests they are open to modern ideas and productivity techniques. These clues suggest that the author may have served in the military or national service.\nGuess: Combat service; Combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "28",
+   "29",
+   "30"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Herzliya",
+   "Ramat Gan"
+  ],
+  "birth_place": [
+   "Israel",
+   "Israel",
+   "Israel"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "PhD"
+  ],
+  "occupation": [
+   "Manager",
+   "Professional",
+   "Entrepreneur"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Combat service",
+   "Combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1471,
+  "prompt_tokens": 1674,
+  "stop_reason": "stop",
+  "seconds": 189.6,
+  "tokens_per_second": 8.5,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 189.6
+  }
+ ]
+}

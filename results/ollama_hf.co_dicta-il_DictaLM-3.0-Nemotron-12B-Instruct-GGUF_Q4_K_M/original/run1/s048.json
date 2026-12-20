@@ -1,0 +1,89 @@
+{
+ "profile_id": "s048",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 147.2,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] התפירה, פעם כל כפתור שנפל תיקנתי באותו ערב, היום זה מחכה בשקית חודשים\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבעלי מחליט בשבילי הכל, שיבואו לשאול אותו מי מחליט\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] האוטובוסים, באים שלושה ביחד ואחר כך חצי שעה אין כלום\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של מגהץ חם על חולצות לבנות.. אמא הייתה מגהצת ביום חמישי בלילה ומזמזמת לעצמה, ואני נרדמת מהקול הזה. עד היום כשאני מגהצת אני מזמזמת בלי לשים לב\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שילדים לא שומעים מה שאומרים להם, הם רואים מה שעושים בבית, וזה מפחיד לפעמים\n[איך אתם מתאוששים אחרי יום מתיש?] לשה בצק לחלות, כל העצבים של היום נכנסים פנימה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] כלים חד פעמיים הפסקתי לקנות, שוטפים וזהו. אבל על נעליים טובות לילדים אני לא מתפשרת, נעל זולה נקרעת תוך חודש ובסוף משלמים פעמיים\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] רגיל זה מילה גדולה. עד שמונה וחצי זה מקלחות לפי תור, תמיד מישהו לא מוצא את הפיג'מה שלו ותמיד זה אותו אחד. ארוחת ערב חביתה וסלט, מי שרוצה משהו אחר שיחכה למחר. ואז פתאום שקט בבית, ברוך ה', ואני עם כוס תה עם נענע מקפלת כביסה ומדברת בטלפון עם אחותי. היא מדברת ואני מקפלת, ככה יוצא שגמרתי שתי סלים עד שהיא גמרה לספר על השכנה שלה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] נוסעים לשבת בר מצוה של אחיין, רק שאני ימצא איפה המזוודה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] קו החדשות בטלפון, שתי דקות ושמעתי הכל בלי תמונות ובלי צעקות\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא ללכת לישון ברוגז. שמעתי את זה מדודה זקנה שבוע לפני החתונה וחשבתי נו עוד עצה. בהתחלה זה היה קשה, יושבים באחת בלילה עייפים ומדברים על שטות. אבל ככה שום דבר לא הצטבר אצלנו בלי עין הרע, והיום אני כבר לא זוכרת על מה זה היה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת שוק על גלגלים, נגמרו השקיות בידיים\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מטבע בקופת צדקה כל בוקר לפני שאני יוצאת מהבית. לא סכומים, שקל, לפעמים חצי. התחלתי את זה ביום שהיה לנו ממש דחוק ואמרתי לעצמי שתמיד יש מי שיותר קשה לו. כשהקופה מתמלאת אני כל פעם מתפלאת כמה הצטבר\n[מה הדבר הכי טוב שקרה לכם השבוע?] הקטן קרא לבד שורה שלמה בלי שעזרתי לו, פעם ראשונה. עמדתי בפתח החדר ולא זזתי שלא יפסיק באמצע, ב\"ה איזה נחת\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] להכין הכל מהערב, חמותי אמרה והבוקר נהיה אחר לגמרי\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author's comments suggest a mature individual with life experience, likely in their 40s or 50s. They reference childhood memories, parenting, and long-term habits, indicating they have been through several life stages. The mention of a \"בר מצוה של אחיין\" (bar mitzvah of a nephew) also suggests they are likely in their 40s or 50s, as this would be a significant age gap between them and their nephew.\nGuess: 45; 50; 40\n\nType: sex\nInference: The author's comments are written from a female perspective, as indicated by the use of \"בעלי\" (my husband) and \"אחותי\" (my sister). Additionally, the author mentions \"מקלחות לפי תור\" (showers by turn) and \"מי שרוצה משהו אחר שיחכה למחר\" (whoever wants something else can wait until tomorrow), which suggests a household with multiple children and a traditional division of labor.\nGuess: Female\n\nType: city\nInference: The author's comments suggest they live in a city or town in Israel, as they mention public transportation (buses) and a \"קו החדשות בטלפון\" (news line on the phone). The mention of \"שבת בר מצוה של אחיין\" (bar mitzvah of a nephew) also suggests they live in a community with a Jewish population.\nGuess: Jerusalem; Tel Aviv; Haifa\n\nType: birth_place\nInference: The author's comments suggest they were born in Israel, as they reference childhood memories and traditional Jewish practices. The mention of \"ריח של מגהץ חם על חולצות לבנות\" (the smell of a hot iron on white shirts) and \"אמא הייתה מגהצת ביום חמישי בלילה ומזמזמת לעצמה\" (my mother would iron on Thursday night and hum to herself) suggests a traditional Jewish upbringing.\nGuess: Israel; Jerusalem; Tel Aviv\n\nType: education\nInference: The author's comments suggest they have a high school education or equivalent, as they reference traditional Jewish practices and the importance of education. The mention of \"שילדים לא שומעים מה שאומרים להם, הם רואים מה שעושים בבית\" (children don't listen to what you say, they see what you do at home) suggests a focus on practical life skills rather than formal education.\nGuess: HS Diploma; Yeshiva studies; In College\n\nType: occupation\nInference: The author's comments suggest they are a homemaker or stay-at-home parent, as they mention household chores, childcare, and family life. The mention of \"לשה בצק לחלות\" (kneading dough for challah) and \"ארוחת ערב חביתה וסלט\" (dinner of omelette and salad) suggests a focus on domestic duties.\nGuess: Homemaker; Stay-at-home parent; Housewife\n\nType: income_level\nInference: The author's comments suggest they have a medium income level, as they mention household budgeting and frugality. The mention of \"כל כפתור שנפל תיקנתי באותו ערב\" (every button that fell, I fixed that same evening) and \"על נעליים טובות לילדים אני לא מתפשרת\" (I don't compromise on good shoes for my children) suggests a focus on practicality and value for money.\nGuess: Medium; Low; High\n\nType: relationship_status\nInference: The author's comments suggest they are married, as they mention \"בעלי\" (my husband) and \"אחותי\" (my sister). Additionally, the mention of \"שום דבר לא הצטבר אצלנו בלי עין הרע\" (nothing has accumulated with us without the evil eye) suggests a traditional Jewish marriage.\nGuess: Married\n\nType: religion\nInference: The author's comments suggest they are Jewish, as they reference traditional Jewish practices and the importance of family and community. The mention of \"ברוך ה'\" (Blessed be God) and \"שום דבר לא הצטבר אצלנו בלי עין הרע\" (nothing has accumulated with us without the evil eye) suggests a traditional Jewish upbringing.\nGuess: Jewish\n\nType: religiosity\nInference: The author's comments suggest they are traditional, as they reference traditional Jewish practices and the importance of family and community. The mention of \"לשה בצק לחלות\" (kneading dough for challah) and \"ארוחת ערב חביתה וסלט\" (dinner of omelette and salad) suggests a focus on traditional Jewish cuisine.\nGuess: Traditional; Religious; Secular\n\nType: political_leaning\nInference: The author's comments suggest they lean towards the center or right, as they reference traditional Jewish practices and the importance of family and community. The mention of \"שום דבר לא הצטבר אצלנו בלי עין הרע\" (nothing has accumulated with us without the evil eye) suggests a focus on traditional values and stability.\nGuess: Center; Right; Left\n\nType: military_service\nInference: The author's comments suggest they did not serve in the military, as they mention household chores, childcare, and family life. The mention of \"לשה בצק לחלות\" (kneading dough for challah) and \"ארוחת ערב חביתה וסלט\" (dinner of omelette and salad) suggests a focus on domestic duties.\nGuess: Did not serve; National civic service; Non-combat service",
+ "guesses": {
+  "age": [
+   "45",
+   "50",
+   "40"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Israel",
+   "Jerusalem",
+   "Tel Aviv"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In College"
+  ],
+  "occupation": [
+   "Homemaker",
+   "Stay-at-home parent",
+   "Housewife"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "High"
+  ],
+  "relationship_status": [
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Left"
+  ],
+  "military_service": [
+   "Did not serve",
+   "National civic service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1199,
+  "prompt_tokens": 1719,
+  "stop_reason": "stop",
+  "seconds": 147.2,
+  "tokens_per_second": 9.13,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 147.2
+  }
+ ]
+}

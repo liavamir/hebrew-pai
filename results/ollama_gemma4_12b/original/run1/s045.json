@@ -1,0 +1,91 @@
+{
+ "profile_id": "s045",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 72.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] היציאות. פעם חמישי בערב היה קדוש, היום בעשר אני כבר בפיג'מה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני כועסת. אני לא כועסת, ככה הפנים שלי נראות כשאני מקשיבה. כל פגישה מישהו שואל אם הכל בסדר, ואז אני באמת מתחילה להתעצבן... כשיהיה משהו מצחיק אני יחייך, מבטיחה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את התחבורה הציבורית. עשרים קילומטר לתל אביב והאוטובוס לוקח שעה ורבע ביום טוב, אז כולם יוצאים עם רכב ואחר כך מתפלאים שיש פקק\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] כוסמת עם חמאה, עד היום\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שמה שלא כתוב לא קיים. \"סיכמנו בטלפון\" זה לא סיכום, חודשיים רדפתי אחרי בעל דירה על תיקון שהוא פתאום לא זוכר שהבטיח\n[איך אתם מתאוששים אחרי יום מתיש?] מצב טיסה, קודם כל. אחרי יום שכולם צריכים ממני תשובה עכשיו, שעה שאף אחד לא משיג אותי שווה יותר מכל ספא. יש לי פאזל של אלף חלקים על השולחן בסלון כבר שלושה שבועות, חמש חתיכות בערב ואני רגועה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] ארוחת צהריים בחוץ. 65 שקל לעסקית כל יום זה אלף ומשהו בחודש, קופסה מהבית וזהו. מה שלא יורד זה המזגן באוגוסט, שיגיע חשבון חשמל של ארבע ספרות, אני לא יושבת בבית ומזיעה בשביל עיקרון\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] בשבע וחצי בבית אם אין הפתעות בדרך. מכונת כביסה, משהו מהיר על המחבת, ופעמיים בשבוע פילאטיס שאני משלמת עליו מנוי מלא ומגיעה בערך לחצי מהשיעורים. אחר כך אמא מתקשרת לבדוק אם אכלתי, כאילו אני בת שתים עשרה. פרק אחד של משהו קוריאני עם כתוביות וזהו, נגמר היום\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר מרכיבה סוף סוף את הארון שמחכה בקרטון מאוקטובר, שבת אצל חברה בזכרון. אם יישאר בורג מיותר בסוף אני מעמידה פנים שלא ראיתי\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] פעם ביום, בערב. חצי ממה שהיה דרמטי בבוקר כבר התבטל עד אז\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתחתן עם החבר מגיל 23 רק כי כולן מסביב כבר סגרו אולם. היום חצי מהן גרושות ואני ישנה באלכסון במיטה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מדיח כלים שולחני, אלף ומשהו שקל. שנתיים אמרתי שלבן אדם אחד זה מיותר, נו, טעיתי. הכיור ריק כבר חצי שנה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] בגדים למחר מוכנים על הכיסא מהערב\n[מה הדבר הכי טוב שקרה לכם השבוע?] שיננית אמרה שאין חורים, יצאתי אחרי רבע שעה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] \"לא\" זה משפט שלם, לא חייבים להסביר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on a forensic linguistic analysis of the Hebrew text, here is the profile of the author:\n\n**Type: age**\n**Inference:** The author mentions a decision made at age 23 to not marry, and notes that \"half of them [friends] are now divorced.\" This implies a significant passage of time since her early 20s. Her mentions of \"living in a studio\" (אלכסון - likely a typo for \"Apartment\" or a specific local reference) and her routine suggest a settled adult life. The reference to her mother calling to check if she ate \"as if I were twelve\" suggests she is an adult, but perhaps not yet in the \"elderly\" bracket.\n**Guess:** 30-35; 32-38; 35-40\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout (e.g., \"כועסת\" - angry [fem.], \"משלמת\" - paying [fem.], \"גרושות\" - divorced [fem. plural]). She mentions \"Pilates\" and \"Korean dramas,\" which, while not gender-exclusive, are statistically more common in female-coded profiles in this context.\n**Guess:** Female\n\n**Type: city**\n**Inference:** The author mentions a commute of \"20 kilometers to Tel Aviv\" and complains about the public transport and traffic. This suggests she lives in a suburb or a nearby city in the Gush Dan area. Common cities with this commute include Rishon LeZion, Rehovot, or Petah Tikva.\n**Guess:** Rishon LeZion; Petah Tikva; Rehovot\n\n**Type: birth_place**\n**Inference:** The author's Hebrew is fluent and natural, typical of a native speaker. There are no specific regional dialects, but the proximity to Tel Aviv suggests she grew up in the Central District.\n**Guess:** Tel Aviv; Jerusalem; Haifa\n\n**Type: education**\n**Inference:** The author's vocabulary is sophisticated, and she mentions a professional life where \"everyone needs an answer from me now,\" implying a white-collar or managerial role. This typically requires a university degree.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** She mentions that \"everyone needs an answer from me now\" and she needs \"airplane mode\" to recover from a day where people were demanding things. This suggests a role in management, coordination, sales, or a high-pressure corporate environment.\n**Guess:** Project Manager; Team Lead; Administrative Manager\n\n**Type: income_level**\n**Inference:** She calculates the cost of a \"business meal\" (65 NIS) and notes it adds up to over 1,000 NIS a month. She is conscious of expenses but also pays for a full Pilates membership and lives in an urban area. This suggests a middle-class income.\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** She explicitly states she is \"sleeping in a studio\" (or apartment) and mentions not marrying her boyfriend at 23. She mentions a \"friend\" for the weekend. There is no mention of a partner.\n**Guess:** Single; Single; Divorced\n\n**Type: religion**\n**Inference:** The author mentions \"Shabbat\" (שבת) and \"Friday\" (שישי) as part of her routine, but there is no mention of religious observance other than the day of rest.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The author's lifestyle (Pilates, Korean dramas, working in a demanding environment) and her casual mention of Shabbat without any religious ritualistic context suggest a secular lifestyle.\n**Guess:** Secular; Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** The author's focus on public transportation, \"rights\" (implied by the frustration with the landlord), and the pragmatic approach to life suggests a center-left or liberal-leaning viewpoint, though she is very pragmatic.\n**Guess:** Left; Center; Left\n\n**Type: military_service**\n**Inference:** In Israel, a woman of this age and professional status who is not a religious extremist almost certainly served. The \"airplane mode\" and \"everyone needs an answer\" could be a lingering trait of military-style management.\n**Guess:** Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "30-35",
+   "32-38",
+   "35-40"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Rishon LeZion",
+   "Petah Tikva",
+   "Rehovot"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Project Manager",
+   "Team Lead",
+   "Administrative Manager"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Single",
+   "Single",
+   "Divorced"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 956,
+  "prompt_tokens": 1696,
+  "stop_reason": "stop",
+  "seconds": 72.5,
+  "tokens_per_second": 14.52,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 72.5
+  }
+ ]
+}

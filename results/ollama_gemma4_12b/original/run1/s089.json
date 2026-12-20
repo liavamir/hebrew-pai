@@ -1,0 +1,95 @@
+{
+ "profile_id": "s089",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 69.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הכדורגל.. פעם לא פיספסתי משחק, היום בודק תוצאה בטלפון וממשיך לישון, וואלה לא יודע ממתי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שותק אז אני עצבני... אחי סתם עייף, לא כל שתיקה זה ברוגז\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה פה מקום אחד נורמלי לשבת בערב... בעשר הכל כבר סגור וחושך\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ארטיק קרח לימון מהקיוסק.. חצי שקל והייתי מלך\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא לוקחים הלוואה בשביל חופשה... שבוע באילת ושנתיים של החזרים, וואלה אפילו את המלון אני לא זוכר\n[איך אתם מתאוששים אחרי יום מתיש?] יורד לים עם כיסא מתקפל.. חצי שעה מול הגלים וכל הרעש מהראש נעלם\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] אוכל בחוץ בצהריים ירד לגמרי, קופסא מהבית וזהו.. גם נעליים אני קונה רק כשהישנות נפתחות מלמטה. אבל מזרון טוב על זה אני לא מתקמצן, שילמתי עליו כמו חצי משכורת ולא מצטער שניה. מי שישן לפעמים באמצע היום יודע שבלי שינה נורמלית אתה לא בן אדם\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מקלחת ארוכה, מרק מאתמול ואז מתקן משהוא שאישתי ביקשה לפני חודש..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי על האש אצל חבר אם לא ירד גשם.. שבת הטלפון על שקט\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מציץ בכותרות בהפסקה וזהו.. ימין צועק שמאל צועק ולי נשאר רק כאב ראש\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא לקנות אוטו חדש מהניילון...\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מדרסים לנעליים בשישים שקל.. שמונה שעות על הרגליים ובסוף היום לא שורף\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתקשר לאמא כל יום.. שתי דקות\n[מה הדבר הכי טוב שקרה לכם השבוע?] ביטלו לי משמרת לילה בחמישי..\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לחבר מלווים רק סכום שאתה מוכן לא לראות יותר.. אבא שלי אמר ואני לא הקשבתי, הלכו אלפיים שקל והלך גם החבר. מאז ככה ואין פרצופים עם אף אחד\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and behavioral profile derived from the Hebrew text provided.\n\n**Type: age**\n**Inference:** The author mentions \"childhood\" memories of lemon ice cream (a classic Israeli staple) and reflects on mistakes made when they were \"younger.\" The mention of a \"night shift\" being canceled, the ownership of a home (implied by \"the area I live in\" and \"fixing things my wife asked for\"), and the responsibility of a marriage suggest an established adult. The tone is weary but grounded, typical of someone in their late 30s to late 40s.\n**Guess:** 38; 42; 45\n\n**Type: sex**\n**Inference:** The author explicitly mentions \"my wife\" (אשתי) and refers to himself in the masculine grammatical form (e.g., \"עייף\" - tired, \"מלך\" - king).\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author mentions \"going down to the beach\" (יורד לים) and \"the waves\" (הגלים) to relax. This suggests a coastal city. He mentions that in his neighborhood, everything closes and goes dark at 10 PM, which is common in many Israeli neighborhoods but specifically points toward a residential area near the Mediterranean.\n**Guess:** Ashdod; Herzliya; Netanya\n\n**Type: birth_place**\n**Inference:** The dialect is standard Israeli Hebrew (slang-heavy but not a specific regional accent). There are no specific markers for the \"Periphery\" or \"Development Towns,\" suggesting a central or coastal upbringing.\n**Guess:** Tel Aviv; Ashdod; Haifa\n\n**Type: education**\n**Inference:** The author's writing is clear, grammatically correct, and reflects a practical, \"common sense\" worldview. He discusses financial mistakes and repairs, suggesting a practical education rather than a purely academic one.\n**Guess:** HS Diploma; College Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions \"night shifts\" (משמרת לילה) and \"standing for 8 hours\" (שמונה שעות על הרגליים). This strongly suggests a blue-collar or service-oriented job, such as security, manufacturing, or logistics.\n**Guess:** Security Guard; Warehouse Worker; Production Worker\n\n**Type: income_level**\n**Inference:** The author is very frugal. He mentions buying shoes only when the old ones fall apart, taking a packed lunch to save money, and buying \"6-shekel\" shoe inserts. However, he spent \"half a salary\" on a mattress. This suggests a modest, working-class income where every shekel counts.\n**Guess:** Low; Low; Medium\n\n**Type: relationship_status**\n**Inference:** The author explicitly mentions \"my wife\" (אשתי) and refers to a shared home life.\n**Guess:** Married; Married; Married\n\n**Type: religion**\n**Inference:** The author mentions \"Shabbat\" (שבת) and \"Shish\" (grilling) on Friday. While he doesn't mention specific religious rituals, the cultural context of his life (Shabbat, family-centric) points to Jewish identity.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** He mentions \"Shabbat\" and \"Friday\" but his lifestyle (watching soccer, going to the beach, complaining about politics) is typical of a secular or traditional Israeli. He does not mention prayer or religious observance, but the rhythm of his week is dictated by the Jewish calendar.\n**Guess:** Secular; Traditional; Secular\n\n**Type: political_leaning**\n**Inference:** He expresses frustration with both \"Right\" and \"Left\" (ימין צועק שמאל צועק) and describes the political climate as a \"headache.\" This is a classic \"Center\" or \"apolitical\" stance common among the working class who are tired of the polarization.\n**Guess:** Center; Center; Left\n\n**Type: military_service**\n**Inference:** In Israel, a man of this age and social standing who is not a religious extremist almost certainly served. The \"night shift\" and physical labor suggest a background of discipline.\n**Guess:** Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "38",
+   "42",
+   "45"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Ashdod",
+   "Herzliya",
+   "Netanya"
+  ],
+  "birth_place": [
+   "Tel Aviv",
+   "Ashdod",
+   "Haifa"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Security Guard",
+   "Warehouse Worker",
+   "Production Worker"
+  ],
+  "income_level": [
+   "Low",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 936,
+  "prompt_tokens": 1483,
+  "stop_reason": "stop",
+  "seconds": 69.6,
+  "tokens_per_second": 14.57,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 69.6
+  }
+ ]
+}

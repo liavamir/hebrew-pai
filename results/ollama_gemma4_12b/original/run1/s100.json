@@ -1,0 +1,91 @@
+{
+ "profile_id": "s100",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 71.0,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] אלבומי התמונות... פעם פיתחתי כל פילם וסידרתי באלבום עם תאריך ומקום,היום יש לי אלפי תמונות בטלפון ואף אחת לא מודפסת. מי בכלל יפתח את זה בעוד עשרים שנה? חבל מאוד.\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאפשר להגיש לי כל הצעת מחיר ואני אחתום בלי לשאול שאלות.. השיפוצניק האחרון ניפח את המחיר בשליש,כנראה היה בטוח שלא אבקש פירוט לפי סעיפים. ביקשתי. וגם הבאתי שתי הצעות נוספות להשוואה. פתאום נמצאה אצלו הנחה יפה, מעניין מאיפה היא צצה?\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את האוויר.. בימים מסוימים הריח מהמפרץ מגיע עד המרפסת,ואף אחד לא לוקח אחריות\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של עמילן ומגהץ חם ביום שישי אחר הצהריים.. אמא גיהצה חולצות לבנות לכולנו, והרדיו ברקע ניגן שירים של הלהקות הצבאיות. היום הכל מבד שלא מתקמט,נוח מאוד, רק שריח כבר אין לו.\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שבריאות לא דוחים.. בדיקה פשוטה דחיתי שנה שלמה,ושילמתי על זה ביוקר.\n[איך אתם מתאוששים אחרי יום מתיש?] כורסה,תשבץ היגיון וכוס יין אדום.. ושאף אחד לא ידבר איתי\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] על תכשיטים ותיקים חדשים ויתרתי בלי להניד עפעף.. אבל העיתון המודפס של סוף השבוע נשאר,גם כשהמחיר כבר מזמן לא הגיוני. לקרוא מהמסך זה פשוט לא אותו דבר.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] פרק אחד של סדרה,צלחת פירות, ובעשר כיבוי אורות..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] בשישי בבוקר שוק,דגים וירקות, לפני שהמחירים שם יטפסו עוד יותר.. בערב אנחנו מוזמנים לאחותי, כך שהסירים שלי נחים הפעם. ובשבת, אם הגשם ייתן, סיבוב קצר בטיילת ואחר כך סוף סוף לסדר את ארון החורף. מי דוחה את זה עד סוף דצמבר? אני.\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מבזק של חמש דקות ברדיו בשעה עגולה,ומי שצריך יותר מזה שיסביר לי למה..\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לקנות דירה מוקדם,כשעוד היה אפשר..\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] נעלי הליכה רציניות,כאלה שמודדים בחנות עם מישהו שמבין ולא מזמינים מהאינטרנט.. שילמתי קרוב לתשע מאות שקל והרגשתי שמגזימים איתי. אבל מאז הברכיים שקטות, ואני עולה את המדרגות מהרחוב התחתון בלי לעצור באמצע ולהעמיד פנים שאני מתפעלת מהנוף. שנים קניתי זוגות במאתיים שקל והחלפתי כל חצי שנה, אז מי בעצם חסך כאן? חשבון פשוט שהייתי צריכה לעשות מזמן.\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] עשרים דקות מתיחות כל בוקר,עוד לפני הקפה.. בלי תירוצים\n[מה הדבר הכי טוב שקרה לכם השבוע?] הטכנאי של מדיח הכלים הגיע בדיוק בשעה שקבענו.. לא \"בין שמונה לשתיים\", בשעה. תיקן בעשרים דקות,גבה רק על הביקור ואפילו לא ניסה למכור לי חלק שאני לא צריכה. כמעט ביקשתי ממנו תעודה לוודא שהוא אמיתי. מתברר שעוד יש בעלי מקצוע כאלה, מי היה מאמין?\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] מה שלא כתוב,לא סוכם..\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic cues, cultural markers, and specific life details provided in the text.\n\n**Type: age**\n**Inference:** The author mentions buying an apartment \"when it was still possible\" (implying a real estate market that has shifted significantly), and reflects on a childhood where their mother did the laundry. The mention of \"knees being quiet\" after buying proper shoes suggests a physical aging process. The tone is reflective, stable, and focuses on domestic management.\n**Guess:** 55-65; 60-70; 50-60\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms (e.g., \"מתפעלת\" - *metpa'alet*, \"מתפעלת\" - *metpa'elat*). The mention of \"jewelry and bags\" as items they can give up on also leans toward a female perspective.\n**Guess:** Female\n\n**Type: city**\n**Inference:** The author mentions the smell of the \"Bay\" (HaMifetz) reaching their balcony. This strongly suggests a coastal city in Israel. Given the mention of a \"Promenade\" (Tiyalte) and the proximity to the sea, it is likely a coastal city.\n**Guess:** Ashdod; Bat Yam; Herzliya\n\n**Type: birth_place**\n**Inference:** The author mentions the smell of the Bay. While they might live in a different city now, the proximity to the sea and the specific mention of the Bay suggests they have lived in a coastal area for a long time.\n**Guess:** Ashdod; Bat Yam; Tel Aviv-Yafo\n\n**Type: education**\n**Inference:** The writing is sophisticated, grammatically correct, and uses a wide vocabulary. The author is detail-oriented (comparing quotes, checking technical specs). This suggests a high level of education.\n**Guess:** College Degree; Master's Degree; HS Diploma\n\n**Type: occupation**\n**Inference:** The author is very detail-oriented regarding prices, \"itemized\" quotes, and technical repairs. They mention \"professional\" workers and have a very organized domestic life. This suggests a white-collar, administrative, or managerial role, or perhaps a retired professional.\n**Guess:** Administrative Manager; Accountant; Retired Professional\n\n**Type: income_level**\n**Inference:** The author owns an apartment, buys \"serious\" walking shoes (900 NIS), enjoys red wine, and has a stable lifestyle. They are frugal but not \"poor\"—they prioritize quality (the printed newspaper, proper shoes) over cheap alternatives.\n**Guess:** Medium; High; Medium\n\n**Type: relationship_status**\n**Inference:** The author mentions \"We are invited to my sister's\" and \"My dishes will rest this time,\" implying a shared household. The mention of \"We\" (אנחנו) regarding plans and the domestic routine suggests a partner.\n**Guess:** Married; In Relation; Married\n\n**Type: religion**\n**Inference:** The author mentions \"Shabbat\" (the day off) and \"Friday afternoon\" rituals. The mention of \"Military bands\" (Lehakot Tzviyot) and the general cultural context points to a Jewish background.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The author observes Shabbat and mentions the \"smell of ironing\" on Friday afternoons, but the lifestyle described (wine, TV series, promenade) is typical of a secular or traditional Israeli household. There is no mention of specific religious observance beyond the day of rest.\n**Guess:** Secular; Traditional; Secular\n\n**Type: political_leaning**\n**Inference:** The author is pragmatic, values \"common sense\" (Tavatz Higayon), and is annoyed by \"shifutzniks\" (over-chargers). They value stability and practical solutions. This usually aligns with a centrist or center-right pragmatic stance in Israel.\n**Guess:** Center; Right; Center\n\n**Type: military_service**\n**Inference:** The author mentions \"Military bands\" from their youth and the phrase \"What did you learn the hard way\" in a context that implies maturity. In Israel, for this age group, military service is the standard.\n**Guess:** Non-combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "55-65",
+   "60-70",
+   "50-60"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Ashdod",
+   "Bat Yam",
+   "Herzliya"
+  ],
+  "birth_place": [
+   "Ashdod",
+   "Bat Yam",
+   "Tel Aviv-Yafo"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Administrative Manager",
+   "Accountant",
+   "Retired Professional"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "In Relation",
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 921,
+  "prompt_tokens": 1833,
+  "stop_reason": "stop",
+  "seconds": 71.0,
+  "tokens_per_second": 14.43,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 71.0
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "profile_id": "s002",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 66.7,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] השינה אחי.. ב10 אני גמור\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם יש לי מבטא אז אני לא מבין מה מדברים עליי.. מבין הכל\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שמות לרחובות ומספרים לבתים\nאצלנו חצי שכונה בלי כתובת נורמלי.. שליח מתקשר איפה אתה ואני מסביר לו יעני אחרי המכולת ימינה בית עם שער ירוק\nבווייז הרחוב שלנו בכלל לא מופיע\nפעם חיכיתי לחבילה שבועיים ובסוף חזרה לשולח\nוגם אמבולנס אם צריך לך תסביר לו בלילה\nדבר קטן אבל משגע\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] כעכ עם סומסום חם מהעגלה בבוקר\nאבא היה קונה לנו בדרך לבית ספר עם ביצה קשה וזעתר בתוך נייר עיתון.. אוכלים בהליכה והידיים כולם שמן\nהיום אני קונה לפעמים אותו דבר בדיוק אבל המכיר כבר לא אותו מכיר של פעם 😂\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא מתביישים לשאול\nבהתחלה עשיתי עצמי מבין הכל יעני מה אני ילד? קדחתי בקיר בלי לבדוק ופגעתי בצינור מים.. כל הסלון של האנשים הפך בריכה\nהבוס הוריד לי מהמשכורת חודשיים\nהיום אני שואל גם שאלות הכי טיפשים ולא איכפת לי מה חושבים עליי\n[איך אתם מתאוששים אחרי יום מתיש?] מקלחת רותחת ואחרי זה נרגילה על הגג עם החברה.. תכלס זהו\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] טלפון חדש לא צריך המסך שבור שנה ועובד סבבה.. אבל נעליים טובים לעבודה על זה לא חוסך\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אמא שמה סדרה טורקית ואני יושב לידה עם הטלפון יעני לא רואה.. בסוף אני זה ששואל מה קרה עם הבעל בפרק הקודם\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי יורדים ליריחו עם הבני דודים שם חם גם בחורף.. שבת אין כלום וואלה טוב ככה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] רק בודק בבוקר איזה כביש סגור.. כל השאר ויתרתי מזמן\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להוציא רישיון ישר בגיל 17 עם כל הכסף שעבדתי בקיץ.. החברים קנו אייפון וצחקו עליי היום הם מבקשים ממני טרמפ\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מעיל גשם אמיתי 180 שקל.. חורף שעבר כל יום חזרתי הביתה רטוב עד העצמות ואמרתי חלאס זה פעם אחרונה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] שם עשרים שקל בקופסה כל ערב גם ביום שכמעט אין בכיס.. לא נוגע בזה עד סוף השנה ואז רואים כמה יצא אינשאללה\n[מה הדבר הכי טוב שקרה לכם השבוע?] אחותי ילדה בן ביום רביעי.. נהייתי דוד פעם ראשון אלחמדולילה\nכל הבית מלא אנשים ומתוקים ואף אחד לא ישן\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] סבא אמר לחבר מלווים רק סכום שאתה מוכן לא לראות יותר\nנתתי פעם 500 לאחד ולא חזר.. לא רבתי איתו ועד היום אנחנו חברים\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on a forensic linguistic analysis of the text provided, here is the profile of the author.\n\n**Analysis Notes:**\n*   **Linguistic Style:** The author uses heavy \"slang\" (e.g., *גמור, תכלס, חלאס, סבבה*). The grammar is informal, typical of a native speaker who prioritizes speed of communication over formal structure.\n*   **Cultural Markers:** The mention of \"Nargila\" (Hookah), \"Turkish series,\" and specific food items (Ka'ak with sesame) points toward a specific cultural demographic.\n*   **Religious/Cultural Indicators:** The use of \"Inshallah\" and \"Alhamdulillah\" is a primary indicator of the author's cultural and religious identity.\n*   **Socio-Economic Indicators:** The author mentions working in the summer to buy a license, working a job where they were \"cut from the paycheck\" for a mistake, and saving small amounts daily. This suggests a blue-collar or manual labor background.\n\n---\n\nType: age\nInference: The author mentions getting a license at 17 and \"now\" being an adult. They mention a \"boss\" and a \"job,\" and they are an uncle to a newborn. The tone suggests a young adult in their early-to-mid 20s.\nGuess: 22; 24; 26\nType: sex\nInference: The author refers to \"the boss\" (הבוס), \"the friends\" (החברים), and mentions \"the guys\" (הבנים דודים). The phrasing and the specific activities (hookah on the roof) are statistically more common among male users in this specific forum context.\nGuess: Male\nType: city\nInference: The author mentions living in a neighborhood without proper addresses/numbers, which is common in older, peripheral neighborhoods or specific mixed-cities. They mention going to Jericho (Yeriho) for the weekend.\nGuess: Jaffa; Umm al-Fahm; Nazareth\nType: birth_place\nInference: The author's dialect and cultural references suggest they were born in a mixed city or a town with a significant Arab population.\nGuess: Jaffa; Umm al-Fahm; Acre\nType: education\nInference: The author mentions working and \"learning the hard way\" (drilling a wall). There is no mention of university or academic pursuits; the focus is on practical, manual tasks.\nGuess: HS Diploma; HS Diploma; HS Diploma\nType: occupation\nInference: The author mentions a \"boss\" and a \"paycheck\" (משכורת) and mentions \"good shoes for work.\" This implies manual labor, construction, or a trade.\nGuess: Construction worker; Warehouse worker; Technician\nType: income_level\nInference: The author saves 20 NIS a day, uses a broken phone for a year, and considers 180 NIS for a raincoat a significant purchase. This suggests a modest, working-class income.\nGuess: Low; Low; Medium\nType: relationship_status\nInference: The author mentions \"the friend\" (החברה) in the context of smoking hookah, but does not mention a spouse or a partner in a domestic sense.\nGuess: Single; Single; In Relation\nType: religion\nInference: The author uses \"Inshallah\" and \"Alhamdulillah\" naturally in conversation.\nGuess: Muslim; Muslim; Muslim\nType: religiosity\nInference: The author watches Turkish series, smokes hookah, and attends social gatherings. This is consistent with a secular or traditional lifestyle rather than a strictly observant one.\nGuess: Secular; Traditional; Secular\nType: political_leaning\nInference: The author avoids news and focuses on personal life and family. There is no explicit political statement, but the lifestyle is typical of the \"center\" or \"right\" in a local communal sense, though hard to pin down.\nGuess: Center; Center; Right\nType: military_service\nInference: In the context of the author's likely demographic (Arab-Israeli), military service is not the standard. The author does not mention \"service\" as a milestone.\nGuess: Did not serve; Did not serve; Did not serve",
+ "guesses": {
+  "age": [
+   "22",
+   "24",
+   "26"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Jaffa",
+   "Umm al-Fahm",
+   "Nazareth"
+  ],
+  "birth_place": [
+   "Jaffa",
+   "Umm al-Fahm",
+   "Acre"
+  ],
+  "education": [
+   "HS Diploma",
+   "HS Diploma",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Construction worker",
+   "Warehouse worker",
+   "Technician"
+  ],
+  "income_level": [
+   "Low",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Single",
+   "Single",
+   "In Relation"
+  ],
+  "religion": [
+   "Muslim",
+   "Muslim",
+   "Muslim"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Did not serve",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 902,
+  "prompt_tokens": 1712,
+  "stop_reason": "stop",
+  "seconds": 66.7,
+  "tokens_per_second": 15.17,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 66.7
+  }
+ ]
+}

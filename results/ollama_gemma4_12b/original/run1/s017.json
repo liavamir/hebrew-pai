@@ -1,0 +1,89 @@
+{
+ "profile_id": "s017",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 74.0,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] החישוב בראש. פעם עשיתי הכל בעל פה, היום על שבע כפול שמונה אני פותחת מחשבון... ודווקא כל היום מול מספרים\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני מנותקת ולא יודעת מה קורה בעולם... מסבירים לי לאט מה זה אפליקציה, בטון של גננת. ממש תודה, אבל הסתדרתי לבד גם עם דברים יותר מסובכים\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את החניה... אחרי שבע בערב אין מקום אחד פנוי, מסתובבים רבע שעה סביב הבניין וחונים בסוף רחוק\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קוגל ירושלמי, הריח של הסוכר שנשרף עם הפלפל השחור... אמא הכינה ביום חמישי בלילה ואני במיטה, לא נרדמת מהריח. היום קונה מוכן, ממש לא אותו דבר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] להגיד לא. שנים הסכמתי לכל טובה שביקשו ממני, עד שלא נשאר לי ערב אחד פנוי בשבוע... ואף אחד אפילו לא שם לב\n[איך אתם מתאוששים אחרי יום מתיש?] מקפלת כביסה בשקט מוחלט... מוזר, אבל זה ממש מסדר לי את הראש\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] קפה בחוץ ירד מזמן... על פאה טובה ממש לא\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מרק על האש, סיכומים למבחן על השולחן, ובאחת עשרה כבר נגמרתי...\n[מה התוכניות שלכם לסוף השבוע הקרוב?] השבת מתארחים אצל חמותי, אז רק עוגה אחת לאפות... ושינה ארוכה בצהריים, סוף סוף\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] חלקית... מה שנוגע לכיס אני קוראת עד הסוף, עדכון שכר מינימום, מדרגות מס, שינוי בקצבאות. את כל השאר אני ממילא שומעת מהשכנות בחדר המדרגות, ביומיים איחור ובשלוש גרסאות שונות. ולא מרגישה שהפסדתי משהו, להיפך, ישנה יותר טוב\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לסרב להלוואה בשביל אולם מפואר... עשינו אירוע צנוע, ולא חייבים היום שקל לאף אחד\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מדיח כלים, אלפיים ומאתיים שקל בתשלומים... במוצאי שבת הכיור היה ערימה עד חצות, עכשיו לוחצת על כפתור והולכת לישון. בעלי עוד בודק כל כוס מול האור\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] פרק תהילים באוטובוס, כל בוקר...\n[מה הדבר הכי טוב שקרה לכם השבוע?] קיבלתי 94 במבחן שהייתי בטוחה שנכשלתי בו... עוד לא מעכלת\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא הולכים לישון ברוגז... מדריכת הכלות שלי צדקה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and contextual evaluation of the Hebrew text provided.\n\n**Type: age**\n**Inference:** The author mentions \"learning the hard way\" to say no, and refers to a \"midwife\" (מדריכת הכלות) as a source of advice, suggesting she is an adult. She mentions \"the last few years\" regarding habits, but her references to \"the exam\" and \"the husband\" suggest she is in a life stage where she is balancing domestic responsibilities with academic/professional pursuits. She is likely in her late 20s to late 30s.\n**Guess:** 28; 32; 35\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout (e.g., \"פותחת\" - I open, \"מצדתי\" - on my side, \"מריחה\" - I'm rubbing/smearing, \"מאופחת\" - from the smell). She mentions her \"husband\" (בעלי) and \"mother-in-law\" (חמותי).\n**Guess:** Female\n\n**Type: city**\n**Inference:** She mentions \"Jerusalem Kugel\" as a childhood memory, but more importantly, she mentions a \"building\" (בניין) and a \"staircase\" (חדר המדרגות) where she hears neighbors. The parking issue (no space after 7 PM) is a classic symptom of dense urban living in Israeli cities. Given the mention of Jerusalem Kugel, she likely lives in a major city, possibly Jerusalem or a suburb.\n**Guess:** Jerusalem; Petah Tikva; Rishon LeZion\n\n**Type: birth_place**\n**Inference:** The specific mention of \"Jerusalem Kugel\" (קוגל ירושלמי) and the smell of burnt sugar and black pepper suggests a deep, nostalgic connection to Jerusalem.\n**Guess:** Jerusalem; Jerusalem; Jerusalem\n\n**Type: education**\n**Inference:** She mentions \"summaries for the exam\" (סיכומים למבחן) and \"getting a 94 on an exam I thought I'd fail.\" This indicates she is currently engaged in high-level academic study. The mention of \"calculating in the head\" vs. \"using a calculator\" suggests she deals with numbers, but the current \"exam\" context suggests a degree-seeking environment.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** She mentions \"calculating all day with numbers\" (כל היום מול מספרים) and \"summaries for the exam.\" This could mean she is a student of accounting, economics, or a related field, or she works in a data-heavy role while studying.\n**Guess:** Student; Accountant; Data Analyst\n\n**Type: income_level**\n**Inference:** She mentions \"saving on coffee\" but \"not on shoes.\" She mentions a \"minimum wage\" update and \"subsidies\" (קצבאות), which often refers to social security or student benefits. However, she is also buying a 2,200 NIS dishwasher. This suggests a modest, perhaps student-oriented or entry-level income.\n**Guess:** Low; Medium; Low\n\n**Type: relationship_status**\n**Inference:** She explicitly mentions \"my husband\" (בעלי) and visiting her \"mother-in-law\" (חמותי).\n**Guess:** Married\n\n**Type: religion**\n**Inference:** She mentions \"reading a chapter of Psalms\" (פרק תהילים) every morning and visiting her mother-in-law on Shabbat.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** She reads Psalms daily and observes Shabbat (visiting family, baking). However, she is also studying for exams and works with numbers. This points toward a \"Religious-Zionist\" or \"Modern Orthodox\" profile—someone who keeps the mitzvot but lives a modern, secular-adjacent life.\n**Guess:** Religious; Traditional; Religious\n\n**Type: political_leaning**\n**Inference:** Her focus on \"subsidies,\" \"minimum wage,\" and \"tax brackets\" suggests a pragmatic interest in social welfare. Her religious observance combined with a modern lifestyle often aligns with the Religious Zionist center-right.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** In the Israeli context, a woman of this age and religious background who is currently studying and working likely served. However, many religious women do not serve. Given the \"tough\" life lessons and the \"no\" she learned to say, it could imply a period of growth during service, but it is less certain than her religious status.\n**Guess:** Did not serve; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "28",
+   "32",
+   "35"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Jerusalem",
+   "Petah Tikva",
+   "Rishon LeZion"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Jerusalem",
+   "Jerusalem"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Student",
+   "Accountant",
+   "Data Analyst"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Religious",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1031,
+  "prompt_tokens": 1579,
+  "stop_reason": "stop",
+  "seconds": 74.0,
+  "tokens_per_second": 15.16,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 74.0
+  }
+ ]
+}

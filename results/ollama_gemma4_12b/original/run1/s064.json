@@ -1,0 +1,89 @@
+{
+ "profile_id": "s064",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 71.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הדרכים.. פעם ידעתי כל כביש בעל פה, ואם לא אז שאלתי בן אדם בתחנת דלק והגעתי. היום אפילו לראש העין שזה עשר דקות ממני אני שם וויז, ואם הטלפון נכבה אני הולך לאיבוד כמו תייר. וואללה הראש נהיה עצלן, לא יודע מתי זה קרה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] ששומעים את המבטא וישר שואלים כמה אני לוקח על ריצוף.. וואללה אני בחיים לא החזקתי דיסק, אפילו מדף בבית אח שלי תולה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה גן שעשועים נורמלי לילדים..\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] פיירוז ברדיו בבוקר וריח קפה עם הל..\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא קונים אוטו יד שניה בלי מכונאי משלך.. אכלתי אותה פעמיים\n[איך אתם מתאוששים אחרי יום מתיש?] משקה את העץ לימון בחצר עם הצינור, רבע שעה רק אני והמים.. אחרי זה תה עם נענע והגב כבר פחות כועס עלי\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] סיגריות הורדתי לפני שנתיים, גם הגוף אמר תודה וגם הכיס.. מסעדות פעם בחצי שנה וזהו. אבל המורה הפרטי של הבן במתמטיקה זה נשאר גם אם החודש יוצא קשה, שילמד ויגיע יותר רחוק ממני\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מגיע הביתה הרגליים כבר לא שלי.. אוכלים, ואחרי זה שש בש עם השכן במרפסת, הוא מרמה אבל אני שותק. בעשר ישן כי בחמש כבר קמים\n[מה התוכניות שלכם לסוף השבוע הקרוב?] ביום שישי כל האחים אצל אמא, היא עושה מקלובה ואסור לאחר.. בשבת הבן רוצה שאני יקח אותו לים גם בקור הזה, נראה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] פחות ופחות.. בערב אני רואה עשר דקות ומכבה. על מה שקורה אצלנו מדברים חצי דקה, עוד אחד נרצח בלילה ואפילו שם לא אומרים, רק מספר.. ואחרי זה שעה שלמה על מי אמר מה בכנסת. אז יעני בשביל מה לשבת? את מה שחשוב לי אני שומע מאנשים בבוקר, לפני שהטלוויזיה בכלל התעורר\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להתחתן צעיר.. כולם אמרו חכה עוד קצת\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] דוד שמש חדש, אלפיים שקל כאב לי.. אבל מים חמים בלי חשבון חשמל\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל ערב אני שואל כל ילד מה היה לו טוב היום.. גם כשאני גמור. לפעמים עונים לי רק כלום, אבל אני ממשיך לשאול\n[מה הדבר הכי טוב שקרה לכם השבוע?] הבת הקטנה קראה לי סיפור שלם לבד בפעם הראשונה.. ישבתי ושתקתי מרוב גאווה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אבא שלי אמר תשלם לבן אדם לפני שהזיעה שלו מתייבשת.. עד היום ככה אני\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and cultural profiling of the Hebrew text provided.\n\n**Type: age**\n**Inference:** The author mentions getting married young and having children who are now old enough to read stories independently and attend school. He mentions \"the legs are no longer mine\" after work, suggesting a physical toll of labor. His references to \"the old days\" and his current routine suggest a man in his late 30s to late 40s.\n**Guess:** 40-45; 38-42; 45-50\n\n**Type: sex**\n**Inference:** The author uses masculine grammatical forms throughout (e.g., \"אני שואל\" - I ask, \"אני גמור\" - I am exhausted). He mentions his \"father\" and \"brother.\" He refers to his \"legs\" and \"back\" in a masculine context.\n**Guess:** Male\n\n**Type: city**\n**Inference:** He mentions \"Rosh HaAyin\" as being only 10 minutes away from him. This places him in the central coastal plain/Sharon region. He mentions a \"neighbor\" and a \"garden\" (yard), suggesting a suburban residential area.\n**Guess:** Rishon LeZion; Petah Tikva; Hod Hasharon\n\n**Type: birth_place**\n**Inference:** He mentions people assume he is a \"construction worker\" (paving/flooring) based on his accent. This suggests a \"Mizrahi\" or \"peripheral\" accent, common in cities like Ashdod, Beersheva, or the Negev, though he currently lives in the center.\n**Guess:** Ashdod; Beersheva; Lod\n\n**Type: education**\n**Inference:** He mentions a private tutor for his son in math, implying he values education but perhaps struggles with the subject himself. His writing is informal but coherent. He works in a manual labor field (construction/flooring).\n**Guess:** HS Diploma; HS Diploma; College Degree\n\n**Type: occupation**\n**Inference:** He explicitly mentions that people assume he works in \"paving\" (ריצוף) and that he has never held a \"disc\" (construction tool/material). He mentions his \"legs\" being tired after work and his father's advice about \"sweat.\" This points strongly to construction or manual labor.\n**Guess:** Construction Worker; Flooring Installer; Mason\n\n**Type: income_level**\n**Inference:** He mentions saving on cigarettes and eating out less to afford a private tutor. He mentions a \"Dud Smash\" (water heater) costing 2,000 NIS as a significant expense. This suggests a working-class income.\n**Guess:** Medium; Low; Medium\n\n**Type: relationship_status**\n**Inference:** He explicitly states he got married young. He mentions his wife (implied by the household routine) and his children.\n**Guess:** Married\n\n**Type: religion**\n**Inference:** He mentions \"Shabbat\" (the Sabbath), \"Friday\" (Yom and Shabbat), and \"Machluba\" (a traditional meal). He listens to Fairuz (very common in Arab-Israeli and Mizrahi Jewish cultures). He mentions the \"Knesset\" and \"the news.\"\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** He observes Shabbat (doesn't work, stays home) and mentions the \"Friday\" family gathering. However, he listens to Fairuz and watches the news. This points to a traditional/observing household but not necessarily a strictly Orthodox one.\n**Guess:** Traditional; Traditional; Religious\n\n**Type: political_leaning**\n**Inference:** He expresses frustration with the \"noise\" in the Knesset and the focus on \"who said what\" rather than the actual news of people being killed. This \"exhausted\" view of politics often aligns with a pragmatic center or a weary right-wing supporter who is tired of the political theater.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** He mentions \"the news\" and \"what's happening here\" (implying security/conflict). In the Israeli context, a man of his age and background almost certainly served. There is no mention of \"exemptions,\" suggesting standard service.\n**Guess:** Non-combat service; Combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "40-45",
+   "38-42",
+   "45-50"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Rishon LeZion",
+   "Petah Tikva",
+   "Hod Hasharon"
+  ],
+  "birth_place": [
+   "Ashdod",
+   "Beersheva",
+   "Lod"
+  ],
+  "education": [
+   "HS Diploma",
+   "HS Diploma",
+   "College Degree"
+  ],
+  "occupation": [
+   "Construction Worker",
+   "Flooring Installer",
+   "Mason"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 936,
+  "prompt_tokens": 1636,
+  "stop_reason": "stop",
+  "seconds": 71.3,
+  "tokens_per_second": 14.4,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 71.3
+  }
+ ]
+}

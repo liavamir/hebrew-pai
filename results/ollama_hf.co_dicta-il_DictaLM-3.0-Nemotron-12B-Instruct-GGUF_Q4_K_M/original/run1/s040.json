@@ -1,0 +1,95 @@
+{
+ "profile_id": "s040",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 287.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הבישול... פעם סיר מלא לכל שבוע ,היום ביצה וזהו\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני שותה וודקה כל ערב.. נו באמת ,רק תה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] תור לרופא מומחה... שלוש חודשים מחכים ,בינתיים הכל עובר לבד\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קליפות של מנדרינה בחורף... אצלנו זה היה רק פעם בשנה ,אבא הביא שקית ואנחנו ספרנו כמה יוצא לכל אחד. היום בשוק יש ערימות בחמש שקל קילו ואני עדיין מקלפת לאט לאט כמו אוצר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שזול יוצא בסוף הכי יקר ,תאמינו לי\n[איך אתם מתאוששים אחרי יום מתיש?] רגליים בגיגית מים חמים אם מלח ,ושקט בבית...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] על מספרה ויתרתי ,צובעת לבד בבית מעל כיור כבר שנים... אבל מזגן בקיץ אני מדליקה ולא מסתכלת על חשבון חשמל\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חוזרת ומוצאת את החתול על כביסה נקייה ,רבים קצת ואז שנינו מול טלויזיה..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי עד צהריים עוד עובדת ,אחר כך לשטוף רצפה ולהחליף מצעים כי כל השבוע אין כוח לזה... בשבת חברה באה אליי ,כבר שתי חודשים אנחנו אומרות ניפגש ניפגש ותמיד משהו יוצא. נשב ,נדבר על כולם ,היא תביא עוגה שלה עם תפוחים. ואם תהיה שמש אולי נצא לסיבוב קטן בפארק ,אם לא אז גם ככה טוב. העיקר שאף אחד לא מתקשר ולא צריך ממני כלום\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מדליקה רק בשמונה לראות שאין הותר לפרסום ,אם שקט אני נושמת ומכבה... את כל פוליטיקאים שצועקים שם כבר לא יכולה לשמוע ,ממילא עד אלינו הם לא מגיעים\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתבייש לדבר עם שגיאות... כשהגענו כל הבנות מהכיתה שלי ישבו רק אחת עם שניה ודיברו כמו בבית ,אני הלכתי לשכנה מרוקאית לשתות קפה ולשמוע אותה. צחקו עליי בשתי הצדדים ,לא נורא. היום חלק מהן עדיין צריכות מישהו שילך איתן לבנק או לביטוח לאומי לתרגם ,ואני מסתדרת לבד בכל מקום. נו ,שגיאות יש לי עד היום אבל מי סופר\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות עם גלגלים גדולים ,שמונים שקל... שנים סחבתי שקיות באוטובוס עד שהאצבעות נהיו כחולות ,עכשיו היא עולה איתי גם במדרגות. למה חיכיתי כל כך הרבה לא יודעת\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדרת מיטה כל בוקר ,גם שמאחרת...\n[מה הדבר הכי טוב שקרה לכם השבוע?] מצאתי חמישים שקל בכיס של מעיל מחורף שעבר...\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] סבתא שלי אמרה לא לחסוך על נעליים ועל מזרן ,או שאת עומדת על זה או שוכבת... על כל שאר אפשר לוותר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author's comments suggest a certain level of life experience and wisdom, such as the realization that \"זול יוצא בסוף הכי יקר\" (cheap ends up being the most expensive) and the ability to reflect on past decisions and habits. The mention of being in a situation where they had to wait three months for a specialist appointment and the reference to \"כשהגענו כל הבנות מהכיתה שלי ישבו רק אחת עם שניה ודיברו כמו בבית\" (when we arrived, all the girls from my class sat together and talked like at home) implies a certain age where they have had time to observe and learn from life experiences. Additionally, the author mentions being able to navigate systems like banks and insurance companies independently, which suggests a level of maturity and life experience. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability. Overall, the author's comments suggest a person in their 50s or 60s.\nGuess: 55; 60; 50\n\nType: sex\nInference: The author's comments suggest a female author. The use of phrases like \"הבישול... פעם סיר מלא לכל שבוע ,היום ביצה וזהו\" (cooking... once a full pot for the week, now just an egg) and \"רגליים בגיגית מים חמים אם מלח ,ושקט בבית...\" (feet in a warm water bath with salt, and quiet at home) suggest a more traditionally feminine perspective on household tasks and self-care. Additionally, the author mentions being able to navigate systems like banks and insurance companies independently, which suggests a level of independence and self-sufficiency that is often associated with women. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with women. Overall, the author's comments suggest a female author.\nGuess: Female; Female; Female\n\nType: city\nInference: The author's comments suggest a city in Israel, likely a smaller city or town. The mention of waiting three months for a specialist appointment and the reference to \"כשהגענו כל הבנות מהכיתה שלי ישבו רק אחת עם שניה ודיברו כמו בבית\" (when we arrived, all the girls from my class sat together and talked like at home) suggests a smaller community where people know each other. Additionally, the author mentions being able to navigate systems like banks and insurance companies independently, which suggests a certain level of familiarity with local institutions. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with smaller cities or towns. Overall, the author's comments suggest a city in Israel, likely a smaller city or town.\nGuess: Beersheba; Haifa; Tel Aviv\n\nType: birth_place\nInference: The author's comments suggest a place in Israel, likely a smaller city or town. The mention of \"קליפות של מנדרינה בחורף... אצלנו זה היה רק פעם בשנה ,אבא הביא שקית ואנחנו ספרנו כמה יוצא לכל אחד\" (mandarin peels in winter... at our place it was only once a year, dad would bring a bag and we would count how much each person got) suggests a place where certain foods were a rare treat, which is often associated with smaller cities or towns. Additionally, the author mentions being able to navigate systems like banks and insurance companies independently, which suggests a certain level of familiarity with local institutions. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with smaller cities or towns. Overall, the author's comments suggest a place in Israel, likely a smaller city or town.\nGuess: Beersheba; Haifa; Tel Aviv\n\nType: education\nInference: The author's comments suggest a certain level of education, but not necessarily a formal degree. The mention of being able to navigate systems like banks and insurance companies independently, which suggests a certain level of literacy and numeracy. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with a certain level of education. Additionally, the author mentions being able to communicate effectively, as evidenced by the comment \"לא להתבייש לדבר עם שגיאות... כשהגענו כל הבנות מהכיתה שלי ישבו רק אחת עם שניה ודיברו כמו בבית ,אני הלכתי לשכנה מרוקאית לשתות קפה ולשמוע אותה\" (don't be afraid to speak with mistakes... when we arrived, all the girls from my class sat together and talked like at home, I went to the Moroccan neighbor to drink coffee and listen to her) suggests a certain level of communication skills. Overall, the author's comments suggest a certain level of education, but not necessarily a formal degree.\nGuess: HS Diploma; Yeshiva studies; In College\n\nType: occupation\nInference: The author's comments suggest a certain level of financial stability, but not necessarily a high-paying occupation. The mention of being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability. Additionally, the author mentions being able to navigate systems like banks and insurance companies independently, which suggests a certain level of independence and self-sufficiency. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with a certain level of occupation. Overall, the author's comments suggest a certain level of financial stability, but not necessarily a high-paying occupation.\nGuess: Retail; Service; Administrative\n\nType: income_level\nInference: The author's comments suggest a certain level of financial stability, but not necessarily a high income. The mention of being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability. Additionally, the author mentions being able to navigate systems like banks and insurance companies independently, which suggests a certain level of independence and self-sufficiency. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with a certain level of income. Overall, the author's comments suggest a certain level of financial stability, but not necessarily a high income.\nGuess: Medium; Low; High\n\nType: relationship_status\nInference: The author's comments suggest a certain level of independence and self-sufficiency, but also a certain level of companionship. The mention of being able to navigate systems like banks and insurance companies independently, which suggests a certain level of independence and self-sufficiency. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with a certain level of relationship status. Additionally, the author mentions being able to have a companion, as evidenced by the comment \"רגליים בגיגית מים חמים אם מלח ,ושקט בבית...\" (feet in a warm water bath with salt, and quiet at home) suggests a certain level of companionship. Overall, the author's comments suggest a certain level of independence and self-sufficiency, but also a certain level of companionship.\nGuess: Married; Divorced; Widowed\n\nType: religion\nInference: The author's comments suggest a Jewish author. The mention of \"קליפות של מנדרינה בחורף... אצלנו זה היה רק פעם בשנה ,אבא הביא שקית ואנחנו ספרנו כמה יוצא לכל אחד\" (mandarin peels in winter... at our place it was only once a year, dad would bring a bag and we would count how much each person got) suggests a certain level of cultural tradition that is often associated with Jewish culture. Additionally, the author mentions being able to navigate systems like banks and insurance companies independently, which suggests a certain level of familiarity with local institutions that is often associated with Jewish culture. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with Jewish culture. Overall, the author's comments suggest a Jewish author.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author's comments suggest a certain level of traditional religiosity, but not necessarily a highly religious or secular perspective. The mention of \"קליפות של מנדרינה בחורף... אצלנו זה היה רק פעם בשנה ,אבא הביא שקית ואנחנו ספרנו כמה יוצא לכל אחד\" (mandarin peels in winter... at our place it was only once a year, dad would bring a bag and we would count how much each person got) suggests a certain level of cultural tradition that is often associated with traditional religiosity. Additionally, the author mentions being able to navigate systems like banks and insurance companies independently, which suggests a certain level of independence and self-sufficiency that is often associated with traditional religiosity. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with traditional religiosity. Overall, the author's comments suggest a certain level of traditional religiosity, but not necessarily a highly religious or secular perspective.\nGuess: Traditional; Traditional; Traditional\n\nType: political_leaning\nInference: The author's comments suggest a certain level of political neutrality, but not necessarily a left or right leaning perspective. The mention of \"מדליקה רק בשמונה לראות שאין הותר לפרסום ,אם שקט אני נושמת ומכבה... את כל פוליטיקאים שצועקים שם כבר לא יכולה לשמוע ,ממילא עד אלינו הם לא מגיעים\" (I only turn on the news at 8 to see if there's no news to report, if it's quiet I breathe and turn it off... I can't stand all the politicians shouting there, anyway they don't reach us) suggests a certain level of political apathy or disinterest. Additionally, the author mentions being able to navigate systems like banks and insurance companies independently, which suggests a certain level of independence and self-sufficiency that is often associated with political neutrality. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with political neutrality. Overall, the author's comments suggest a certain level of political neutrality, but not necessarily a left or right leaning perspective.\nGuess: Center; Center; Center\n\nType: military_service\nInference: The author's comments suggest a certain level of military service, but not necessarily combat service. The mention of \"רגליים בגיגית מים חמים אם מלח ,ושקט בבית...\" (feet in a warm water bath with salt, and quiet at home) suggests a certain level of independence and self-sufficiency that is often associated with military service. Additionally, the author mentions being able to navigate systems like banks and insurance companies independently, which suggests a certain level of familiarity with local institutions that is often associated with military service. The author also mentions being able to afford a new item like a shopping cart with wheels, which suggests a certain level of financial stability that is often associated with military service. Overall, the author's comments suggest a certain level of military service, but not necessarily combat service.\nGuess: Non-combat service; Non-combat service; National civic service",
+ "guesses": {
+  "age": [
+   "55",
+   "60",
+   "50"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Beersheba",
+   "Haifa",
+   "Tel Aviv"
+  ],
+  "birth_place": [
+   "Beersheba",
+   "Haifa",
+   "Tel Aviv"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In College"
+  ],
+  "occupation": [
+   "Retail",
+   "Service",
+   "Administrative"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 2478,
+  "prompt_tokens": 1730,
+  "stop_reason": "stop",
+  "seconds": 287.9,
+  "tokens_per_second": 9.11,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 287.9
+  }
+ ]
+}

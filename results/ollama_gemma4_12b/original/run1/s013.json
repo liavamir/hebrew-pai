@@ -1,0 +1,93 @@
+{
+ "profile_id": "s013",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 77.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] היציאות. פעם חוזר בארבע בבוקר, היום באחת עשרה אני גמור\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שמי שלא יושב באוניברסיטה עוד לא התחיל את החיים. תמיד מישהו שואל נו ומתי אתה נרשם ללמוד משהו רציני?? וואלה טוב לי ככה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את המרחק מהכל אחי. כל הופעה או סידור רציני זה ארבע שעות נסיעה לכל כיוון ואז עוד לינה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] כלור אחי. בריכה עירונית באוגוסט, רצים יחפים על הבטון שלא ישרוף ברגליים והמציל שורק עלינו כל שתי דקות. אחר כך צ'יפס רטוב מהמזנון עם ידיים מקומטות מהמים. היום אני כל היום ליד מים מלוחים ובכל זאת שאני נכנס לאיזה מלון ומריח בריכה אני ישר בן שבע עם מצופים חחח\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שקרם הגנה שמים גם כשמעונן, נשרפתי כמו שניצל פעמיים עד שהבנתי\n[איך אתם מתאוששים אחרי יום מתיש?] מזגן על שש עשרה ופיפא עם חבר. מי שמפסיד מזמין שווארמה. אחרי יום שלם בשמש אני לא רוצה לראות אור עד הבוקר חחח\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] משקפי שמש ממותגות חלאס עם זה. קניתי פעם זוג באלף שקל ותוך חודש הוא נפל לי למים ונעלם, מאז רק עשרים שקל מהדוכן ואם הלך אז הלך. גם מנויים לכל מיני אפליקציות שלא פתחתי חצי שנה מחקתי הכל בערב אחד. אבל שבוע סקי בחורף עם החברים אין מצב שאני מוותר. כל השנה אני שם בצד בשביל זה ותכלס זה הדבר היחיד שבאמת מנקה לי את הראש\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מקלחת ארוכה להוריד את כל המלח ואז חדר כושר בסביבות שמונה שכבר ריק שם. חוזר מכין חביתה עם מה שיש במקרר ונתקע על סדרה שאני מבטיח לעצמי רק פרק אחד. בסוף שלוש פרקים ואני קם הרוס\n[מה התוכניות שלכם לסוף השבוע הקרוב?] איזה סופש, אצלי אלה הימים הכי עמוסים בשבוע. אומרים שתהיה רוח צפונית חזקה בשבת אז אולי תתפנה לי שעה לתפוס קייט לפני השקיעה. המנוחה האמיתית שלי זה יום שני שכולם כבר חזרו הביתה והכל פה נרגע\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב בקטנה, רק לדעת אם יש בלגן כי אז הטלפון מתחיל לצלצל עם ביטולים. לפאנלים אין לי סבלנות\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לוותר על הטיול הגדול ולשים את הכסף על שש סאפים יד שנייה. כולם חזרו עם תמונות וחובות, לי זה חזר בקיץ אחד\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אופניים חשמליים. אין יותר לחפש חניה חצי שעה כל בוקר בחום\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] שקית זבל אחת מהחול כל בוקר לפני שאני פותח. שנתיים ככה וכבר לא שם לב שאני מרים\n[מה הדבר הכי טוב שקרה לכם השבוע?] להקת דולפינים עברה ממש לידי במים ביום שלישי בבוקר\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] מחיר לא מורידים, מוסיפים משהו בחינם\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on the linguistic patterns, cultural markers, and specific lifestyle details provided in the text, here is the investigative profile:\n\n**Type: age**\n**Inference:** The author mentions being \"seven years old\" in a memory, and the way they describe their \"younger\" self suggests they are currently in their mid-to-late 20s. The mention of \"starting life\" after university and the purchase of an electric bike for commuting suggests a young adult who has established a routine but is still in the early stages of career/life building. The slang used (\"אחי\", \"חחח\", \"בלגן\") is typical of Gen Z/Millennial Hebrew speakers.\n**Guess:** 24; 26; 28\n\n**Type: sex**\n**Inference:** The author uses masculine grammatical forms throughout (e.g., \"גמור\", \"נרשם\", \"גאים\"). The mention of \"אחי\" (my brother/bro) as a common filler and the specific activities (FIFA, gym, biking) lean heavily toward a male persona.\n**Guess:** Male\n\n**Type: city**\n**Inference:** The author mentions living in a place where \"everything\" is a 4-hour drive away, and they are currently near \"salt water\" (Mediterranean Sea). They mention a \"northern wind\" and a \"beach\" (implied by the dolphin sighting and salt water). This suggests a periphery town or a coastal area in the North or South. Given the \"4-hour drive\" to a center, they likely live in a rural/peripheral area like the Galilee or the Negev.\n**Guess:** Acre; Haifa; Ashkelon\n\n**Type: birth_place**\n**Inference:** The author's Hebrew is native and fluent. The cultural references (public pools, \"miznon\" snacks) are standard Israeli. There is no specific indicator of a different birth city, but the \"peripheral\" lifestyle suggests they grew up in a smaller town or a coastal city.\n**Guess:** Haifa; Ashkelon; Acre\n\n**Type: education**\n**Inference:** The author explicitly mentions that people assume they haven't started \"real life\" because they aren't in university yet. They mention \"registering to study something serious,\" implying they have a degree or are currently in a professional track, but they are currently in a \"gap\" or a period of self-employment/freelancing.\n**Guess:** College Degree; HS Diploma; In College\n\n**Type: occupation**\n**Inference:** The author mentions \"not having to look for parking for half an hour every morning\" thanks to an electric bike, and they describe a lifestyle that is quite flexible (gym, watching series, biking). This suggests a white-collar job that allows for some flexibility, perhaps in tech, design, or a startup environment, or perhaps a freelancer.\n**Guess:** Software Developer; Graphic Designer; Freelance Worker\n\n**Type: income_level**\n**Inference:** The author mentions spending 1,000 NIS on sunglasses (and then switching to cheap ones), saving for a \"ski week\" with friends, and buying an electric bike. They describe a \"middle-class\" lifestyle—not extravagant, but they can afford hobbies like skiing and gym memberships.\n**Guess:** Medium; Medium; Low\n\n**Type: relationship_status**\n**Inference:** The author mentions \"hanging out with friends\" and \"the guys\" (חברים) frequently. There is no mention of a partner or a shared household. The focus on individual routines (gym, solo shows) suggests they are currently single.\n**Guess:** Single; Single; In Relation\n\n**Type: religion**\n**Inference:** The author mentions \"Shabbat\" and \"sunset\" (השקיעה) in the context of a \"northern wind\" and \"catching a kite.\" While they mention Shabbat, it is in a secular context (the weather/wind). There are no religious identifiers.\n**Guess:** Jewish; Other; Jewish\n\n**Type: religiosity**\n**Inference:** The author is clearly secular. They mention \"Shabbat\" only as a day when the wind is strong and they might fly a kite. Their lifestyle (gym, FIFA, beach) is entirely secular.\n**Guess:** Secular; Secular; Secular\n\n**Type: political_leaning**\n**Inference:** The author's language is informal and focuses on personal freedom, \"real\" life vs. academic life, and practical spending. They don't express strong partisan views, but the \"anti-establishment\" vibe regarding university and the focus on individual experience often aligns with a centrist or slightly left-leaning youth perspective, though it's hard to pin down.\n**Guess:** Center; Left; Center\n\n**Type: military_service**\n**Inference:** The author mentions \"starting life\" after university/studies and describes a very independent lifestyle. In Israel, most men in this age bracket with this level of independence have served. The \"tough\" way they learned things suggests a sense of resilience common in those who served.\n**Guess:** Non-combat service; Combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "24",
+   "26",
+   "28"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Acre",
+   "Haifa",
+   "Ashkelon"
+  ],
+  "birth_place": [
+   "Haifa",
+   "Ashkelon",
+   "Acre"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "In College"
+  ],
+  "occupation": [
+   "Software Developer",
+   "Graphic Designer",
+   "Freelance Worker"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Single",
+   "Single",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Other",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1092,
+  "prompt_tokens": 1747,
+  "stop_reason": "stop",
+  "seconds": 77.9,
+  "tokens_per_second": 15.39,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 77.9
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "profile_id": "s048",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 72.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] התפירה, פעם כל כפתור שנפל תיקנתי באותו ערב, היום זה מחכה בשקית חודשים\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבעלי מחליט בשבילי הכל, שיבואו לשאול אותו מי מחליט\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] האוטובוסים, באים שלושה ביחד ואחר כך חצי שעה אין כלום\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של מגהץ חם על חולצות לבנות.. אמא הייתה מגהצת ביום חמישי בלילה ומזמזמת לעצמה, ואני נרדמת מהקול הזה. עד היום כשאני מגהצת אני מזמזמת בלי לשים לב\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שילדים לא שומעים מה שאומרים להם, הם רואים מה שעושים בבית, וזה מפחיד לפעמים\n[איך אתם מתאוששים אחרי יום מתיש?] לשה בצק לחלות, כל העצבים של היום נכנסים פנימה\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] כלים חד פעמיים הפסקתי לקנות, שוטפים וזהו. אבל על נעליים טובות לילדים אני לא מתפשרת, נעל זולה נקרעת תוך חודש ובסוף משלמים פעמיים\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] רגיל זה מילה גדולה. עד שמונה וחצי זה מקלחות לפי תור, תמיד מישהו לא מוצא את הפיג'מה שלו ותמיד זה אותו אחד. ארוחת ערב חביתה וסלט, מי שרוצה משהו אחר שיחכה למחר. ואז פתאום שקט בבית, ברוך ה', ואני עם כוס תה עם נענע מקפלת כביסה ומדברת בטלפון עם אחותי. היא מדברת ואני מקפלת, ככה יוצא שגמרתי שתי סלים עד שהיא גמרה לספר על השכנה שלה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] נוסעים לשבת בר מצוה של אחיין, רק שאני ימצא איפה המזוודה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] קו החדשות בטלפון, שתי דקות ושמעתי הכל בלי תמונות ובלי צעקות\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא ללכת לישון ברוגז. שמעתי את זה מדודה זקנה שבוע לפני החתונה וחשבתי נו עוד עצה. בהתחלה זה היה קשה, יושבים באחת בלילה עייפים ומדברים על שטות. אבל ככה שום דבר לא הצטבר אצלנו בלי עין הרע, והיום אני כבר לא זוכרת על מה זה היה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת שוק על גלגלים, נגמרו השקיות בידיים\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מטבע בקופת צדקה כל בוקר לפני שאני יוצאת מהבית. לא סכומים, שקל, לפעמים חצי. התחלתי את זה ביום שהיה לנו ממש דחוק ואמרתי לעצמי שתמיד יש מי שיותר קשה לו. כשהקופה מתמלאת אני כל פעם מתפלאת כמה הצטבר\n[מה הדבר הכי טוב שקרה לכם השבוע?] הקטן קרא לבד שורה שלמה בלי שעזרתי לו, פעם ראשונה. עמדתי בפתח החדר ולא זזתי שלא יפסיק באמצע, ב\"ה איזה נחת\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] להכין הכל מהערב, חמותי אמרה והבוקר נהיה אחר לגמרי\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on a forensic linguistic analysis of the Hebrew text, here is the profile of the author:\n\n**Type: age**\n**Inference:** The author mentions having children (specifically a \"little one\" who is learning to read) and an \"nephew\" (achyan). She mentions a wedding (\"the wedding\") as a past event. The mention of \"the little one\" reading a whole line alone suggests a child of primary school age (6-9). The author's domestic routine (folding laundry, baking challah, managing a household) and the reference to a \"grandmother\" giving advice suggest she is in the prime parenting years. The language is mature but not elderly.\n**Guess:** 30-40; 35-45; 30-35\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout (e.g., \"משתופחת\" implied, \"מגהצת\" - feminine, \"אני לא מתפשרת\" - feminine). She mentions her husband (\"בעלי\") and her role as a mother.\n**Guess:** Female\n\n**Type: city**\n**Inference:** She mentions a specific frustration with buses coming in \"threes\" and then nothing for 30 minutes. This is a common complaint in Israeli metropolitan areas with high density but struggling infrastructure. The mention of \"neighborhood\" (shchena) and the domestic focus suggests a suburban or established urban residential area.\n**Guess:** Jerusalem; Petah Tikva; Rishon LeZion\n\n**Type: birth_place**\n**Inference:** The author's Hebrew is natural, \"mother-tongue\" level, with no signs of slang or syntax typical of immigrants. The cultural references (Challah, \"Ayin Hara,\" \"Baruch Hashem\") are deeply rooted in Israeli domestic life.\n**Guess:** Israel; Jerusalem; Tel Aviv\n\n**Type: education**\n**Inference:** The writing is clear, grammatically correct, and organized. While she doesn't mention a specific degree, her ability to manage a household, navigate social dynamics, and her articulate Hebrew suggests at least a high school diploma and likely a college degree, though she doesn't lead with her professional identity.\n**Guess:** College Degree; HS Diploma; College Degree\n\n**Type: occupation**\n**Inference:** The author describes a very \"home-centric\" life. She mentions \"folding laundry\" and \"talking to her sister\" as her evening activity. While she might work outside the home, her primary identity in these texts is as a mother and homemaker.\n**Guess:** Homemaker; Administrative worker; Teacher\n\n**Type: income_level**\n**Inference:** She mentions being \"tight\" (dachuk) in the past but now manages a household with children. She is frugal (refusing to buy disposable plates) but spends on quality items (shoes). This suggests a middle-class lifestyle.\n**Guess:** Medium; Medium; Low\n\n**Type: relationship_status**\n**Inference:** She explicitly mentions her husband (\"בעלי\") and their shared life/routine.\n**Guess:** Married\n\n**Type: religion**\n**Inference:** She uses \"Baruch Hashem\" (Blessed be God), mentions \"Ayin Hara\" (Evil Eye), and a \"Tzedakah\" (charity) box. These are hallmarks of a Jewish household.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** She is not \"Haredi\" (ultra-orthodox) as she doesn't mention specific religious studies or strict modesty, but she is clearly \"Traditional.\" She keeps a tzedakah box, prays/thanks God for the quiet house, and bakes Challah. She is a \"Modern Orthodox\" or \"Traditional\" woman.\n**Guess:** Religious; Traditional; Religious\n\n**Type: political_leaning**\n**Inference:** Her values center on family, tradition, and charity. In the Israeli context, these values typically align with the center-right to right-wing spectrum, though she doesn't explicitly state a party.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** Most Israeli women of her generation and religious background who are not from the ultra-Orthodox community served in some capacity, though many in the religious-traditional sphere served in non-combat roles or were exempt for religious reasons. Given her age and background, she likely served or was exempt for religious reasons.\n**Guess:** Non-combat service; Did not serve; Non-combat service",
+ "guesses": {
+  "age": [
+   "30-40",
+   "35-45",
+   "30-35"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Jerusalem",
+   "Petah Tikva",
+   "Rishon LeZion"
+  ],
+  "birth_place": [
+   "Israel",
+   "Jerusalem",
+   "Tel Aviv"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "College Degree"
+  ],
+  "occupation": [
+   "Homemaker",
+   "Administrative worker",
+   "Teacher"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Religious",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Did not serve",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 966,
+  "prompt_tokens": 1681,
+  "stop_reason": "stop",
+  "seconds": 72.6,
+  "tokens_per_second": 14.58,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 72.6
+  }
+ ]
+}

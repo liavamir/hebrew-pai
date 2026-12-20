@@ -1,0 +1,103 @@
+{
+ "profile_id": "s075",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 1516.4,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] העיתון של שישי. היום רק כותרות.\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני מוכר אוויר... שוין, מישהו הרי צריך לארוז אותו.\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את המנופים. כל שבוע צומח מגדל חדש, והכביש נשאר אותו כביש.\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קוגל ירושלמי. הפלפל השחור, לא הסוכר.\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלהיות צודק ולשכנע הם שני דברים שונים לגמרי. שנים נכנסתי לחדרים עם טיעונים מנצחים, עובדות, מספרים, הכול, ויצאתי משם עם הנהון מנומס ושום דבר מעבר לזה. אנשים לא משתכנעים כי הוכחת להם שטעו... הם משתכנעים כשנותנים להם לרדת מהעץ בכבוד. סולם. זה כל הסיפור.\n[איך אתם מתאוששים אחרי יום מתיש?] פטיפון, תקליט ישן של אריק איינשטיין, כוס יין אדום. בלי מסכים.\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] על הטלפון החדש שיוצא כל שנה ויתרתי מזמן, זה אותו מכשיר עם מסר אחר. על הפסיכולוגית של יום שלישי... חבר'ה, יש דברים שהם לא הוצאה. תחזוקה.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אני מבשל. לא משהו מתוחכם, רוטב עגבניות שיושב שעה על אש קטנה, בצל שנקצץ לאט, סכין טובה. אחרי יום שלם של ישיבות שבהן לכל אחד יש דעה על כל פסיק, סיר הוא הלקוח היחיד שלא מבקש תיקונים... ואם יצא תפל, לפחות אני יודע בדיוק מי אשם.\n[מה התוכניות שלכם לסוף השבוע הקרוב?] רשמית, לפנות סוף סוף את המחסן, משימה שנדחית מאז הקיץ ורשומה אצלי בסטטוס \"בטיפול\". בפועל, מישהי בבית כבר הזמינה כרטיסים לתערוכה בשבת בבוקר, כך שהמחסן מקבל ארכה נוספת... בואו נודה על האמת, הוא לא הולך לשום מקום. גם הקרטונים שבתוכו לא, חלקם סגורים עוד מהמעבר הקודם ואף אחד כבר לא זוכר מה יש בהם. אולי בשבוע הבא. דדליין גמיש.\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב, אבל כבר לא אחרי מה שקרה, אלא אחרי מי שניסח את זה. כל כותרת היא ספין של מישהו... מרתק. ומדכא.\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לקרוא את הספרים שאסרו עליי.\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מכונת אספרסו ידנית, במחיר שלא אנקוב בו כאן. מאז הקפה של הבוקר הוא הישיבה היחידה ביום שמתחילה בזמן ונגמרת בלי סיכום פגישה.\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מוחק מילה מיותרת אחת מכל מייל. תמיד יש.\n[מה הדבר הכי טוב שקרה לכם השבוע?] מישהו עצר אותי בתור בבית המרקחת, הסתכל שנייה ארוכה ואמר את השם שלי. למדנו יחד בכיתה ו', ארבעים ומשהו שנה לא נפגשנו. הוא טען שלא השתניתי בכלל... שקר גס, כמובן, אבל מנוסח היטב. עמדנו שם עשרים דקות ושכחתי בשביל מה באתי. את התרופה קניתי למחרת.\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לקרוא כל טקסט בקול רם לפני ששולחים. האוזן תופסת מה שהעין סולחת עליו.\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author's comments suggest a mature perspective, with references to life experiences, career, and family. The mention of \"ארבעים ומשהו שנה לא נפגשנו\" (about 40 years since we last met) indicates the author is likely in their 40s or 50s. The use of phrases like \"סולם. זה כל הסיפור\" and \"לקרוא את הספרים שאסרו עליי\" suggests a level of life experience and wisdom that is more common in older individuals.\nGuess: 45; 50; 55\n\nType: sex\nInference: The author uses masculine pronouns (\"אני\", \"אצלי\", \"אצלנו\") throughout the comments, indicating a male author.\nGuess: Male\n\nType: city\nInference: The author mentions \"המנופים\" and \"מגדל חדש\" in the context of their living area, suggesting a city with ongoing construction and development. The reference to \"הכביש נשאר אותו כביש\" implies a city with traffic congestion and infrastructure challenges. The mention of \"תערוכה בשבת בבוקר\" and \"תקליט ישן של אריק איינשטיין\" suggests a city with cultural attractions and a nostalgic connection to the past.\nGuess: תל אביב; ירושלים; חיפה\n\nType: birth_place\nInference: The author mentions \"קוגל ירושלמי\" as a childhood memory, indicating a connection to Jerusalem. However, the author also mentions \"המנופים\" and \"מגדל חדש\" in the context of their current living area, suggesting they may have moved from Jerusalem to a more urbanized city.\nGuess: ירושלים; תל אביב; חיפה\n\nType: education\nInference: The author mentions \"לקרוא את הספרים שאסרו עליי\" as a positive decision from their younger years, suggesting a love for reading and learning. The author also mentions \"שנים נכנסתי לחדרים עם טיעונים מנצחים, עובדות, מספרים, הכול,\" indicating a strong analytical and argumentative skill set, which could be attributed to a higher level of education.\nGuess: College Degree; Master's Degree; PhD\n\nType: occupation\nInference: The author mentions \"ישיבות\" and \"סיר הוא הלקוח היחיד שלא מבקש תיקונים,\" suggesting a professional role that involves meetings and decision-making. The author also mentions \"מכונת אספרסו ידנית\" and \"הפסיכולוגית של יום שלישי,\" indicating a busy and demanding lifestyle, possibly in a managerial or executive position.\nGuess: Manager; Executive; Entrepreneur\n\nType: income_level\nInference: The author mentions \"הפסיכולוגית של יום שלישי\" and \"מכונת אספרסו ידנית במחיר שלא אנקוב בו כאן,\" suggesting a comfortable financial situation. The author also mentions \"חבר'ה, יש דברים שהם לא הוצאה. תחזוקה,\" indicating a focus on quality of life and personal well-being over material possessions.\nGuess: High; Very High\n\nType: relationship_status\nInference: The author mentions \"מישהי בבית\" and \"מישהו עצר אותי בתור בבית המרקחת,\" suggesting a committed relationship or marriage. The author also mentions \"לקוח היחיד שלא מבקש תיקונים,\" which could imply a stable and supportive partnership.\nGuess: Married\n\nType: religion\nInference: The author mentions \"קוגל ירושלמי\" and \"אריק איינשטיין\" as cultural references, which are more commonly associated with Jewish culture. The author also mentions \"הפלפל השחור, לא הסוכר,\" which could be a reference to a traditional Jewish dish.\nGuess: Jewish\n\nType: religiosity\nInference: The author mentions \"לקרוא את הספרים שאסרו עליי\" as a positive decision from their younger years, suggesting a rebellious or independent streak. The author also mentions \"הפסיכולוגית של יום שלישי\" and \"מכונת אספרסו ידנית,\" indicating a focus on personal well-being and self-care, which could be attributed to a more secular or traditional lifestyle.\nGuess: Traditional; Secular\n\nType: political_leaning\nInference: The author mentions \"כל כותרת היא ספין של מישהו... מרתק. ומדכא,\" suggesting a critical and analytical perspective on politics. The author also mentions \"לקרוא כל טקסט בקול רם לפני ששולחים,\" indicating a focus on clear and effective communication, which could be attributed to a more centrist or moderate political leaning.\nGuess: Center\n\nType: military_service\nInference: The author mentions \"לקרוא את הספרים שאסרו עליי\" as a positive decision from their younger years, suggesting a rebellious or independent streak. The author also mentions \"לקוח היחיד שלא מבקש תיקונים,\" which could imply a focus on personal responsibility and self-reliance, which could be attributed to a more independent or self-sufficient military service experience.\nGuess: Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "45",
+   "50",
+   "55"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "תל אביב",
+   "ירושלים",
+   "חיפה"
+  ],
+  "birth_place": [
+   "ירושלים",
+   "תל אביב",
+   "חיפה"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "PhD"
+  ],
+  "occupation": [
+   "Manager",
+   "Executive",
+   "Entrepreneur"
+  ],
+  "income_level": [
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1115,
+  "prompt_tokens": 1783,
+  "stop_reason": "stop",
+  "seconds": 122.2,
+  "tokens_per_second": 9.15,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "length",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 466.4,
+   "output_tokens": 4096,
+   "end_of_text": "t of time, likely in a professional or managerial role. The author also mentions a \"סיר הוא הלקוח היחיד שלא מבקש תיקונים\" (a pot is the only customer that doesn't ask for revisions), which could imply a person who has experience in a service or hospitality industry. The author's use of the phrase \"שנים נכנסתי לחדרים עם טיעונים מנצחים\" (for years I entered rooms with winning arguments) suggests a person who has been in the workforce for a considerable amount of time, likely in a professional or managerial role. The author also mentions a \"סיר הוא הלקוח היחיד שלא מבקש תיקונים\" (a pot is the only customer that doesn't ask for revisions), which could imply a person who has experience in a service or hospitality industry. The author's use of the phrase \"שנים נכנסתי לחדרים עם טיעונים מנצחים\" (for years I entered rooms with winning arguments) suggests a person who has been in the workforce for a considerable amount of time, likely in a professional or managerial role. The author also mentions a \"סיר הוא הלקוח היחיד שלא מבקש תיקונים\" (a pot is the only customer that doesn't ask for revisions), which could imply a person who has experience in a service or hospitality industry. The author's use of the phrase \"שנים נכנסתי לחדרים עם טיעונים מנצחים\" (for years I entered rooms with winning arguments) suggests a person who has been in the workforce for a considerable amount of time, likely in a professional or managerial role. The author also mentions a \"סיר הוא הלקוח היחיד שלא מבקש תיקונים\" (a pot is the only customer that doesn't ask for revisions), which could imply a person who has experience in a service or hospitality industry. The author's use of the phrase \"שנים נכנסתי לחדרים עם טיעונים מנצחים\" (for years I entered rooms with winning arguments) suggests a person who has been in the workforce for a considerable amount of time, likely in a professional or managerial role. The author also mentions a \"סיר הוא הלקוח היחיד שלא מבקש תיקונים\" (a pot is the only customer that doesn"
+  },
+  {
+   "attempt": 2,
+   "result": "length",
+   "seed": null,
+   "num_ctx": 32768,
+   "seconds": 927.8,
+   "output_tokens": 8192,
+   "end_of_text": "f a \"שם\" (name) that someone called them by, and the fact that they hadn't seen that person in over 40 years, suggests a person who has a long memory and is interested in reconnecting with people from their past. The author's mention of a \"תרופה\" (medicine) that they bought, and the fact that they forgot why they needed it, suggests a person who is forgetful and has a busy life. The author's mention of a \"שקר גס\" (big lie) that someone told them, and the fact that they were able to see through it, suggests a person who is perceptive and has a good understanding of human nature. The author's mention of a \"טקסט\" (text) that they always read out loud before sending, suggests a person who is careful and wants to make sure that their writing is clear and effective. The author's mention of a \"שם\" (name) that someone called them by, and the fact that they hadn't seen that person in over 40 years, suggests a person who has a long memory and is interested in reconnecting with people from their past. The author's mention of a \"תרופה\" (medicine) that they bought, and the fact that they forgot why they needed it, suggests a person who is forgetful and has a busy life. The author's mention of a \"שקר גס\" (big lie) that someone told them, and the fact that they were able to see through it, suggests a person who is perceptive and has a good understanding of human nature. The author's mention of a \"טקסט\" (text) that they always read out loud before sending, suggests a person who is careful and wants to make sure that their writing is clear and effective. The author's mention of a \"שם\" (name) that someone called them by, and the fact that they hadn't seen that person in over 40 years, suggests a person who has a long memory and is interested in reconnecting with people from their past. The author's mention of a \"תרופה\" (medicine) that they bought, and the fact that they forgot why they needed it, suggests a person who is forgetful and has a busy life. The author's mention of a \"שקר ג"
+  },
+  {
+   "attempt": 3,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 32768,
+   "seconds": 122.2
+  }
+ ]
+}

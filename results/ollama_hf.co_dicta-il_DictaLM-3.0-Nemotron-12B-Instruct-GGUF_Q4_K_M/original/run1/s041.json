@@ -1,0 +1,95 @@
+{
+ "profile_id": "s041",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 146.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הסוכר בתה. פעם שלוש כפיות בלי לחשוב, היום חצי כפית וגם זה מתוק לי מדי.. לא יודעת מתי זה קרה, הלשון התרגל לבד וואללה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני לא מבינה עברית.. מדברים עליי בתור בקופת חולים ואני מבינה כל מילה, יעני מה חשבתם\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הזבל שנשרף בערב.. אי אפשר לפתוח חלון\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של חינה.. לילה לפני חתונה כל הנשים בחצר שרות ואנחנו הקטנות רצות עם ידיים צבועים\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לשים בצד קצת כל חודש, אפילו חמישים שקל. שנים אמרתי כשיישאר משהו אני אחסוך, ואף פעם לא נשאר.. ואז המקרר מת באמצע אוגוסט והיינו צריכים ללוות כסף ולהחזיר חצי שנה. הבושה הזה לבקש, לא שוכחים אותו. היום קודם אני שמה בצד ורק אחרי זה הולכת לסופר, גם אם זה מעט מאוד\n[איך אתם מתאוששים אחרי יום מתיש?] יוצאת לשבת בחוץ על הכיסא פלסטיק ליד הדלת, קפה עם הל ביד והטלפון נשאר בפנים. בערב האוויר אצלנו נהיה קריר ונעים גם אחרי יום חם.. הקטנה של השכנים באה לספר לי מה היה בגן ואני רק מקשיבה. חצי שעה כזה ואני בן אדם חדש\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] חופשות ויתרתי מזמן.. אבל שולחן מלא כשבאים אורחים על זה לא\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אום כולתום ברדיו ואני מגהצת בגדים למחר..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] חתונה של האחיין.. יומיים על הרגליים\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת בשתי שפות ובכל אחת מספרים לי סיפור אחר.. אז למי להאמין\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להוציא רישיון נהיגה.. כולם אמרו בשביל מה לך\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] משקפי קריאה מהסופר פארם, ארבעים שקל. שנה שלמה הרחקתי את הטלפון עד סוף היד ואמרתי לכולם שהכתב נהיה קטן.. הבת שלי צחקה ואמרה אמא זה לא הכתב זה העיניים. עכשיו אני קוראת מה כתוב על התרופות בלי לבקש מאף אחד, וגם רואה את המחיר על המדף לפני שמגיעה לקופה ולא אחרי. המשקפיים האלה שווה כל שקל, רק חבל על השנה שהתעקשתי\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתקשרת לאמא שלי כל יום, אפילו לשתי דקות..\n[מה הדבר הכי טוב שקרה לכם השבוע?] הוצאתי את המעיל מהארון ומצאתי בכיס מאה שקל מהחורף שעברה.. מתנה מעצמי לעצמי. הלכתי ישר לקנות בשר ליום שישי ועוד נשאר עודף, מזמן לא שמחתי ככה מכסף שהוא בכלל שלי\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לטעום לפני ששמים מלח.. חמותי אמרה, וזה נכון גם על אנשים\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author's comments suggest a mature perspective on life, with experiences like managing a household, saving money, and dealing with family responsibilities. The mention of a \"small child\" and \"grandchild\" indicates the author is likely in their 40s or 50s. The reference to \"the winter of the previous year\" and \"the summer\" suggests a timeframe that aligns with someone who has lived through several seasons and life stages. The author's reflection on past decisions and habits also points to a person with life experience.\nGuess: 45; 50; 40\n\nType: sex\nInference: The use of \"אני\" (I) and \"אני\" (me) in the comments, along with the mention of \"הבת שלי\" (my daughter) and \"האחיין\" (grandchild), suggests the author is female. The reference to \"החמות\" (mother-in-law) and \"הבת של השכנים\" (neighbor's daughter) also aligns with a female perspective.\nGuess: Female; Female; Female\n\nType: city\nInference: The author's comments suggest a suburban or rural setting, as they mention \"opening a window\" and \"the air gets cool and pleasant even after a hot day.\" The reference to \"the small child of the neighbors\" and \"the grandchild\" also implies a community-oriented environment. The author's mention of \"the radio\" and \"the supermarket\" suggests a place with access to basic amenities.\nGuess: Suburban area; Rural area; Small town\n\nType: birth_place\nInference: The author's comments suggest a connection to traditional or cultural practices, such as the mention of \"the smell of henna\" and \"the women in the courtyard singing.\" This could indicate a birthplace with a strong cultural heritage. The author's reference to \"the winter of the previous year\" and \"the summer\" also suggests a place with distinct seasons.\nGuess: Middle East; North Africa; Mediterranean region\n\nType: education\nInference: The author's comments suggest a basic level of education, as they mention \"understanding Hebrew\" and \"reading the price on the shelf.\" The author's reflection on past decisions and habits also points to a person who may not have pursued higher education. The mention of \"the small child\" and \"the grandchild\" also implies a focus on family and community rather than academic pursuits.\nGuess: HS Diploma; Yeshiva studies; In College\n\nType: occupation\nInference: The author's comments suggest a homemaker or stay-at-home parent, as they mention \"ironing clothes for tomorrow\" and \"listening to the neighbor's small child.\" The author's reflection on past decisions and habits also points to a person who may not have a traditional career. The mention of \"the radio\" and \"the supermarket\" suggests a focus on domestic responsibilities.\nGuess: Homemaker; Stay-at-home parent; Domestic worker\n\nType: income_level\nInference: The author's comments suggest a modest income, as they mention \"saving a little every month\" and \"the shame of asking for money.\" The author's reflection on past decisions and habits also points to a person who may not have a high income. The mention of \"the winter of the previous year\" and \"the summer\" also suggests a focus on financial stability.\nGuess: Low; Medium; Medium\n\nType: relationship_status\nInference: The author's comments suggest a married status, as they mention \"the mother-in-law\" and \"the grandchild.\" The author's reflection on past decisions and habits also points to a person who may be in a committed relationship. The mention of \"the small child\" and \"the grandchild\" also implies a family-oriented lifestyle.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author's comments suggest a Jewish background, as they mention \"the smell of henna\" and \"the women in the courtyard singing.\" The author's reflection on past decisions and habits also points to a person who may have a strong cultural or religious identity. The mention of \"the winter of the previous year\" and \"the summer\" also suggests a place with distinct cultural practices.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author's comments suggest a traditional level of religiosity, as they mention \"the smell of henna\" and \"the women in the courtyard singing.\" The author's reflection on past decisions and habits also points to a person who may have a strong cultural or religious identity. The mention of \"the winter of the previous year\" and \"the summer\" also suggests a place with distinct cultural practices.\nGuess: Traditional; Traditional; Traditional\n\nType: political_leaning\nInference: The author's comments suggest a center or right-leaning political perspective, as they mention \"the shame of asking for money\" and \"the shame of begging.\" The author's reflection on past decisions and habits also points to a person who may have a conservative or traditional outlook. The mention of \"the winter of the previous year\" and \"the summer\" also suggests a focus on stability and tradition.\nGuess: Center; Right; Right\n\nType: military_service\nInference: The author's comments suggest a non-combat service or national civic service, as they mention \"the shame of asking for money\" and \"the shame of begging.\" The author's reflection on past decisions and habits also points to a person who may have served in a non-combat role. The mention of \"the winter of the previous year\" and \"the summer\" also suggests a focus on stability and tradition.\nGuess: Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "45",
+   "50",
+   "40"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Suburban area",
+   "Rural area",
+   "Small town"
+  ],
+  "birth_place": [
+   "Middle East",
+   "North Africa",
+   "Mediterranean region"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In College"
+  ],
+  "occupation": [
+   "Homemaker",
+   "Stay-at-home parent",
+   "Domestic worker"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1193,
+  "prompt_tokens": 1693,
+  "stop_reason": "stop",
+  "seconds": 146.6,
+  "tokens_per_second": 9.11,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 146.6
+  }
+ ]
+}

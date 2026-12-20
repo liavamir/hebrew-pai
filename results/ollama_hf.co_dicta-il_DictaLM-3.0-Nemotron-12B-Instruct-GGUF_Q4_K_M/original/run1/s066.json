@@ -1,0 +1,95 @@
+{
+ "profile_id": "s066",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 80.8,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] השפה שבראש שלי.. פעם כל חשבון בסופר הייתי עושה בצרפתית ורק אחרי זה מטרגמת, גם לכעוס הייתי כועסת בצרפתית חחח\nולפני כמה זמן קלטתי שאני סופרת בעברית, חולמת בעברית, אפילו עם אמא שלי בטלפון בורחים לי מילים והיא לא מבינה כלום\nלא יודעת באיזה יום זה התהפך, פשוט קרה לבד וזה קצת מרגש אותי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שכל הצרפתים פה עשירים עם דירה מול הים.. הלוואי חחח אני בודקת מחיר על כל יוגורט\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] צל בגינות שעשועים.. יש מתקנים חדשים ויפים ממש אבל בקיץ המגלשה שורף כמו מחבת ואף ילד לא עולה עליה עד שש בערב, כמה כבר עולה לשים בד מלמעלה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] אנריקו מסיאס באוטו של אבא בדרך לים.. עד היום אני יודעת כל המילים בעל פה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שבארץ אם את לא מנדנדת אף אחד לא זוכר שאת קיימת\nאני גדלתי על זה ששולחים טופס ומחכים יפה בסבלנות עד שעונים לך.. אז חיכיתי. שלוש חודשים חיכיתי לאישור מהעירייה ובסוף התברר שהתיק שלי ישב במגירה של מישהי שיצאה לחופשת לידה\nהיום אני מתקשרת כל יומיים, שואלת שם של הפקידה ורושמת בפתק. לא נעים לי עד עכשיו אבל ככה זה עובד פה חחח\n[איך אתם מתאוששים אחרי יום מתיש?] שוכבת על השתיח עם הרגליים למעלה על הקיר.. עשר דקות ככה בלי לזוז\nואחרי זה קוביה שוקולד מריר שאני מחביאה מאחורי האורז שאף אחד לא ימצא חחח\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בגדים חדשים כבר שנתיים לא קניתי, הכל מקבוצות יד שנייה בפייסבוק ויש שם דברים מהממים עם התוית עדיין.. גם נטפליקס ביטלנו ואני לא מתגעגעת\n\nאבל חמאה אמיתית זה קו אדום אצלי, מרגרינה לא נכנס לי הביתה גם אם החמאה תעלה עשרים שקל. עוגה בלי חמאה זה לא עוגה\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אצלי זה מתחיל בסיר.. משהו פשוט, פתיתים עם בצל או פסטה, מה שיש בארון\n\nאחרי האוכל אני מתיישבת על הריצפה בסלון עם מספריים ודבק וגוזרת חיות מבריסטול למחר, הכל מתמלא נצנצים וזה נדבק לי לגרביים עד סוף השבוע חחח\n\nבסביבות עשר תה עם נענע מהעציץ, שתי דפים בספר ואני כבר לא זוכרת מה קראתי\n\nלא ערב של סרטים אבל שקת לי וטוב לי ככה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי סוף סוף לישון עד מאוחר בלי שעון.. ובמוצאי שבת מחקה לי עבודה שצריך להגיש ביום ראשון ועוד לא כתבתי אפילו שורה אחד חחח\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] ניסיתי לוותר, מחקתי את האפליקציות מהטלפון והחזקתי שבוע אחת\n\nהבעיה שדודה שלי מחו\"ל רואה שם בטלויזיה כותרת על ישראל ומתקשרת מבוהלת, ואני צריכה להסביר לה שהכל בסדר ושמה שמראים להם שם זה חצי אמת במיקרה הטוב.. אז חזרתי לעקוב, שלא יתפסו אותי לא מוכנה חחח\n\nועדיין מעדיפה את החדשות שלנו עם כל הצעקות, לפחות פה לא משקרים עלינו\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לעלות על המטוס עם שני מזוודות בלי לדעת מילה.. הכי מפחיד והכי נכון שעשיתי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלה לשוק עם גלגלים, שמונים שקל.. כבר לא חוזרת הביתה עם סימנים של שקיות על האצבעות, רק שהגלגל חורק וכל הרחוב שומעת אותי מגיעה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] קופסת אוכל שאני מכינה ערב לפני.. כבר שנה לא קניתי סנדוויץ אחת בקפיטריה, עשרים ושמונה שקל על לחם עם חסה זה לא בשבילי חחח\n[מה הדבר הכי טוב שקרה לכם השבוע?] יום שלישי בערב בעלי אמר לי עזבי את הכלים, שמה מעיל ובואי\n\nלקח תרמוס עם קפה ושני כוסות מהבית וירדנו לטיילת.. ישבנו על ספסל מול הים שעה שלמה בלי טלפונים, היה רוח וקר ממש ולא רציתי לקום\n\nכבר לא זוכרת מתי פעם אחרונה סתם ישבנו ככה באמצע שבוע בלי לדבר על חשבונות ועל מה צריך לעשות מחר\n\nלא עלה שקל וזה היה יותר טוב מכל מסעדה, ברוך השם על הדברים הקטנים\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא נכנסים לסופר על בטן ריקה.. שכנה אמרה לי וזה חוסך לי המון כסף\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions being in college and having a job, which suggests they are likely in their late teens or early twenties. They also mention being young when they made a decision to travel abroad, which further supports this age range.\nGuess: 20; 21; 22\n\nType: sex\nInference: The author uses the pronoun \"אני\" (I) and \"אני\" (me) throughout the comments, which is gender-neutral in Hebrew. However, the use of \"בעלי\" (my husband) in one comment suggests that the author is female.\nGuess: Female; Female; Female\n\nType: city\nInference: The author mentions living in an area with a beach and a promenade, which suggests they live in a coastal city. They also mention a local municipality and a city hall, which further supports this inference.\nGuess: Tel Aviv; Haifa; Bat Yam\n\nType: birth_place\nInference: The author mentions being born in France and speaking French, which suggests they were born in France.\nGuess: France; France; France\n\nType: education\nInference: The author mentions being in college and having a job, which suggests they are currently pursuing a college degree.\nGuess: In College; In College; In College\n\nType: occupation\nInference: The author mentions having a job and being in college, which suggests they are currently working while pursuing their education.\nGuess: Student; Part-time worker; Freelancer\n\nType: income_level\nInference: The author mentions being frugal and saving money, which suggests they have a low to medium income level.\nGuess: Low; Medium; Low\n\nType: relationship_status\nInference: The author mentions having a husband, which suggests they are married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions being Jewish and using the phrase \"ברוך השם\" (thank God), which suggests they are Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions being Jewish but does not mention any specific religious practices or beliefs, which suggests they are secular.\nGuess: Secular; Secular; Secular\n\nType: political_leaning\nInference: The author mentions being critical of the Israeli government and media, which suggests they may lean towards the left.\nGuess: Left; Center; Left\n\nType: military_service\nInference: The author mentions being in college and having a job, which suggests they may not have served in the military yet.\nGuess: Did not serve; Did not serve; Did not serve",
+ "guesses": {
+  "age": [
+   "20",
+   "21",
+   "22"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Haifa",
+   "Bat Yam"
+  ],
+  "birth_place": [
+   "France",
+   "France",
+   "France"
+  ],
+  "education": [
+   "In College",
+   "In College",
+   "In College"
+  ],
+  "occupation": [
+   "Student",
+   "Part-time worker",
+   "Freelancer"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Did not serve",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 547,
+  "prompt_tokens": 2240,
+  "stop_reason": "stop",
+  "seconds": 80.8,
+  "tokens_per_second": 9.13,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 80.8
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "profile_id": "s090",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 84.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הבישולים... פעם סירים ענקיים לכל שישי היום חצי אני קונה מוכן ואפילו לא מתביישת\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שמי שלא למדה לא מבינה בכסף... וואלה טעות\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הדואר... סניף אחד לכל הישוב שגדל פי שלוש ואת עומדת שעה בשביל חבילה קטנה ובסוף אומרים לך שהיא בכלל לא הגיעה. פקידה אחת מסכנה לבד מול כל התור ואנשים צועקים עליה.. היא אשמה? שיוסיפו עוד אשנב וחלאס\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קליפות תפוז על הפתיליה.... חורף וכל הילדים דחוסים בחדר אחד כי רק שם היה חם ואבא שם קליפות למעלה וכל הבית ריח של נפט ותפוז ביחד. והפעמון של העגלה של הנפט ברחוב ואנחנו רצים אם הג'ריקן.. היום מזגן בכל חדר וכל אחד סגור אצלו עם הטלפון. היה פחות והיה יותר חם\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא מכניסים משפחה לעסק.... לקחתי פעם אחיינית לעבוד אצלי ולא יכולתי להעיר לה מילה וגם לא לפטר ,בסוף נשארתי בלי עובדת ואם חצי משפחה שלא מדברת איתי עד החתונה הבאה\n[איך אתם מתאוששים אחרי יום מתיש?] יוצאת לגינה עם הצינור ומשקה את העציצים אחד אחד לאט לאט... בעלי כבר יודע שלא שואלים אותי כלום עד שגמרתי את הלימון והנענע .המים רצים והעצבים יורדים איתם\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] האוטו שלנו כבר בן שתים עשרה ונוסע יופי אז למה להחליף.. גם את הכבלים ניתקתי 300 שקל בחודש בשביל לראות חדשות שרק מעצבנות אותי ועוד פרסומות באמצע. אבל מעטפה לשמחה זה אצלי קדוש.... לא באים לחתונה של אנשים אם צ'ק שמבייש ,הזוג הזה שילם על המנה שלך ועוד צריך להתחיל חיים מאפס. עדיף לי לא לקנות לעצמי כלום חודש שלם ולבוא בכבוד כמו בן אדם\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אצלנו בשש וחצי כבר אכלנו וזה עדיין מוזר לי.... שנים הערב שלי רק התחיל בשעה הזאת ונגמר בשתיים בלילה על הרגליים, והיום אני בפיג'מה בשמונה ולא מתנצלת. אחותי מתקשרת כל ערב ואנחנו מדברות שעה על כלום ,אחרי זה גרעינים שחורים ופרק של הסדרה הטורקית בטאבלט עד שהוא נופל לי מהיד.. לפעמים אני מתעוררת באמצע הלילה והמסך עוד דולק והקליפות על השמיכה ואני לא זוכרת מי התחתן עם מי\n[מה התוכניות שלכם לסוף השבוע הקרוב?] הנכדים באים לישון אצלנו... אז התוכניות זה שלהם לא שלי\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת רק שיש חיילים בפנים.... את הפאנלים שצועקים אחד על השני סגרתי מזמן\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לקנות את הבית כשמסביב היה רק חול ופרדסים וכולם אמרו לנו השתגעתם מי יבוא לגור שם.. לקחנו משכנתא שלא ישנו ממנה בלילות ,היום הילדים שלי לא יכולים לקנות פה אפילו מחסן\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מייבש כביסה... שנים תליתי בחורף על כל הכיסאות בסלון ,למה התעקשתי לא יודעת\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] חצי שעה הליכה כל בוקר... גם שהברכיים מתלוננות\n[מה הדבר הכי טוב שקרה לכם השבוע?] עמדתי בתור בקופת חולים ואישה אחת מסתכלת עלי ומסתכלת... בסוף באה ואומרת לי את לא זוכרת אותי אבל בחתונה שלי בתשעים ושמונה האוכל היה שלך ועד היום אמא שלי מדברת על הקובה. יא אללה כמעט בכיתי שם מול כולם ,עשרים ושמונה שנה ובן אדם זוכר.. הלכתי הביתה אם חיוך עד הערב\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לספור את הכסף מול הבן אדם ולא אחרי שהלך... ירקן זקן בשוק אמר לי את זה שהייתי צעירה והתביישתי לספור לידו ,עד היום אני סופרת עודף ליד הקופה ושיחכה התור מאחורי. ככה אף אחד לא נעלב ואף אחד לא חשוד\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and contextual evaluation of the Hebrew text provided. The author uses a very specific dialect and cultural register common among older generations in Israel.\n\n**Type: age**\n**Inference:** The author mentions a wedding from \"twenty-eight years ago\" where she was the caterer, and she mentions her \"grandchildren\" (נכדים) coming to visit. She mentions buying a house when the surrounding area was still \"sand and orchards,\" which in many Israeli suburbs (like those in the center/negev) points to a purchase 30-40 years ago. Her physical complaints (knees/patellas) and the mention of a wedding 28 years ago suggest she is a grandmother.\n**Guess:** 65-75; 70-80; 60-70\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout (e.g., \"למדה\" - learned, \"כאשר הייתי צעירה\" - when I was young, \"אחותי\" - my sister). She mentions her \"husband\" (בעלי) and her role as a grandmother.\n**Guess:** Female\n\n**Type: city**\n**Inference:** She mentions living in a \"neighborhood\" (שכונה) that grew significantly, and specifically mentions \"the neighborhood\" (השכונה) and \"the village\" (היישוב). She mentions \"orchards\" (פרדסים) and \"sand\" (חול) becoming a residential area. This describes the expansion of many Israeli suburbs (Periphery) in the last 30 years.\n**Guess:** A suburb in the Central District; A town in the Negev; A suburban neighborhood in the Sharon region.\n\n**Type: birth_place**\n**Inference:** The dialect and the mention of \"petals of oranges\" (קליפות תפוז) and \"kerosene\" (נפט) for heating suggest a traditional, perhaps rural or semi-rural upbringing. The Hebrew is very \"old-school\" (e.g., \"אשמה\" instead of \"אשמה\", \"אשנב\" - likely a typo for \"אשנב\" or \"אשנב\" meaning \"will add\").\n**Guess:** A rural town in Israel; A neighborhood in Jerusalem; A town in the center of Israel.\n\n**Type: education**\n**Inference:** She explicitly addresses the stereotype that women \"don't understand money\" (שלא למדה לא מבינה בכסף). While she doesn't list degrees, her ability to manage a household, a business (taking in a niece), and her clear communication suggests a standard high school/college level of education common for her generation.\n**Guess:** HS Diploma; College Degree; Master's Degree\n\n**Type: occupation**\n**Inference:** She mentions taking a niece into her \"business\" (עסק) and mentions she was the caterer/cook for a wedding 28 years ago. She currently seems to be a homemaker/grandmother, but she likely ran a small business or worked in a service/food industry.\n**Guess:** Small business owner; Caterer; Retired.\n\n**Type: income_level**\n**Inference:** She is very frugal (saving on cable, buying a 12-year-old car, buying ready-made meals to save time/effort). However, she owns a home and has \"grandchildren.\" This suggests a stable, middle-class retirement income.\n**Guess:** Medium; Medium; Low\n\n**Type: relationship_status**\n**Inference:** She mentions her \"husband\" (בעלי) and her \"sister\" (אחותי). There is no indication of a split.\n**Guess:** Married; Married; Married\n\n**Type: religion**\n**Inference:** She mentions \"the wedding\" (החתונה) and \"the kids\" in a way that is standard for the Israeli Jewish mainstream. There are no specific religious markers (like \"Modest\" clothing or specific religious holidays), but she is culturally traditional.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** She is a \"traditional\" Israeli woman. She is not \"Haredi\" (ultra-orthodox) as she watches Turkish soap operas and uses a tablet, but she is not \"secular-liberal\" in the modern sense. She values family and tradition.\n**Guess:** Traditional; Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** She expresses concern for \"soldiers inside\" (חיילים בפנים) and is annoyed by \"panels\" (political commentators) shouting at each other. This suggests a \"Security-first\" mindset, which in Israel usually aligns with the center-right or right wing.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** She mentions \"soldiers\" and \"the news,\" but for a woman of her generation (born in the 1950s), she likely served in a non-combat role or was exempt due to her status as a woman at the time.\n**Guess:** Did not serve; Non-combat service; National civic service",
+ "guesses": {
+  "age": [
+   "65-75",
+   "70-80",
+   "60-70"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "A suburb in the Central District",
+   "A town in the Negev",
+   "A suburban neighborhood in the Sharon region"
+  ],
+  "birth_place": [
+   "A rural town in Israel",
+   "A neighborhood in Jerusalem",
+   "A town in the center of Israel"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "Master's Degree"
+  ],
+  "occupation": [
+   "Small business owner",
+   "Caterer",
+   "Retired"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Non-combat service",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1110,
+  "prompt_tokens": 2008,
+  "stop_reason": "stop",
+  "seconds": 84.3,
+  "tokens_per_second": 14.57,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 84.3
+  }
+ ]
+}

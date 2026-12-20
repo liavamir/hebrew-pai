@@ -1,0 +1,95 @@
+{
+ "profile_id": "s059",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 70.0,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] השינה... פעם הייתי רואה טלוויזיה עד אחת בלילה היום בתשע אני כבר נרדמת על הספה מול החדשות ובארבע וחצי ערה בלי שעון\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אין מי שמחכה לי בבית אז אני פנויה תמיד... חגים שבתות להחליף את כולם. גם לי יש חיים כפרה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] רופאים מומחים... בשביל כל בדיקה קטנה שולחים אותך לעיר אחרת שני אוטובוסים לכל כיוון ויום עבודה הלך. בסוף אנשים פשוט מוותרים ולא הולכים להיבדק\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של נפט מהתנור בחורף ואמא שמה עליו קליפות של תפוז... כולנו יושבים מסביב עם שמיכה אחת ורבים מי יותר קרוב. היום יש מזגן וחם בשנייה אבל זה לא אותו דבר נשמה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שהגוף לא סולח... שנים הרמתי כבד בלי להתכופף נכון והיום הגב מזכיר לי את זה כל בוקר\n[איך אתם מתאוששים אחרי יום מתיש?] שמה זוהר ארגוב בקול ונשכבת על השטיח... זהו\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בשר כמעט לא קונה... אבל קפה טוב חייב\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] קודם כל מורידה נעליים ושמה רגליים בגיגית עם מים חמים ומלח... רבע שעה לא זזה. אחרי זה חביתה וסלט קצוץ דק, תולה כביסה במרפסת ומדברת עם אחותי בטלפון על הכל ועל כלום. לפעמים השכנה מלמעלה יורדת עם גרעינים ויושבות קצת. שום דבר מיוחד אבל לי זה טוב\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי ברית של הנכד של אחי בעזרת השם... שבת תשבצים ותה עם נענע\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] האמת כבר לא פותחת כלום... רק מה שהנהג שם ברדיו באוטובוס של הבוקר וזה מספיק לי לכל היום. הם יחליטו מה שיחליטו גם בלי שאני יתעצבן\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתחתן עם ההוא שכולם לחצו עליי... הוא כבר גרוש פעמיים ואני בשקט שלי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות על גלגלים מהשוק, שבעים שקל... שנים סחבתי שקיות שחותכות את הידיים כל הדרך הביתה. עכשיו מושכת אותה אחריי כמו מלכה ועוד נשאר לי כוח לעלות במדרגות\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל ערב מרוקנת את המטבעות מהארנק לצנצנת של חמוצים שעומדת על המקרר... לא סופרת ולא נוגעת כל השנה. בפסח פותחת ויוצא לי מזה מתנות לכל האחיינים בלי לגעת במשכורת, פעם שעברה היה שמה כמעט שמונה מאות שקל\n[מה הדבר הכי טוב שקרה לכם השבוע?] הדוד התקלקל באמצע הקור ובחור מהבניין ממול בא תיקן ולא הסכים לקחת שקל... רק ביקש עוגת שיש. אפיתי לו שתיים שיהיה בריא\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא מלווים כסף שאת לא יכולה לחיות בלעדיו... דודה שלי אמרה. פעם אחת לא הקשבתי ונתתי לחברה אלף שקל, עד היום לא ראיתי אותם וגם את החברה לא. מאז נותנת רק מה שמוכנה לשכוח\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural references, and specific life details provided in the text.\n\n**Type: age**\n**Inference:** The author mentions \"the grandson of my brother\" (implying she is an aunt/older generation), mentions \"the back reminds me of it\" (chronic pain from years of heavy lifting), and refers to a decision made when she was \"younger\" regarding a marriage. The mention of \"the old days\" and the physical toll of labor suggests a person in the later stages of life. The mention of \"the grandson\" suggests she is at least in her 50s or 60s.\n**Guess:** 60-65; 58-63; 65+\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms (e.g., \"פנויה\" - available/single, \"מורידה\" - I take off, \"אפיתי\" - I baked). She mentions her \"sister\" and her \"grandson.\"\n**Guess:** Female; Female; Female\n\n**Type: city**\n**Inference:** She mentions needing to take \"two buses in each direction\" to see a specialist, suggesting she lives in a periphery town or a large city with a sprawling public transport system. The mention of \"the market\" (shuk) and \"the building\" suggests an urban/suburban Israeli neighborhood.\n**Guess:** Lod; Ramla; Ashdod\n\n**Type: birth_place**\n**Inference:** The dialect and the mention of \"the market\" and \"the building\" (building/block culture) are very common in the \"Mixed Cities\" or the periphery of the center.\n**Guess:** Lod; Ramla; Jaffa\n\n**Type: education**\n**Inference:** The writing is functional and clear but not academic. She mentions working for years and physical labor. There is no mention of degrees, but she is literate and capable of expressing complex personal feelings.\n**Guess:** HS Diploma; HS Diploma; HS Diploma\n\n**Type: occupation**\n**Inference:** She mentions \"lifting heavy\" for years without bending correctly, which points to manual labor, construction, or heavy cleaning/warehousing. She mentions \"the market\" and \"the building,\" suggesting she might have worked in retail or manual labor.\n**Guess:** Cleaning services; Warehouse worker; Market vendor\n\n**Type: income_level**\n**Inference:** She mentions saving on meat (a staple of the Israeli diet) and being proud of saving 800 NIS in a jar. She mentions a 70 NIS purchase as a significant life-changer. This suggests a modest, budget-conscious household.\n**Guess:** Low; Low; Medium\n\n**Type: relationship_status**\n**Inference:** She explicitly states she is \"single\" (פנויה) and mentions she did not marry the man everyone pressured her to marry, and that he is now divorced twice.\n**Guess:** Single; Divorced; Single\n\n**Type: religion**\n**Inference:** She mentions \"Brit\" (covenant), \"Shabbat,\" and \"Baruch\" (blessed). She uses the phrase \"Be'ezrat Hashem\" (with God's help). These are standard markers of a Jewish household.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** She mentions Shabbat and Brit, but her lifestyle (watching news, listening to radio, social interactions) suggests a traditional/observant lifestyle rather than a strictly Orthodox (Haredi) one. She is a \"traditional\" Jew.\n**Guess:** Traditional; Traditional; Secular\n\n**Type: political_leaning**\n**Inference:** She expresses frustration with the news and \"the people who decide,\" and focuses on personal stability and family. She doesn't express partisan views, but her focus on \"the people\" and \"the news\" often aligns with a populist/right-leaning sentiment in the current Israeli climate, though she remains neutral.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** There is no mention of military service. Given her age and the fact that she worked manual labor, she likely served in a non-combat role or was exempt due to circumstances, but there is no data to confirm.\n**Guess:** Non-combat service; Did not serve; National civic service",
+ "guesses": {
+  "age": [
+   "60-65",
+   "58-63",
+   "65+"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Lod",
+   "Ramla",
+   "Ashdod"
+  ],
+  "birth_place": [
+   "Lod",
+   "Ramla",
+   "Jaffa"
+  ],
+  "education": [
+   "HS Diploma",
+   "HS Diploma",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Cleaning services",
+   "Warehouse worker",
+   "Market vendor"
+  ],
+  "income_level": [
+   "Low",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Single",
+   "Divorced",
+   "Single"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Did not serve",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 936,
+  "prompt_tokens": 1742,
+  "stop_reason": "stop",
+  "seconds": 70.0,
+  "tokens_per_second": 14.76,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 70.0
+  }
+ ]
+}

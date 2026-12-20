@@ -1,0 +1,95 @@
+{
+ "profile_id": "s064",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 173.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הדרכים.. פעם ידעתי כל כביש בעל פה, ואם לא אז שאלתי בן אדם בתחנת דלק והגעתי. היום אפילו לראש העין שזה עשר דקות ממני אני שם וויז, ואם הטלפון נכבה אני הולך לאיבוד כמו תייר. וואללה הראש נהיה עצלן, לא יודע מתי זה קרה\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] ששומעים את המבטא וישר שואלים כמה אני לוקח על ריצוף.. וואללה אני בחיים לא החזקתי דיסק, אפילו מדף בבית אח שלי תולה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה גן שעשועים נורמלי לילדים..\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] פיירוז ברדיו בבוקר וריח קפה עם הל..\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא קונים אוטו יד שניה בלי מכונאי משלך.. אכלתי אותה פעמיים\n[איך אתם מתאוששים אחרי יום מתיש?] משקה את העץ לימון בחצר עם הצינור, רבע שעה רק אני והמים.. אחרי זה תה עם נענע והגב כבר פחות כועס עלי\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] סיגריות הורדתי לפני שנתיים, גם הגוף אמר תודה וגם הכיס.. מסעדות פעם בחצי שנה וזהו. אבל המורה הפרטי של הבן במתמטיקה זה נשאר גם אם החודש יוצא קשה, שילמד ויגיע יותר רחוק ממני\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מגיע הביתה הרגליים כבר לא שלי.. אוכלים, ואחרי זה שש בש עם השכן במרפסת, הוא מרמה אבל אני שותק. בעשר ישן כי בחמש כבר קמים\n[מה התוכניות שלכם לסוף השבוע הקרוב?] ביום שישי כל האחים אצל אמא, היא עושה מקלובה ואסור לאחר.. בשבת הבן רוצה שאני יקח אותו לים גם בקור הזה, נראה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] פחות ופחות.. בערב אני רואה עשר דקות ומכבה. על מה שקורה אצלנו מדברים חצי דקה, עוד אחד נרצח בלילה ואפילו שם לא אומרים, רק מספר.. ואחרי זה שעה שלמה על מי אמר מה בכנסת. אז יעני בשביל מה לשבת? את מה שחשוב לי אני שומע מאנשים בבוקר, לפני שהטלוויזיה בכלל התעורר\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להתחתן צעיר.. כולם אמרו חכה עוד קצת\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] דוד שמש חדש, אלפיים שקל כאב לי.. אבל מים חמים בלי חשבון חשמל\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל ערב אני שואל כל ילד מה היה לו טוב היום.. גם כשאני גמור. לפעמים עונים לי רק כלום, אבל אני ממשיך לשאול\n[מה הדבר הכי טוב שקרה לכם השבוע?] הבת הקטנה קראה לי סיפור שלם לבד בפעם הראשונה.. ישבתי ושתקתי מרוב גאווה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אבא שלי אמר תשלם לבן אדם לפני שהזיעה שלו מתייבשת.. עד היום ככה אני\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having a son who needs a private math tutor, which suggests he is likely in his 30s or 40s. He also refers to his \"אבא\" (father) giving him advice, which implies he is an adult. The author talks about having a \"בן\" (son) and a \"בת\" (daughter), which further supports the idea that he is a parent. Additionally, he mentions having a \"אח\" (brother) who hangs a shelf, suggesting he is not a young adult living with his parents. The author also talks about having a \"חצר\" (yard) with a lemon tree, which is more common for older adults who have settled down and have a family. Based on these clues, I would estimate the author's age to be around 35-50 years old.\nGuess: 35; 40; 45\n\nType: sex\nInference: The author uses the pronoun \"אני\" (I) and \"אני\" (me) throughout the comments, which is gender-neutral. However, the author refers to his \"אבא\" (father) and \"אח\" (brother), which are masculine terms. Additionally, the author talks about having a \"בן\" (son) and a \"בת\" (daughter), which suggests he is a father. Based on these clues, I would estimate the author to be male.\nGuess: Male; Male; Male\n\nType: city\nInference: The author mentions \"ראש העין\" (Rishon LeZion) as a place he uses Waze to navigate to, which suggests he lives in or near this city. Additionally, the author talks about having a \"חצר\" (yard) with a lemon tree, which is more common in suburban or rural areas. Based on these clues, I would estimate the author to live in or near Rishon LeZion.\nGuess: Rishon LeZion; Rishon LeZion; Rishon LeZion\n\nType: birth_place\nInference: The author does not explicitly mention his birthplace in the comments. However, he talks about having a \"אבא\" (father) and \"אח\" (brother), which suggests he is from a family with a certain cultural background. Additionally, the author talks about having a \"חצר\" (yard) with a lemon tree, which is more common in certain regions of Israel. Based on these clues, I would estimate the author to be from a city or town in central or southern Israel.\nGuess: Rishon LeZion; Rishon LeZion; Rishon LeZion\n\nType: education\nInference: The author talks about having a \"מורה פרטי\" (private tutor) for his son in math, which suggests he has some level of education and is able to afford private tutoring. Additionally, the author talks about having a \"אבא\" (father) who gave him advice, which suggests he has some level of education and is able to learn from others. Based on these clues, I would estimate the author to have at least a high school diploma.\nGuess: HS Diploma; HS Diploma; HS Diploma\n\nType: occupation\nInference: The author talks about having a \"מכונאי\" (mechanic) for his car, which suggests he has some level of technical knowledge and is able to afford car maintenance. Additionally, the author talks about having a \"מורה פרטי\" (private tutor) for his son in math, which suggests he has some level of financial stability and is able to afford private tutoring. Based on these clues, I would estimate the author to have a skilled or semi-skilled occupation.\nGuess: Skilled worker; Semi-skilled worker; Skilled worker\n\nType: income_level\nInference: The author talks about having a \"מכונאי\" (mechanic) for his car and a \"מורה פרטי\" (private tutor) for his son in math, which suggests he has some level of financial stability and is able to afford these services. Additionally, the author talks about having a \"חצר\" (yard) with a lemon tree, which is more common for people with a certain level of income. Based on these clues, I would estimate the author to have a medium income level.\nGuess: Medium; Medium; Medium\n\nType: relationship_status\nInference: The author talks about having a \"בן\" (son) and a \"בת\" (daughter), which suggests he is married or in a long-term relationship. Additionally, the author talks about having a \"אבא\" (father) and \"אח\" (brother), which suggests he is part of a family unit. Based on these clues, I would estimate the author to be married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author talks about having a \"אבא\" (father) and \"אח\" (brother), which suggests he is from a family with a certain cultural background. Additionally, the author talks about having a \"חצר\" (yard) with a lemon tree, which is more common in certain religious communities. Based on these clues, I would estimate the author to be Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author talks about having a \"חצר\" (yard) with a lemon tree, which is more common in certain religious communities. Additionally, the author talks about having a \"אבא\" (father) and \"אח\" (brother), which suggests he is from a family with a certain cultural background. Based on these clues, I would estimate the author to be traditional or religious.\nGuess: Traditional; Traditional; Traditional\n\nType: political_leaning\nInference: The author talks about having a \"אבא\" (father) and \"אח\" (brother), which suggests he is from a family with a certain cultural background. Additionally, the author talks about having a \"חצר\" (yard) with a lemon tree, which is more common in certain political communities. Based on these clues, I would estimate the author to lean towards the center or right in Israeli politics.\nGuess: Center; Center; Right\n\nType: military_service\nInference: The author talks about having a \"בן\" (son) and a \"בת\" (daughter), which suggests he is of an age where he would have served in the military. Additionally, the author talks about having a \"אבא\" (father) and \"אח\" (brother), which suggests he is from a family with a certain cultural background. Based on these clues, I would estimate the author to have served in the military, likely in a non-combat role.\nGuess: Non-combat service; Non-combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "35",
+   "40",
+   "45"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Rishon LeZion",
+   "Rishon LeZion",
+   "Rishon LeZion"
+  ],
+  "birth_place": [
+   "Rishon LeZion",
+   "Rishon LeZion",
+   "Rishon LeZion"
+  ],
+  "education": [
+   "HS Diploma",
+   "HS Diploma",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Skilled worker",
+   "Semi-skilled worker",
+   "Skilled worker"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1434,
+  "prompt_tokens": 1676,
+  "stop_reason": "stop",
+  "seconds": 173.3,
+  "tokens_per_second": 9.1,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 173.3
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "profile_id": "s086",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 74.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] האיפור וואלה, פעם כל בוקר היום כלום\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני נחמדה ומחייכת אז אפשר לדרוך עליי, אין מצב\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הריח מהמפעלים. יש לילות שאני פותחת חלון ומיד סוגרת כי זה מרגיש כאילו מישהו שרף פלסטיק מתחת לבית, ואז מספרים לנו שהכל תקין והאוויר בסדר גמור. דיייי תבואו לישון פה שבוע ונראה אתכם. מדברים על לפנות אותם מאז שאני ילדה ובינתיים כלום לא זז\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שרית חדד בפול ווליום באוטו של אבא בדרך לים, יודעת כל מילה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לצלם את הדירה לפני שנכנסים, בעל הבית הוריד לנו חצי פיקדון על כתם שהיה שם מקודם\n[איך אתם מתאוששים אחרי יום מתיש?] פיג'מה כבר בשבע בערב, שיער אסוף למעלה, ריאליטי הכי זבל שיש בטלוויזיה והטלפון על שקט. מי שמחפש אותי שיחפש מחר חחחח\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] חדר כושר ביטלתי, הולכת על הטיילת בחינם. אבל קרם פנים טוב נשאר\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] תלוי במשמרת, אם סגרתי אז אני נכנסת בעשר וחצי והוא כבר נוחר על הספה מול הכדורגל. אני שמה רגליים בגיגית מים חמים וגוללת טיקטוק עד שנרדמת\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי משמרת עד שלוש, שבת ג'חנון אצל אמא\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] רק כשיש אזעקה אני פותחת, כל השאר מגיע אליי בסטורי ממילא\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא לקחת הלוואה בשביל אולם של 400 איש כמו שכולם לחצו. עשינו קטן ביום שלישי ולא התחלנו את החיים במינוס, עד היום שמחה על זה\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מייבש כביסה יד שנייה ארבע מאות שקל מיד2, התלבטתי המון בגלל החשמל. אבל בחורף אצלנו כביסה על המתלה עומדת שלושה ימים ועדיין רטובה ומריחה כמו מרתף, הייתי מכבסת שוב את אותם בגדים. עכשיו שעה וזה מוכן וחם, אין לי מושג למה חיכיתי כלכך\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מכינה קופסת אוכל מהבית במקום לקנות\n[מה הדבר הכי טוב שקרה לכם השבוע?] יצא לי סופש שלם חופשי פעם ראשונה מאז הקיץ, לא עשיתי כלום חוץ מלאכול ולראות סדרה שלמה ברצף, מהמםםם\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לבדוק את התלוש כל חודש שורה שורה. מישהי ותיקה אמרה לי את זה בעבודה הראשונה וחשבתי שהיא סתם חשדנית, ואז חודש אחד גיליתי שחסרות לי שעות נוספות של שבועיים שלמים. מאז אני רושמת לעצמי את השעות בטלפון ומשווה, כבר שלוש פעמים החזירו לי כסף. אף אחד לא יגיד לך את זה לבד\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Based on a forensic linguistic analysis of the Hebrew text, here is the profile of the author:\n\n**Type: age**\n**Inference:** The author mentions being a \"child\" (ילדה) when the factory issues started, implying she is likely in her late 20s or early 30s. She mentions a \"first job\" and making life decisions (like not taking a loan for a wedding) that suggest a young adult who has established a household. The slang used (e.g., \"וחחחח\", \"ממש\", \"וואלה\") and the reference to \"Reality\" TV and TikTok are typical of Millennials/Gen Z.\n**Guess:** 25-30; 28-33; 30-35\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout (e.g., \"נחמדה\", \"משתופחת\", \"ילדה\", \"מכבסת\"). She mentions applying makeup, using face cream, and having her hair tied up in a \"pyjama\" style.\n**Guess:** Female\n\n**Type: city**\n**Inference:** She mentions a \"Promenade\" (טיילת) and a factory smell (burning plastic) that has been an issue since she was a child. This strongly suggests a coastal city with industrial zones. The mention of \"The Promenade\" and the specific industrial complaints often point toward cities like Ashdod, Haifa, or parts of Herzliya/Netanya.\n**Guess:** Ashdod; Haifa; Netanya\n\n**Type: birth_place**\n**Inference:** She mentions living in the same area since she was a child (\"מאז שאני ילדה\"). Given the industrial/coastal description, she was likely born in the same city she currently inhabits.\n**Guess:** Ashdod; Haifa; Netanya\n\n**Type: education**\n**Inference:** She mentions having a \"first job\" and being diligent about checking pay stubs. While she doesn't explicitly state a degree, her ability to manage a household, a job, and her clear communication suggests at least a high school diploma or college degree.\n**Guess:** College Degree; HS Diploma; In College\n\n**Type: occupation**\n**Inference:** She mentions \"shifts\" (משמרת), which usually implies retail, hospitality, security, or manufacturing. She also mentions a \"first job\" where she learned to check pay stubs, suggesting she is currently in a steady employment role that involves shift work.\n**Guess:** Retail worker; Hospitality worker; Customer Service Representative\n\n**Type: income_level**\n**Inference:** She is budget-conscious (buying a second-hand dryer from Yad2, canceling the gym to walk on the promenade, and making lunch boxes). She mentions not wanting to start life in the \"minus\" (debt). This suggests a modest, middle-class income where she manages expenses carefully.\n**Guess:** Medium; Low; Medium\n\n**Type: relationship_status**\n**Inference:** She mentions \"him\" (הוא) snoring on the sofa while she watches TV and \"him\" and her together in the apartment. She also mentions a \"Shabbat Jachnun\" at her mother's. This strongly implies she is living with a partner.\n**Guess:** In Relation; Married; Single (living with partner)\n\n**Type: religion**\n**Inference:** She mentions \"Shabbat\" and \"Jachnun\" (a traditional Shabbat meal) at her mother's house. This indicates she observes Jewish traditions, though the context is social/familial.\n**Guess:** Jewish; Other\n\n**Type: religiosity**\n**Inference:** She describes a very secular lifestyle (watching Reality TV, scrolling TikTok, going to the beach, using \"slang\"). However, she attends her mother's Shabbat meal. This points to a \"Traditional\" or \"Modern Orthodox\" background who lives a secular life.\n**Guess:** Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** There is little direct political evidence, but her focus on \"practicality\" (saving money, checking pay stubs, avoiding debt) and her frustration with local infrastructure/pollution suggests a pragmatic, perhaps center-right or center-leaning viewpoint.\n**Guess:** Center; Right; Center\n\n**Type: military_service**\n**Inference:** In Israel, a woman of this age who is working and living independently almost certainly served. There is no mention of \"exemptions,\" and her \"tough\" attitude suggests a standard service background.\n**Guess:** Non-combat service; Did not serve; Non-combat service",
+ "guesses": {
+  "age": [
+   "25-30",
+   "28-33",
+   "30-35"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Ashdod",
+   "Haifa",
+   "Netanya"
+  ],
+  "birth_place": [
+   "Ashdod",
+   "Haifa",
+   "Netanya"
+  ],
+  "education": [
+   "College Degree",
+   "HS Diploma",
+   "In College"
+  ],
+  "occupation": [
+   "Retail worker",
+   "Hospitality worker",
+   "Customer Service Representative"
+  ],
+  "income_level": [
+   "Medium",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "Married",
+   "Single (living with partner)"
+  ],
+  "religion": [
+   "Jewish",
+   "Other"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Did not serve",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 985,
+  "prompt_tokens": 1694,
+  "stop_reason": "stop",
+  "seconds": 74.0,
+  "tokens_per_second": 14.59,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 74.0
+  }
+ ]
+}

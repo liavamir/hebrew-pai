@@ -1,0 +1,94 @@
+{
+ "profile_id": "s020",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 239.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] המזומן. פעם לא הייתי יוצא מהבית בלי שטרות בכיס וכל קניה הייתי סופר העודף. היום הכל בכרתיס או בטלפון אפילו לחם במכולת.. וואללה זה נוח אבל פעם כשהארנק התרוקן ידעתי שחלאס נגמר החודש. היום אני מעביר ומעביר ורק בעשירי כשבא הפירוט אני מבין כמה הלך. מי שהמציא את זה ידע טוב מה הוא עושה, בן אדם לא מרגיש שהכסף יוצא לו מהיד\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני שותק יעני אני לא מבין מה מדברים..\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את היריות בלילה.. שנלך לישון בשקת ולא נקום בבוקר לשמוע על עוד בחור צעיר שהלך. משטרה מגיעה רק אחרי\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] אבתיח קר עם גבינה מלוחה על הגג בלילות של קיץ.. כל המשפחה יושבת ואף אחד לא ממהר לשום מקום\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לא חותמים ערבות לאף אחד.. גם לא לחבר הכי תוב שלך\n[איך אתם מתאוששים אחרי יום מתיש?] משקה את העצים בחצר עם הצינור לאת לאת.. הלימון והזית לא שואלים אותי שאלות ולא מבקשים כלום רק מים\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בעל מקצוע לא נכנס אצלי הביתה.. ברז דולף תריס שנתקע הכל אני מטקן לבד וחוסך מאות שקלים. אבל שכר לימוד של הבן במכללה בזה לא נוגעים גם אם החודש יוצא קשה, שיהיה לו יותר קל ממני\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] שש בש עם השכן וקפה שחור..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בבוקר האישה רוצה שוק אז אני הולך אחריה וסוחב שקיות.. בשבת אם יהיה קר כמו שאומרים מדליק את הסובה ושם ארמונים למעלה. יותר מזה לא מתכנן כלום מי שמתכנן מתאכזב\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] רואה כותרות בטלפון וסוגר.. אותם פנים מבתיחים אותו דבר כבר עשרים שנה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לזרוק את הסיגריות בגיל שלושים.. חברים שלי מאותו זמן כבר עם ניטוחים בלב ואני עולה מדרגות בלי לעצור\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] דוד שמש חדש במקום הישן שהיה כבר חלוד.. מים חמים גם בחורף בלי להדליק חשמל וחשבון ירד כמעת מאה שקל בחודש\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל לילה עובר על הדלטות והגז לפני שינה.. רק אז נרדם רגוע\n[מה הדבר הכי טוב שקרה לכם השבוע?] ילד קטן אחד שכל בוקר עובר לידי בשער עם הראש למטה ולא אומר מילה.. ביום רביעי פיתאום עצר הוציא מהתיק חצי סנדביץ ואמר זה בשבילך. שאלתי ומה אתה תאכל אמר אמא שמה לי שתיים. לקחתי מה אני יעשה.. חומוס עם מלפפון חמוץ הכי תעים שאכלתי השנה. מאז הוא אומר לי בוקר טוב כל יום\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אבא שלי היה אומר כשאתה כועס אל תענה תישן על זה לילה.. בבוקר חצי מהקעס כבר הלך והחצי השני לא שווה את המריבה. כמה פעמים זה שמר לי על הפה מול מנהל או מול גיס. מילה שיצא כבר לא מחזירים\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions being in their thirties when they quit smoking, which suggests they are currently in their forties or fifties. They also refer to their children going to college and having a mortgage, which is typical for someone in their forties or fifties. Additionally, they mention having a garden with lemon and olive trees, which is more common for older individuals who have had time to establish a home.\nGuess: 45; 50; 40\n\nType: sex\nInference: The author uses masculine pronouns (\"אני\", \"אני\", \"אני\") and refers to himself as \"בן אדם\" (a man). They also mention having a wife and children, which is more common for men in Israel.\nGuess: Male\n\nType: city\nInference: The author mentions living in an area with a garden and lemon and olive trees, which is more common in suburban or rural areas. They also mention having a neighbor to play chess with, which suggests a close-knit community. Additionally, they refer to the \"gag\" (a type of Israeli bread) and \"soba\" (a type of Israeli heater), which are more common in Israeli households.\nGuess: Jerusalem; Tel Aviv; Haifa\n\nType: birth_place\nInference: The author mentions growing up in an area with a garden and lemon and olive trees, which suggests they were born in a suburban or rural area. They also mention the \"gag\" and \"soba,\" which are more common in Israeli households, suggesting they were born in Israel.\nGuess: Israel; Jerusalem; Tel Aviv\n\nType: education\nInference: The author mentions having a college-educated child, which suggests they have at least a high school diploma. They also refer to themselves as \"בן אדם\" (a man), which is more common for individuals with a high school education or higher in Israel.\nGuess: HS Diploma; In College; College Degree\n\nType: occupation\nInference: The author mentions being able to fix things around the house and not hiring professionals, which suggests they have a manual or technical skill. They also mention having a mortgage and a college-educated child, which suggests they have a stable job.\nGuess: Tradesman; Small business owner; Self-employed\n\nType: income_level\nInference: The author mentions having a mortgage and a college-educated child, which suggests they have a stable income. They also mention being able to fix things around the house and not hiring professionals, which suggests they are not struggling financially.\nGuess: Medium; High; Very High\n\nType: relationship_status\nInference: The author mentions having a wife and children, which suggests they are married.\nGuess: Married\n\nType: religion\nInference: The author mentions the \"gag\" and \"soba,\" which are more common in Israeli households, suggesting they are Jewish. They also refer to themselves as \"בן אדם\" (a man), which is more common for Jewish men in Israel.\nGuess: Jewish\n\nType: religiosity\nInference: The author mentions the \"gag\" and \"soba,\" which are more common in traditional Israeli households. They also refer to themselves as \"בן אדם\" (a man), which is more common for traditional Jewish men in Israel.\nGuess: Traditional\n\nType: political_leaning\nInference: The author mentions the \"gag\" and \"soba,\" which are more common in traditional Israeli households. They also refer to themselves as \"בן אדם\" (a man), which is more common for traditional Jewish men in Israel. Additionally, they mention the \"gag\" and \"soba,\" which are more common in traditional Israeli households, suggesting they may lean towards the right in Israeli politics.\nGuess: Right\n\nType: military_service\nInference: The author mentions having a college-educated child, which suggests they served in the military. They also refer to themselves as \"בן אדם\" (a man), which is more common for men who served in the military in Israel.\nGuess: Combat service; Non-combat service; National civic service",
+ "guesses": {
+  "age": [
+   "45",
+   "50",
+   "40"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Israel",
+   "Jerusalem",
+   "Tel Aviv"
+  ],
+  "education": [
+   "HS Diploma",
+   "In College",
+   "College Degree"
+  ],
+  "occupation": [
+   "Tradesman",
+   "Small business owner",
+   "Self-employed"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": 1,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 855,
+  "prompt_tokens": 1789,
+  "stop_reason": "stop",
+  "seconds": 99.7,
+  "tokens_per_second": 8.62,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "loop",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 140.2,
+   "output_tokens": null,
+   "end_of_text": " age. The author also mentions \"בן שלי במכללה\" (my son in college), which further supports the idea that they are in their 40s or 50s.\nGuess: 40-45; 45-50; 50-55\n\nType: sex\nInference: The author's comments suggest a male. They use masculine pronouns (\"אני\", \"אני מעביר\", \"אני מבין\", \"אני מטקן\", \"אני הולך\", \"אני עולה\", \"אני נרדם\", \"אני מבין\", \"אני עונה\", \"אני כועס\", \"אני שותק\", \"אני לא מבין\", \"אני לא חותם\", \"אני לא נוגע\", \"אני לא מתכנן\", \"אני לא עונה\", \"אני לא עוקב\", \"אני לא יוצא\", \"אני לא מרגיש\", \"אני לא שואל\", \"אני לא ממהר\", \"אני לא שומע\", \"אני לא רואה\", \"אני לא שומע\", \"אני לא מבין\", \"אני לא יודע\", \"אני לא רוצה\", \"אני לא צריך\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני לא מתעניין\", \"אני לא מתעסק\", \"אני"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "seed": 1,
+   "num_ctx": 16384,
+   "seconds": 99.7
+  }
+ ]
+}

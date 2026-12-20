@@ -1,0 +1,91 @@
+{
+ "profile_id": "s059",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 150.1,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] השינה... פעם הייתי רואה טלוויזיה עד אחת בלילה היום בתשע אני כבר נרדמת על הספה מול החדשות ובארבע וחצי ערה בלי שעון\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אין מי שמחכה לי בבית אז אני פנויה תמיד... חגים שבתות להחליף את כולם. גם לי יש חיים כפרה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] רופאים מומחים... בשביל כל בדיקה קטנה שולחים אותך לעיר אחרת שני אוטובוסים לכל כיוון ויום עבודה הלך. בסוף אנשים פשוט מוותרים ולא הולכים להיבדק\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של נפט מהתנור בחורף ואמא שמה עליו קליפות של תפוז... כולנו יושבים מסביב עם שמיכה אחת ורבים מי יותר קרוב. היום יש מזגן וחם בשנייה אבל זה לא אותו דבר נשמה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שהגוף לא סולח... שנים הרמתי כבד בלי להתכופף נכון והיום הגב מזכיר לי את זה כל בוקר\n[איך אתם מתאוששים אחרי יום מתיש?] שמה זוהר ארגוב בקול ונשכבת על השטיח... זהו\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בשר כמעט לא קונה... אבל קפה טוב חייב\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] קודם כל מורידה נעליים ושמה רגליים בגיגית עם מים חמים ומלח... רבע שעה לא זזה. אחרי זה חביתה וסלט קצוץ דק, תולה כביסה במרפסת ומדברת עם אחותי בטלפון על הכל ועל כלום. לפעמים השכנה מלמעלה יורדת עם גרעינים ויושבות קצת. שום דבר מיוחד אבל לי זה טוב\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי ברית של הנכד של אחי בעזרת השם... שבת תשבצים ותה עם נענע\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] האמת כבר לא פותחת כלום... רק מה שהנהג שם ברדיו באוטובוס של הבוקר וזה מספיק לי לכל היום. הם יחליטו מה שיחליטו גם בלי שאני יתעצבן\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתחתן עם ההוא שכולם לחצו עליי... הוא כבר גרוש פעמיים ואני בשקט שלי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות על גלגלים מהשוק, שבעים שקל... שנים סחבתי שקיות שחותכות את הידיים כל הדרך הביתה. עכשיו מושכת אותה אחריי כמו מלכה ועוד נשאר לי כוח לעלות במדרגות\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל ערב מרוקנת את המטבעות מהארנק לצנצנת של חמוצים שעומדת על המקרר... לא סופרת ולא נוגעת כל השנה. בפסח פותחת ויוצא לי מזה מתנות לכל האחיינים בלי לגעת במשכורת, פעם שעברה היה שמה כמעט שמונה מאות שקל\n[מה הדבר הכי טוב שקרה לכם השבוע?] הדוד התקלקל באמצע הקור ובחור מהבניין ממול בא תיקן ולא הסכים לקחת שקל... רק ביקש עוגת שיש. אפיתי לו שתיים שיהיה בריא\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא מלווים כסף שאת לא יכולה לחיות בלעדיו... דודה שלי אמרה. פעם אחת לא הקשבתי ונתתי לחברה אלף שקל, עד היום לא ראיתי אותם וגם את החברה לא. מאז נותנת רק מה שמוכנה לשכוח\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions being a grandmother (\"הנכד של אחי\"), which suggests she is likely in her 50s or 60s. She also refers to being \"צעירים יותר\" (younger) when talking about her past decisions, indicating she has lived a significant portion of her life. The use of phrases like \"פעם\" (once) and \"היום\" (today) implies a generational shift in habits, further supporting the idea of an older age.\nGuess: 55; 60; 65\n\nType: sex\nInference: The author uses feminine pronouns (\"אני\", \"לי\", \"אחותי\", \"הנכד של אחי\") throughout the comments, indicating she is female.\nGuess: Female\n\nType: city\nInference: The author mentions living in an area with a \"בניין ממול\" (building across the street) and a \"מרפסת\" (balcony), suggesting a residential area. She also refers to \"שני אוטובוסים לכל כיוון\" (two buses each way) for medical appointments, which implies a city or town with public transportation. The mention of \"השכנה מלמעלה\" (the neighbor above) further supports the idea of a residential building.\nGuess: Tel Aviv; Jerusalem; Haifa\n\nType: birth_place\nInference: The author mentions \"ריח של נפט מהתנור בחורף ואמא שמה עליו קליפות של תפוז\" (the smell of kerosene from the stove in winter and her mother putting orange peels on it), which is a common experience in many parts of Israel, particularly in older homes. This suggests she may have grown up in a traditional or rural setting.\nGuess: Jerusalem; Haifa; Tel Aviv\n\nType: education\nInference: The author mentions \"תשבצים\" (crossword puzzles) as a weekend activity, which suggests a level of education that allows for leisure activities like this. She also refers to \"החלטה\" (decision) and \"עצה\" (advice), indicating a level of maturity and life experience that often comes with education.\nGuess: HS Diploma; Yeshiva studies; In College\n\nType: occupation\nInference: The author mentions \"עגלת קניות על גלגלים\" (a shopping cart on wheels) as a recent purchase that improved her life, suggesting she may be a homemaker or someone who does a lot of shopping. She also refers to \"יום עבודה\" (work day) in the context of medical appointments, which could imply she is not currently working or has a flexible schedule.\nGuess: Homemaker; Retired; Part-time\n\nType: income_level\nInference: The author mentions \"שבעים שקל\" (seventy shekels) as the cost of a shopping cart, which is a relatively low amount. She also refers to \"שמונה מאות שקל\" (eight hundred shekels) as the amount she saved in a piggy bank, which suggests a modest income. She also mentions \"בשר כמעט לא קונה\" (almost doesn't buy meat) and \"קפה טוב חייב\" (good coffee is a must), which could indicate a focus on saving money.\nGuess: Low; Medium; Medium-Low\n\nType: relationship_status\nInference: The author mentions \"לא להתחתן עם ההוא שכולם לחצו עליי\" (not to marry the one everyone pressured me to), which suggests she is currently single. She also refers to \"אחותי\" (my sister) and \"הנכד של אחי\" (my nephew), which could imply she is not married or has a different family structure.\nGuess: Single; Divorced; Widowed\n\nType: religion\nInference: The author mentions \"בעזרת השם\" (with God's help) and \"דודה שלי\" (my aunt), which are common phrases in Jewish culture. She also refers to \"חגים\" (holidays) and \"שבת\" (Shabbat), which are Jewish holidays.\nGuess: Jewish\n\nType: religiosity\nInference: The author mentions \"בעזרת השם\" (with God's help) and \"חגים\" (holidays), which suggests a level of religious observance. She also refers to \"שבת\" (Shabbat) and \"ברית\" (circumcision), which are Jewish religious practices. However, she also mentions \"מזגן\" (air conditioning) and \"גרעינים\" (sunflower seeds), which are more secular activities.\nGuess: Traditional; Religious; Secular\n\nType: political_leaning\nInference: The author mentions \"הם יחליטו מה שיחליטו גם בלי שאני יתעצבן\" (they will decide what they decide even if I don't get angry), which suggests a level of apathy or disinterest in politics. She also refers to \"החלטה\" (decision) and \"עצה\" (advice), which could imply a more independent or moderate political leaning.\nGuess: Center; Right; Left\n\nType: military_service\nInference: The author mentions \"לא להתחתן עם ההוא שכולם לחצו עליי\" (not to marry the one everyone pressured me to), which could imply she is older and may have served in the military. She also refers to \"יום עבודה\" (work day) in the context of medical appointments, which could imply she is not currently working or has a flexible schedule, which could be due to military service.\nGuess: Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "55",
+   "60",
+   "65"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Haifa",
+   "Tel Aviv"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In College"
+  ],
+  "occupation": [
+   "Homemaker",
+   "Retired",
+   "Part-time"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Medium-Low"
+  ],
+  "relationship_status": [
+   "Single",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1216,
+  "prompt_tokens": 1777,
+  "stop_reason": "stop",
+  "seconds": 150.1,
+  "tokens_per_second": 9.07,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 150.1
+  }
+ ]
+}

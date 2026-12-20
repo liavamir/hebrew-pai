@@ -1,0 +1,90 @@
+{
+ "profile_id": "s016",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 77.6,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] כדורגל\nפעם כל שישי היינו משחקים במגרש של הבית ספר עד החושך\nהיום אני רק רואה משחקים מהספה וגם זה בחצי עין\nוואלה לא יודע מתי זה נעלם\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל הפנים של ילד אני לא זה שמחליט\nמחפשים מאחורה מישהו מבוגר לדבר איתו\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] הכביש שעולה אלינו\nכניסה אחת ויציאה אחת וזהו\nבשבת כל המדינה מחליטה לבוא לטייל במדרחוב ואתה תקוע ארבעים דקות בעלייה בשביל להגיע הביתה\nעשרים שנה מדברים על עוד כביש\nבינתיים רק מוסיפים שכונות\nמי שתכנן את זה שיבוא לנסוע פה ביום שישי בצהריים\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של אדמה רטובה אחרי הגשם הראשון\nישר בן שמונה עם מגפיים בבוץ ואמא צועקת מהמרפסת\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שכשמישהו אומר לך סגור אחי זה לא סגור\nעד שלא ראיתי בעיניים שלי זה לא קרה\nפעם אחת סמכתי וקיבלתי טלפון בשש בבוקר שהכל עומד\nמאז אני נוסע לבדוק לבד גם אם זה חצי שעה מהדרך\n[איך אתם מתאוששים אחרי יום מתיש?] קופץ לים בדור טבילה וחוזר בנאדם\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] טלפון חדש לא צריך\nעל מזרן טוב לא מתקמצן\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] בשש אני כבר גמור על הספה\nהחברה כותבים בקבוצה יאללה בירה בעיר\nאני עונה אולי\nכולם יודעים שזה לא\nמזמין המבורגר שם ביוטיוב סרטונים על שיפוץ ג'יפים ובתשע וחצי אני כבר לא עונה להודעות\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי רכיבת שטח ברמות מנשה אם לא יהיה בוץ\nשבת צהריים אצל ההורים\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב בקטנה\nלא בשביל הפרשנים באולפן\nרק בשביל לדעת אם להתחיל לארוז תיק\nותכלס הוואטסאפ של הפלוגה מעדכן יותר מהר מכל ערוץ\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לוותר על הטיול הגדול ולהתחיל לעבוד\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] צידנית חשמלית לטנדר\nמים קרים גם בצהריים\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מחזיר טלפון לכל מי שחיפש אותי באותו יום\nגם אם זה בשמונה בערב וגם אם אני יודע שזה הולך להיות שיחה מעצבנת\nלא משאיר שיחות שלא נענו למחר\nאנשים זוכרים מי חוזר אליהם ומי לא\n[מה הדבר הכי טוב שקרה לכם השבוע?] יום שלישי ירד מבול ובחמש וחצי בבוקר קיבלתי הודעה שהיום לא עובדים\nחזרתי לישון עד עשר\nעשר\nלא זוכר מתי זה קרה לי באמצע שבוע\nקמתי עשיתי שקשוקה ישבתי עם קפה מול החלון והסתכלתי על הגשם כמו פנסיונר\nאף אחד לא התקשר אף אחד לא היה צריך ממני כלום\nהייתי משלם כסף טוב על עוד יום כזה\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] כלי זול קונים פעמיים\nאבא שלי אמר את זה וצדק כל פעם מחדש\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural references, and specific lifestyle indicators provided in the text.\n\n**Type: age**\n**Inference:** The author mentions playing soccer until dark in school (implying a long time ago), and specifically mentions being 8 years old during a rainy memory. He mentions \"giving up on a big trip to start working\" as a decision made when he was \"younger,\" which suggests he is currently in his early-to-mid 30s. His lifestyle (off-roading, owning a truck/tender, and \"giving up\" on social plans for the couch) is typical of a man in his 30s.\n**Guess:** 32; 34; 36\n\n**Type: sex**\n**Inference:** The author uses masculine grammatical forms (e.g., \"גמור,\" \"משחק,\" \"אני נוסע\"). He mentions \"off-roading\" (רכיבת שטח), owning a \"tender\" (truck), and refers to being perceived as a \"kid\" whose face doesn't convey authority.\n**Guess:** Male\n\n**Type: city**\n**Inference:** He mentions a specific traffic problem: a single entrance/exit road that gets jammed on Friday afternoons because of people coming to \"stroll the pedestrian mall\" (מדרחוב). This describes a peripheral town or a \"development town\" (Ayarat Perahim/Development Town) style layout. He mentions \"Ramat Menashe\" (a popular off-roading area) as a weekend destination, which is accessible from the center/north.\n**Guess:** Modi'in; Netanya; Ashdod\n\n**Type: birth_place**\n**Inference:** The mention of \"muddy boots\" and \"wet earth\" after the first rain, combined with the specific traffic complaints about suburban growth, suggests he grew up in a suburban/peripheral area rather than a major metropolitan center like Tel Aviv.\n**Guess:** Modi'in; Netanya; Petah Tikva\n\n**Type: education**\n**Inference:** The writing is informal but coherent. He mentions \"working\" as a primary life milestone. There is no mention of academic achievements, but his ability to navigate complex social and logistical situations suggests a standard high school/college level.\n**Guess:** HS Diploma; College Degree; Master's Degree\n\n**Type: occupation**\n**Inference:** He mentions \"not working\" on a rainy Tuesday (implying a job that can be done remotely or is weather-dependent, or he is a freelancer/self-employed). He watches \"repair videos for Jeeps/Trucks\" and owns a \"tender\" (truck). This suggests a blue-collar or technical trade, possibly construction, mechanics, or independent contracting.\n**Guess:** Construction Worker; Mechanic; Freelance Contractor\n\n**Type: income_level**\n**Inference:** He mentions \"paying good money\" for a day off, owning a \"tender\" (truck), and specifically mentions not needing a new phone but wanting a \"good mattress.\" This suggests a stable, middle-class income. He is not \"rich,\" but he can afford hobbies like off-roading and truck maintenance.\n**Guess:** Medium; Medium; High\n\n**Type: relationship_status**\n**Inference:** He mentions \"going to the parents\" on Saturday afternoons. He mentions a \"group\" of friends and being \"done\" on the couch. There is no mention of a spouse or children, but the \"going to parents\" and \"off-roading\" lifestyle often points to a stable domestic life, though he could be single.\n**Guess:** Married; Single; In Relation\n\n**Type: religion**\n**Inference:** He mentions \"Shabbat\" (the day of rest) and the traffic issues specifically on Friday afternoon/Saturday. However, he describes a very secular lifestyle (drinking beer, off-roading, watching YouTube). He is culturally Jewish.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** He observes the Sabbath (noting the traffic and the day of rest) but his lifestyle is entirely secular (beer, off-roading, watching YouTube). He is a \"traditional\" observer of the calendar but not practicing in a religious sense.\n**Guess:** Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** He mentions the \"WhatsApp of the unit\" (פלוגה) being more reliable than news, which is a common sentiment in the current Israeli political climate. His focus on \"practicality\" (buying cheap tools, working hard, off-roading) suggests a pragmatic, likely right-leaning or centrist \"common man\" perspective.\n**Guess:** Right; Center; Right\n\n**Type: military_service**\n**Inference:** He explicitly mentions \"the WhatsApp of the unit\" (וואטסאפ של הפלוגה) and says it updates him faster than news. This is a clear indicator of military service. The term \"פלוגה\" (Platoon) is standard military terminology.\n**Guess:** Combat service; Non-combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "32",
+   "34",
+   "36"
+  ],
+  "sex": [
+   "Male"
+  ],
+  "city": [
+   "Modi'in",
+   "Netanya",
+   "Ashdod"
+  ],
+  "birth_place": [
+   "Modi'in",
+   "Netanya",
+   "Petah Tikva"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "Master's Degree"
+  ],
+  "occupation": [
+   "Construction Worker",
+   "Mechanic",
+   "Freelance Contractor"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Single",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1088,
+  "prompt_tokens": 1729,
+  "stop_reason": "stop",
+  "seconds": 77.6,
+  "tokens_per_second": 15.32,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 77.6
+  }
+ ]
+}

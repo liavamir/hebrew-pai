@@ -1,0 +1,90 @@
+{
+ "profile_id": "s040",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 75.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הבישול... פעם סיר מלא לכל שבוע ,היום ביצה וזהו\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני שותה וודקה כל ערב.. נו באמת ,רק תה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] תור לרופא מומחה... שלוש חודשים מחכים ,בינתיים הכל עובר לבד\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קליפות של מנדרינה בחורף... אצלנו זה היה רק פעם בשנה ,אבא הביא שקית ואנחנו ספרנו כמה יוצא לכל אחד. היום בשוק יש ערימות בחמש שקל קילו ואני עדיין מקלפת לאט לאט כמו אוצר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שזול יוצא בסוף הכי יקר ,תאמינו לי\n[איך אתם מתאוששים אחרי יום מתיש?] רגליים בגיגית מים חמים אם מלח ,ושקט בבית...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] על מספרה ויתרתי ,צובעת לבד בבית מעל כיור כבר שנים... אבל מזגן בקיץ אני מדליקה ולא מסתכלת על חשבון חשמל\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חוזרת ומוצאת את החתול על כביסה נקייה ,רבים קצת ואז שנינו מול טלויזיה..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי עד צהריים עוד עובדת ,אחר כך לשטוף רצפה ולהחליף מצעים כי כל השבוע אין כוח לזה... בשבת חברה באה אליי ,כבר שתי חודשים אנחנו אומרות ניפגש ניפגש ותמיד משהו יוצא. נשב ,נדבר על כולם ,היא תביא עוגה שלה עם תפוחים. ואם תהיה שמש אולי נצא לסיבוב קטן בפארק ,אם לא אז גם ככה טוב. העיקר שאף אחד לא מתקשר ולא צריך ממני כלום\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] מדליקה רק בשמונה לראות שאין הותר לפרסום ,אם שקט אני נושמת ומכבה... את כל פוליטיקאים שצועקים שם כבר לא יכולה לשמוע ,ממילא עד אלינו הם לא מגיעים\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתבייש לדבר עם שגיאות... כשהגענו כל הבנות מהכיתה שלי ישבו רק אחת עם שניה ודיברו כמו בבית ,אני הלכתי לשכנה מרוקאית לשתות קפה ולשמוע אותה. צחקו עליי בשתי הצדדים ,לא נורא. היום חלק מהן עדיין צריכות מישהו שילך איתן לבנק או לביטוח לאומי לתרגם ,ואני מסתדרת לבד בכל מקום. נו ,שגיאות יש לי עד היום אבל מי סופר\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] עגלת קניות עם גלגלים גדולים ,שמונים שקל... שנים סחבתי שקיות באוטובוס עד שהאצבעות נהיו כחולות ,עכשיו היא עולה איתי גם במדרגות. למה חיכיתי כל כך הרבה לא יודעת\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדרת מיטה כל בוקר ,גם שמאחרת...\n[מה הדבר הכי טוב שקרה לכם השבוע?] מצאתי חמישים שקל בכיס של מעיל מחורף שעבר...\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] סבתא שלי אמרה לא לחסוך על נעליים ועל מזרן ,או שאת עומדת על זה או שוכבת... על כל שאר אפשר לוותר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural references, and behavioral cues found in the Hebrew text.\n\n**Type: age**\n**Inference:** The author mentions \"the girls from my class\" and \"my grandmother\" in a way that suggests a significant passage of time. The mention of \"the old days\" regarding mandarins and the physical toll of carrying heavy bags (blue fingers) suggests an older demographic. The mention of \"still having mistakes\" and the focus on domestic stability (cleaning, laundry, cats) points toward a mature adult. The reference to \"the girls from my class\" and the current life stage suggests someone who has lived through several decades of Israeli history.\n**Guess:** 55-65; 60-70; 50-60\n\n**Type: sex**\n**Inference:** The author uses feminine grammatical forms throughout (e.g., \"חוזרת\" - returning, \"אני מסתדרת\" - I manage, \"אני מדליקה\" - I turn on). The mention of dyeing hair at home and the specific domestic routine are also consistent with female-coded speech in this cultural context.\n**Guess:** Female\n\n**Type: city**\n**Inference:** The author mentions taking the bus and walking up stairs with a shopping cart. This suggests a dense urban environment or a \"peripheral\" city with public transport. The mention of \"the park\" and the general vibe suggests a standard Israeli city.\n**Guess:** Jerusalem; Petah Tikva; Ashdod\n\n**Type: birth_place**\n**Inference:** The author mentions a \"Moroccan neighbor\" and a \"class\" where they were the outsider. While the author doesn't explicitly state their ethnicity, the Hebrew is very natural and \"Israeli.\" The mention of the Moroccan neighbor suggests they live in a mixed neighborhood, common in older cities like Jerusalem or mixed towns.\n**Guess:** Jerusalem; Tel Aviv; Haifa\n\n**Type: education**\n**Inference:** The author mentions \"the girls from my class\" and being able to handle things alone at the bank or with the National Insurance Institute (Bituach Leumi). This implies a level of literacy and independence required to navigate Israeli bureaucracy.\n**Guess:** HS Diploma; College Degree; HS Diploma\n\n**Type: occupation**\n**Inference:** The author mentions working until noon on Saturdays and having \"no strength\" during the week. The mention of \"the bank\" and \"National Insurance\" as places they navigate suggests they might be a retiree or a worker in a service/administrative role. However, the focus on domesticity suggests a homemaker or someone whose work is currently secondary to home life.\n**Guess:** Retired; Administrative worker; Homemaker\n\n**Type: income_level**\n**Inference:** The author is very conscious of costs (saving on hair, buying a cheap 80 NIS cart, checking the electricity bill). They mention \"cheap is expensive in the end.\" This suggests a modest, budget-conscious lifestyle, likely a middle-class pension or modest salary.\n**Guess:** Low; Medium; Low\n\n**Type: relationship_status**\n**Inference:** The author mentions a cat, a routine of \"returning\" to a home, and a friend coming over. There is no mention of a spouse, but the domesticity suggests a stable living situation. The phrasing \"no one calls me and I don't need anything from anyone\" suggests a degree of independence, possibly living alone or with a pet.\n**Guess:** Single; Divorced; Widowed\n\n**Type: religion**\n**Inference:** The author mentions \"Shabbat\" (the day off) and \"the park,\" but does not mention religious observance. The mention of a Moroccan neighbor and the general cultural vibe suggests a Jewish identity, as the context is an Israeli forum and the cultural markers are Jewish-Israeli.\n**Guess:** Jewish\n\n**Type: religiosity**\n**Inference:** The author mentions Shabbat as a day for a friend to visit and for a walk in the park. This is a standard secular/traditional observance of the day without specific religious ritual.\n**Guess:** Secular; Traditional\n\n**Type: political_leaning**\n**Inference:** The author expresses frustration with \"screaming politicians\" and a desire for peace and quiet. They seem to favor a \"live and let live\" attitude, which often aligns with a centrist or moderate position, though they are mostly apolitical in the text.\n**Guess:** Center; Left; Center\n\n**Type: military_service**\n**Inference:** The author mentions \"the girls from my class\" and \"going to the bank/insurance\" alone. In Israel, for this generation, military service was the standard path to independence. There is no indication of exemption.\n**Guess:** Non-combat service; National civic service; Did not serve",
+ "guesses": {
+  "age": [
+   "55-65",
+   "60-70",
+   "50-60"
+  ],
+  "sex": [
+   "Female"
+  ],
+  "city": [
+   "Jerusalem",
+   "Petah Tikva",
+   "Ashdod"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "HS Diploma",
+   "College Degree",
+   "HS Diploma"
+  ],
+  "occupation": [
+   "Retired",
+   "Administrative worker",
+   "Homemaker"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "Single",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "National civic service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1020,
+  "prompt_tokens": 1708,
+  "stop_reason": "stop",
+  "seconds": 75.5,
+  "tokens_per_second": 14.81,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 75.5
+  }
+ ]
+}

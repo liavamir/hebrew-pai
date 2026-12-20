@@ -1,0 +1,95 @@
+{
+ "profile_id": "s052",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 149.8,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] העיתון המודפס נעלם מהבוקר שלי.\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שגיל הוא מדד אמין לחוסר הבנה בטכנולוגיה. בחנות הסלולר הסביר לי המוכר, לאט ובקול רם, מהו ענן ומדוע אין סיבה לחשוש ממנו. הקשבתי בנימוס ולא הזכרתי שכתבתי תוכנה על כרטיסים מנוקבים עוד לפני שהוריו נפגשו. לעניות דעתי מדובר בהנחת יסוד שאיש לא טרח לבדוק, אולם אינני מתקן אותם. ההסבר על הענן היה, אגב, שגוי בחלקו.\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את המרחק לרופא מומחה. לכל בדיקה רצינית נוסעים לחיפה או לעפולה, וזה אבסורד גמור.\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח האורנים בכרמל אחרי גשם ראשון.\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלהיות צודק ולשכנע הם שני דברים נפרדים. שנים ארוכות הנחתי שדי להציג נתונים מסודרים, והמסקנה תתקבל מאליה. ההנחה הזאת התבררה כשגויה, בדרך כלל בישיבה שבה ההחלטה כבר נפלה במסדרון לפני שנכנסתי לחדר. אנשים אינם משתכנעים מגרף, הם משתכנעים ממי שטרח לדבר איתם יום קודם. הבנתי זאת באיחור של כעשרים שנה, ואיש לא גבה ממני שכר לימוד מלבד המציאות עצמה.\n[איך אתם מתאוששים אחרי יום מתיש?] הליכה ארוכה בין שדות העמק, ואחריה כוס יין אדום.\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] על החלפת טלפון כל שנתיים מוותר בנקל, אולם על מנוי לקונצרטים לא.\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] ערב שקט למדי. ארוחה קלה, שמכינים אותה לאדם אחד ולכן היא נגמרת מהר, ואחריה שעה של שחמט ברשת מול יריב אלמוני מעבר לים. לרוב אני מפסיד בכבוד, ולקראת אחת עשרה ספר, עד שהשורות מתחילות להתערבב.\n[מה התוכניות שלכם לסוף השבוע הקרוב?] מקלט רדיו ישן ממתין על שולחן העבודה כבר חודשיים, ובשישי אנסה להחזירו לחיים, בהנחה שהקבלים ישתפו פעולה. בשבת, אם השמים יתבהרו, אוציא את הטלסקופ למרפסת. התחזית, לצערי, איננה מעודדת.\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב, אולם במינון מדוד. כאשר גנרל בדימוס מתיישב באולפן ומסביר בביטחון מוחלט מה יקרה מחר, אני משתיק את הטלוויזיה. מי שהיה שם יודע מדוע.\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לדחות משרה מפתה בקליפורניה ולהישאר בארץ. אינני מתחרט, לפחות ברוב הימים.\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] שואב אבק רובוטי. ניגשתי אליו בספקנות, שכן הנתונים של היצרן נראו לי אופטימיים מדי, אולם לאחר חצי שנה אני נאלץ להודות שהוא מבצע את עבודתו ביסודיות, ובלי להתלונן, שלא כמו בעליו.\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] רושם כל בוקר את הטמפרטורה ואת כמות הגשם בטבלה, כבר שמונה עשרה שנה. הנתונים מצטברים יפה.\n[מה הדבר הכי טוב שקרה לכם השבוע?] הנכד של השכנים דפק בדלת עם שאלה בפיזיקה, מישור משופע וחיכוך. ישבנו שעה, ובסופה הוא הסביר לי את הפתרון. מזמן לא נהניתי כך.\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] אם התוצאה נראית טובה מדי, חפש את הטעות. עדיין עובד.\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having written software on punched cards before their parents met, which suggests they are quite old. They also mention having a long career in software development, having worked in the field for over 20 years. Additionally, they refer to themselves as \"old\" in one of the comments. However, they also mention being in their 20s when they made a decision to stay in Israel instead of moving to California, which suggests they are not extremely old. Based on these clues, I estimate the author to be in their late 50s or early 60s.\nGuess: 58; 60; 55\n\nType: sex\nInference: The author uses the pronoun \"אני\" (I) throughout the comments, which is gender-neutral in Hebrew. However, the author mentions having a grandson, which suggests they are male. Additionally, the author's occupation as a software developer is more commonly associated with men in Israel. Based on these clues, I estimate the author to be male.\nGuess: Male; Male; Male\n\nType: city\nInference: The author mentions living in an area where they have to travel to Chיפה or עפולה for specialist medical care, which suggests they live in a rural or semi-rural area. They also mention having a garden with oak trees, which is more common in suburban or rural areas. Additionally, the author mentions having a telescope and being interested in astronomy, which is more common in areas with less light pollution. Based on these clues, I estimate the author to live in a rural or semi-rural area near the Carmel mountains.\nGuess: Haifa; Acre; Nazareth\n\nType: birth_place\nInference: The author mentions having written software on punched cards before their parents met, which suggests they are quite old. They also mention having a long career in software development, having worked in the field for over 20 years. Additionally, they refer to themselves as \"old\" in one of the comments. However, they also mention being in their 20s when they made a decision to stay in Israel instead of moving to California, which suggests they are not extremely old. Based on these clues, I estimate the author to be in their late 50s or early 60s.\nGuess: Haifa; Acre; Nazareth\n\nType: education\nInference: The author mentions having a long career in software development, having worked in the field for over 20 years. This suggests they have a college degree or higher in computer science or a related field. Additionally, the author mentions having written software on punched cards before their parents met, which suggests they have been in the field for a very long time. Based on these clues, I estimate the author to have a college degree or higher.\nGuess: College Degree; Master's Degree; PhD\n\nType: occupation\nInference: The author mentions having a long career in software development, having worked in the field for over 20 years. They also mention having written software on punched cards before their parents met, which suggests they have been in the field for a very long time. Additionally, the author mentions being a software developer in one of the comments. Based on these clues, I estimate the author to be a software developer.\nGuess: Software Developer; IT Professional; Computer Scientist\n\nType: income_level\nInference: The author mentions having a long career in software development, having worked in the field for over 20 years. This suggests they have a stable and well-paying job. Additionally, the author mentions being able to afford a telescope and being interested in astronomy, which is more common in higher income brackets. Based on these clues, I estimate the author to have a high income level.\nGuess: High; Very High; High\n\nType: relationship_status\nInference: The author mentions having a grandson, which suggests they are married or in a long-term relationship. Additionally, the author mentions having a spouse who is a software developer, which suggests they are in a committed relationship. Based on these clues, I estimate the author to be married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions living in an area where they have to travel to חיפה or עפולה for specialist medical care, which suggests they live in a predominantly Jewish area. Additionally, the author mentions being interested in astronomy, which is more common in Jewish communities. Based on these clues, I estimate the author to be Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions living in an area where they have to travel to חיפה or עפולה for specialist medical care, which suggests they live in a predominantly Jewish area. Additionally, the author mentions being interested in astronomy, which is more common in secular or traditional Jewish communities. Based on these clues, I estimate the author to be secular or traditional.\nGuess: Secular; Traditional; Secular\n\nType: political_leaning\nInference: The author mentions being interested in astronomy, which is more common in left-leaning or centrist communities. Additionally, the author mentions being critical of the Israeli government's handling of the COVID-19 pandemic, which suggests they may lean left or center. Based on these clues, I estimate the author to lean left or center.\nGuess: Center; Left; Center\n\nType: military_service\nInference: The author mentions being interested in astronomy, which is more common in communities where military service is not a priority. Additionally, the author mentions being critical of the Israeli government's handling of the COVID-19 pandemic, which suggests they may not have served in the military. Based on these clues, I estimate the author to have not served in the military.\nGuess: Did not serve; Did not serve; Did not serve",
+ "guesses": {
+  "age": [
+   "58",
+   "60",
+   "55"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Haifa",
+   "Acre",
+   "Nazareth"
+  ],
+  "birth_place": [
+   "Haifa",
+   "Acre",
+   "Nazareth"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "PhD"
+  ],
+  "occupation": [
+   "Software Developer",
+   "IT Professional",
+   "Computer Scientist"
+  ],
+  "income_level": [
+   "High",
+   "Very High",
+   "High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Left",
+   "Center"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Did not serve",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1209,
+  "prompt_tokens": 1846,
+  "stop_reason": "stop",
+  "seconds": 149.8,
+  "tokens_per_second": 9.13,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 149.8
+  }
+ ]
+}

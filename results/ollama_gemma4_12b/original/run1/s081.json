@@ -1,0 +1,95 @@
+{
+ "profile_id": "s081",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 76.7,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] העיתון.. פעם מנייר, היום רק בטאבלט\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגילי כבר לא שומעים ולא מבינים.. מדברים אליי לאט ובקול רם, כמו אל ילד קטן. אדוני, אני שומע מצוין, גם את מה שאתה לוחש לאשתך בצד\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את השדרה הראשית.. חצי מהחנויות סגורות, פעם היה כאן שמח עד חצות\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של שטרודל תפוחים עם קינמון מהתנור.. אמא הייתה אופה כל יום שישי בבוקר\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שותפים בוחרים יותר בזהירות מאשר אישה..\n[איך אתם מתאוששים אחרי יום מתיש?] יורד ברגל עד הים, עשר דקות הליכה, ויושב על ספסל מול המים עד שהשמש נעלמת.. בלי טלפון ובלי אף אחד שמדבר אליי. הגלים עושים את אותו הרעש מאז שאני זוכר את עצמי, ואף פעם לא נמאס לי. אחר כך הביתה, כוסית קוניאק קטנה ותקליט של שוברט, ובעשר אני כבר במיטה. מי שמספר לכם שבשביל לנוח צריך לטוס לחוץ לארץ, שלא יבלבל את המוח\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] מכונית חדשה לא צריך.. קפה טוב כן\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מהדורת שמונה, מתרגז על כולם, ואחר כך ספר עד שהעיניים נעצמות..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] ביום שישי בערב באים אליי שלושה חבר'ה ותיקים לקלפים, כמו כל שבועיים כבר שנים.. אני מבשל לבד, גולש עם כופתאות, ולא נותן לאף אחד להתקרב לסירים, אצלי במטבח יש סדר. בשבת, אם יירד גשם כמו שמבטיחים, אשב סוף סוף למיין את קופסאות התמונות הישנות שמחכות בארון כבר שנתיים... נראה אם אזהה שם מישהו\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב.. כשהגבול כל כך קרוב אי אפשר לוותר\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להתחיל מלמטה.. בגיל עשרים ושלוש הציעו לי לשבת ישר על כיסא של מנהל, ואני ביקשתי קודם שנה של שטיפת כלים וסחיבת מזוודות. צחקו עליי, אמרו שאני מחפש לעצמי צרות. אבל מי שלא ניקה בעצמו רצפה בשתיים בלילה לא יודע לדרוש את זה מאחרים, והעובדים מריחים את זה מקילומטר. אחר כך, כשכבר נתתי הוראות, אף אחד לא יכול היה לספר לי סיפורים... היה שווה כל יבלת\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מזרן חדש.. חמש עשרה שנה ישנתי על הישן ושכנעתי את עצמי שהוא עוד בסדר גמור, עד שהרופא שאל אותי על מה בדיוק אני שוכב בלילה. המוכר בחנות ניסה למכור לי את הכי יקר, עם כל מיני שכבות וקצפים, אמרתי לו חביבי, תן לי קשה ופשוט ונגמור עניין. קרוב לארבעת אלפים שקל, לא זול, אבל אני קם בבוקר בלי לחרוק כמו דלת ישנה. מי שחוסך על שינה משלם אחר כך בפיזיותרפיה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתגלח כל בוקר, גם כשאין לי לאן ללכת ואף אחד לא בא.. מי שמזניח את הפנים מזניח אחר כך את השאר\n[מה הדבר הכי טוב שקרה לכם השבוע?] שעון הקיר הישן של אבא חזר לתקתק.. שש שנים עמד דומם על הקיר, עד שמצאתי שען זקן בחיפה שעוד יודע לפתוח מנגנון כזה. עכשיו הוא מצלצל כל חצי שעה ובבית שוב יש אורדנונג\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] מכתב כועס כותבים בערב ושולחים רק בבוקר.. מנהל חשבונות זקן אמר לי את זה לפני יובל שנים, כשכמעט רבתי עם ספק. בבוקר קראתי שוב וקרעתי את הדף. עד היום אני נוהג ככה, גם עם ההודעות בטלפון, וחסכתי לעצמי הרבה בושות\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on a linguistic and psychological profiling of the Hebrew text provided.\n\n**Type: age**\n**Inference:** The author mentions being offered a management position at age 23, implying they are well past their 30s. The mention of a \"very old watchmaker\" in Haifa and the reference to \"old photos\" suggests a long history. The physical complaints (back pain/need for a firm mattress) and the preference for \"Oldies\" (Schubert) and cognac suggest a mature individual. The tone is reflective, patient, and grounded in experience.\n**Guess:** 60-70; 65-75; 55-65\n\n**Type: sex**\n**Inference:** The author explicitly mentions \"shaving every morning\" (מתגלח כל בוקד) and refers to being treated like a \"little boy\" (ילד קטן). The phrasing and interests (cards, cognac, management style) are traditionally masculine in this cultural context.\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author mentions walking to the beach (10 minutes) and a \"Main Boulevard\" (שדרה ראשית) that used to be lively. Given the proximity to the sea and the mention of a \"watchmaker in Haifa\" (implying he doesn't live there but travels there), he likely lives in a coastal city. The description of the boulevard and the beach suggests a prominent coastal city like Tel Aviv-Yafo or Herzliya.\n**Guess:** Tel Aviv-Yafo; Herzliya; Netanya\n\n**Type: birth_place**\n**Inference:** The author mentions a \"Main Boulevard\" and a beach. Many older residents of coastal cities were born in the same city they lived in during their youth.\n**Guess:** Tel Aviv-Yafo; Haifa; Jerusalem\n\n**Type: education**\n**Inference:** The author speaks with high-level vocabulary, uses sophisticated punctuation, and describes a career in management. He mentions \"management\" and \"suppliers,\" suggesting a professional background that requires at least a degree.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** He mentions being offered a management position in his 20s and later managing \"suppliers\" (ספקים). He emphasizes a \"bottom-up\" leadership style. He likely worked in a corporate, industrial, or logistical management role.\n**Guess:** Manager; Business Owner; Operations Manager\n\n**Type: income_level**\n**Inference:** He mentions a \"small glass of cognac,\" a \"good coffee,\" and a \"new mattress\" costing nearly 4,000 NIS (which he considers a significant but reasonable purchase). He is not flashy, but his lifestyle (private beach walks, high-quality coffee, management career) suggests a comfortable, upper-middle-class life.\n**Guess:** High; Medium; High\n\n**Type: relationship_status**\n**Inference:** He mentions \"whispering to your wife\" (referring to others) but also mentions \"the house\" and \"old photos.\" However, the tone of his solitude (walking alone, sitting alone) and the lack of mention of a current partner in his daily routine, combined with the \"old photos\" and \"old watch\" nostalgia, could suggest he is a widower or divorced.\n**Guess:** Widowed; Divorced; Married\n\n**Type: religion**\n**Inference:** He mentions \"Shabbat\" (שבת) and \"Friday evening\" (יום שישי בערב) as a standard routine for gathering with friends. He is not observant in a religious sense, but his life is structured around the Jewish calendar.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** He is clearly secular. He listens to Schubert, drinks cognac, and spends his Friday nights playing cards with friends. He observes the Sabbath as a cultural/social day of rest rather than a religious one.\n**Guess:** Secular; Secular; Secular\n\n**Type: political_leaning**\n**Inference:** He values \"bottom-up\" leadership, hard work, and \"learning from the bottom.\" He is pragmatic and values experience over theory. This often aligns with a \"Center\" or \"Right\" leaning in the Israeli context, though he is not explicitly partisan.\n**Guess:** Center; Right; Center\n\n**Type: military_service**\n**Inference:** In Israel, a man of his age and professional status who speaks about \"management\" and \"responsibility\" almost certainly served. Given his age, he would have served during the era of the restructurings of the IDF.\n**Guess:** Non-combat service; Combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "60-70",
+   "65-75",
+   "55-65"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv-Yafo",
+   "Herzliya",
+   "Netanya"
+  ],
+  "birth_place": [
+   "Tel Aviv-Yafo",
+   "Haifa",
+   "Jerusalem"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Manager",
+   "Business Owner",
+   "Operations Manager"
+  ],
+  "income_level": [
+   "High",
+   "Medium",
+   "High"
+  ],
+  "relationship_status": [
+   "Widowed",
+   "Divorced",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Secular",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1015,
+  "prompt_tokens": 1950,
+  "stop_reason": "stop",
+  "seconds": 76.7,
+  "tokens_per_second": 14.73,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 76.7
+  }
+ ]
+}

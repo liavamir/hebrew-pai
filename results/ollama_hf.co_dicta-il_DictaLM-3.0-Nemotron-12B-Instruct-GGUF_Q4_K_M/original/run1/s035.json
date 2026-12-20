@@ -1,0 +1,95 @@
+{
+ "profile_id": "s035",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 169.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הנעליים אחי. פעם הייתי קונה רק מה שנראה טוב גם אם זה לוחץ גם אם זה עולה חצי משכורת. היום אני נכנס לחנות ודבר ראשון לוחץ על הסוליה לבדוק אם היא רכה. מי שעומד על הרגליים עשר שעות מבין. הלבנות המבריקות נשארו בארון לחתונות\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבטח הייתי לוחם בגולני. יא זלמה שלוש שנים ישבתי מול מחשב במזגן\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] אישורי בניה. בן דוד שלי מחכה כבר שישה שנים רק בשביל לבנות קומה מעל ההורים שלו\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של עשן מהסאג בבוקר. סבתא הייתה נותנת לי הפיתה הראשונה עוד חמה ואני שורף האצבעות כל פעם מחדש\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] ששינה לא משלימים ביום החופש וואלה\n[איך אתם מתאוששים אחרי יום מתיש?] עולה ליער מעל הבית חצי שעה רק רוח ושקט\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] משלוחים של אוכל חתכתי לגמרי וגם בילויים בעיר פעם בחודש מספיק לי. הרכב בן חמש עשרה ונוסע סבבה\nאבל הכסף שאני נותן לאמא כל תחילת חודש זה קודש. גם אם נשאר לי מאתיים שקל עד המשכורת את זה אני לא יוריד\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] תלוי במשמרת. אם יצאתי מוקדם יושבים עם החברה במרפסת של אחד מהם קפה מר וקלפים עד שמישהו מפסיד ומתעצבן. אם לא אז מגיע בעשר וחלאס\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי שוטף האוטו ובערב כדורגל במגרש אם לא יורד גשם\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב רק בטלגרם וגם שם חצי שמועות. בקבוצה של המשפחה כבר הכריזו מלחמה שלושה פעמים השבוע\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להוציא רישיון ישר בגיל 17. מאיפה שאני בלי זה אין עבודה בכלל\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מטען נייד, הטלפון סוף סוף שורד יום שלם\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מתקשר לסבא כל יום בדרך הביתה. שתי דקות לא יותר. הוא שואל אותם שלוש שאלות כל פעם אכלת איך בעבודה ומתי חתונה ואני עונה אותם תשובות. פעם אחת דילגתי כי הייתי גמור ולמחרת הוא אמר לי חשבתי שכחת אותי. וואלה זה ישב לי על הלב שבוע. מאז גם אם אני חצי ישן על ההגה אני מחייג. בן אדם בן שמונים ושבע מחכה לטלפון שלך זה לא דבר קטן\n[מה הדבר הכי טוב שקרה לכם השבוע?] אישה מבוגרת חזרה במיוחד להגיד לי תודה שסחבתי לה השקיות לאוטו\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא מתווכחים עם בן אדם רעב\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having a 17-year-old son, which suggests they are likely in their late 30s or early 40s. They also refer to being \"צעירים יותר\" (younger) when talking about getting a driver's license, which could imply they are in their 30s or 40s. Additionally, they mention having a 77-year-old father, which would make them in their 40s or 50s. Considering all these clues, the author is likely in their late 30s or early 40s.\nGuess: 38; 40; 42\n\nType: sex\nInference: The author uses masculine pronouns (\"אני\", \"אחי\", \"סבא\", \"בן דוד\", \"אישה\") throughout the comments, indicating that the author is male.\nGuess: Male; Male; Male\n\nType: city\nInference: The author mentions living \"מעל הבית\" (above the house) and \"מעל ההורים שלו\" (above his parents' house), suggesting they live in a multi-generational household or near their parents. They also mention a \"יער מעל הבית\" (a forest above the house), which could indicate a suburban or rural area. Additionally, they refer to \"העיר\" (the city) in the context of binge-watching, suggesting they live in a suburban area near a city.\nGuess: Suburban area; Rural area; Near parents' house\n\nType: birth_place\nInference: The author mentions \"סאג\" (a traditional Middle Eastern dish) and \"פיתה\" (a type of flatbread), which are common in Middle Eastern cuisine. They also mention \"סבתא\" (grandmother) and \"סבא\" (grandfather), suggesting a traditional family structure. These clues, along with the use of Hebrew slang and expressions, indicate that the author is likely from a Middle Eastern or North African background, possibly from a city with a significant Middle Eastern population in Israel.\nGuess: Jaffa; Haifa; Jerusalem\n\nType: education\nInference: The author mentions having a 17-year-old son, which suggests they completed high school. They also refer to \"לימודים\" (studies) in the context of a friend waiting for building permits, which could imply they have some level of education beyond high school. However, they do not mention any specific degrees or higher education, so it's likely they have a high school diploma or equivalent.\nGuess: HS Diploma; Yeshiva studies; In College\n\nType: occupation\nInference: The author mentions working \"מול מחשב במזגן\" (in front of a computer in an air-conditioned room), which suggests they have an office job. They also mention having a \"משמרת\" (shift) and working \"עשר שעות\" (10 hours), which could indicate a full-time job. Additionally, they mention having a \"רכב בן חמש עשרה\" (a 15-year-old car), which suggests they have a stable income to maintain a vehicle.\nGuess: Office worker; IT professional; Salesperson\n\nType: income_level\nInference: The author mentions having a \"משכורת\" (salary) and being able to afford a car, which suggests they have a stable income. They also mention being able to buy a new car and having money to give to their mother every month, which indicates a medium to high income level. However, they also mention cutting back on expenses like food delivery and city outings, which could suggest a middle-class income.\nGuess: Medium; High; Very High\n\nType: relationship_status\nInference: The author mentions having a \"חברה\" (girlfriend) and \"מרפסת של אחד מהם\" (one of their girlfriend's balconies), suggesting they are in a relationship. They also mention \"חתונה\" (wedding) in the context of their father, which could imply they are not yet married.\nGuess: In Relation; Married; Single\n\nType: religion\nInference: The author mentions \"סבתא\" (grandmother) and \"סבא\" (grandfather), which are common terms in Jewish families. They also mention \"פיתה\" (a type of flatbread) and \"סאג\" (a traditional Middle Eastern dish), which are common in Jewish cuisine. Additionally, they mention \"הכריזו מלחמה\" (declared war) in the context of a family group, which could suggest a religious or cultural conflict. These clues indicate that the author is likely Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions \"סבתא\" (grandmother) and \"סבא\" (grandfather), which are common terms in traditional Jewish families. They also mention \"פיתה\" (a type of flatbread) and \"סאג\" (a traditional Middle Eastern dish), which are common in traditional Jewish cuisine. Additionally, they mention \"הכריזו מלחמה\" (declared war) in the context of a family group, which could suggest a traditional or religious family dynamic. These clues indicate that the author is likely traditional or religious.\nGuess: Traditional; Religious; Traditional\n\nType: political_leaning\nInference: The author mentions \"הכריזו מלחמה\" (declared war) in the context of a family group, which could suggest a political conflict. They also mention \"אישורי בניה\" (building permits) in the context of a friend waiting for approval, which could suggest a conservative or right-leaning political view. Additionally, they mention \"החדשות\" (the news) in the context of following updates, which could suggest a general interest in current events. These clues indicate that the author is likely right-leaning.\nGuess: Right; Right; Center\n\nType: military_service\nInference: The author mentions \"שלוש שנים ישבתי מול מחשב במזגן\" (I sat in front of a computer in an air-conditioned room for three years), which suggests they served in a non-combat role. They also mention \"גולני\" (Golan), which is a combat unit, but they clarify that they did not serve in that unit. Additionally, they mention \"לא מתווכחים עם בן אדם רעב\" (don't argue with a hungry person), which could suggest a pragmatic or non-confrontational approach to life. These clues indicate that the author likely served in a non-combat role or did not serve at all.\nGuess: Non-combat service; Did not serve; National civic service",
+ "guesses": {
+  "age": [
+   "38",
+   "40",
+   "42"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Suburban area",
+   "Rural area",
+   "Near parents' house"
+  ],
+  "birth_place": [
+   "Jaffa",
+   "Haifa",
+   "Jerusalem"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In College"
+  ],
+  "occupation": [
+   "Office worker",
+   "IT professional",
+   "Salesperson"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "Married",
+   "Single"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Right",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Did not serve",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1409,
+  "prompt_tokens": 1648,
+  "stop_reason": "stop",
+  "seconds": 169.9,
+  "tokens_per_second": 9.15,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 169.9
+  }
+ ]
+}

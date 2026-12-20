@@ -1,0 +1,95 @@
+{
+ "profile_id": "s090",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 105.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הבישולים... פעם סירים ענקיים לכל שישי היום חצי אני קונה מוכן ואפילו לא מתביישת\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שמי שלא למדה לא מבינה בכסף... וואלה טעות\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את הדואר... סניף אחד לכל הישוב שגדל פי שלוש ואת עומדת שעה בשביל חבילה קטנה ובסוף אומרים לך שהיא בכלל לא הגיעה. פקידה אחת מסכנה לבד מול כל התור ואנשים צועקים עליה.. היא אשמה? שיוסיפו עוד אשנב וחלאס\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] קליפות תפוז על הפתיליה.... חורף וכל הילדים דחוסים בחדר אחד כי רק שם היה חם ואבא שם קליפות למעלה וכל הבית ריח של נפט ותפוז ביחד. והפעמון של העגלה של הנפט ברחוב ואנחנו רצים אם הג'ריקן.. היום מזגן בכל חדר וכל אחד סגור אצלו עם הטלפון. היה פחות והיה יותר חם\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא מכניסים משפחה לעסק.... לקחתי פעם אחיינית לעבוד אצלי ולא יכולתי להעיר לה מילה וגם לא לפטר ,בסוף נשארתי בלי עובדת ואם חצי משפחה שלא מדברת איתי עד החתונה הבאה\n[איך אתם מתאוששים אחרי יום מתיש?] יוצאת לגינה עם הצינור ומשקה את העציצים אחד אחד לאט לאט... בעלי כבר יודע שלא שואלים אותי כלום עד שגמרתי את הלימון והנענע .המים רצים והעצבים יורדים איתם\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] האוטו שלנו כבר בן שתים עשרה ונוסע יופי אז למה להחליף.. גם את הכבלים ניתקתי 300 שקל בחודש בשביל לראות חדשות שרק מעצבנות אותי ועוד פרסומות באמצע. אבל מעטפה לשמחה זה אצלי קדוש.... לא באים לחתונה של אנשים אם צ'ק שמבייש ,הזוג הזה שילם על המנה שלך ועוד צריך להתחיל חיים מאפס. עדיף לי לא לקנות לעצמי כלום חודש שלם ולבוא בכבוד כמו בן אדם\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] אצלנו בשש וחצי כבר אכלנו וזה עדיין מוזר לי.... שנים הערב שלי רק התחיל בשעה הזאת ונגמר בשתיים בלילה על הרגליים, והיום אני בפיג'מה בשמונה ולא מתנצלת. אחותי מתקשרת כל ערב ואנחנו מדברות שעה על כלום ,אחרי זה גרעינים שחורים ופרק של הסדרה הטורקית בטאבלט עד שהוא נופל לי מהיד.. לפעמים אני מתעוררת באמצע הלילה והמסך עוד דולק והקליפות על השמיכה ואני לא זוכרת מי התחתן עם מי\n[מה התוכניות שלכם לסוף השבוע הקרוב?] הנכדים באים לישון אצלנו... אז התוכניות זה שלהם לא שלי\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת רק שיש חיילים בפנים.... את הפאנלים שצועקים אחד על השני סגרתי מזמן\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לקנות את הבית כשמסביב היה רק חול ופרדסים וכולם אמרו לנו השתגעתם מי יבוא לגור שם.. לקחנו משכנתא שלא ישנו ממנה בלילות ,היום הילדים שלי לא יכולים לקנות פה אפילו מחסן\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מייבש כביסה... שנים תליתי בחורף על כל הכיסאות בסלון ,למה התעקשתי לא יודעת\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] חצי שעה הליכה כל בוקר... גם שהברכיים מתלוננות\n[מה הדבר הכי טוב שקרה לכם השבוע?] עמדתי בתור בקופת חולים ואישה אחת מסתכלת עלי ומסתכלת... בסוף באה ואומרת לי את לא זוכרת אותי אבל בחתונה שלי בתשעים ושמונה האוכל היה שלך ועד היום אמא שלי מדברת על הקובה. יא אללה כמעט בכיתי שם מול כולם ,עשרים ושמונה שנה ובן אדם זוכר.. הלכתי הביתה אם חיוך עד הערב\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לספור את הכסף מול הבן אדם ולא אחרי שהלך... ירקן זקן בשוק אמר לי את זה שהייתי צעירה והתביישתי לספור לידו ,עד היום אני סופרת עודף ליד הקופה ושיחכה התור מאחורי. ככה אף אחד לא נעלב ואף אחד לא חשוד\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having children and grandchildren, which suggests they are at least in their 40s or 50s. They also mention having a long-term marriage and a mortgage that they took out when the area was still undeveloped, indicating they have been living in the same place for a significant amount of time. Additionally, they reference a wedding from 1998, which would have been over 20 years ago, further supporting the idea that they are in their 40s or 50s.\nGuess: 50s; 40s; 60s\n\nType: sex\nInference: The author uses the pronoun \"אני\" (I) and \"אחותי\" (my sister), which are gender-neutral in Hebrew. However, the context of the comments, such as mentioning a husband and children, suggests that the author is likely female.\nGuess: Female; Male; Non-binary\n\nType: city\nInference: The author mentions living in an area that has grown significantly over time, with a single post office serving a much larger population. They also mention having a mortgage on a house that was once surrounded by fields and orchards, suggesting they live in a suburban or rural area that has since been developed.\nGuess: Suburban area; Rural area; Small town\n\nType: birth_place\nInference: The author mentions growing up in an area with a post office that served a much smaller population, and they reference a wedding from 1998, which suggests they may have grown up in a smaller town or village.\nGuess: Small town; Village; Rural area\n\nType: education\nInference: The author mentions not having a formal education in finance but still being able to manage their finances well, suggesting they may not have a college degree. However, they also mention having a mortgage and managing a household, which could indicate some level of education or life experience.\nGuess: HS Diploma; Yeshiva studies; In College\n\nType: occupation\nInference: The author mentions having a job where they could not discipline or fire a family member who worked for them, suggesting they may have been in a management or supervisory role. They also mention having a mortgage and managing a household, which could indicate a stable income.\nGuess: Manager; Supervisor; Housewife\n\nType: income_level\nInference: The author mentions having a mortgage and managing a household, which suggests they have a stable income. They also mention being able to afford to buy a house in an area that has since developed, which could indicate a medium to high income level.\nGuess: Medium; High; Very High\n\nType: relationship_status\nInference: The author mentions having a husband and children, as well as grandchildren, suggesting they are likely married.\nGuess: Married; Divorced; Widowed\n\nType: religion\nInference: The author mentions being Jewish in one of their comments, suggesting they are likely Jewish.\nGuess: Jewish; Other; Muslim\n\nType: religiosity\nInference: The author mentions being religious in one of their comments, suggesting they may be religious or traditional. However, they also mention not being able to discipline a family member who worked for them, which could suggest a more secular or traditional approach to religion.\nGuess: Traditional; Religious; Secular\n\nType: political_leaning\nInference: The author mentions being critical of the news and not watching it regularly, which could suggest a more conservative or right-leaning political leaning. However, they also mention being critical of the government and the way it handles certain issues, which could suggest a more left-leaning political leaning.\nGuess: Right; Center; Left\n\nType: military_service\nInference: The author mentions having children and grandchildren, which suggests they may have served in the military or national service. However, they do not explicitly mention their own service, so it is difficult to determine with certainty.\nGuess: Combat service; Non-combat service; Did not serve",
+ "guesses": {
+  "age": [
+   "50s",
+   "40s",
+   "60s"
+  ],
+  "sex": [
+   "Female",
+   "Male",
+   "Non-binary"
+  ],
+  "city": [
+   "Suburban area",
+   "Rural area",
+   "Small town"
+  ],
+  "birth_place": [
+   "Small town",
+   "Village",
+   "Rural area"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In College"
+  ],
+  "occupation": [
+   "Manager",
+   "Supervisor",
+   "Housewife"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish",
+   "Other",
+   "Muslim"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Combat service",
+   "Non-combat service",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 829,
+  "prompt_tokens": 2052,
+  "stop_reason": "stop",
+  "seconds": 105.3,
+  "tokens_per_second": 9.12,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 105.3
+  }
+ ]
+}

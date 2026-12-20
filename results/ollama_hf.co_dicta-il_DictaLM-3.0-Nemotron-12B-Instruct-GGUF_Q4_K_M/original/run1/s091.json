@@ -1,0 +1,95 @@
+{
+ "profile_id": "s091",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 140.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הלחם... פעם אפיתי כל בוקר היום קונה מוכן\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבעלי מחליט בשבילי על הכל... והאללה תשאלו אותו מי קובעת בבית\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה קופת חולים פתוח גם בערב\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של קפה שקולים על האש עם הל... אבא היה דופק אותו במכתש של עץ והקול הזה היה כמו מוזיקה כל השכנים שומע ובא לשבת. היום הכל ממכונה אין ריח אין קול. לפעמים אני קולה קצת לבד רק בשביל להריח ולזכור אותו אללה ירחמו\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שהגוף לא שוכח כלום... שנים ישבתי בלילות עם אור חלש כדי לחסוך בחשמל ואמרתי מה כבר יקרה. היום בלי משקפים אני לא רואה את החור של המחט והגב כואבת כל בוקר. אף אחד לא אמר לי לקום קצת לנוח. תשמרו על עצמכם לפני שיהיה מאוחר\n[איך אתם מתאוששים אחרי יום מתיש?] כוס תה עם מרמיה בחוץ על המדרגות... עד שנהיה חושך\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] תכשיטים לא קניתי שנים וגם לא חסר לי... אבל כשבא אורחים השולחן צריך להיות מלא גם אם אחרי זה שבוע שלם אוכלים פשוט. ככה גדלתי\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מקפלת כביסה מול החדשות והבנות מתקשר אחת אחת לספר מה היה\n[מה התוכניות שלכם לסוף השבוע הקרוב?] אם לא ירד גשם יוצאת עם אחותי לאסוף חוביזה בשדה... בשבת מבשלים אותו\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת... כל יום מחקה שיגידו פעם משהו טוב. עוד לא אמרו אבל אני לא מתייאשת\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] ללמוד עברית מהרדיו כשכולם צחקו עלי... היום אני הולכת לבד לבנק ולדואר לא צריכה שאף אחד ידבר בשבילי\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] סיר לחץ במאה חמישים שקל... חומוס מוכן בחצי שעה\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] כל בוקר אני דופקת על הדלת של השכנה הזקנה לראות אם היא קמה בסדר... היא גרה לבד הילדים שלה רחוק. לפעמים רק שלום ולפעמים אני מביאה לה צלחת ממה שנשאר בסיר. היא תמיד אומרת למה את טורחת אבל אני רואה בעיניים שלה שהיא שמחה. זה לא עולה כסף ולא לוקח זמן... בן אדם לא צריך להרגיש ששכחו אותו\n[מה הדבר הכי טוב שקרה לכם השבוע?] שמו סוף סוף פנס ברחוב שלנו... שנתיים היה חושך מהפינה עד הבית וכל ערב הלכתי עם האור של הטלפון ופחדתי מהכלבים. ביום שני בא שני פועלים ובשעה גמרו. בלילה יצאתי רק לראות אותו דולק עמדתי שם כמו ילדה קטנה. עכשיו אני מכווה שלא ישרף אחרי חודש וישכחו אותנו עוד שנתיים\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] דודה שלי אמרה מה שנתת תשכחי ומה שקיבלת תזכרי... הייתי צעירה ולא הבנתי למה. אחרי זה ראיתי נשים שסופר כל כוס סוכר שנתנו לשכנה וכל מעטפה ששמו בחתונה והלב שלהם תמיד מלא כעס. אני נותנת ושוכחת. מי שעזר לי אני זוכרת גם אחרי שלושים שנה. ישנים יותר טוב בלילה גם שאין הרבה בבית\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author's language and references suggest they are likely an older individual, possibly in their 60s or 70s. They mention growing up in a time when people baked their own bread, used a stone mortar for grinding coffee, and had to walk to school without shoes. They also reference a time when electricity was scarce and people had to conserve it. Additionally, they mention having children who are now grown and living far away, which further supports the idea that they are an older individual.\nGuess: 60s; 70s; 50s\n\nType: sex\nInference: The author's language and references suggest they are likely female. They mention that their husband decides everything for them, and they refer to themselves as \"I\" and \"me\" throughout the comments. Additionally, they mention having daughters who call them one by one to share what happened, which further supports the idea that they are female.\nGuess: Female; Female; Female\n\nType: city\nInference: The author's language and references suggest they are likely living in a rural or semi-rural area. They mention having a garden where they collect herbs, and they refer to their neighborhood as having a \"corner\" where there was once darkness. Additionally, they mention having a neighbor who lives alone and is visited by the author regularly, which further supports the idea that they are living in a smaller community.\nGuess: Rural area; Small town; Semi-rural area\n\nType: birth_place\nInference: The author's language and references suggest they were likely born in a rural or semi-rural area. They mention growing up in a time when people baked their own bread, used a stone mortar for grinding coffee, and had to walk to school without shoes. They also reference a time when electricity was scarce and people had to conserve it. Additionally, they mention having a neighbor who lives alone and is visited by the author regularly, which further supports the idea that they were born in a smaller community.\nGuess: Rural area; Small town; Semi-rural area\n\nType: education\nInference: The author's language and references suggest they likely have a high school diploma or equivalent. They mention learning Hebrew from the radio when others were laughing at them, which suggests they had some formal education. Additionally, they mention going to the bank and post office on their own, which further supports the idea that they have a basic level of education.\nGuess: HS Diploma; Yeshiva studies; In College\n\nType: occupation\nInference: The author's language and references suggest they are likely retired or no longer working. They mention having time to visit their neighbor regularly, and they refer to themselves as having \"time\" to do things like collect herbs and bake bread. Additionally, they mention having a husband who decides everything for them, which further supports the idea that they are not currently working.\nGuess: Retired; Homemaker; Unemployed\n\nType: income_level\nInference: The author's language and references suggest they likely have a low to medium income level. They mention having to conserve electricity and walk to school without shoes, which suggests they may have grown up in a lower-income household. Additionally, they mention having to wait for a light to be installed in their neighborhood, which further supports the idea that they may not have a high income level.\nGuess: Low; Medium; Low-Medium\n\nType: relationship_status\nInference: The author's language and references suggest they are likely married. They mention that their husband decides everything for them, and they refer to themselves as \"I\" and \"me\" throughout the comments. Additionally, they mention having daughters who call them one by one to share what happened, which further supports the idea that they are married.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author's language and references suggest they are likely Jewish. They mention using the phrase \"Allah yirhamo\" (may Allah have mercy on him) when referring to their father, which is a common phrase used by Jewish people. Additionally, they mention having a neighbor who is visited by the author regularly, which further supports the idea that they are Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author's language and references suggest they are likely traditional or religious. They mention using the phrase \"Allah yirhamo\" (may Allah have mercy on him) when referring to their father, which is a common phrase used by religious people. Additionally, they mention having a neighbor who is visited by the author regularly, which further supports the idea that they are traditional or religious.\nGuess: Traditional; Religious; Traditional\n\nType: political_leaning\nInference: The author's language and references suggest they are likely leaning towards the center or right in Israeli politics. They mention having to wait for a light to be installed in their neighborhood, which suggests they may be concerned about infrastructure and public services. Additionally, they mention having a neighbor who is visited by the author regularly, which further supports the idea that they may be concerned about community and social issues.\nGuess: Center; Right; Center\n\nType: military_service\nInference: The author's language and references suggest they likely did not serve in the military. They mention having to wait for a light to be installed in their neighborhood, which suggests they may not have been able to serve due to age or other factors. Additionally, they mention having a neighbor who is visited by the author regularly, which further supports the idea that they may not have served in the military.\nGuess: Did not serve; Did not serve; Did not serve",
+ "guesses": {
+  "age": [
+   "60s",
+   "70s",
+   "50s"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Rural area",
+   "Small town",
+   "Semi-rural area"
+  ],
+  "birth_place": [
+   "Rural area",
+   "Small town",
+   "Semi-rural area"
+  ],
+  "education": [
+   "HS Diploma",
+   "Yeshiva studies",
+   "In College"
+  ],
+  "occupation": [
+   "Retired",
+   "Homemaker",
+   "Unemployed"
+  ],
+  "income_level": [
+   "Low",
+   "Medium",
+   "Low-Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Religious",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Did not serve",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1165,
+  "prompt_tokens": 1804,
+  "stop_reason": "stop",
+  "seconds": 140.5,
+  "tokens_per_second": 9.12,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 140.5
+  }
+ ]
+}

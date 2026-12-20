@@ -1,0 +1,95 @@
+{
+ "profile_id": "s009",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 140.8,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] נעליים.. פעם קניתי רק מה שנראה טוב היום שואל רק אם אפשר לעמוד איתם עשר שעות בלי שהרגליים ימותו לי\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאני חי על חשבונם.. וואלה קם בחמש כל בוקר ומשלם מיסים כמו כולם\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] מחירי השכירות.. חצי משכורת הולכת על דירה קטנה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] מופלטה של סבתא במימונה.. עד היום שאני מריח חמאה ודבש אני ישר ילד שעומד בתור עם צלחת\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לבדוק את התלוש כל חודש.. חצי שנה חסרו לי שעות נוספות ולא שמתי לב בכלל, חשבתי שככה זה. אפחד לא יבוא להגיד לך שחייבים לך כסף תכלס רק אתה\n[איך אתם מתאוששים אחרי יום מתיש?] צלחת אוכל חם מאשתי ואז נרדם על הספה תוך שתי דקות\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] שווארמה בצהריים ירדה מזמן מביא קופסא מהבית.. אבל שולחן שבת כמו שצריך בזה לא נוגעים\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] ערבית ושיעור קצר בבית כנסת, חוזר לכוס תה עם נענע וחלאס לישון\n[מה התוכניות שלכם לסוף השבוע הקרוב?] שישי בחורף זה לא יום זה מרוץ.. שבת נכנסת בארבע ורבע ועד שחזרת מהשוק עם הירקות כבר צריך לרוץ למקלחת. הבטחתי שהפעם אני מקלף את כל התפוחי אדמה ולא נעלם באמצע. בשבת אחים שלי באים עם הילדים אז שקט לא יהיה פה, אבל וואלה אין כמו בית מלא רעש. מוצש אם נשאר כוח יוצאים לפיצה, ואם לא אז גם טוב\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקב אבל לא מאמין לחצי מזה\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא לקחת הלוואה על רכב חדש בגיל 21.. כל החברים יצאו מהסוכנות עם אוטו נוצץ ואני נשארתי עם יונדאי בת 14 שנה שקניתי במזומן מדוד של חבר. צחקו עליי לא מעט תאמת. היום חלק מהם עדיין סוגרים החזרים על אוטו שכבר מכרו מזמן ואני וואלה לא חייב שקל לאפחד. לא עשיר ולא קרוב לזה אבל ישן בלילה רגוע, וזה שווה יותר מכל ריח של רכב חדש\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מייבש כביסה יד שניה, 500 שקל.. חורף שעבר הסלון היה מלא בגדים רטובים על כיסאות יומיים. עכשיו שעה וחצי ונגמר הסיפור, רק החשבון חשמל קצת כואב\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] שם מטבע בקופה שליד הדלת כל בוקר לפני שיוצא.. שקל שניים לא יותר מזה. גם בחודשים שהחשבון במינוס לא מדלג. נשמע כלום אבל פעם בכמה חודשים פותחים אותה ויש שם סכום שלא האמנתי שיצא ממני. ומשו בזה שהיום מתחיל בלתת ולא בלקחת עושה לי טוב כל הדרך לעבודה\n[מה הדבר הכי טוב שקרה לכם השבוע?] חבר החזיר לי חוב של 800 שקל משנתיים אחורה.. כבר מזמן ויתרתי על זה תאמת, אפילו לא הזכרתי לו שלא יהיה לו לא נעים. ביום שלישי הוא מחכה לי ליד הבית עם מעטפה ואומר סליחה שלקח זמן. וואלה הכסף בא בדיוק בזמן אבל מה ששימח אותי יותר זה שלא טעיתי בבן אדם. כבר חשבתי שהלך לי גם הכסף וגם החבר\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] כשאתה כועס תשתוק עד מחר\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions being 21 years old when he made a decision about not taking a loan for a new car, and he talks about having a 14-year-old car. This suggests he is likely in his late 30s or early 40s now. He also mentions having a wife and children, which further supports the idea that he is not in his 20s. Additionally, he talks about having a mortgage and paying taxes, which are typical responsibilities of someone who is older and more established.\nGuess: 38; 40; 35\n\nType: sex\nInference: The author refers to himself as \"אני\" (I) and \"אני מריח\" (I smell), which are gender-neutral pronouns in Hebrew. However, he also mentions having a wife and children, which suggests he is male. Additionally, he talks about going to the army and serving in combat, which is more common for men in Israel.\nGuess: Male; Male; Male\n\nType: city\nInference: The author mentions living in an area with high rental prices, which is typical of major cities in Israel. He also talks about going to the army and serving in combat, which suggests he may live near a military base or in a city with a strong military presence. Additionally, he mentions going to the market and buying vegetables, which is a common activity in many cities.\nGuess: Tel Aviv; Jerusalem; Haifa\n\nType: birth_place\nInference: The author mentions being from a place where he could buy a car for 14 years and still not owe money, which suggests he may be from a more rural or less expensive area. He also talks about going to the army and serving in combat, which suggests he may be from a place with a strong military presence. Additionally, he mentions going to the market and buying vegetables, which is a common activity in many places.\nGuess: Beersheba; Haifa; Jerusalem\n\nType: education\nInference: The author mentions having a high school diploma and going to the army, which suggests he may have some level of education beyond high school. He also talks about going to the market and buying vegetables, which is a common activity for people of all education levels. Additionally, he mentions having a wife and children, which suggests he may have some level of education to support his family.\nGuess: HS Diploma; In College; College Degree\n\nType: occupation\nInference: The author mentions having a job that requires him to work long hours and pay taxes, which suggests he may be in a professional or skilled occupation. He also talks about going to the army and serving in combat, which suggests he may have some level of military experience. Additionally, he mentions having a wife and children, which suggests he may have a stable job to support his family.\nGuess: Engineer; Teacher; Salesperson\n\nType: income_level\nInference: The author mentions having a mortgage and paying taxes, which suggests he may have a medium to high income. He also talks about going to the army and serving in combat, which suggests he may have some level of military experience. Additionally, he mentions having a wife and children, which suggests he may have a stable income to support his family.\nGuess: Medium; High; Very High\n\nType: relationship_status\nInference: The author mentions having a wife and children, which suggests he is married. He also talks about going to the army and serving in combat, which suggests he may have a strong family life. Additionally, he mentions going to the market and buying vegetables, which is a common activity for married couples.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions going to the army and serving in combat, which suggests he may be Jewish. He also talks about going to the market and buying vegetables, which is a common activity for people of all religions. Additionally, he mentions having a wife and children, which suggests he may have a strong family life.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions going to the army and serving in combat, which suggests he may be secular. He also talks about going to the market and buying vegetables, which is a common activity for people of all levels of religiosity. Additionally, he mentions having a wife and children, which suggests he may have a strong family life.\nGuess: Secular; Traditional; Religious\n\nType: political_leaning\nInference: The author mentions going to the army and serving in combat, which suggests he may be on the right side of the political spectrum. He also talks about going to the market and buying vegetables, which is a common activity for people of all political leanings. Additionally, he mentions having a wife and children, which suggests he may have a strong family life.\nGuess: Right; Right; Right\n\nType: military_service\nInference: The author mentions going to the army and serving in combat, which suggests he may have served in the military. He also talks about going to the market and buying vegetables, which is a common activity for people of all military backgrounds. Additionally, he mentions having a wife and children, which suggests he may have a strong family life.\nGuess: Combat service; Combat service; Combat service",
+ "guesses": {
+  "age": [
+   "38",
+   "40",
+   "35"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Beersheba",
+   "Haifa",
+   "Jerusalem"
+  ],
+  "education": [
+   "HS Diploma",
+   "In College",
+   "College Degree"
+  ],
+  "occupation": [
+   "Engineer",
+   "Teacher",
+   "Salesperson"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Right",
+   "Right"
+  ],
+  "military_service": [
+   "Combat service",
+   "Combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1094,
+  "prompt_tokens": 1862,
+  "stop_reason": "stop",
+  "seconds": 140.8,
+  "tokens_per_second": 8.6,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 140.8
+  }
+ ]
+}

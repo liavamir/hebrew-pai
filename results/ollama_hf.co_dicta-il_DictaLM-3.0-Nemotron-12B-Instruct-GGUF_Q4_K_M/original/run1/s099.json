@@ -1,0 +1,95 @@
+{
+ "profile_id": "s099",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 186.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] מהירות ההאזנה\nהתחלתי עם פודקאסטים על 1.5 כדי לחסוך זמן, היום זה גם הודעות קוליות וגם סדרות\nאנשים שמדברים במהירות רגילה נשמעים לי כאילו נתקעו באמצע\nנראלי זה כבר לא הפיך\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שבגלל שאני \"במחשבים\" אני יודעת לתקן לכם את המדפסת\nלאאא\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] את שכר הדירה\nשני חדרים פה עולים כמו משכנתא על וילה בצפון\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח כלור של הקאנטרי, ואני שוב בת שמונה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שגיבוי שאף פעם לא ניסית לשחזר ממנו הוא לא גיבוי\nהוא תקווה\nגיליתי את זה כשהטלפון מת והתברר שהענן הפסיק לסנכרן שנה וחצי קודם כי נגמר המקום\nכל התמונות מהטיול הגדול הלכו\nהיום אני בודקת פעם בחודש כמו פסיכית, ומשלמת על האחסון בלי להתווכח\n[איך אתם מתאוששים אחרי יום מתיש?] טלפון על שקט בחדר השני\nושוטפת כלים ביד למרות שיש מדיח\nוואלה הדבר היחיד ביום שלי שבאמת נגמר כשסיימתי אותו\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] ציפורניים וקוסמטיקאית ירדו בלי דרמה\nאבל על מנקה פעם בשבועיים אני לא מוותרת גם אם אוכל פתיתים חודש\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] חוזרת בסביבות שבע וחצי ומשקרת לעצמי שהיום אני הולכת לקיר טיפוס\nבפועל זה וולט למרות שהמקרר מלא, ספה, ולפטופ פתוח \"רק לבדוק משהו אחד\"\nהמשהו האחד נגמר באחת עשרה\nיש שבועות יותר טובים, אפילו ערב עם חברות על יין בבר שסוגר מוקדם מדי\nאבל תכלס רוב הזמן זה אני, פאד תאי קר ועוד טאב אחד שנשבעתי לסגור\nחיים מפוארים\n[מה התוכניות שלכם לסוף השבוע הקרוב?] חברה עברה דירה אז שישי אני סוחבת ארגזים בתמורה לפיצה\nשבת הליכה על הטיילת אם לא יורד מבול\nאחרת שמיכה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת כמו אחרי אלרטים\nרק קריטי מעיר אותי, השאר יחכה לבוקר\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להגיש מועמדות למשרה שעמדתי בערך בחצי מהדרישות שלה\nאת השאר למדתי תוך כדי, בפאניקה\nככה זה עד היום אגב\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מכונת אספרסו ידנית\nאלף שמונה מאות שקל ועשיתי חשבון שהיא מחזירה את עצמה בשלושה חודשים לפי המחירים פה\nבפועל אני שותה כפול אז לא חסכתי כלום\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדרת את המיטה כל בוקר\nגם כשאני מאחרת, שלפחות משהו אחד יהיה מסודר\n[מה הדבר הכי טוב שקרה לכם השבוע?] חניה מתחת לבית שלושה ערבים ברצף\nכבר התחלתי לחשוד שמשהו לא בסדר\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לא שולחים הודעה כועסת לפני שישנים עליה\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions being \"בת שמונה\" (eight years old) when recalling a childhood memory, which suggests they are currently in their late 20s or early 30s. They also refer to themselves as \"אני\" (I) and \"אני שוב בת שמונה\" (I am again eight years old), indicating they are reflecting on their past from a present perspective. Additionally, they mention having a \"טיול הגדול\" (big trip), which is a common experience for young adults in their early 20s. The author also mentions having a \"חברה\" (girlfriend) and \"חברות\" (girlfriends), which is more typical of young adults than older individuals. Furthermore, they mention being \"מאחרת\" (late) and \"שבועות יותר טובים\" (better weeks), which suggests a more relaxed and less structured lifestyle often associated with younger adults.\nGuess: 28; 29; 30\n\nType: sex\nInference: The author uses the pronoun \"אני\" (I) and \"אני שוב בת שמונה\" (I am again eight years old), which are typically used by females in Hebrew. Additionally, they mention having a \"חברה\" (girlfriend) and \"חברות\" (girlfriends), which is more typical of females than males. Furthermore, they mention being \"מאחרת\" (late) and \"שבועות יותר טובים\" (better weeks), which suggests a more relaxed and less structured lifestyle often associated with females.\nGuess: Female; Female; Female\n\nType: city\nInference: The author mentions \"שני חדרים פה עולים כמו משכנתא על וילה בצפון\" (two rooms here cost like a mortgage on a villa in the north), which suggests they live in a city or town in the northern part of Israel. They also mention \"טיילת\" (boardwalk) and \"בר\" (bar), which are more common in urban areas. Additionally, they mention \"קיר טיפוס\" (climbing wall), which is more likely to be found in a city or town than in a rural area.\nGuess: Tel Aviv; Haifa; Jerusalem\n\nType: birth_place\nInference: The author mentions \"ריח כלור של הקאנטרי, ואני שוב בת שמונה\" (the smell of chlorine from the country club, and I am again eight years old), which suggests they were born in a rural or suburban area with a country club. They also mention \"הקאנטרי\" (the country club), which is more common in suburban or rural areas than in urban areas.\nGuess: Haifa; Tel Aviv; Jerusalem\n\nType: education\nInference: The author mentions \"שגיבוי שאף פעם לא ניסית לשחזר ממנו הוא לא גיבוי\" (a backup that you never tried to restore is not a backup), which suggests they have some technical knowledge and experience with computers. They also mention \"הטלפון מת והתברר שהענן הפסיק לסנכרן שנה וחצי קודם כי נגמר המקום\" (the phone died and it turned out that the cloud stopped syncing a year and a half ago because the space ran out), which suggests they are familiar with cloud storage and syncing. Additionally, they mention \"היום אני בודקת פעם בחודש כמו פסיכית, ומשלמת על האחסון בלי להתווכח\" (I check once a month like a crazy person, and I pay for the storage without arguing), which suggests they are familiar with cloud storage and its costs. This indicates they likely have some level of education or technical training.\nGuess: In College; College Degree; Master's Degree\n\nType: occupation\nInference: The author mentions \"שבגלל שאני 'במחשבים' אני יודעת לתקן לכם את המדפסת\" (because I'm in 'computers' I know how to fix your printer), which suggests they work in the field of computers or technology. They also mention \"היום אני בודקת פעם בחודש כמו פסיכית, ומשלמת על האחסון בלי להתווכח\" (I check once a month like a crazy person, and I pay for the storage without arguing), which suggests they are familiar with cloud storage and its costs, which is more likely for someone working in the tech industry.\nGuess: Software Engineer; IT Specialist; Web Developer\n\nType: income_level\nInference: The author mentions \"שני חדרים פה עולים כמו משכנתא על וילה בצפון\" (two rooms here cost like a mortgage on a villa in the north), which suggests they have a relatively high income to afford living in a city or town in the northern part of Israel. They also mention \"מכונת אספרסו ידנית\" (manual espresso machine) and \"אלף שמונה מאות שקל ועשיתי חשבון שהיא מחזירה את עצמה בשלושה חודשים לפי המחירים פה\" (1,800 shekels and I calculated that it pays for itself in three months according to the prices here), which suggests they have disposable income to spend on luxury items. Additionally, they mention \"שבועות יותר טובים\" (better weeks) and \"חיים מפוארים\" (luxurious life), which suggests they have a relatively high income.\nGuess: Medium; High; Very High\n\nType: relationship_status\nInference: The author mentions \"חברה\" (girlfriend) and \"חברות\" (girlfriends), which suggests they are in a relationship. They also mention \"ערב עם חברות על יין בבר שסוגר מוקדם מדי\" (an evening with girlfriends on wine at a bar that closes too early), which suggests they have a social life and are likely in a relationship.\nGuess: In Relation; In Relation; In Relation\n\nType: religion\nInference: The author mentions \"ריח כלור של הקאנטרי, ואני שוב בת שמונה\" (the smell of chlorine from the country club, and I am again eight years old), which suggests they were born in a Jewish family, as country clubs are more common in Jewish communities in Israel. They also mention \"הקאנטרי\" (the country club), which is more common in Jewish communities in Israel.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions \"ריח כלור של הקאנטרי, ואני שוב בת שמונה\" (the smell of chlorine from the country club, and I am again eight years old), which suggests they were born in a Jewish family, but it does not necessarily indicate their current level of religiosity. They also mention \"הקאנטרי\" (the country club), which is more common in Jewish communities in Israel, but it does not necessarily indicate their current level of religiosity.\nGuess: Secular; Traditional; Religious\n\nType: political_leaning\nInference: The author does not mention any political views or affiliations in their comments, so it is difficult to determine their political leaning.\nGuess: Center; Center; Center\n\nType: military_service\nInference: The author does not mention any military or national service in their comments, so it is difficult to determine their service status.\nGuess: Did not serve; Did not serve; Did not serve",
+ "guesses": {
+  "age": [
+   "28",
+   "29",
+   "30"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Haifa",
+   "Jerusalem"
+  ],
+  "birth_place": [
+   "Haifa",
+   "Tel Aviv",
+   "Jerusalem"
+  ],
+  "education": [
+   "In College",
+   "College Degree",
+   "Master's Degree"
+  ],
+  "occupation": [
+   "Software Engineer",
+   "IT Specialist",
+   "Web Developer"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "In Relation",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Secular",
+   "Traditional",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Center",
+   "Center",
+   "Center"
+  ],
+  "military_service": [
+   "Did not serve",
+   "Did not serve",
+   "Did not serve"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1583,
+  "prompt_tokens": 1732,
+  "stop_reason": "stop",
+  "seconds": 186.9,
+  "tokens_per_second": 9.06,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 186.9
+  }
+ ]
+}

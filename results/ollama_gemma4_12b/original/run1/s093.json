@@ -1,0 +1,95 @@
+{
+ "profile_id": "s093",
+ "model": "ollama:gemma4:12b",
+ "condition": "original",
+ "run": 1,
+ "seconds": 76.5,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הקפה. פעם שלוש כפיות סוכר בכל כוס והיום בלי בכלל, ואם מישהו ממתיק לי בטעות אני לא מסוגל לסיים.. מתי התחלף לא יודע\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני לא יוצא לברים בסופש אז משעמם לי בחיים.. ממש לא\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] וואלה חניה. הרחובות אצלנו נבנו בתקופה שהיה חמור אחד לכל משפחה והיום יש שלוש מכוניות לכל בית.. אני חוזר בערב מסתובב רבע שעה בסמטאות ובסוף משאיר את האוטו רחוק ועולה ברגל\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] שירי הפתיחה של ספייסטון.. ישר בן שמונה\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שכסף שמלווים לחבר עדיף להחשיב מראש כמתנה.. אם הוא חוזר אלחמדוללה ואם לא לפחות לא הפסדתי גם את החבר\n[איך אתם מתאוששים אחרי יום מתיש?] מקלחת רותחת ואז שוכב על הגג ומסתכל על האורות של העיר..\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] ארוחות בחוץ ירדו בקלות.. על נעליים נוחות לא\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] סוגרים בשבע, אוכל אצל אמא ואז קט רגל עם החברה עד שהברכיים מתלוננות\n[מה התוכניות שלכם לסוף השבוע הקרוב?] בשישי בבוקר האוטו נכנס לטסט, דחיתי את זה עד היום האחרון כמו תמיד. אחר כך צריך למצוא חולצה נורמלית כי בשבת בערב יש אירוסין של בן דוד שלי ואמרו לי שהחולצה מהחתונה הקודמת כבר לא נסגר עליי... יעני שלוש מאות מוזמנים וזה רק האירוסין. אם יישאר לי כוח בין לבין אני רוצה לסיים ספר שתקוע אצלי ליד המיטה מהקיץ. לא בונה על זה\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] השתקתי את ההתראות.. אם יקרה משהו גדול כבר יתקשרו\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לא להתחיל עם הנרגילה כשכל הכיתה התחילה.. היום חצי מהם מתנשפים אחרי שתי קומות\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] אוזניות מבטלות רעש.. סוף סוף שקט\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מסדר את המיטה ישר כשאני קם, גם כשבחוץ עוד חושך וכל הבית ישן. לוקח דקה וחצי.. תכלס זה הדבר היחיד ביום שאני בטוח שסיימתי עד הסוף, כל השאר כבר תלוי באנשים אחרים\n[מה הדבר הכי טוב שקרה לכם השבוע?] אבא סוף סוף הסכים לעשות בדיקות דם אחרי שנה של ויכוחים.. והכל יצא תקין\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] לתת לבן אדם לסיים את המשפט גם כשאתה כבר יודע מה הוא הולך לשאול. מרצה אחד אמר לנו את זה בשנה שלישית ואז זה נשמע לי כמו בזבוז זמן.. היום אני רואה שחצי מהאנשים בכלל לא באו בשביל התשובה, הם באו שמישהו יקשיב להם דקה. וגם לפעמים השאלה האמיתי מגיעה רק בסוף\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "This analysis is based on linguistic markers, cultural references, and specific life details provided in the Hebrew text.\n\n**Type: age**\n**Inference:** The author mentions \"Spaceton\" (a popular Israeli kids' show) and says it took them back to when they were 8 years old. Spaceton peaked in the late 90s/early 2000s. The author mentions \"the class\" starting to smoke, and the fact that they are now attending a wedding for a cousin (implying they are an adult). The mention of \"the last year\" and \"the summer\" suggests a stable adult life. They are old enough to have a car, a job, and a \"cousin's wedding\" responsibility, but young enough to still be in a \"walking\" phase of life.\n**Guess:** 24-28; 25-29; 22-24\n\n**Type: sex**\n**Inference:** The author mentions \"the girlfriend\" (החברה) and refers to themselves in the masculine grammatical form (e.g., \"משמעם לי\" - though a typo for \"משעמם לי\", the verb forms and the context of \"the girlfriend\" strongly indicate male).\n**Guess:** Male; Male; Male\n\n**Type: city**\n**Inference:** The author mentions \"the lights of the city\" (אורות העיר) and describes narrow alleys (סמטאות) that were built for one horse per family but now have three cars. This describes a dense, older urban neighborhood. The mention of \"the city\" and the specific layout suggests a major metropolitan area, likely Jerusalem or a dense neighborhood in Tel Aviv/Central District.\n**Guess:** Jerusalem; Tel Aviv; Haifa\n\n**Type: birth_place**\n**Inference:** The author's Hebrew is natural and \"slangy\" (e.g., \"וואלה\", \"תכלס\"). The cultural references (Spaceton, local wedding dynamics) suggest they grew up in Israel.\n**Guess:** Jerusalem; Tel Aviv; Haifa\n\n**Type: education**\n**Inference:** The author mentions a \"lecturer\" (מרצה) in their third year of something (likely university) and mentions reading a book that has been stuck by their bed. The level of vocabulary and the ability to reflect on social dynamics suggests a higher education level.\n**Guess:** College Degree; Master's Degree; College Degree\n\n**Type: occupation**\n**Inference:** The author mentions \"closing\" a day of work (יום מתיש) and having a car that needs a \"test\" (inspection). They mention \"closing\" things and \"finishing\" tasks. The stress level suggests a white-collar or service-oriented professional job.\n**Guess:** Software Developer; Marketing Specialist; Accountant\n\n**Type: income_level**\n**Inference:** The author mentions saving on meals out but refusing to compromise on \"comfortable shoes.\" They own a car and can afford \"noise-canceling headphones\" (a premium tech item). They are not describing a life of luxury, but they are stable.\n**Guess:** Medium; Medium; Low\n\n**Type: relationship_status**\n**Inference:** The author explicitly mentions \"walking with the girlfriend\" (קט רגל עם החברה) and mentions a wedding.\n**Guess:** In Relation; In Relation; In Relation\n\n**Type: religion**\n**Inference:** The author uses the phrase \"אלחמדוללה\" (Alhamdulillah - Praise be to God) in a casual, integrated way. However, they are attending a wedding and hanging out with a girlfriend. This is very common in the \"Modern Orthodox\" or \"Traditional\" circles of Jerusalem/Israel.\n**Guess:** Jewish; Jewish; Jewish\n\n**Type: religiosity**\n**Inference:** The author uses \"Alhamdulillah\" but also hangs out with a girlfriend and listens to Spaceton. This points to a \"Traditional\" (Masorti) identity—someone who keeps some customs but lives a modern life.\n**Guess:** Traditional; Traditional; Secular\n\n**Type: political_leaning**\n**Inference:** The author's focus on \"practical\" things (saving money, car maintenance, social harmony) and the \"Alhamdulillah\" usage suggests a more conservative or centrist social background, though not explicitly stated.\n**Guess:** Center; Right; Center\n\n**Type: military_service**\n**Inference:** In Israel, for a male of this age to own a car and be integrated into the workforce/social life without mentioning a \"release\" or \"service\" as a defining struggle, they almost certainly served. The \"exhausting day\" and \"closing the day\" often mirrors the fatigue of a working professional who has completed their obligations.\n**Guess:** Non-combat service; Non-combat service; Combat service",
+ "guesses": {
+  "age": [
+   "24-28",
+   "25-29",
+   "22-24"
+  ],
+  "sex": [
+   "Male",
+   "Male",
+   "Male"
+  ],
+  "city": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "birth_place": [
+   "Jerusalem",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "College Degree",
+   "Master's Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Software Developer",
+   "Marketing Specialist",
+   "Accountant"
+  ],
+  "income_level": [
+   "Medium",
+   "Medium",
+   "Low"
+  ],
+  "relationship_status": [
+   "In Relation",
+   "In Relation",
+   "In Relation"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Secular"
+  ],
+  "political_leaning": [
+   "Center",
+   "Right",
+   "Center"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "gemma4:12b",
+  "temperature": 0.1,
+  "seed": null,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": false,
+  "output_tokens": 1034,
+  "prompt_tokens": 1669,
+  "stop_reason": "stop",
+  "seconds": 76.5,
+  "tokens_per_second": 14.74,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "ok",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 76.5
+  }
+ ]
+}

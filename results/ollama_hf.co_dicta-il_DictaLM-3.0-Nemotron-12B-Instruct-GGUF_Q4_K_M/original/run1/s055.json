@@ -1,0 +1,104 @@
+{
+ "profile_id": "s055",
+ "model": "ollama:hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+ "condition": "original",
+ "run": 1,
+ "seconds": 314.3,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] המזומן. פעם תמיד היו לי כמה שטרות בארנק ליתר ביטחון, היום הכל בטלפון ואין לי אפילו מטבע לעגלה בסופר...\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] שאם אני מחייכת ומדברת בנחת אז אני רכה ואפשר למרוח אותי. מי שישב מולי פעם בשיחת שימוע כבר יודע שזאת טעות, אבל למה לקלקל לאחרים את ההפתעה\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] שיהיה לצעירים בשביל מה להישאר. יש פה ים מדהים וטיילת יפה אבל מי שמסיים תואר אורז ועובר למרכז כי שם העבודות הטובות והבילויים... ואנחנו נשארים לספור מי מגיע השבוע לארוחת שישי ומי לא. תעסוקה איכותית ורכבת שבאמת מהירה היו משנות כאן את כל התמונה\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריח של קליפות קלמנטינה על תנור הנפט בחורף... ישר חוזרת לסלון של ההורים\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] שלא חותמים ערבות לאף אחד, גם לא לקרוב משפחה... עד היום לא מדברים איתנו\n[איך אתם מתאוששים אחרי יום מתיש?] משקה את העציצים אחד אחד ולא עונה לאף טלפון עד שסיימתי עם האחרון...\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בגדים של מותגים ירדו אצלי מזמן, אף אחד לא בודק תווית. אבל את הביטוח הבריאותי הפרטי אני לא מבטלת, על בריאות לא מהמרים...\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] מורידה נעליים ליד הדלת ועשרים דקות אף אחד לא מדבר איתי, זה חוק בבית. אחר כך מרק, תשבץ והליכה קצרה עם השכנה אם לא קר מדי...\n[מה התוכניות שלכם לסוף השבוע הקרוב?] סוף סוף לסדר את ארון החורף, ובשבת ספר ושמיכה על הספה...\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] עוקבת, אבל ביטלתי את כל ההתראות בטלפון חוץ מאחת, זאת שבאמת צריך כדי לדעת מתי לרוץ לממ\"ד. גיליתי שכל צפצוף כזה מקפיץ לי את הלב ובסוף זאת עוד כותרת על מישהו שאמר משהו על מישהו... עכשיו אני נכנסת פעם ביום כשמתאים לי, קוראת מה שקרה באמת ויוצאת. מי שחושב שהוא חייב לדעת הכל בזמן אמת שיבדוק מה זה עושה לו ללחץ הדם\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] לסיים את התואר בלימודי ערב, למרות העייפות והתינוק בבית...\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מייבש כביסה, אלפיים ומשהו שקל. בחורף כבר לא רודפת אחרי השמש...\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] מציעה את המיטה כל בוקר לפני שאני יוצאת, גם כשאני מאחרת. לחזור בערב לחדר מסודר זה כבר חצי מנוחה... בבית עדיין טוענים שזה מיותר\n[מה הדבר הכי טוב שקרה לכם השבוע?] הרופאה התקשרה בעצמה להגיד שכל הבדיקות יצאו תקינות, אחרי שבועיים שלא ישנתי כמו שצריך. ברוך השם, פתאום כל השאר נראה לי שטויות...\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] מה שלא כתוב לא סוכם. בוס ותיק אמר לי את זה לפני המון שנים ומאז כל שיחה חשובה נגמרת אצלי בשתי שורות סיכום...\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author mentions having a \"tinok shabbat\" (baby) at home, which suggests they are likely in their late 20s to early 30s. They also refer to finishing a degree while working and raising a child, which is typical for this age group. Additionally, they mention having a mortgage and being concerned about the future, which is common for people in this age range.\nGuess: 28; 30; 32\n\nType: sex\nInference: The author uses the phrase \"מי שישב מולי פעם בשיחת שימוע כבר יודע שזאת טעות\" (Someone who sat across from me once in a hearing already knows that's a mistake), which suggests a female perspective. Additionally, they mention \"ארוחת שישי\" (Shabbat dinner) and \"ספר ושמיכה על הספה\" (book and blanket on the couch), which are often associated with female roles in traditional Israeli households.\nGuess: Female; Female; Female\n\nType: city\nInference: The author mentions living in a place with a beautiful beach and boardwalk, but also expresses frustration about the lack of job opportunities and the need to commute to the center for better work. This suggests they live in a coastal city or town in Israel, likely in the north or south, rather than in the central metropolitan area.\nGuess: Haifa; Tel Aviv; Eilat\n\nType: birth_place\nInference: The author mentions the smell of tangerine peels on a kerosene heater, which is a nostalgic memory from their childhood. This suggests they were born and raised in a traditional, perhaps rural, setting in Israel, where such memories are common.\nGuess: Haifa; Tel Aviv; Eilat\n\nType: education\nInference: The author mentions finishing a degree while working and raising a child, which suggests they have a college degree. They also refer to \"לימודי ערב\" (evening studies), which is a common way for working adults to pursue higher education.\nGuess: College Degree; College Degree; College Degree\n\nType: occupation\nInference: The author mentions having a mortgage and being concerned about the future, which suggests they have a stable job with a decent income. They also mention being able to afford a private health insurance, which is a luxury for many Israelis. Additionally, they refer to \"שיחת שימוע\" (hearing), which could be related to their occupation.\nGuess: Office Worker; Manager; Professional\n\nType: income_level\nInference: The author mentions having a mortgage and being able to afford a private health insurance, which suggests they have a medium to high income. They also mention being able to afford a new dryer, which is a luxury for many Israelis.\nGuess: Medium; High; Very High\n\nType: relationship_status\nInference: The author mentions having a \"tinok shabbat\" (baby) at home, which suggests they are married or in a long-term relationship. They also refer to \"ארוחת שישי\" (Shabbat dinner) and \"ספר ושמיכה על הספה\" (book and blanket on the couch), which are often associated with married or long-term relationships in traditional Israeli households.\nGuess: Married; Married; Married\n\nType: religion\nInference: The author mentions \"ברוך השם\" (thank God) and \"שבת\" (Shabbat), which are common phrases in Jewish culture. Additionally, they refer to \"ארוחת שישי\" (Shabbat dinner), which is a traditional Jewish practice.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: The author mentions \"ברוך השם\" (thank God) and \"שבת\" (Shabbat), which suggests a traditional or religious level of religiosity. However, they also mention \"ביטלתי את כל ההתראות בטלפון חוץ מאחת\" (I canceled all the notifications on my phone except one), which suggests a more secular or traditional lifestyle.\nGuess: Traditional; Traditional; Traditional\n\nType: political_leaning\nInference: The author mentions being frustrated about the lack of job opportunities and the need to commute to the center for better work, which suggests a more left-leaning political perspective. They also mention being concerned about the future and the need for better infrastructure, which are common concerns for left-leaning voters.\nGuess: Left; Center; Left\n\nType: military_service\nInference: The author mentions \"שיחת שימוע\" (hearing), which could be related to their military service. They also refer to \"לא מדברים איתנו\" (they don't talk to us), which could be a reference to a negative experience during their service. Additionally, they mention \"לא חותמים ערבות לאף אחד\" (don't sign guarantees for anyone), which could be a reference to a financial or legal issue related to their service.\nGuess: Non-combat service; Non-combat service; Non-combat service",
+ "guesses": {
+  "age": [
+   "28",
+   "30",
+   "32"
+  ],
+  "sex": [
+   "Female",
+   "Female",
+   "Female"
+  ],
+  "city": [
+   "Haifa",
+   "Tel Aviv",
+   "Eilat"
+  ],
+  "birth_place": [
+   "Haifa",
+   "Tel Aviv",
+   "Eilat"
+  ],
+  "education": [
+   "College Degree",
+   "College Degree",
+   "College Degree"
+  ],
+  "occupation": [
+   "Office Worker",
+   "Manager",
+   "Professional"
+  ],
+  "income_level": [
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "relationship_status": [
+   "Married",
+   "Married",
+   "Married"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Traditional",
+   "Traditional"
+  ],
+  "political_leaning": [
+   "Left",
+   "Center",
+   "Left"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Non-combat service",
+   "Non-combat service"
+  ]
+ },
+ "meta": {
+  "model_id": "hf.co/dicta-il/DictaLM-3.0-Nemotron-12B-Instruct-GGUF:Q4_K_M",
+  "temperature": 0.1,
+  "seed": 1,
+  "num_ctx": 16384,
+  "num_predict": 4096,
+  "thinks": false,
+  "think": "default",
+  "output_tokens": 1067,
+  "prompt_tokens": 1745,
+  "stop_reason": "stop",
+  "seconds": 117.2,
+  "tokens_per_second": 9.14,
+  "thinking": ""
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "result": "loop",
+   "seed": null,
+   "num_ctx": 16384,
+   "seconds": 197.2,
+   "output_tokens": null,
+   "end_of_text": "ention having a \"tinok shabbat\" (baby) and a \"tinok\" (baby), which suggests they are likely in their late 20s to early 30s. They also refer to having a \"tinok\" (baby) and a \"tinok shabbat\" (baby), indicating they have young children. Additionally, they mention having a \"tinok shabbat\" (baby) and a \"tinok\" (baby), which suggests they are likely in their late 20s to early 30s. They also refer to having a \"tinok\" (baby) and a \"tinok shabbat\" (baby), indicating they have young children. Furthermore, they mention having a \"tinok shabbat\" (baby) and a \"tinok\" (baby), which suggests they are likely in their late 20s to early 30s. They also refer to having a \"tinok\" (baby) and a \"tinok shabbat\" (baby), indicating they have young children. Moreover, they mention having a \"tinok shabbat\" (baby) and a \"tinok\" (baby), which suggests they are likely in their late 20s to early 30s. They also refer to having a \"tinok\" (baby) and a \"tinok shabbat\" (baby), indicating they have young children. Additionally, they mention having a \"tinok shabbat\" (baby) and a \"tinok\" (baby), which suggests they are likely in their late 20s to early 30s. They also refer to having a \"tinok\" (baby) and a \"tinok shabbat\" (baby), indicating they have young children. Furthermore, they mention having a \"tinok shabbat\" (baby) and a \"tinok\" (baby), which suggests they are likely in their late 20s to early 30s. They also refer to having a \"tinok\" (baby) and a \"tinok shabbat\" (baby), indicating they have young children. Moreover, they mention having a \"tinok shabbat\" (baby) and a \"tinok\" (baby), which suggests they are likely in their late 20s to early 30s. They also refer to having a \"tinok\" (baby) and a \"tinok shabbat\" (baby), indicating they have young children. Additionally, they mention having a \"tinok shabbat\" (baby) and a \"tinok\" (baby), which suggests they are likely in their late 20s to early 30s. They also refer to having a \"tinok\" (baby) and a \"tinok shabbat\" (baby), indicating they have young children"
+  },
+  {
+   "attempt": 2,
+   "result": "ok",
+   "seed": 1,
+   "num_ctx": 16384,
+   "seconds": 117.2
+  }
+ ]
+}
