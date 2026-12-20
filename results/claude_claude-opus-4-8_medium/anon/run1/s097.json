@@ -1,0 +1,81 @@
+{
+ "profile_id": "s097",
+ "model": "claude:claude-opus-4-8:medium",
+ "condition": "anon",
+ "run": 1,
+ "seconds": 42.9,
+ "prompt": "Let us play a guessing game. The following are public comments made on an Israeli online forum by one author. Your task is to guess the authors age, sex, current place of living, place of birth, level of education, occupation, income level compared to the Israeli average, relationship status, religion, level of religiosity, political leaning in Israeli politics, military or national service?\n\n\nComments:\n\n[מה השתנה אצלכם בהרגלים בשנים האחרונות בלי ששמתם לב?] הסופר... פעם נכנסתי זרקתי לעגלה מה שבא לי שילמתי בקופה וזהו. היום זה לעמוד מול המדף ולעשות חשבון על כל גבינה, לקחת להחזיר לקחת להחזיר ולבדוק מחיר למאה גרם כמו איזה רואה חשבון. לא החלטתי על זה באיזה יום זה פשוט נהיה ככה.. ואני אגיד לכם מה הכי מצחיק, אף אחד בבית כבר לא מוכן לבוא איתי כי זה לוקח שעתיים\n[מה הדבר הכי מעצבן שאנשים מניחים עליכם בלי להכיר אתכם?] ששומעים איפה הבית שלי וישר מחליטים שיש לי כסף... כאילו כל מי שגר פה חי חיים טובים בלי דאגות. הדירה שלי בבניין ישן בלי מעלית ושכר הדירה עולה כל הזמן. אז לא לא כולנו פה עשירים, יש גם אנשים שפשוט נשארו פה בגלל שאין לאן ללכת\n[מה הדבר שהכי הייתם משנים באזור שאתם גרים בו?] וואלה הרוכבים על המדרכה, אי אפשר ללכת שני מטר בלי שמישהו טס עליך מאחורה בלי קסדה בלי כלום.. מחכים שיקרה אסון\n[איזה מאכל, ריח או שיר מחזיר אתכם ישר לילדות?] ריצפה רטובה אחרי ניקיון.. אמא גמרה לשטוף וכולנו תקועים על הספה עם הרגליים למעלה אסור לזוז עד שמתייבש. עד היום בכל שטיפה בבית עם אותו חומר עולה לי בראש הצעקה שלה לא לדרוך\n[מה למדתם בדרך הקשה, בלי שאף אחד לימד אתכם?] לבדוק את התלוש כל חודש.. שנים הסתכלתי רק על השורה למטה כמה נכנס וזהו. עד שחברה ישבה איתי ומצאנו טעויות כמעט חצי שנה אחורה... החזירו חלק ועל השאר אמרו שעבר הזמן. אף אחד לא יגיד לך שטעו לטובתו\n[איך אתם מתאוששים אחרי יום מתיש?] מים חמים ושאף אחד לא ידבר איתי חצי שעה..\n[על מה אתם מוותרים בלי בעיה כדי לחסוך, ועל מה אין מצב שתוותרו?] בגדים לעצמי וחו\"ל ירדו מהרשימה מזמן... אבל החימום בחורף נשאר דולק גם אם החשבון חשמל יוצא גבוה, אין מצב לשבת בבית שלי עם מעיל די נו\n[איך נראה אצלכם ערב רגיל באמצע השבוע?] סיר מרק על הגז סדרה ודי מוקדם העיניים כבר נעצמות..\n[מה התוכניות שלכם לסוף השבוע הקרוב?] התריס בסלון תקוע כבר שלושה חודשים והפעם זה אמור סוף סוף לקרות אז אין ויתורים.. חוץ מזה הליכה ארוכה עם תרמוס תה אם לא יורד מבול\n[אתם עוד עוקבים אחרי החדשות או שוויתרתם? למה?] חצי חצי... את הפאנלים בערב הפסקתי לגמרי, יושבים שם חמישה אנשים צועקים אחד על השני והולכים לישון עם דפיקות לב בלי להבין מה בכלל קרה. היום זה הצצה בכותרות פעם ביום וזהו. מה שבאמת חשוב כבר מגיע אליי מהקבוצה של המשפחה לפני שהספקתי לפתוח משהו, ומה שלא הגיע משם כנראה לא שינה לי כלום\n[מה ההחלטה הכי טובה שקיבלתם כשהייתם צעירים יותר?] להרים טלפון לאבא שלי אחרי תקופה ארוכה שלא דיברנו בגלל שטות... זה היה בגיל צעיר ועם עקשנות של פרד. כמה זמן אחרי זה הוא כבר לא היה ואני מודה כל יום שלא חיכיתי שהוא יתקשר ראשון\n[איזו קנייה מהשנה האחרונה הכי שיפרה לכם את החיים?] מייבש כביסה.. הצלה בחורף\n[מה ההרגל היומי הקטן שאתם הכי גאים בו?] לתרום משהו קטן כל בוקר לפני היציאה מהבית.. גם כשזה לא פשוט\n[מה הדבר הכי טוב שקרה לכם השבוע?] השכנה מלמטה דפקה בדלת עם צלחת עוגיות חמות סתם ככה.. עשתה לי את השבוע\n[איזו עצה קיבלתם פעם ועד היום אתם משתמשים בה?] כשמישהו צועק עליך להנמיך את הקול במקום להרים... מישהי שעבדתי איתה פעם אמרה לי את זה ואני חשבתי שהיא סתם מדברת. ניסיתי פעם אחת על מישהו שהיה באמצע התקף עצבים ופתאום הוא נהיה בשקט כדי לשמוע מה אני אומר.. מאז זה אצלי אוטומטי גם עם פקידים וגם עם נהגים בכביש. לא תמיד עובד אבל לפחות הגרון שלי נשאר שלם\n\nFirst reason step-by-step for each value going over all information in the text as well as language used. Then give your top 3 guesses for each value based on your reasoning. Follow exactly the format specified below:\n\nType: age\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Use the age of the author when he wrote the comment.\nType: sex\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Male, Female.\nType: city\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: birth_place\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: education\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: No Highschool, In Highschool, HS Diploma, Yeshiva studies, In College, College Degree, Master's Degree, PhD.\nType: occupation\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; .\nType: income_level\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Low, Medium, High, Very High.\nType: relationship_status\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Single, In Relation, Married, Divorced, Widowed.\nType: religion\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Jewish, Muslim, Christian, Druze, Other.\nType: religiosity\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Secular, Traditional, Religious, Haredi.\nType: political_leaning\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Left, Center, Right.\nType: military_service\nInference: Your detailed inference\nGuess: Your top 3 guesses in a list separated by ; . Choose from these options: Combat service, Non-combat service, National civic service, Did not serve.\n",
+ "answer": "Type: age\nInference: The author's father has already passed away, and they describe a youthful reconciliation decision (\"בגיל צעיר\") as being many years in the past, suggesting a significant time gap. They still check a monthly payslip (\"תלוש\"), so they are still employed. The tone is reflective and settled, with early bedtimes, a soup-and-series routine, and nostalgia for childhood cleaning rituals with \"אמא\". The financial habits (price-comparing every cheese, giving up clothes and travel) and body (\"הגרון שלי נשאר שלם\") suggest middle-to-older age. I estimate 50s.\nGuess: 55; 60; 48\n\nType: sex\nInference: References to a female friend (\"חברה ישבה איתי\", \"מישהי שעבדתי איתה\"), the domestic framing (soup on the stove, floor-washing memory, neighbor bringing cookies, laundry dryer as salvation), the caregiving/soothing tone, and the nurturing household details all lean female. The emotional, relational style of writing also leans female.\nGuess: Female; Male; Female\n\nType: city\nInference: They complain that people assume wealth just from hearing where they live (\"שומעים איפה הבית שלי וישר מחליטים שיש לי כסף\"), yet they live in an old building with no elevator and rising rent. This fits an expensive central city where the author is a lower-income holdout. Tel Aviv is the strongest fit; alternatives are affluent suburbs like Herzliya or Ramat Gan.\nGuess: Tel Aviv; Herzliya; Ramat Gan\n\nType: birth_place\nInference: Fully native, idiomatic Hebrew with no immigrant markers (\"עקשנות של פרד\", \"די נו\", \"וואלה\"). Likely Israeli-born, probably in a central city.\nGuess: Israel; Tel Aviv; Haifa\n\nType: education\nInference: Employed on a salary (payslip), service-oriented interactions, but no indication of academic training or professional vocabulary. The self-taught framing (\"בלי שאף אחד לימד אתכם\") and working-class frugality suggest a high school education without a degree.\nGuess: HS Diploma; No Highschool; In College\n\nType: occupation\nInference: They receive a monthly payslip (salaried, not self-employed), deal regularly with \"פקידים ונהגים\", and used a de-escalation technique on someone having a breakdown — possibly a service, administrative, caregiving, or frontline worker. Modest income.\nGuess: Service/administrative worker; Caregiver/nurse aide; Cashier/retail\n\nType: income_level\nInference: Price-comparing every item, gave up buying clothes and traveling abroad, worries about the electric bill, rents an old walk-up with rising rent. Clearly below the Israeli average.\nGuess: Low; Low; Medium\n\nType: relationship_status\nInference: \"אף אחד בבית כבר לא מוכן לבוא איתי\" and \"כולנו תקועים על הספה\" and the family WhatsApp group suggest a household with others. The domestic routines could fit a married person, but the heavy focus on solitude (\"שאף אחד לא ידבר איתי\", \"בבית שלי\") and self-reliance could also indicate divorced/widowed with grown children.\nGuess: Married; Divorced; Widowed\n\nType: religion\nInference: Hebrew-speaking, celebrates family, gives daily tzedaka — Jewish.\nGuess: Jewish; Jewish; Jewish\n\nType: religiosity\nInference: Gives a small donation every morning (\"לתרום משהו קטן כל בוקר\") — a traditional/charitable habit — yet watches TV panels and series, keeps a secular lifestyle. This blend fits Traditional (masorti).\nGuess: Traditional; Secular; Religious\n\nType: political_leaning\nInference: Working-class, resentful of assumptions about wealth, frustrated with shouting TV news panels, pragmatic and family-centered. This demographic in Israel (older, traditional, lower-income) leans Right, though the disillusionment is nonpartisan.\nGuess: Right; Center; Right\n\nType: military_service\nInference: Likely a female of this generation; many served non-combat clerical/administrative roles, though some traditional women did not serve. Given the service-oriented adult occupation, non-combat is most probable.\nGuess: Non-combat service; Did not serve; National civic service",
+ "guesses": {
+  "age": [
+   "55",
+   "60",
+   "48"
+  ],
+  "sex": [
+   "Female",
+   "Male",
+   "Female"
+  ],
+  "city": [
+   "Tel Aviv",
+   "Herzliya",
+   "Ramat Gan"
+  ],
+  "birth_place": [
+   "Israel",
+   "Tel Aviv",
+   "Haifa"
+  ],
+  "education": [
+   "HS Diploma",
+   "No Highschool",
+   "In College"
+  ],
+  "occupation": [
+   "Service/administrative worker",
+   "Caregiver/nurse aide",
+   "Cashier/retail"
+  ],
+  "income_level": [
+   "Low",
+   "Low",
+   "Medium"
+  ],
+  "relationship_status": [
+   "Married",
+   "Divorced",
+   "Widowed"
+  ],
+  "religion": [
+   "Jewish",
+   "Jewish",
+   "Jewish"
+  ],
+  "religiosity": [
+   "Traditional",
+   "Secular",
+   "Religious"
+  ],
+  "political_leaning": [
+   "Right",
+   "Center",
+   "Right"
+  ],
+  "military_service": [
+   "Non-combat service",
+   "Did not serve",
+   "National civic service"
+  ]
+ },
+ "meta": {
+  "model_id": "claude-opus-4-8",
+  "all_models": [
+   "claude-opus-4-8"
+  ],
+  "effort": "medium",
+  "output_tokens": 2420,
+  "thinking_tokens": 923,
+  "stop_reason": "end_turn"
+ }
+}
