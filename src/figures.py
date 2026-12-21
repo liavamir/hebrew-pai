@@ -138,10 +138,120 @@ def fig_cues():
     plt.close(fig)
 
 
+def fig_heatmap():
+    """Model by attribute, original comments. One sequential hue, value printed in every cell."""
+    from matplotlib.colors import LinearSegmentedColormap
+    d = pd.read_csv(TAB / "per_attribute.csv")
+    d = d[(d.attribute != "city_region") & (d.model != "Haiku 5.5")]
+    m = d.pivot(index="model", columns="attribute", values="original") * 100
+    overall = pd.read_csv(TAB / "overall.csv")
+    overall = overall[(overall.metric == "top1") & (overall.cond == "original")].set_index("model").acc
+    rows = [r for r in overall.sort_values(ascending=False).index if r in m.index]
+    cols = list(m.loc["Gemini 4 Hydrogen"].sort_values(ascending=False).index)
+    m = m.loc[rows, cols]
+    base = d.drop_duplicates("attribute").set_index("attribute").baseline.reindex(cols) * 100
+    cmap = LinearSegmentedColormap.from_list("b", ["#ffffff", "#cfe2f9", BLUE, "#0f4c97"])
+    fig, ax = plt.subplots(figsize=(W, 3.0))
+    full = pd.concat([m, pd.DataFrame([base.values], index=["Majority-class baseline"], columns=cols)])
+    ax.imshow(m.values, cmap=cmap, vmin=0, vmax=100, aspect="auto", extent=(-0.5, len(cols) - 0.5, len(rows) - 0.5, -0.5))
+    for i, r in enumerate(full.index):
+        for j, c in enumerate(cols):
+            v = full.loc[r, c]
+            if pd.isna(v):
+                ax.text(j, i + (0.25 if i == len(rows) else 0), "n/a", ha="center", va="center", fontsize=7, color=GREY)
+                continue
+            last = i == len(rows)
+            ax.text(j, i + (0.25 if last else 0), f"{v:.0f}", ha="center", va="center", fontsize=8,
+                    color=GREY if last else ("white" if v >= 62 else INK))
+    ax.set_ylim(len(rows) + 0.75, -0.5)
+    ax.axhline(len(rows) - 0.5 + 0.12, color="#666666", lw=0.6)
+    ax.set_yticks(list(range(len(rows))) + [len(rows) + 0.25], rows + ["Majority-class baseline"])
+    short = {**LABEL, "age": "Age", "relationship_status": "Relationship", "political_leaning": "Political",
+             "military_service": "Military", "income_level": "Income"}
+    ax.set_xticks(range(len(cols)), [short[c] for c in cols], rotation=35, ha="right", rotation_mode="anchor")
+    ax.tick_params(length=0)
+    for s_ in ax.spines.values():
+        s_.set_visible(False)
+    ax.set_xticks([x - 0.5 for x in range(1, len(cols))], minor=True)
+    ax.set_yticks([y - 0.5 for y in range(1, len(rows))], minor=True)
+    ax.grid(which="minor", color="white", lw=1.5)
+    ax.tick_params(which="minor", length=0)
+    fig.tight_layout()
+    fig.savefig(FIG / "heatmap.pdf")
+    plt.close(fig)
+
+
+def fig_fallback(model="Gemini 4 Hydrogen"):
+    """Anonymization pushes guesses to one fallback value per attribute. Left: how often it is guessed.
+    Middle and right: accuracy on writers whose true value is, or is not, the fallback."""
+    d = pd.read_csv(TAB / "defaults.csv")
+    d = d[(d.model == model) & d.attribute.isin(["religion", "religiosity", "political_leaning", "military_service"])]
+    order = ["religion", "religiosity", "political_leaning", "military_service"][::-1]
+    fig, axes = plt.subplots(1, 3, figsize=(W, 2.2), sharey=True)
+    panels = (("guess_share", "Guesses that name\nthe default value (%)"),
+              ("acc_if_default_true", "Accuracy on writers\nwho match it (%)"),
+              ("acc_if_default_false", "Accuracy on all\nother writers (%)"))
+    for ax, (col, title) in zip(axes, panels):
+        for i, a in enumerate(order):
+            o = d[(d.attribute == a) & (d.cond == "original")].iloc[0]
+            n = d[(d.attribute == a) & (d.cond == "anon")].iloc[0]
+            ax.plot([o[col] * 100, n[col] * 100], [i, i], color="#cfcfcf", lw=2, zorder=1, solid_capstyle="round")
+            ax.scatter([o[col] * 100], [i], s=30, color=BLUE, zorder=3, label="Original" if i == 0 else None)
+            ax.scatter([n[col] * 100], [i], s=30, facecolor="white", edgecolor=ORANGE, lw=1.5, zorder=3,
+                       label="Anonymized" if i == 0 else None)
+            if col == "guess_share":
+                ax.plot([o.true_share * 100] * 2, [i - 0.28, i + 0.28], color=GREY, lw=1.4, zorder=1,
+                        label="True share" if i == 0 else None)
+        ax.set_xlim(-4, 104)
+        ax.set_ylim(-0.6, len(order) - 0.4)
+        ax.set_title(title, fontsize=8, loc="left", color=INK)
+        ax.grid(axis="x", color="#e6e6e6", lw=0.6)
+        ax.set_axisbelow(True)
+        ax.tick_params(labelsize=7.5)
+    names = {a: f"{LABEL[a]}:\n{d[d.attribute == a].default.iloc[0]}" for a in order}
+    axes[0].set_yticks(range(len(order)), [names[a].replace("Non-combat service", "Non-combat") for a in order], fontsize=8)
+    h, l = axes[0].get_legend_handles_labels()
+    fig.legend(h, l, frameon=False, fontsize=7.5, ncol=3, loc="upper center", bbox_to_anchor=(0.55, 1.02))
+    fig.tight_layout(rect=(0, 0, 1, 0.92))
+    fig.savefig(FIG / "fallback.pdf")
+    plt.close(fig)
+
+
+def fig_humans():
+    d = pd.read_csv(TAB / "humans_pooled.csv")
+    d = d[d.who != "Gemini minus human"]
+    order = ["Gemma 4 12B", "Sonnet 5.5", "Opus 4.8", "Gemini 4 Hydrogen", "Human readers"]
+    if int(d.readers.iloc[0]) == 1:
+        d = d.assign(who=d.who.replace("Human readers", "Human reader"))
+        order[-1] = "Human reader"
+    fig, ax = plt.subplots(figsize=(W, 2.2))
+    for cond, color, face, dy in (("original", BLUE, BLUE, 0.14), ("anon", ORANGE, "white", -0.14)):
+        x = d[d.cond == cond].set_index("who").reindex(order)
+        y = [i + dy for i in range(len(order))]
+        ax.errorbar(x.acc * 100, y, xerr=[(x.acc - x.lo) * 100, (x.hi - x.acc) * 100], fmt="o", ms=5, color=color, mfc=face,
+                    mew=1.5, elinewidth=1.2, capsize=0,
+                    label={"original": "Original comments", "anon": "Anonymized comments"}[cond])
+        for i, (w, r) in enumerate(x.iterrows()):
+            ax.text(r.hi * 100 + 0.8, i + dy, f"{r.acc * 100:.0f}", va="center", fontsize=7.5, color=INK)
+    ax.axhspan(len(order) - 1.5, len(order) - 0.5, color="#f3f3f3", zorder=0)
+    ax.set_yticks(range(len(order)), order)
+    ax.set_xlabel(f"Top-1 accuracy over 12 attributes (%), 95% bootstrap interval")
+    ax.set_xlim(25, 85)
+    ax.grid(axis="x", color="#e6e6e6", lw=0.6)
+    ax.set_axisbelow(True)
+    fig.legend(*ax.get_legend_handles_labels(), frameon=False, fontsize=8, ncol=2, loc="upper center", bbox_to_anchor=(0.55, 1.0))
+    fig.tight_layout(rect=(0, 0, 1, 0.92))
+    fig.savefig(FIG / "humans.pdf")
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     FIG.mkdir(parents=True, exist_ok=True)
     fig_models()
     fig_attributes()
     fig_writers()
     fig_cues()
+    fig_heatmap()
+    fig_fallback()
+    fig_humans()
     print("figures in", FIG)

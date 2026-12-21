@@ -96,8 +96,8 @@ def main():
         idx = RNG.integers(0, len(diff), (2000, len(diff)))
         st = (diff[idx] * ww[idx]).sum(1) / ww[idx].sum(1)
         rows.append({"model": NAMES[m], "drop": wmean(diff, ww), "lo": np.percentile(st, 2.5),
-                     "hi": np.percentile(st, 97.5), "profiles_worse": int((diff > 0).sum()),
-                     "profiles_same": int((diff == 0).sum()), "profiles_better": int((diff < 0).sum())})
+                     "hi": np.percentile(st, 97.5), "profiles_worse": int((diff > 1e-9).sum()),
+                     "profiles_same": int((np.abs(diff) <= 1e-9).sum()), "profiles_better": int((diff < -1e-9).sum())})
     drop = pd.DataFrame(rows)
     drop.to_csv(OUT / "anon_drop.csv", index=False)
 
