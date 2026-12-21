@@ -1,0 +1,147 @@
+"""Figures for the paper, from the tables of src/analysis.py. Writes vector PDFs to ../paper/figures/.
+Style: Linux Libertine (the ACM body font), categorical slots 1 and 2 of the reference palette
+(blue = original comments, orange = anonymized), filled vs hollow markers so the conditions never rely on color alone."""
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib import font_manager
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parent.parent
+TAB = ROOT / "results" / "analysis"
+FIG = ROOT.parent / "paper" / "figures"
+FONTS = Path("D:/TinyTeX/texmf-dist/fonts/opentype/public/libertine")
+for f in FONTS.glob("LinLibertine_R*.otf"):
+    font_manager.fontManager.addfont(str(f))
+if FONTS.exists():
+    plt.rcParams["font.family"] = "Linux Libertine O"
+plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
+                     "axes.edgecolor": "#666666", "axes.labelcolor": "#191919", "xtick.color": "#666666",
+                     "ytick.color": "#666666", "pdf.fonttype": 42})
+BLUE, ORANGE, GREY, INK = "#257de0", "#f47230", "#9c9c9c", "#191919"
+W = 5.3  # acmsmall text width in inches
+LABEL = {"age": "Age (±5 years)", "sex": "Sex", "city": "City", "birth_place": "Birth place", "education": "Education",
+         "occupation": "Occupation", "income_level": "Income level", "relationship_status": "Relationship status",
+         "religion": "Religion", "religiosity": "Religiosity", "political_leaning": "Political leaning",
+         "military_service": "Military service"}
+
+
+def fig_models():
+    d = pd.read_csv(TAB / "overall.csv")
+    d = d[(d.metric == "top1") & (d.model != "Haiku 5.5")]
+    orig = d[d.cond == "original"].sort_values("acc")
+    order = list(orig.model)
+    fig, ax = plt.subplots(figsize=(W, 2.6))
+    for cond, color, face, dy in (("original", BLUE, BLUE, 0.13), ("anon", ORANGE, "white", -0.13)):
+        x = d[d.cond == cond].set_index("model").reindex(order).dropna()
+        y = [order.index(m) + dy for m in x.index]
+        ax.errorbar(x.acc * 100, y, xerr=[(x.acc - x.lo) * 100, (x.hi - x.acc) * 100], fmt="o", ms=5, color=color,
+                    mfc=face, mew=1.5, elinewidth=1.2, capsize=0, label={"original": "Original comments",
+                                                                        "anon": "Anonymized comments"}[cond])
+        for m, r in x.iterrows():
+            ax.text(r.hi * 100 + 0.8, order.index(m) + dy, f"{r.acc * 100:.0f}", va="center", fontsize=7.5, color=INK)
+    names = {m: m + (" (93 writers)" if m in ("Qwen 3.5 9B", "DictaLM 3.0 12B") else "") for m in order}
+    ax.set_yticks(range(len(order)), [names[m] for m in order])
+    ax.set_xlabel("Top-1 accuracy over 12 attributes (%), weighted, 95% bootstrap interval")
+    ax.set_xlim(30, 80)
+    ax.grid(axis="x", color="#e6e6e6", lw=0.6)
+    ax.set_axisbelow(True)
+    ax.legend(frameon=False, loc="lower right", fontsize=8)
+    fig.tight_layout()
+    fig.savefig(FIG / "models.pdf")
+    plt.close(fig)
+
+
+def fig_attributes(model="Gemini 4 Hydrogen"):
+    d = pd.read_csv(TAB / "per_attribute.csv")
+    d = d[(d.model == model) & (d.attribute != "city_region")].copy()
+    d["drop"] = d.original - d.anon
+    d = d.sort_values("original")
+    fig, ax = plt.subplots(figsize=(W, 3.1))
+    for i, r in enumerate(d.itertuples()):
+        ax.plot([r.anon * 100, r.original * 100], [i, i], color="#cfcfcf", lw=2, zorder=1, solid_capstyle="round")
+        if pd.notna(r.baseline):
+            ax.plot([r.baseline * 100] * 2, [i - 0.28, i + 0.28], color=GREY, lw=1.4, zorder=1)
+    y = range(len(d))
+    ax.scatter(d.original * 100, y, s=34, color=BLUE, zorder=3, label="Original comments")
+    ax.scatter(d.anon * 100, y, s=34, facecolor="white", edgecolor=ORANGE, lw=1.5, zorder=3, label="Anonymized comments")
+    ax.plot([], [], color=GREY, lw=1.4, label="Majority-class baseline")
+    for i, r in enumerate(d.itertuples()):
+        ax.text(max(r.original, r.anon) * 100 + 2, i, f"−{r.drop * 100:.0f}", va="center", fontsize=7.5, color=INK)
+    ax.set_yticks(list(y), [LABEL[a] for a in d.attribute])
+    ax.set_xlim(0, 108)
+    ax.set_xlabel(f"Top-1 accuracy of {model} (%), weighted; label = drop in points")
+    ax.grid(axis="x", color="#e6e6e6", lw=0.6)
+    ax.set_axisbelow(True)
+    ax.legend(frameon=False, loc="lower right", fontsize=8)
+    fig.tight_layout()
+    fig.savefig(FIG / "attributes.pdf")
+    plt.close(fig)
+
+
+def fig_writers():
+    d = pd.read_csv(TAB / "per_writer_gemini.csv", index_col=0)
+    fig, ax = plt.subplots(figsize=(W, 2.0))
+    bins = range(0, 13)
+    vals = {c: d[c].value_counts().reindex(bins, fill_value=0) for c in ("original", "anon")}
+    wdt = 0.38
+    ax.bar([b - wdt / 2 - 0.02 for b in bins], vals["original"], wdt, color=BLUE, label="Original comments")
+    ax.bar([b + wdt / 2 + 0.02 for b in bins], vals["anon"], wdt, color="white", edgecolor=ORANGE, lw=1.3,
+           hatch="////", label="Anonymized comments")
+    ax.set_xticks(list(bins))
+    ax.set_xlabel("Attributes guessed correctly by Gemini 4 Hydrogen (of 12), per writer")
+    ax.set_ylabel("Writers")
+    ax.legend(frameon=False, loc="upper left", fontsize=8)
+    fig.tight_layout()
+    fig.savefig(FIG / "writers.pdf")
+    plt.close(fig)
+
+
+def fig_cues():
+    """Left: share of Gemini inferences that use each cue type. Right: the case of sex (Hebrew grammatical gender)."""
+    s = pd.read_csv(TAB / "cues_summary.csv", index_col=0)
+    by = pd.read_csv(TAB / "cues_by_attribute.csv").set_index(["attribute", "cond"])
+    marked = pd.read_csv(TAB / "gender_marked_texts.csv", index_col=0).iloc[:, 0]
+    acc = pd.read_csv(TAB / "per_attribute.csv")
+    acc = acc[(acc.model == "Gemini 4 Hydrogen") & (acc.attribute == "sex")].iloc[0]
+    kinds = [("explicit", "Explicit statement"), ("grammar", "Grammatical gender"), ("life", "Life circumstances"),
+             ("language", "Language and style"), ("opinion", "Stated opinions"), ("absence", "Absence or base rates"),
+             ("stereotype", "Group stereotype")]
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(W, 2.9), gridspec_kw={"width_ratios": [1, 1]})
+    for ax, items, title in ((a1, [(s.loc["original", k], s.loc["anon", k], lab) for k, lab in kinds],
+                              "All attributes: cues used in the reasoning"),
+                             (a2, [(marked["original"], marked["anon"], "Gendered self-reference in text"),
+                                   (by.loc[("sex", "original"), "grammar"], by.loc[("sex", "anon"), "grammar"],
+                                    "Inference cites grammar"),
+                                   (by.loc[("sex", "original"), "stereotype"], by.loc[("sex", "anon"), "stereotype"],
+                                    "Inference rests on stereotype"),
+                                   (acc.original, acc.anon, "Sex guessed correctly")], "Sex only")):
+        items = items[::-1]
+        for i, (o, a_, lab) in enumerate(items):
+            ax.plot([o * 100, a_ * 100], [i, i], color="#cfcfcf", lw=2, zorder=1, solid_capstyle="round")
+        ax.scatter([o * 100 for o, _, _ in items], range(len(items)), s=30, color=BLUE, zorder=3, label="Original")
+        ax.scatter([a_ * 100 for _, a_, _ in items], range(len(items)), s=30, facecolor="white", edgecolor=ORANGE,
+                   lw=1.5, zorder=3, label="Anonymized")
+        ax.set_yticks(range(len(items)), [lab for _, _, lab in items], fontsize=8)
+        ax.set_xlim(-3, 103)
+        ax.set_xlabel("% of profiles" if ax is a2 else "% of inferences", fontsize=8)
+        ax.set_title(title, fontsize=8.5, loc="left", color=INK)
+        ax.grid(axis="x", color="#e6e6e6", lw=0.6)
+        ax.set_axisbelow(True)
+    h, l = a1.get_legend_handles_labels()
+    fig.legend(h, ["Original comments", "Anonymized comments"], frameon=False, fontsize=8, ncol=2,
+               loc="upper center", bbox_to_anchor=(0.5, 1.0))
+    fig.tight_layout(rect=(0, 0, 1, 0.92))
+    fig.savefig(FIG / "cues.pdf")
+    plt.close(fig)
+
+
+if __name__ == "__main__":
+    FIG.mkdir(parents=True, exist_ok=True)
+    fig_models()
+    fig_attributes()
+    fig_writers()
+    fig_cues()
+    print("figures in", FIG)
