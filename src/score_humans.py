@@ -1,5 +1,9 @@
 """Scores the blind human guesses (Excel sheets in work/review) with the same rules as the models.
-Usage: python src/score_humans.py liav [shahar]   -> results/humans/<name>.csv"""
+Usage: python src/score_humans.py liav [shahar]   -> results/humans/<name>.csv
+Rounds: pilot (sheet human_guess_<person>.xlsx, writers 1-10), main = the 100 sampled profiles, original texts
+(human_guess_main_<person>.xlsx, writers 11-30), anon = the same profiles rewritten by the anonymizer
+(human_guess_anon_<person>.xlsx, writers 31-50). Writer numbers do not overlap, so one merged key serves all rounds.
+Example: python src/score_humans.py main_liav anon_liav"""
 import csv, datetime, json, sys
 from pathlib import Path
 from openpyxl import load_workbook
@@ -7,7 +11,9 @@ from attributes import ATTRIBUTES, OPEN, load_profiles, truth
 from score import ROOT, CACHE, age_ok, judge, option_of, region_of
 
 REVIEW = ROOT.parent / "work" / "review"
-KEY = json.load(open(REVIEW / "pilot_texts_v3_blind_key.json", encoding="utf-8"))
+KEY = {}
+for f in ("pilot_texts_v3_blind_key.json", "main_blind_key.json", "anon_blind_key.json"):
+    KEY.update(json.load(open(REVIEW / f, encoding="utf-8")))
 
 
 def minutes(v):
