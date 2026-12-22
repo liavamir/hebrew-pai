@@ -26,12 +26,14 @@ ANON4 = ["gemini:gemini-4-hydrogen", "claude:sonnet:medium", "claude:claude-opus
 RNG = np.random.default_rng(2026)
 
 
-def load_scores():
+def load_scores(second_round=False):
     d = pd.read_csv(ROOT / "results" / "scores.csv", encoding="utf-8-sig")
     d = d[(d.set == "sample") & (d.run == 1)].copy()
     d["base"] = d.model.str.replace(r" \[.*\]$", "", regex=True)
     d["cond"] = d.model.str.extract(r"\[(.*)\]$")[0]
     d["name"] = d.base.map(NAMES)
+    if not second_round:  # condition anon2 covers 20 writers only and is analysed apart (analysis_exposure.py)
+        d = d[d.cond != "anon2"]
     return d
 
 

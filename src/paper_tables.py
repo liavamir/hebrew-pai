@@ -30,7 +30,7 @@ def main_table():
             a, d = t1.loc[(m, "anon")], dr.loc[m]
             cells += [pct(a.acc), pct(s.loc[(m, 'anon'), 'top3']), f"{pct(d['drop'])} [{pct(d.lo)}, {pct(d.hi)}]"]
         else:
-            cells += ["", "", ""]
+            cells += [r"\multicolumn{3}{c}{\textit{not run}}"]
         rows.append(" & ".join(cells) + r" \\")
     (OUT / "main_rows.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
 
@@ -66,8 +66,17 @@ def fallback_table():
     (OUT / "fallback_rows.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
 
 
+def round2_table():
+    """Second anonymization round with feedback, 20 writers (analysis_exposure.py)."""
+    t = pd.read_csv(TAB / "second_round.csv").set_index(["model", "measure"])
+    f = lambda m, k, sign="": f"{t.est[(m, k)]:{sign}.1f} [{t.lo[(m, k)]:.1f}, {t.hi[(m, k)]:.1f}]".replace("-", "$-$")
+    rows = [f"{m} & " + " & ".join([f(m, "original"), f(m, "round 1"), f(m, "round 2"), f(m, "round 2 minus blind", "+")]) + r" \\"
+            for m in ("Gemini 4 Hydrogen", "Sonnet 5.5")]
+    (OUT / "round2_rows.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
-    OUT.mkdir(exist_ok=True)
-    main_table(); attr4_table(); fallback_table()
+    OUT.mkdir(parents=True, exist_ok=True)
+    main_table(); attr4_table(); fallback_table(); round2_table()
     for f in sorted(OUT.glob("*.tex")):
         print("==", f.name); print(f.read_text(encoding="utf-8"))

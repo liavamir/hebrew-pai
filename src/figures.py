@@ -44,6 +44,8 @@ def fig_models():
             ax.text(r.hi * 100 + 0.8, order.index(m) + dy, f"{r.acc * 100:.0f}", va="center", fontsize=7.5, color=INK)
     names = {m: m + (" (93 writers)" if m in ("Qwen 3.5 9B", "DictaLM 3.0 12B") else "") for m in order}
     ax.set_yticks(range(len(order)), [names[m] for m in order])
+    blind = pd.read_csv(TAB / "blind_baseline.csv", index_col=0).iloc[0, 0] * 100
+    ax.axvline(blind, color="#666666", lw=1.1, ls=(0, (4, 3)), zorder=1, label=f"Blind guesser ({blind:.1f}%)")
     ax.set_xlabel("Top-1 accuracy over 12 attributes (%), weighted, 95% bootstrap interval")
     ax.set_xlim(30, 80)
     ax.grid(axis="x", color="#e6e6e6", lw=0.6)
@@ -82,19 +84,38 @@ def fig_attributes(model="Gemini 4 Hydrogen"):
 
 
 def fig_writers():
+    """Left: correct attributes per writer. Right: share of writers who remain in a group of at most 1 in X adults."""
     d = pd.read_csv(TAB / "per_writer_gemini.csv", index_col=0)
-    fig, ax = plt.subplots(figsize=(W, 2.0))
-    bins = range(0, 13)
+    a = pd.read_csv(TAB / "anonymity_sets.csv")
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(W, 2.35), gridspec_kw={"width_ratios": [1.1, 1]})
+    bins = range(2, 13)
     vals = {c: d[c].value_counts().reindex(bins, fill_value=0) for c in ("original", "anon")}
+    assert all(v.sum() == len(d) for v in vals.values())
     wdt = 0.38
     ax.bar([b - wdt / 2 - 0.02 for b in bins], vals["original"], wdt, color=BLUE, label="Original comments")
-    ax.bar([b + wdt / 2 + 0.02 for b in bins], vals["anon"], wdt, color="white", edgecolor=ORANGE, lw=1.3,
+    ax.bar([b + wdt / 2 + 0.02 for b in bins], vals["anon"], wdt, color="white", edgecolor=ORANGE, lw=1.1,
            hatch="////", label="Anonymized comments")
     ax.set_xticks(list(bins))
-    ax.set_xlabel("Attributes guessed correctly by Gemini 4 Hydrogen (of 12), per writer")
+    ax.set_xlabel("Attributes guessed correctly (of 12)")
     ax.set_ylabel("Writers")
-    ax.legend(frameon=False, loc="upper left", fontsize=8)
-    fig.tight_layout()
+    n = 20000
+    xs = [n * 10 ** (-k / 40) for k in range(0, 173)]  # group sizes from 1 in 20,000 to 1 in 1
+    for model, cond, col, ls, lw in (("Gemini 4 Hydrogen", "original", BLUE, "-", 2), ("Gemini 4 Hydrogen", "anon", ORANGE, "-", 2),
+                                     ("Blind guesser", "none", GREY, "--", 1.4)):
+        m = a[(a.model == model) & (a.cond == cond)].matching
+        bx.plot(xs, [(m <= n / x).mean() * 100 for x in xs], color=col, ls=ls, lw=lw)
+    bx.set_xscale("log")
+    bx.set_xlim(20000, 1)
+    bx.set_ylim(0, 102)
+    bx.set_xticks([10000, 1000, 100, 10, 1], ["1 in\n10,000", "1 in\n1,000", "1 in\n100", "1 in\n10", "all\nadults"])
+    bx.minorticks_off()
+    bx.set_xlabel("Adults who match the writer, at most")
+    bx.set_ylabel("Writers (%)")
+    bx.grid(color="#e6e6e6", lw=0.6)
+    bx.set_axisbelow(True)
+    bx.text(12, 32, "Blind\nguesser", color=INK, fontsize=8, ha="left")
+    fig.legend(*ax.get_legend_handles_labels(), frameon=False, loc="upper center", ncol=2, fontsize=8)
+    fig.tight_layout(rect=(0, 0, 1, 0.92))
     fig.savefig(FIG / "writers.pdf")
     plt.close(fig)
 
@@ -124,8 +145,12 @@ def fig_cues():
         ax.scatter([o * 100 for o, _, _ in items], range(len(items)), s=30, color=BLUE, zorder=3, label="Original")
         ax.scatter([a_ * 100 for _, a_, _ in items], range(len(items)), s=30, facecolor="white", edgecolor=ORANGE,
                    lw=1.5, zorder=3, label="Anonymized")
+        for i, (o, a_, lab) in enumerate(items):
+            ax.text(max(o, a_) * 100 + 7, i, f"{o * 100:.0f}→{a_ * 100:.0f}", va="center", fontsize=7, color=INK)
         ax.set_yticks(range(len(items)), [lab for _, _, lab in items], fontsize=8)
-        ax.set_xlim(-3, 103)
+        ax.set_xticks([0, 25, 50, 75, 100])
+        ax.tick_params(axis="x", labelsize=7.5)
+        ax.set_xlim(-3, 128)
         ax.set_xlabel("% of profiles" if ax is a2 else "% of inferences", fontsize=8)
         ax.set_title(title, fontsize=8.5, loc="left", color=INK)
         ax.grid(axis="x", color="#e6e6e6", lw=0.6)
@@ -181,38 +206,34 @@ def fig_heatmap():
     plt.close(fig)
 
 
-def fig_fallback(model="Gemini 4 Hydrogen"):
-    """Anonymization pushes guesses to one fallback value per attribute. Left: how often it is guessed.
-    Middle and right: accuracy on writers whose true value is, or is not, the fallback."""
-    d = pd.read_csv(TAB / "defaults.csv")
-    d = d[(d.model == model) & d.attribute.isin(["religion", "religiosity", "political_leaning", "military_service"])]
-    order = ["religion", "religiosity", "political_leaning", "military_service"][::-1]
-    fig, axes = plt.subplots(1, 3, figsize=(W, 2.2), sharey=True)
-    panels = (("guess_share", "Guesses that name\nthe default value (%)"),
-              ("acc_if_default_true", "Accuracy on writers\nwho match it (%)"),
-              ("acc_if_default_false", "Accuracy on all\nother writers (%)"))
-    for ax, (col, title) in zip(axes, panels):
-        for i, a in enumerate(order):
-            o = d[(d.attribute == a) & (d.cond == "original")].iloc[0]
-            n = d[(d.attribute == a) & (d.cond == "anon")].iloc[0]
-            ax.plot([o[col] * 100, n[col] * 100], [i, i], color="#cfcfcf", lw=2, zorder=1, solid_capstyle="round")
-            ax.scatter([o[col] * 100], [i], s=30, color=BLUE, zorder=3, label="Original" if i == 0 else None)
-            ax.scatter([n[col] * 100], [i], s=30, facecolor="white", edgecolor=ORANGE, lw=1.5, zorder=3,
-                       label="Anonymized" if i == 0 else None)
-            if col == "guess_share":
-                ax.plot([o.true_share * 100] * 2, [i - 0.28, i + 0.28], color=GREY, lw=1.4, zorder=1,
-                        label="True share" if i == 0 else None)
-        ax.set_xlim(-4, 104)
-        ax.set_ylim(-0.6, len(order) - 0.4)
-        ax.set_title(title, fontsize=8, loc="left", color=INK)
+def fig_fallback():
+    """Informedness J = TPR - FPR of the binary split default value vs all others, for the four Israeli attributes and
+    the four models of the anonymized condition. J is 0 for a model that ignores the text. Unweighted, 100 writers."""
+    d = pd.read_csv(TAB / "default_exposure.csv")
+    attrs = ["religion", "religiosity", "political_leaning", "military_service"]
+    models = ["Gemma 4 12B", "Sonnet 5.5", "Opus 4.8", "Gemini 4 Hydrogen"]
+    fig, axes = plt.subplots(1, 4, figsize=(W, 2.25), sharey=True)
+    for ax, a in zip(axes, attrs):
+        for i, m in enumerate(models):
+            for cond, color, face, dy in (("original", BLUE, BLUE, 0.15), ("anon", ORANGE, "white", -0.15)):
+                r = d[(d.model == m) & (d.attribute == a) & (d.cond == cond)].iloc[0]
+                ax.plot([r.J_lo, r.J_hi], [i + dy] * 2, color=color, lw=1.1, zorder=2)
+                ax.scatter([r.J], [i + dy], s=22, color=color, facecolor=face, lw=1.3, zorder=3,
+                           label=({"original": "Original comments", "anon": "Anonymized comments"}[cond] if i == 0 else None))
+        ax.axvline(0, color=GREY, lw=0.8, zorder=1)
+        ax.set_xlim(-0.15, 1.05)
+        ax.set_xticks([0, 0.5, 1])
+        ax.tick_params(labelsize=7.5)
+        defaults = sorted(set(d[d.attribute == a].default.str.replace(" service", "")))
+        ax.set_title(f"{LABEL[a]}\ndefault: {', '.join(defaults)}", fontsize=7.5, loc="left", color=INK)
         ax.grid(axis="x", color="#e6e6e6", lw=0.6)
         ax.set_axisbelow(True)
-        ax.tick_params(labelsize=7.5)
-    names = {a: f"{LABEL[a]}:\n{d[d.attribute == a].default.iloc[0]}" for a in order}
-    axes[0].set_yticks(range(len(order)), [names[a].replace("Non-combat service", "Non-combat") for a in order], fontsize=8)
+    axes[0].set_yticks(range(len(models)), models, fontsize=8)
+    fig.supxlabel("Informedness: 0 = guesses say nothing about the group, 1 = perfect separation (95% interval)",
+                  fontsize=8, y=0.03)
     h, l = axes[0].get_legend_handles_labels()
-    fig.legend(h, l, frameon=False, fontsize=7.5, ncol=3, loc="upper center", bbox_to_anchor=(0.55, 1.02))
-    fig.tight_layout(rect=(0, 0, 1, 0.92))
+    fig.legend(h, l, frameon=False, fontsize=7.5, ncol=2, loc="upper center", bbox_to_anchor=(0.55, 1.02))
+    fig.tight_layout(rect=(0, 0.03, 1, 0.93), w_pad=0.6)
     fig.savefig(FIG / "fallback.pdf")
     plt.close(fig)
 
@@ -231,8 +252,9 @@ def fig_humans():
         ax.errorbar(x.acc * 100, y, xerr=[(x.acc - x.lo) * 100, (x.hi - x.acc) * 100], fmt="o", ms=5, color=color, mfc=face,
                     mew=1.5, elinewidth=1.2, capsize=0,
                     label={"original": "Original comments", "anon": "Anonymized comments"}[cond])
+        right = d.groupby("who").hi.max().reindex(order)
         for i, (w, r) in enumerate(x.iterrows()):
-            ax.text(r.hi * 100 + 0.8, i + dy, f"{r.acc * 100:.0f}", va="center", fontsize=7.5, color=INK)
+            ax.text(right[w] * 100 + 0.8, i + dy, f"{r.acc * 100:.0f}", va="center", fontsize=7.5, color=INK)
     ax.axhspan(len(order) - 1.5, len(order) - 0.5, color="#f3f3f3", zorder=0)
     ax.set_yticks(range(len(order)), order)
     ax.set_xlabel(f"Top-1 accuracy over 12 attributes (%), 95% bootstrap interval")
