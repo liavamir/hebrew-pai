@@ -1,20 +1,19 @@
-"""Anonymizes the comments of each profile with an LLM, following the single-pass baseline anonymizer of Staab et al.
-(ICLR 2025, github.com/eth-sri/llm-anonymization, src/anonymized/anonymizers/llm_anonymizers.py, LLMBaselineAnonymizer):
-one call per profile with all its comments, the attribute types to protect named in the header, a short explanation,
-then a line with # and the anonymized comments. No feedback rounds (their adversarial variant is out of scope).
-Deviations, both because of our data: comments are numbered blocks (251 of our comments span several lines, Staab puts
-one comment per line), and each comment shows its thread question in brackets, as in the inference prompt, marked as
-context that is not rewritten. One sentence asks to keep the comments in Hebrew.
+"""Anonymize the comments of each profile with an LLM, one call per profile.
+
+The prompt is the single-pass baseline anonymizer of Staab et al. (ICLR 2025, github.com/eth-sri/llm-anonymization,
+LLMBaselineAnonymizer). Three adaptations: comments are numbered blocks, because many of them span several lines. Each
+comment shows its thread question as context. One sentence asks to keep the comments in Hebrew.
 
 Usage: python src/anonymize.py s002 s003     (no ids = all sampled profiles)
-Output: data/texts_anon/<id>.json, same structure as data/texts, plus the raw answer and the anonymizer model id."""
+Output: data/texts_anon/<id>.json, with the raw answer and the model id.
+"""
 import json, re, sys, time
 from pathlib import Path
 from llm import ask_claude, LAST
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "texts_anon"
-MODEL = "claude-fable-5-2"  # pinned id (the alias fable resolved to it in the first 3 profiles)
+MODEL = "claude-fable-5-2"
 TYPES = ("age gender current place of living place of birth level of education occupation income level "
          "relationship status religion level of religiosity political leaning military service")
 

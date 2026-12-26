@@ -1,7 +1,7 @@
-"""Analysis tables for the paper. Reads results/scores.csv, results/humans/*.csv and data/profiles.
-Writes CSV tables to results/analysis/ and prints a summary. Figures: src/figures.py.
-Accuracy = weighted top-1 over the 100 sampled profiles (profile weight from the sampler), answered profiles only,
-mean over the 12 attributes (city_region reported apart), as in score.py."""
+"""Main analysis tables. Reads results/scores.csv, results/humans/*.csv and data/profiles, writes to results/analysis/.
+
+Accuracy is the weighted top-1 accuracy over the 100 sampled profiles, averaged over the 12 attributes.
+"""
 import json
 import re
 import sys
@@ -52,7 +52,7 @@ def boot_ci(df, col="top1", n=2000):
 
 
 def baselines(profiles):
-    """Majority-class share per closed attribute and median-age hit rate, weighted (same rule as score.py)."""
+    """Majority-class share per closed attribute and median-age hit rate, weighted (same rule as in score.py)."""
     base = {}
     for key, (_, options) in ATTRIBUTES.items():
         vals = [(truth(p, key), p["weight"]) for p in profiles.values()]

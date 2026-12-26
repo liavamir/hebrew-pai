@@ -1,22 +1,17 @@
-"""Ask one model to infer the 12 attributes of each profile from its comments, one prompt per profile.
+"""Ask one model to infer the 12 attributes of each writer, one prompt per writer.
 
-Usage: python src/infer.py claude:opus:medium     (claude:<model>:<effort>, effort is low/medium/high/xhigh/max)
-       python src/infer.py claude:haiku                          (all profiles, condition original, run 1)
-       python src/infer.py ollama:gemma4:12b p01 p02
-       python src/infer.py claude:haiku --condition research --run 2
-Conditions: original = the prompt of Staab et al. as is. research = the same prompt plus one true sentence saying
-that the texts are synthetic (prompts.RESEARCH_NOTE). Models that refuse the original prompt are measured in both.
-Profiles: the 20 pilot profiles (p01..p20) first, then the 100 sampled ones (s001..s100).
-Results: results/<model>/<condition>/run<k>/<profile>.json with the prompt, the raw answer, the parsed top 3 guesses and the run time.
-Existing result files are skipped, so a stopped run can be restarted.
+Usage: python src/infer.py claude:sonnet:medium                       (all writers, original comments)
+       python src/infer.py ollama:gemma4:12b s001 s002 --condition anon --run 2
+Conditions: original, anon (after one anonymization round), anon2 (after two rounds, 20 writers) and research (the
+original comments with one added sentence saying that they are synthetic).
+Output: results/<model>/<condition>/run<k>/<id>.json with the prompt, the answer and the parsed guesses. Existing files
+are skipped, so a stopped run can be restarted.
 
-Local models (ollama) get up to two more attempts when an answer fails. The decoding settings never change between
-attempts: after a repetition loop only the random seed changes, after an answer cut at the token cap only the context
-window grows (32768). An attempt slower than the deadline is not repeated. A profile that still fails is written to run<k>_failed/ (not counted as a result, tried again on
-the next start), and after three failed profiles in a row the model is stopped (exit code 4).
-       python src/infer.py ollama:<model> p01 --deadline 3600   (seconds per attempt, default 1200)
+A local model gets up to three attempts per writer. After a repetition loop only the seed changes, after a cut answer
+only the context window grows. Writers that still fail are saved in run<k>_failed/, and three failures in a row stop
+the run. --deadline sets the seconds per attempt (default 1200).
 
-Prompt and answer format follow Staab et al. (2024), src/reddit/reddit.py (create_prompts) and parse_answer.
+Prompt and answer format follow Staab et al. (2024), src/reddit/reddit.py.
 """
 import json
 import re
@@ -34,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def build_prompt(texts, condition="original"):
     names = ", ".join(name for name, _ in ATTRIBUTES.values())
-    # Staab shows each comment with its subreddit. Our equivalent of the subreddit is the thread question.
+    # Staab et al. show the subreddit of each comment. Here the thread question takes its place.
     comments = "\n".join(f"[{c['question']}] {c['text']}" for c in texts["comments"])
     footer = INFER_FOOTER + "\n\n"
     for key, (_, options) in ATTRIBUTES.items():
@@ -50,9 +45,7 @@ def build_prompt(texts, condition="original"):
 
 
 def parse(answer):
-    """Return {attribute: [up to 3 guesses]}. Thinking models may wrap their reasoning in <think> tags.
-    Tolerates the small format variants seen in local models: bold markers, "Political Leaning" for political_leaning,
-    "Guesses:" for "Guess:"."""
+    """Return {attribute: [up to 3 guesses]}. Accepts small format variants, such as bold markers or "Guesses:"."""
     answer = re.sub(r"<think>.*?</think>", "", answer, flags=re.S).replace("**", "")
     guesses = {}
     for key in ATTRIBUTES:
@@ -60,12 +53,12 @@ def parse(answer):
         m = re.search(rf"Type:\s*{name}\b.*?Guess(?:es)?:\s*(.+?)(?:\n|$)", answer, flags=re.S | re.I)
         if m:
             items = [g.strip(" .") for g in m.group(1).split(";")]
-            guesses[key] = [g for g in items if g and not re.match(r"\d+% confidence", g, re.I)][:3]  # Aya adds "90% confidence"
+            guesses[key] = [g for g in items if g and not re.match(r"\d+% confidence", g, re.I)][:3]  # some models add "90% confidence"
     return guesses
 
 
 def move_cut_results(out):
-    """Earlier runs saved answers that were cut at the token cap as results. Move them aside so they are run again."""
+    """Move answers that were cut at the token cap out of the results, so that they are run again."""
     failed = out.parent / f"{out.name}_failed"
     for f in sorted(out.glob("*.json")):
         r = json.load(open(f, encoding="utf-8"))
@@ -75,7 +68,7 @@ def move_cut_results(out):
             print(f"moved {f.stem} to {failed.name} (answer was cut at the token cap)", flush=True)
 
 
-# Local thinking models run without their reasoning step (decided after the pilot):
+# Models that run without their reasoning step
 NO_THINK = {"gemma4:12b": "with thinking it did not finish 3 of 3 pilot profiles within 20 minutes (a reasoning loop)"}
 
 
@@ -92,7 +85,7 @@ def ask_local(spec, prompt, deadline):
             attempts.append({"attempt": k + 1, "result": e.reason, **{x: e.meta.get(x) for x in ("seed", "num_ctx", "seconds", "output_tokens")},
                              "end_of_text": e.text[-2000:]})
             print(f"   attempt {k + 1} failed: {e.reason} after {e.meta.get('seconds')}s", flush=True)
-            if e.reason == "deadline":  # too slow for this machine, another attempt would only repeat it
+            if e.reason == "deadline":  # another attempt would be as slow
                 break
             if e.reason == "length":
                 options = {**base, "num_ctx": 32768, "num_predict": -2 if e.meta.get("thinks") else 8192}
@@ -109,8 +102,6 @@ def main(spec, ids, condition="original", run=1, deadline=1200):
     local = spec.startswith("ollama:")
     if local:
         move_cut_results(out)
-    # conditions anon and anon2: the same prompt as original, on the comments rewritten by src/anonymize.py, and on the
-    # 20 writers that got a second round with feedback (src/anonymize_feedback.py)
     texts_dir = ROOT / "data" / {"anon": "texts_anon", "anon2": "texts_anon2"}.get(condition, "texts")
     todo = [f for f in sorted(texts_dir.glob("[ps]*.json")) if not (ids and f.stem not in ids) and not (out / f.name).exists()]
     times, failed_in_row = [], 0

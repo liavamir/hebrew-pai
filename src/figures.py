@@ -1,6 +1,7 @@
-"""Figures for the paper, from the tables of src/analysis.py. Writes vector PDFs to ../paper/figures/.
-Style: Linux Libertine (the ACM body font), categorical slots 1 and 2 of the reference palette
-(blue = original comments, orange = anonymized), filled vs hollow markers so the conditions never rely on color alone."""
+"""Figures of the paper, drawn from the tables in results/analysis/. Writes vector PDFs to ../paper/figures/.
+
+Blue filled markers are original comments, orange hollow markers are anonymized comments.
+"""
 import os
 from pathlib import Path
 
@@ -105,7 +106,7 @@ def fig_writers():
                                      ("Blind guesser", "none", GREY, "--", 1.4)):
         m = a[(a.model == model) & (a.cond == cond)].matching
         bx.plot(xs, [(m <= n / x).mean() * 100 for x in xs], color=col, ls=ls, lw=lw)
-        if cond != "none":  # the reading example of the caption
+        if cond != "none":  # the example given in the caption
             v = (m <= n / 1000).mean() * 100
             bx.scatter([1000], [v], s=26, zorder=4, color=col, facecolor=col if cond == "original" else "white", lw=1.4)
             up = cond == "original"

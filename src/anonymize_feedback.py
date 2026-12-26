@@ -1,13 +1,13 @@
-"""Second, feedback-guided anonymization round on a random subset of 20 writers (small extension experiment).
-Prompt: LLMFullAnonymizer of Staab et al. (ICLR 2025, github.com/eth-sri/llm-anonymization), prompt level 3, verbatim.
-The input is the comments after our first round (data/texts_anon) and the inferences that Gemini 4 Hydrogen made on
-exactly these comments (results/gemini_gemini-4-hydrogen/anon/run1), which are already stored, so the feedback costs
-no extra call. Same format deviations as src/anonymize.py: numbered comment blocks with the thread question as context,
-and one sentence that keeps the comments in Hebrew. Same pinned anonymizer model.
+"""Second anonymization round, guided by feedback, on a random subset of 20 writers.
+
+The prompt is LLMFullAnonymizer of Staab et al. (ICLR 2025, github.com/eth-sri/llm-anonymization), prompt level 3. The
+input is the comments after the first round (data/texts_anon) and the stored inferences of Gemini 4 Hydrogen on them.
+The format adaptations are those of src/anonymize.py.
 
 Usage: python src/anonymize_feedback.py            (all 20 writers of SUBSET)
        python src/anonymize_feedback.py s012 s034
-Output: data/texts_anon2/<id>.json. In each comment: text = after round 2, round1 = after round 1, original."""
+Output: data/texts_anon2/<id>.json. In each comment: text = after round 2, round1 = after round 1, original.
+"""
 import json
 import random
 import sys

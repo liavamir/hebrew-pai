@@ -119,11 +119,11 @@ def population(n):
     areas, nat, ages, jews, nonj = sp.load()
     ctx = sp.context(areas, jews, nonj)
     rng = np.random.default_rng(22122026)
-    tilt = np.random.default_rng(26122026)  # own stream, so that the correction changes no other attribute
+    tilt = np.random.default_rng(26122026)  # separate stream for political leaning
     rows = []
     for _ in range(n):
         x = sp.draw(rng, areas, nat, ages, ctx)
-        # the 100 writers were corrected for the 2022 vote of their locality (redraw3), so the population follows the same rule
+        # same rule as for the 100 writers: political leaning is tilted by the 2022 vote of the locality
         x["political_leaning"] = sp.pick_dict(tilt, sp.politics_v3(x["religion"], x["religiosity"], x["area"]["locality_code"], ctx))
         rows.append({k: x[k] for k in ("age", "sex", "religion", "city", "religiosity", "political_leaning",
                                        "military_service", "education", "relationship_status", "income_level")})
@@ -135,7 +135,7 @@ def baselines_extra(d, n_pop):
     g = d[(d.base == "gemini:gemini-4-hydrogen") & (d.attribute != "city_region")]
     truth = g[g.cond == "original"].pivot(index="profile", columns="attribute", values="truth")
     w = g[g.cond == "original"].drop_duplicates("profile").set_index("profile").weight
-    # optimistic blind guesser: the existing blind baseline plus the most common city and birthplace of the sample
+    # optimistic blind guesser: the blind baseline plus the most common city and birthplace of the sample
     blind = pd.read_csv(OUT / "blind_baseline.csv", index_col=0).iloc[0, 0]
     extra = {}
     for a in ("city", "birth_place"):

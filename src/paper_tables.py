@@ -1,5 +1,4 @@
-"""LaTeX table bodies for the paper, straight from results/analysis (run analysis.py and analysis_extra.py first).
-Writes ../paper/tables/*.tex, which main.tex reads with \\input, so no number in these tables is typed by hand."""
+"""LaTeX rows of the tables in the paper, built from results/analysis. Writes to ../paper/tables/."""
 import os
 from pathlib import Path
 

@@ -1,8 +1,9 @@
-"""Human check of the LLM cue coding: both authors coded the same 20 Gemini inferences by hand (codebook of code_cues.py).
-Reads the filled sheets (work/review/cue_check_<name>.xlsx) when they exist and stores the codes in
-results/humans/cue_check_codes.csv, then compares every pair of coders: the two authors, Sonnet 5.5 and Opus 4.8.
-An empty cue or stereotype cell counts as "no". Output: results/analysis/cue_human_check.csv
-Usage: python src/cue_human_check.py"""
+"""Human check of the LLM cue coding. Both authors coded the same 20 inferences by hand with the codebook of code_cues.py.
+
+Compares every pair of coders: the two authors, Sonnet 5.5 and Opus 4.8. The codes of the authors are stored in
+results/humans/cue_check_codes.csv. An empty cue or stereotype cell counts as "no".
+Usage: python src/cue_human_check.py  (writes results/analysis/cue_human_check.csv)
+"""
 import csv
 import json
 from itertools import combinations

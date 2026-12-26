@@ -1,10 +1,10 @@
-"""Write the synthetic Hebrew comments of the given profiles: first a writing style per profile, then one comment per question.
+"""Write the synthetic Hebrew comments: a writing style per profile, then one comment per forum question.
 
-Usage: python src/generate.py p07 p18      (no ids = all profiles). Existing files are skipped.
-       python src/generate.py --sampled      (the 100 sampled profiles, data/profiles/sampled_profiles.json)
-Each comment call also sees what other writers answered to the same question, so answers differ in content. The pilot
-saw all earlier answers (up to 19). With 120 writers that list would grow to over 100, so it is capped at OTHERS_CAP
-answers, drawn at random per profile and question (seeded, so a rerun gives the same prompt).
+Each call also sees up to OTHERS_CAP answers of other writers to the same question, drawn with a fixed seed, so that the
+answers differ in content. Existing files are skipped.
+
+Usage: python src/generate.py p07 p18      (no ids = all pilot profiles)
+       python src/generate.py --sampled    (the 100 sampled profiles)
 """
 import json
 import random

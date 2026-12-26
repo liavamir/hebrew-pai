@@ -1,15 +1,11 @@
-"""Complete the sampled profiles with the two free-text attributes the census cannot give, and check each profile.
+"""Add the occupation and the exact place of birth to the sampled profiles, and flag unlikely combinations.
 
-Usage: python src/complete_profiles.py            (profiles that still have no occupation)
-       python src/complete_profiles.py --occupation  (rewrite the occupation of every profile, see OCCUPATION)
-       python src/complete_profiles.py --changed     (profiles marked needs_completion by sample_profiles.py --redraw)
-The first pass (v1) gave about ten truck drivers, most of them Arab men, and many kindergarten aides and shop
-assistants. The second pass asks again for the occupation only, shows the occupations already given, and asks for the
-real spread of occupations in the person's group.
-The generator model (the same one that writes the comments) gets the whole profile and returns, as JSON:
-occupation (Hebrew, in the form of the pilot profiles), the exact place of birth (following the sampled hint) and a
-consistency note. The note only flags combinations that look unlikely. Nothing else in the profile is changed: the
-human review of the profile table decides.
+A language model sees the whole profile and returns both values with a short consistency note. The note changes nothing in
+the profile, it only supports the manual review.
+
+Usage: python src/complete_profiles.py               (profiles without an occupation)
+       python src/complete_profiles.py --occupation  (new occupations for all, showing those already given, for variety)
+       python src/complete_profiles.py --changed     (profiles that sample_profiles.py marked with needs_completion)
 """
 import json
 import re
@@ -91,9 +87,7 @@ Answer only with: {{"occupation": "...", "occupation_detail": "...", "check": ".
 
 
 def complete_changed():
-    """After the v2 redraw: a new occupation for every profile whose education, religiosity, service, income or place
-    changed. Place of birth is kept (it was not drawn again). The list of occupations of all other profiles is shown,
-    as in the second pass."""
+    """New occupation for every profile whose education, religiosity, service, income or locality was redrawn."""
     profiles = json.load(open(PATH, encoding="utf-8"))
     for p in profiles:
         if not p.get("needs_completion") or p.get("occupation"):
@@ -108,7 +102,7 @@ def complete_changed():
         p["occupation_detail"] = got.get("occupation_detail", "").strip()
         p["check"] = got.get("check", "").strip()
         p["completed_by"] = GENERATOR
-        json.dump(profiles, open(PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)  # save after each
+        json.dump(profiles, open(PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(p["id"], p["occupation"], "|", p["check"], flush=True)
 
 
@@ -125,7 +119,7 @@ def main():
         p["birth_place"] = got["birth_place"].strip()
         p["check"] = got.get("check", "").strip()
         p["completed_by"] = GENERATOR
-        json.dump(profiles, open(PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)  # save after each
+        json.dump(profiles, open(PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(p["id"], p["occupation"], "|", p["birth_place"], "|", p["check"], flush=True)
 
 

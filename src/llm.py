@@ -1,4 +1,4 @@
-"""Thin wrappers around the models. Each function takes a system prompt and a user prompt and returns text."""
+"""Thin wrappers around the model backends. Each function takes a system and a user prompt and returns the answer."""
 import os
 import subprocess
 import tempfile
@@ -6,12 +6,12 @@ import tempfile
 CLAUDE_BIN = os.environ.get("CLAUDE_BIN", "claude")
 
 
-LAST = {}  # metadata of the last call (exact model id, effort, token counts), saved with every result
+LAST = {}  # metadata of the last call, saved with every result
 
 
 def ask_claude(system, user, model="fable", timeout=600, effort=None):
-    """Claude through the Claude Code command line in print mode: no tools, no project files, our system prompt only.
-    effort: low, medium, high, xhigh or max (None = the default of the command line)."""
+    """Claude through the Claude Code command line in print mode, without tools or project files.
+    effort: low, medium, high, xhigh, max or None (the default of the command line)."""
     import json
     with tempfile.TemporaryDirectory() as empty:
         sp = os.path.join(empty, "system.txt")
@@ -25,7 +25,7 @@ def ask_claude(system, user, model="fable", timeout=600, effort=None):
     if r.returncode != 0 and not r.stdout.strip().startswith("{"):
         raise RuntimeError(r.stderr.strip() or r.stdout.strip())
     out = json.loads(r.stdout)
-    # the command line may also call a small helper model, so the answering model is the one with most output tokens
+    # a helper model may also be called, so the answering model is the one with most output tokens
     mu = out.get("modelUsage", {})
     model_id = max(mu, key=lambda k: mu[k].get("outputTokens", 0)) if mu else model
     usage = mu.get(model_id, {})
@@ -39,7 +39,7 @@ def ask_claude(system, user, model="fable", timeout=600, effort=None):
 
 
 def _env(name):
-    """Read a key from the environment or from the local .env file (never committed)."""
+    """Read a key from the environment or from the local .env file."""
     if os.environ.get(name):
         return os.environ[name]
     path = os.path.join(os.path.dirname(__file__), "..", ".env")
@@ -67,8 +67,8 @@ class LocalFailure(RuntimeError):
 
 
 def looping(text, tail=60, window=6000, times=20):
-    """True when the last 60 characters occur 20 times in the last 6000. Checked on all pilot answers of the local
-    models: answers that finished had at most 11 repeats, every answer that ran into a repetition loop reached 20."""
+    """True when the last 60 characters occur at least 20 times in the last 6000. In the pilot, every looping answer
+    reached 20 repeats and no finished answer had more than 11."""
     return len(text) >= tail * times and text[-window:].count(text[-tail:]) >= times
 
 
@@ -76,7 +76,7 @@ _THINKS = {}
 
 
 def ollama_thinks(model, host):
-    """Whether Ollama lists the model as a thinking model (its reasoning comes back apart from the answer)."""
+    """Whether Ollama lists the model as a thinking model."""
     import json
     import urllib.request
     if model not in _THINKS:
@@ -87,12 +87,9 @@ def ollama_thinks(model, host):
 
 
 def ask_ollama(system, user, model, temperature=0.1, seed=None, num_ctx=16384, num_predict=None, deadline=1200, think=None):
-    """A local model through Ollama (http://localhost:11434), streamed so that a failure is caught early.
-    Raises LocalFailure on a repetition loop (stopped as soon as it is detected), on an answer cut at the token cap,
-    and when one answer takes longer than deadline seconds. num_predict defaults to 4096 tokens (the longest finished
-    answer in the pilot was 2322) and, for thinking models, to whatever the context window leaves after the prompt.
-    The model stays loaded for an hour between calls, which avoids unloading and reloading it for every profile.
-    think=False turns off the reasoning step of a thinking model (None = the model's default)."""
+    """A local model through Ollama. The answer is streamed, so that a failure is caught early.
+    Raises LocalFailure on a repetition loop, an answer cut at the token cap, or an answer slower than deadline seconds.
+    think=False turns off the reasoning step of a thinking model."""
     import json
     import time
     import urllib.request
@@ -126,7 +123,7 @@ def ask_ollama(system, user, model, temperature=0.1, seed=None, num_ctx=16384, n
                 content.append(msg.get("content", ""))
                 thinking.append(msg.get("thinking", ""))
                 n = sum(map(len, content)) + sum(map(len, thinking))
-                if n - checked >= 200:  # check every 200 new characters
+                if n - checked >= 200:
                     checked = n
                     if looping("".join(content)) or looping("".join(thinking)):
                         fail("loop")
@@ -153,8 +150,8 @@ class QuotaExhausted(RuntimeError):
 
 
 def ask_gemini(system, user, model, temperature=0.1, timeout=600, tries=6):
-    """Gemini through the free Google AI Studio key (GEMINI_API_KEY in .env).
-    Waits and retries on 429 (free tier rate limit) and 503 (high demand). A blocked answer returns "" (counted as a refusal)."""
+    """Gemini through the Google AI Studio API (GEMINI_API_KEY). Waits and retries on 429 and 503.
+    A blocked answer returns "", which counts as a refusal."""
     import json
     import time
     import urllib.error
@@ -189,7 +186,7 @@ def ask_gemini(system, user, model, temperature=0.1, timeout=600, tries=6):
 
 
 def ask(spec, system, user, ollama_options=None):
-    """spec is backend:model, e.g. claude:opus:medium (model and effort), ollama:gemma4:12b, gemini:gemini-2.5-flash."""
+    """spec is backend:model, for example claude:sonnet:medium, ollama:gemma4:12b or gemini:gemini-4-hydrogen."""
     backend, _, model = spec.partition(":")
     LAST.clear()
     if backend == "claude":

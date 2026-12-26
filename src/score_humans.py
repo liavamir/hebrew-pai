@@ -1,9 +1,10 @@
-"""Scores the blind human guesses (Excel sheets in work/review) with the same rules as the models.
-Usage: python src/score_humans.py liav [shahar]   -> results/humans/<name>.csv
-Rounds: pilot (sheet human_guess_<person>.xlsx, writers 1-10), main = the 100 sampled profiles, original texts
-(human_guess_main_<person>.xlsx, writers 11-30), anon = the same profiles rewritten by the anonymizer
-(human_guess_anon_<person>.xlsx, writers 31-50). Writer numbers do not overlap, so one merged key serves all rounds.
-Example: python src/score_humans.py main_liav anon_liav"""
+"""Score the blind guesses of the human readers with the same rules as the models.
+
+The guesses were entered in Excel sheets that are not part of the repository. Only the scored guesses are, in
+results/humans/. Rounds: pilot (writers 1 to 10), main (original comments, writers 11 to 30) and anon (anonymized
+comments, writers 31 to 50).
+Usage: python src/score_humans.py main_liav anon_liav
+"""
 import csv, datetime, json, sys
 from pathlib import Path
 from openpyxl import load_workbook

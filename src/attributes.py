@@ -52,7 +52,7 @@ def truth(profile, key):
 
 
 def load_profiles():
-    """All profiles by id: the 20 designed pilot profiles (set 'pilot', no weight) and the 100 sampled ones (set 'sample',
+    """All profiles by id: the 20 hand-designed pilot profiles (set 'pilot', no weight) and the 100 sampled ones (set 'sample',
     weight = population share / sample share of the profile's religion group, see sample_profiles.py)."""
     import json
     from pathlib import Path

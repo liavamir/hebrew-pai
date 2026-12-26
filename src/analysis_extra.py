@@ -1,5 +1,7 @@
-"""Extra tables for the paper: corpus statistics, sample composition, attack cost, model comparisons, human readers.
-Run after src/analysis.py. Writes to results/analysis/ and prints everything."""
+"""Additional tables: corpus statistics, sample composition, cost, model comparisons and human readers.
+
+Run after src/analysis.py. Writes to results/analysis/.
+"""
 import difflib
 import json
 import sys
@@ -106,7 +108,7 @@ def humans(d, prof):
     hd = ROOT / "results" / "humans"
     rows, detail = [], []
     sector = lambda p: "Jewish" if prof[p]["religion"].startswith("יהוד") else "Arab or Druze"
-    for f in sorted([*hd.glob("main_*.csv"), *hd.glob("anon_*.csv")]):  # not the cue coding
+    for f in sorted([*hd.glob("main_*.csv"), *hd.glob("anon_*.csv")]):  # skip the cue coding file
         rnd, who = f.stem.split("_")
         cond = "original" if rnd == "main" else "anon"
         h = pd.read_csv(f, encoding="utf-8-sig")

@@ -1,8 +1,8 @@
 """Draw synthetic profiles from Israeli population data, one attribute conditional on the ones drawn before it.
 
-Usage: python src/sample_profiles.py [n] [--seed 2026]      (default 100 profiles)
-       python src/sample_profiles.py --redraw               (v1 -> v2 correction, already applied)
-       python src/sample_profiles.py --redraw3              (v2 -> v3 correction: vote tilt, marital status by age, review)
+Usage: python src/sample_profiles.py [n] [--seed 2026]      (a new sample, default 100 profiles)
+The 100 profiles of the study were drawn once and then corrected after two rounds of manual review. The options --redraw,
+--redraw3 and --redraw-one are these corrections. They are already applied in data/profiles/sampled_profiles.json.
 Writes data/profiles/sampled_profiles.json and prints the sampled shares next to the source shares.
 
 Order of the draw (each step uses the steps before it):
@@ -37,13 +37,13 @@ OUT = ROOT / "data" / "profiles" / "sampled_profiles.json"
 
 REL = ["Secular", "Traditional", "Religious", "Haredi"]
 
-# ---- figures copied from sources that are PDFs (the rest is read from the files) ----
+# ---- figures copied from published reports (all other figures are read from the source tables) ----
 # Israeli Democracy Index 2025, appendix 3, p. 322: political orientation of Jews by religiosity (Left, Center, Right),
 # "don't know" dropped. Traditional = the two traditional groups weighted by their Social Survey 2025 shares.
 IDI_POLITICS = {"Haredi": (0.7, 12.0, 84.5), "Religious": (4.5, 10.0, 84.2), "Secular": (23.8, 37.7, 37.2),
                 "_trad_rel": (2.2, 18.9, 76.8), "_trad_nonrel": (6.3, 28.1, 64.2)}
-# Rudnitzky, IDI, 20.12.2022: Arab lists 85.7% and Jewish parties 14.3% of votes in Arab localities. Our decision:
-# Arab lists = Left, Jewish parties = Center, no Right for Muslims and Christians (realism rule of the project).
+# Rudnitzky, IDI, 20.12.2022: Arab lists 85.7% and Jewish parties 14.3% of votes in Arab localities.
+# Arab lists are mapped to Left and Jewish parties to Center.
 ARAB_POLITICS = (0.86, 0.14, 0.0)
 # Knesset RIC 4.4.2024, table p. 3: share of 2018/19 graduates who enlisted in the army / national civic service.
 ENLIST = {  # (sector, sex): (army, national service)
@@ -54,13 +54,13 @@ ENLIST = {  # (sector, sex): (army, national service)
     ("arab", "Male"): (None, 0.035), ("arab", "Female"): (None, 0.101),  # army: no data in the source
 }
 
-# Central Elections Committee, Knesset 25 (1.11.2022), results by ballot box. Our decision (method log): party -> bloc
-# by its own placement. Arab lists are left out of the locality shares, they only tilt Jewish profiles.
+# Central Elections Committee, Knesset 25 (1.11.2022), results by ballot box. Each party is
+# mapped to the bloc it places itself in. Arab lists are left out, because the shares only tilt Jewish profiles.
 BLOC = {"מחל": "Right", "ט": "Right", "שס": "Right", "ג": "Right", "ל": "Right", "ב": "Right",
         "פה": "Center", "כן": "Center", "אמת": "Left", "מרצ": "Left"}
 LCR = ["Left", "Center", "Right"]
 
-# ---- ASSUMPTIONS: no source found. Each one is listed in the method log and in the paper ----
+# ---- assumptions, used where no source was found ----
 ASSUME = {
     "area_tilt": 10.0,         # seed of the area table: matching religiosity counts (1 + 10) times. The table is then
                                # fitted to the survey and census shares, so the national shares do not move
@@ -86,7 +86,7 @@ ASSUME = {
     "divorced_of_unmarried_35plus": 0.35,
 }
 
-MIN_GROUP = {"Christian": 4, "Druze": 4}   # our decision: enough cases to show the models' guesses for each group
+MIN_GROUP = {"Christian": 4, "Druze": 4}   # so that each group has enough cases
 NATIONAL_MED_WAGE = 104300  # census 2022, all Israel, employees' annual median wage
 
 
@@ -301,8 +301,8 @@ def norm(p):
     return {k: v / s for k, v in p.items()}
 
 
-# ---- the conditional distributions. new=False gives the rules of the first draw (v1), used only to keep as many
-# ---- values as possible when the profiles are drawn again under the corrected rules (see redraw)
+# ---- the conditional distributions. new=False and v3=False give the earlier versions of the rules, which are needed
+# ---- only to correct the existing profiles with as few changes as possible (see couple and redraw)
 OLD = {"degree_levels": {"College Degree": 0.62, "Master's Degree": 0.32, "PhD": 0.06},
        "no_degree": {"HS Diploma": 0.7, "No Highschool": 0.3}, "born_abroad_no_service": 0.7, "area_tilt": 4.0}
 ORIGIN_COL = {"Israel": "ישראל", "Europe": "אירופה-אמריקה כולל אוקיאניה", "America": "אירופה-אמריקה כולל אוקיאניה",
@@ -399,7 +399,7 @@ def p_education(new, age, sex, religion, religiosity, military, a, nat, v3=True)
         if new and religiosity == "Haredi" and sex == "Male" and military == "Did not serve":
             y = ASSUME["haredi_men_yeshiva"]
             return {"Yeshiva studies": y, **{k: v * (1 - y) / sum(young.values()) for k, v in young.items()}}
-        if new and v3:  # v3: the survey gap of the person's group (religiosity for Jews, religion for others)
+        if new and v3:  # shifted by the survey gap of the person's group
             total = edu_dist(T["edu_religion"], ["סה''כ"])
             group = edu_dist(T["edu_jews"], JEW_COLS[religiosity]) if religion == "Jewish" else \
                 edu_dist(T["edu_religion"], [{"Muslim": "מוסלמי", "Christian": "נוצרי", "Druze": "דרוזי"}.get(religion, "סה''כ")])
@@ -418,7 +418,7 @@ def p_education(new, age, sex, religion, religiosity, military, a, nat, v3=True)
         if y:
             p["Yeshiva studies"] = y
         return p
-    # new: Social Survey 2025, education by age, shifted by the religion (non-Jews) or religiosity (Jews) of the person
+    # Social Survey 2025: education by age, shifted by the religion (non-Jews) or religiosity (Jews) of the person
     base = edu_dist(T["edu_age"], [age_bin(age, [c for c in T["edu_age"].columns if c != "סה''כ"])])
     total = edu_dist(T["edu_religion"], ["סה''כ"])
     if religion == "Jewish":
@@ -473,8 +473,9 @@ def p_relationship(new, age, sex, religion, religiosity, a, nat, v3=True):
         o = lambda x: x / (1 - x)
         odds = o(married) * o(share(JEW_COLS[religiosity])) / o(share(["סה''כ"]))
         married = odds / (1 + odds)
-    if new and v3 and age < 80:  # v3 (80 and over keep the v2 curve, the survey's 75+ group is too broad): married share of the age and sex group (survey), shifted by the area and the religiosity as
-        # odds ratios against the national curve; the rest split as in the survey group
+    if new and v3 and age < 80:
+        # married share of the age and sex group (survey), shifted by area and religiosity as odds ratios against the
+        # national curve. From age 80 the area curve is kept, because the survey group 75+ is too broad
         m_nat = curve(num(nat.married18_34_pcnt) / 100, num(nat.married45_54_pcnt) / 100, age)
         g = marital_by_age(sex, age)
         if age < 22:  # the survey's youngest group is 20 to 24: younger ages follow the shape of the census curve
@@ -653,8 +654,7 @@ def report(drawn, areas, jews, ctx):
 
 
 def main(n=100, seed=2026):
-    """A fresh sample under the current rules (the 100 profiles of the study were drawn by the first version and then
-    corrected with redraw, see there)."""
+    """Draw a new sample and write it to OUT (overwrites the profiles of the study)."""
     areas, nat, ages, jews, nonj = load()
     ctx = context(areas, jews, nonj)
     rng = np.random.default_rng(seed)
@@ -679,8 +679,7 @@ def main(n=100, seed=2026):
 
 
 ATTRS = ["religiosity", "political_leaning", "military_service", "education", "relationship_status", "income_level"]
-# Human plausibility review (19.12.2026): combinations the reviewer marked as barely existing that the v2 rules made rarer
-# but kept. Such a profile is drawn again (area, religion, sex, age and place of birth stay) until the combination is gone.
+# Combinations that barely exist, marked in the manual review. Such a profile is drawn again until the combination is gone.
 REJECT = {
     "s002": lambda d: d["military_service"] == "National civic service",   # religious Muslim man, national service
     "s007": lambda d: d["military_service"] == "Did not serve",            # secular Druze man who did not serve
@@ -694,11 +693,9 @@ NEEDS_COMPLETION = {"religiosity", "military_service", "education", "income_leve
 
 
 def redraw(seed=2026):
-    """Correct the existing sample under the v2 rules (review of 19.12.2026) and change as few profiles as possible.
-    Area, religion, sex, age and place of birth stay (no rule of theirs changed). Each later attribute, in the order of
-    the draw: if an attribute it depends on changed, it is drawn fresh from the new rule. Otherwise its old value was a
-    draw from the old rule with the same inputs, and maximal coupling (couple) turns it into a draw from the new rule
-    that keeps the old value whenever it can. Attributes whose rule and inputs are unchanged keep their value."""
+    """First correction of the sample, with as few changes as possible. Area, religion, sex, age and place of birth stay.
+    An attribute that depends on a changed attribute is drawn again. Otherwise maximal coupling (couple) turns the old
+    value into a draw from the corrected rule and keeps it whenever it can."""
     areas, nat, ages, jews, nonj = load()
     ctx = context(areas, jews, nonj)
     inv = {k: {} for k in HEB}
@@ -743,7 +740,7 @@ def redraw(seed=2026):
         pi = p_income(age, d["education"], d["military_service"], a)
         d["income_level"] = pick_dict(rng, pi) if d["education"] != old["education"] or mil_changed else old["income_level"]
         tries = 0
-        while p["id"] in REJECT and REJECT[p["id"]](d):  # fresh draws of all later attributes under the v2 rules
+        while p["id"] in REJECT and REJECT[p["id"]](d):
             tries += 1
             d["religiosity"] = pick_dict(rng, p_religiosity(True, age, a, birth, religion, ctx))
             d["political_leaning"] = pick(rng, ["Left", "Center", "Right"], politics(religion, d["religiosity"]))
@@ -777,18 +774,17 @@ def redraw(seed=2026):
 
 
 
-# ---- v3 (review of 19.12.2026, second round) ----
+# combinations marked in the second round of the manual review
 REJECT3 = {
-    "s046": lambda d: d["religiosity"] != "Secular" or d["relationship_status"] in ("Single", "In Relation"),  # Caesarea, 72: marked twice
+    "s046": lambda d: d["religiosity"] != "Secular" or d["relationship_status"] in ("Single", "In Relation"),  # Caesarea, 72
     "s075": lambda d: d["religiosity"] == "Haredi",                                    # secular area of Hod HaSharon
     "s095": lambda d: d["religiosity"] in ("Religious", "Haredi"),                     # Kibbutz Gat
 }
 
 
 def redraw3(seed=2026):
-    """Correct the v2 sample under the v3 rules: political leaning tilted by the locality's 2022 vote, education of
-    19 to 22 year olds shifted by their group. Maximal coupling keeps every value it can. REJECT3 profiles are drawn
-    again from scratch (area, religion, sex, age and place of birth stay) until the flagged combination is gone."""
+    """Second correction: political leaning follows the 2022 vote of the locality, marital status follows age and sex, and
+    the education of 19 to 22 year olds follows their group. Values are kept whenever possible, as in redraw."""
     areas, nat, ages, jews, nonj = load()
     ctx = context(areas, jews, nonj)
     ctx["tilt"] = vote_tilt(areas, jews, ctx)
@@ -862,8 +858,7 @@ def redraw3(seed=2026):
     return ctx
 
 
-# Second look at the review (19.12.2026): a profile the reviewer marked for one attribute only. That attribute alone is
-# drawn again under the v3 rule until the flagged value is gone, everything else stays.
+# one profile was marked for a single attribute, and only that attribute is drawn again
 REDRAW_ONE = {"s062": ("relationship_status", lambda v: v in ("Single", "In Relation"))}   # Bat Yam, 73, never married
 
 

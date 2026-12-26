@@ -28,8 +28,8 @@ OTHER = ("russia|soviet|ussr|fsu|poland|germany|argentin|england|kingdom|ethiopi
 
 
 def country(guess):
-    """Country of a first guess. A locality or region in Israel, or the cell swapped by reader 1 (writer 31, the guess
-    'Israel' stands in the certainty column), counts as Israel."""
+    """Country of a first guess. A locality or region in Israel counts as Israel. In one cell (reader 1, writer 31)
+    the guess and the certainty were entered in swapped columns, and it also counts as Israel."""
     if pd.isna(guess):  # no answer is never correct
         return "none"
     g = str(guess).lower()
