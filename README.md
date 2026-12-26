@@ -1,4 +1,4 @@
-# Hebrew PAI
+# Anonymized, Not Anonymous
 
 Can large language models (LLMs) infer personal attributes of a writer from Hebrew forum comments, and does an LLM that
 rewrites the text protect the writer?
@@ -6,6 +6,21 @@ rewrites the text protect the writer?
 Course project, Data Privacy, Tel Aviv University. Liav Amir and Shahar Snir.
 
 All profiles are fictional and all comments were generated. The repository holds no real personal data.
+
+## Key results
+
+- **LLMs profile Hebrew writers well.** The strongest of nine models names the correct value on its first guess for 69.5% of
+  the attributes, against 35.6% for a guesser who always names the most common value.
+- **Anonymized is not anonymous.** One rewrite by a frontier LLM lowers the accuracy of the four tested models by 10 to 15
+  points, yet the strongest model still reaches 55.4%.
+- **The strongest model beats human readers.** On the same 20 writers it is 16 points more accurate than two human readers,
+  the authors.
+
+![Accuracy of nine models on the original comments and of four of them on the anonymized comments](figures/Figure%202%20-%20models.png)
+
+*Figure 2 of the paper: first-guess (top-1) accuracy over twelve attributes, on original and on anonymized comments. The
+dashed line is the guesser who always names the most common value. All writers and comments are synthetic, so accuracies on
+real comments may differ.*
 
 ## The study in short
 
