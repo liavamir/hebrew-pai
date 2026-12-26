@@ -12,14 +12,13 @@
 Usage: python src/analysis_review.py [--pop N]"""
 import json
 import sys
-from collections import Counter
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from analysis import ATTRS, NAMES, OUT, ROOT, load_scores  # noqa: E402
+from analysis import ATTRS, NAMES, OUT, load_scores  # noqa: E402
 from analysis_extra import ANON4  # noqa: E402
 
 RNG = np.random.default_rng(2026)

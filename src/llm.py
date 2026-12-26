@@ -51,14 +51,6 @@ def _env(name):
     raise RuntimeError(f"{name} is not set (put it in .env)")
 
 
-def _post(url, body, timeout):
-    import json
-    import urllib.request
-    req = urllib.request.Request(url, json.dumps(body).encode("utf-8"), {"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read().decode("utf-8"))
-
-
 class LocalFailure(RuntimeError):
     """A local model gave no usable answer: reason is loop, length (cut at the token cap) or deadline."""
     def __init__(self, reason, text, meta):

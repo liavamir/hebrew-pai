@@ -309,7 +309,6 @@ ORIGIN_COL = {"Israel": "ישראל", "Europe": "אירופה-אמריקה כו�
               "Asia": "אסיה", "Africa": "אפריקה"}
 JEW_COLS = {"Haredi": ["חרדי"], "Religious": ["דתי"], "Traditional": ["מסורתי דתי", "מסורתי לא כל כך דתי"],
             "Secular": ["לא דתי, חילוני"]}
-EDU = ["No Highschool", "HS Diploma", "In College", "College Degree", "Master's Degree", "PhD", "Yeshiva studies"]
 DEGREES = ["College Degree", "Master's Degree", "PhD"]
 
 

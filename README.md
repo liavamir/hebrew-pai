@@ -28,7 +28,7 @@ All profiles are fictional and all comments were generated. The repository holds
 | `data/texts/` | the original comments, one file per writer |
 | `data/texts_anon/` | the comments after one round of anonymization |
 | `data/texts_anon2/` | the comments of 20 writers after the second round |
-| `data/texts/v1_sampled/`, `data/v1/`, `data/v2/` | earlier versions, kept for documentation and not used in the results |
+| `data/v1/`, `data/v2/` | the first two versions of the prompts, with sample comments, not used in the results |
 | `data/judge_overrides.csv` | manual corrections of the LLM judge |
 | `results/<model>/<condition>/run<k>/` | every model answer, one file per writer |
 | `results/scores.csv`, `results/judge_cache.json` | all scored guesses and the stored decisions of the judge |

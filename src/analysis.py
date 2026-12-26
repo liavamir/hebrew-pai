@@ -3,7 +3,6 @@
 Accuracy is the weighted top-1 accuracy over the 100 sampled profiles, averaged over the 12 attributes.
 """
 import json
-import re
 import sys
 from collections import Counter
 from pathlib import Path

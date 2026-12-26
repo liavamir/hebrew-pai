@@ -6,7 +6,6 @@ comments, writers 31 to 50).
 Usage: python src/score_humans.py main_liav anon_liav
 """
 import csv, datetime, json, sys
-from pathlib import Path
 from openpyxl import load_workbook
 from attributes import ATTRIBUTES, OPEN, load_profiles, truth
 from score import ROOT, CACHE, age_ok, judge, option_of, region_of
