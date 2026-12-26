@@ -22,6 +22,7 @@ All profiles are fictional and all comments were generated. The repository holds
 |---|---|
 | `Anonymized, Not Anonymous.pdf` | the paper |
 | `User Guide.pdf` | step by step instructions |
+| `figures/` | the figures of the paper as separate PDF files |
 | `data/profiles/` | `sampled_profiles.json` is the 100 writers (s001 to s100), `pilot_profiles.json` the 20 pilot profiles (p01 to p20) |
 | `data/questions.json` | the 15 forum threads |
 | `data/texts/` | the original comments, one file per writer |
