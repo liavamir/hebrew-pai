@@ -1,4 +1,4 @@
-"""Analyses added after the simulated review (22.12.2026).
+"""Default guesses, gender by sex, explicit cues and stronger baselines.
 1. default_exposure: for the four Israeli attributes, binary default class (the model's most common first guess on
    anonymized text) against all other classes. Recall and precision of the non-default label and informedness
    J = TPR - FPR, which is 0 for a model that ignores the text. Unweighted (100 writers), bootstrap over writers.

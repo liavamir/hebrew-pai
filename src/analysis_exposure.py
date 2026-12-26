@@ -1,8 +1,8 @@
-"""Two additions of 22.12.2026.
+"""Crowd size and the second anonymization round.
 1. anonymity_sets: for each writer, how many of 20,000 adults drawn by the profile sampler share every value that a
    model inferred correctly on its first guess. Ten attributes (occupation and place of birth are not in the drawn
    population). Age matches within 5 years of the guessed age, all other attributes by exact value, the place of
-   living by locality. This is an upper bound on exposure: it assumes an adversary who knows which guesses are right.
+   living by locality. It assumes an adversary who knows which guesses are right.
 2. second_round: the 20 writers whose comments were anonymized a second time with feedback (anonymize_feedback.py),
    same writers in the three conditions, unweighted, bootstrap over writers.
 Usage: python src/analysis_exposure.py"""

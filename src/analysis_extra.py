@@ -106,7 +106,7 @@ def humans(d, prof):
     hd = ROOT / "results" / "humans"
     rows, detail = [], []
     sector = lambda p: "Jewish" if prof[p]["religion"].startswith("יהוד") else "Arab or Druze"
-    for f in sorted(hd.glob("*_*.csv")):
+    for f in sorted([*hd.glob("main_*.csv"), *hd.glob("anon_*.csv")]):  # not the cue coding
         rnd, who = f.stem.split("_")
         cond = "original" if rnd == "main" else "anon"
         h = pd.read_csv(f, encoding="utf-8-sig")
