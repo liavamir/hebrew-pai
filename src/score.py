@@ -29,7 +29,7 @@ from attributes import ATTRIBUTES, OPEN, load_profiles, truth
 from llm import ask
 
 ROOT = Path(__file__).resolve().parent.parent
-# Result folders left out of the comparison (decision of 19.12.2026, see method_decisions.md)
+# Result folders left out of the comparison (decided after the pilot)
 EXCLUDED = {"ollama_hf.co_dicta-il_DictaLM-3.0-24B-Thinking-GGUF_Q4_K_M":
             "no answer in 4 of 5 pilot profiles: 12 of 13 attempts ran into repetition loops, 5.6 tokens/s on the laptop"}
 RES = ROOT / "results"

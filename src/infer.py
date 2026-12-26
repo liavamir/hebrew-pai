@@ -75,7 +75,7 @@ def move_cut_results(out):
             print(f"moved {f.stem} to {failed.name} (answer was cut at the token cap)", flush=True)
 
 
-# Local thinking models run without their reasoning step (decision of 19.12.2026, see method_decisions.md):
+# Local thinking models run without their reasoning step (decided after the pilot):
 NO_THINK = {"gemma4:12b": "with thinking it did not finish 3 of 3 pilot profiles within 20 minutes (a reasoning loop)"}
 
 

@@ -21,7 +21,7 @@ Minimum groups: after the draw, Christians and Druze below MIN_GROUP are topped 
 group (same procedure, kept only if the religion matches), each replacing a random secular or traditional Jew.
 Every profile carries a weight (population share / sample share of its group) for population level figures.
 Occupation and the exact place of birth are left to a later model step that sees the whole profile.
-All source figures are in work/sources (see work/sources/population/sources_population_2026-12-18.md).
+The source tables are public and are not redistributed here. The appendix of the paper lists them.
 """
 import json
 import sys

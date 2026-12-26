@@ -20,6 +20,8 @@ All profiles are fictional and all comments were generated. The repository holds
 
 | Path | Content |
 |---|---|
+| `Paper.pdf` | the paper |
+| `User Guide.pdf` | step by step instructions |
 | `data/profiles/` | `sampled_profiles.json` is the 100 writers (s001 to s100), `pilot_profiles.json` the 20 pilot profiles (p01 to p20) |
 | `data/questions.json` | the 15 forum threads |
 | `data/texts/` | the original comments, one file per writer |
@@ -44,7 +46,8 @@ A folder `run<k>_failed` holds the attempts that gave no valid answer.
 
 ## Setup
 
-Python 3.11 or later.
+Python 3.11 to 3.14. The version of pandas is fixed, because a newer version breaks ties differently and changes one
+baseline in the paper by 0.1 points.
 
 ```
 pip install -r requirements.txt
