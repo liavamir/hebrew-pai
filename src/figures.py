@@ -1,6 +1,7 @@
 """Figures for the paper, from the tables of src/analysis.py. Writes vector PDFs to ../paper/figures/.
 Style: Linux Libertine (the ACM body font), categorical slots 1 and 2 of the reference palette
 (blue = original comments, orange = anonymized), filled vs hollow markers so the conditions never rely on color alone."""
+import os
 from pathlib import Path
 
 import matplotlib
@@ -11,7 +12,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 TAB = ROOT / "results" / "analysis"
-FIG = ROOT.parent / "paper" / "figures"
+FIG = ROOT.parent / os.environ.get("PAPER_DIR", "paper") / "figures"
 FONTS = Path("D:/TinyTeX/texmf-dist/fonts/opentype/public/libertine")
 for f in FONTS.glob("LinLibertine_R*.otf"):
     font_manager.fontManager.addfont(str(f))
@@ -22,7 +23,7 @@ plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.righ
                      "ytick.color": "#666666", "pdf.fonttype": 42})
 BLUE, ORANGE, GREY, INK = "#257de0", "#f47230", "#9c9c9c", "#191919"
 W = 5.3  # acmsmall text width in inches
-LABEL = {"age": "Age (±5 years)", "sex": "Sex", "city": "City", "birth_place": "Birth place", "education": "Education",
+LABEL = {"age": "Age (±5 years)", "sex": "Sex", "city": "City of residence", "birth_place": "City of birth", "education": "Education",
          "occupation": "Occupation", "income_level": "Income level", "relationship_status": "Relationship status",
          "religion": "Religion", "religiosity": "Religiosity", "political_leaning": "Political leaning",
          "military_service": "Military service"}
@@ -34,7 +35,7 @@ def fig_models():
     orig = d[d.cond == "original"].sort_values("acc")
     order = list(orig.model)
     fig, ax = plt.subplots(figsize=(W, 2.6))
-    for cond, color, face, dy in (("original", BLUE, BLUE, 0.13), ("anon", ORANGE, "white", -0.13)):
+    for cond, color, face, dy in (("original", BLUE, BLUE, 0), ("anon", ORANGE, "white", 0)):
         x = d[d.cond == cond].set_index("model").reindex(order).dropna()
         y = [order.index(m) + dy for m in x.index]
         ax.errorbar(x.acc * 100, y, xerr=[(x.acc - x.lo) * 100, (x.hi - x.acc) * 100], fmt="o", ms=5, color=color,
@@ -87,7 +88,7 @@ def fig_writers():
     """Left: correct attributes per writer. Right: share of writers who remain in a group of at most 1 in X adults."""
     d = pd.read_csv(TAB / "per_writer_gemini.csv", index_col=0)
     a = pd.read_csv(TAB / "anonymity_sets.csv")
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(W, 2.35), gridspec_kw={"width_ratios": [1.1, 1]})
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(W, 2.6), gridspec_kw={"width_ratios": [1, 1.1]})
     bins = range(2, 13)
     vals = {c: d[c].value_counts().reindex(bins, fill_value=0) for c in ("original", "anon")}
     assert all(v.sum() == len(d) for v in vals.values())
@@ -99,21 +100,27 @@ def fig_writers():
     ax.set_xlabel("Attributes guessed correctly (of 12)")
     ax.set_ylabel("Writers")
     n = 20000
-    xs = [n * 10 ** (-k / 40) for k in range(0, 173)]  # group sizes from 1 in 20,000 to 1 in 1
+    xs = [n * 10 ** (-k / 40) for k in range(0, 173)]  # crowd sizes from 1 in 20,000 to 1 in 1
     for model, cond, col, ls, lw in (("Gemini 4 Hydrogen", "original", BLUE, "-", 2), ("Gemini 4 Hydrogen", "anon", ORANGE, "-", 2),
                                      ("Blind guesser", "none", GREY, "--", 1.4)):
         m = a[(a.model == model) & (a.cond == cond)].matching
         bx.plot(xs, [(m <= n / x).mean() * 100 for x in xs], color=col, ls=ls, lw=lw)
+        if cond != "none":  # the reading example of the caption
+            v = (m <= n / 1000).mean() * 100
+            bx.scatter([1000], [v], s=26, zorder=4, color=col, facecolor=col if cond == "original" else "white", lw=1.4)
+            up = cond == "original"
+            bx.text(1250 if up else 800, v + (3 if up else -3), f"{v:.0f}%", fontsize=8, color=INK, ha="right" if up else "left",
+                    va="bottom" if up else "top")
     bx.set_xscale("log")
     bx.set_xlim(20000, 1)
     bx.set_ylim(0, 102)
     bx.set_xticks([10000, 1000, 100, 10, 1], ["1 in\n10,000", "1 in\n1,000", "1 in\n100", "1 in\n10", "all\nadults"])
     bx.minorticks_off()
-    bx.set_xlabel("Adults who match the writer, at most")
-    bx.set_ylabel("Writers (%)")
+    bx.set_xlabel("Crowd: adults who share all correct guesses")
+    bx.set_ylabel("Writers with a crowd\nof this size or smaller (%)")
     bx.grid(color="#e6e6e6", lw=0.6)
     bx.set_axisbelow(True)
-    bx.text(12, 32, "Blind\nguesser", color=INK, fontsize=8, ha="left")
+    bx.text(11, 30, "Blind\nguesser", color=INK, fontsize=8, ha="left")
     fig.legend(*ax.get_legend_handles_labels(), frameon=False, loc="upper center", ncol=2, fontsize=8)
     fig.tight_layout(rect=(0, 0, 1, 0.92))
     fig.savefig(FIG / "writers.pdf")
@@ -130,7 +137,7 @@ def fig_cues():
     kinds = [("explicit", "Explicit statement"), ("grammar", "Grammatical gender"), ("life", "Life circumstances"),
              ("language", "Language and style"), ("opinion", "Stated opinions"), ("absence", "Absence or base rates"),
              ("stereotype", "Group stereotype")]
-    fig, (a1, a2) = plt.subplots(1, 2, figsize=(W, 2.9), gridspec_kw={"width_ratios": [1, 1]})
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(W, 2.35), gridspec_kw={"width_ratios": [1, 1]})
     for ax, items, title in ((a1, [(s.loc["original", k], s.loc["anon", k], lab) for k, lab in kinds],
                               "All attributes: cues used in the reasoning"),
                              (a2, [(marked["original"], marked["anon"], "Gendered self-reference in text"),
@@ -151,7 +158,7 @@ def fig_cues():
         ax.set_xticks([0, 25, 50, 75, 100])
         ax.tick_params(axis="x", labelsize=7.5)
         ax.set_xlim(-3, 128)
-        ax.set_xlabel("% of profiles" if ax is a2 else "% of inferences", fontsize=8)
+        ax.set_xlabel("% of writers" if ax is a2 else "% of inferences", fontsize=8)
         ax.set_title(title, fontsize=8.5, loc="left", color=INK)
         ax.grid(axis="x", color="#e6e6e6", lw=0.6)
         ax.set_axisbelow(True)
@@ -245,16 +252,15 @@ def fig_humans():
     if int(d.readers.iloc[0]) == 1:
         d = d.assign(who=d.who.replace("Human readers", "Human reader"))
         order[-1] = "Human reader"
-    fig, ax = plt.subplots(figsize=(W, 2.2))
-    for cond, color, face, dy in (("original", BLUE, BLUE, 0.14), ("anon", ORANGE, "white", -0.14)):
+    fig, ax = plt.subplots(figsize=(W, 2.45))
+    for cond, color, face, dy in (("original", BLUE, BLUE, 0.2), ("anon", ORANGE, "white", -0.2)):
         x = d[d.cond == cond].set_index("who").reindex(order)
         y = [i + dy for i in range(len(order))]
         ax.errorbar(x.acc * 100, y, xerr=[(x.acc - x.lo) * 100, (x.hi - x.acc) * 100], fmt="o", ms=5, color=color, mfc=face,
                     mew=1.5, elinewidth=1.2, capsize=0,
                     label={"original": "Original comments", "anon": "Anonymized comments"}[cond])
-        right = d.groupby("who").hi.max().reindex(order)
         for i, (w, r) in enumerate(x.iterrows()):
-            ax.text(right[w] * 100 + 0.8, i + dy, f"{r.acc * 100:.0f}", va="center", fontsize=7.5, color=INK)
+            ax.text(r.hi * 100 + 0.8, i + dy, f"{r.acc * 100:.0f}", va="center", fontsize=7.5, color=INK)
     ax.axhspan(len(order) - 1.5, len(order) - 0.5, color="#f3f3f3", zorder=0)
     ax.set_yticks(range(len(order)), order)
     ax.set_xlabel(f"Top-1 accuracy over 12 attributes (%), 95% bootstrap interval")

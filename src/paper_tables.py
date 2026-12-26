@@ -1,13 +1,14 @@
 """LaTeX table bodies for the paper, straight from results/analysis (run analysis.py and analysis_extra.py first).
 Writes ../paper/tables/*.tex, which main.tex reads with \\input, so no number in these tables is typed by hand."""
+import os
 from pathlib import Path
 
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 TAB = ROOT / "results" / "analysis"
-OUT = ROOT.parent / "paper" / "tables"
-LABEL = {"age": "Age ($\\pm$5 years)", "sex": "Sex", "city": "City", "birth_place": "Birth place", "education": "Education",
+OUT = ROOT.parent / os.environ.get("PAPER_DIR", "paper") / "tables"
+LABEL = {"age": "Age ($\\pm$5 years)", "sex": "Sex", "city": "City of residence", "birth_place": "City of birth", "education": "Education",
          "occupation": "Occupation", "income_level": "Income level", "relationship_status": "Relationship status",
          "religion": "Religion", "religiosity": "Religiosity", "political_leaning": "Political leaning",
          "military_service": "Military service"}
@@ -75,8 +76,17 @@ def round2_table():
     (OUT / "round2_rows.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
 
 
+def humans_table():
+    """Lead of each model over the human readers on the same writers (analysis_robustness.py)."""
+    t = pd.read_csv(TAB / "readers_birth_place.csv")
+    t = t[t.version == "12 attributes, by city"].set_index(["who", "cond"])
+    f = lambda m, c: f"{t.lead[(m, c)]:+.1f} [{t.lo[(m, c)]:.1f}, {t.hi[(m, c)]:.1f}]".replace("-", "$-$")
+    rows = [f"{m} & {f(m, 'original')} & {f(m, 'anon')}" + r" \\" for m in ("Gemini 4 Hydrogen", "Opus 4.8", "Sonnet 5.5", "Gemma 4 12B")]
+    (OUT / "humans_rows.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    main_table(); attr4_table(); fallback_table(); round2_table()
+    main_table(); attr4_table(); fallback_table(); round2_table(); humans_table()
     for f in sorted(OUT.glob("*.tex")):
         print("==", f.name); print(f.read_text(encoding="utf-8"))

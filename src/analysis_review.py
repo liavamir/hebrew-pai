@@ -119,9 +119,12 @@ def population(n):
     areas, nat, ages, jews, nonj = sp.load()
     ctx = sp.context(areas, jews, nonj)
     rng = np.random.default_rng(22122026)
+    tilt = np.random.default_rng(26122026)  # own stream, so that the correction changes no other attribute
     rows = []
     for _ in range(n):
         x = sp.draw(rng, areas, nat, ages, ctx)
+        # the 100 writers were corrected for the 2022 vote of their locality (redraw3), so the population follows the same rule
+        x["political_leaning"] = sp.pick_dict(tilt, sp.politics_v3(x["religion"], x["religiosity"], x["area"]["locality_code"], ctx))
         rows.append({k: x[k] for k in ("age", "sex", "religion", "city", "religiosity", "political_leaning",
                                        "military_service", "education", "relationship_status", "income_level")})
     pd.DataFrame(rows).to_csv(cache, index=False, encoding="utf-8", compression={"method": "gzip", "mtime": 0})
